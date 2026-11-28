@@ -74,10 +74,13 @@ md.renderer.rules.link_open = (tokens, idx, opt, env, self) => {
   return linkOpen(tokens, idx, opt, env, self);
 };
 
+const kopierIkon = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>';
+
 // Kodeblokker får en «Kopier»-knapp (se main.js).
 md.renderer.rules.fence = (tokens, idx) => {
   const t = tokens[idx];
-  return `<div class="kopier-boks"><button type="button" class="kopier-knapp">Kopier</button>` +
+  return `<div class="kopier-boks"><div class="kopier-topp"><span>Kopier og lim inn i Claude</span>` +
+    `<button type="button" class="kopier-knapp">${kopierIkon}<span>Kopier</span></button></div>` +
     `<pre><code>${md.utils.escapeHtml(t.content)}</code></pre></div>\n`;
 };
 
@@ -95,6 +98,11 @@ function render(leksjon) {
   html = html.replace(/<ul>(\s*<li class="sjekk">)/g, '<ul class="sjekkliste">$1');
   // Tabeller kan rulles sidelengs på mobil.
   html = html.replace(/<table>/g, '<div class="tabell"><table>').replace(/<\/table>/g, '</table></div>');
+  // «I denne leksjonen lærer du» blir ingress, «Tommelfingerregel:»/«Tips:» blir tipsboks.
+  html = html.replace(/<blockquote>(\s*<p><strong>I denne leksjonen lærer du)/, '<blockquote class="intro">$1');
+  html = html.replace(/<p>(<strong>(?:Tommelfingerregel|Tips):?<\/strong>[\s\S]*?)<\/p>/g, '<div class="tips"><p>$1</p></div>');
+  // «Vanlig feil»-seksjonen får egen boks (fram til neste H2 eller strek).
+  html = html.replace(/(<h2 id="vanlig-feil"[\s\S]*?)(?=<h2|<hr|$)/, '<section class="boks boks-feil">$1</section>\n');
   // Tittelen vises i toppen av siden, så vi fjerner den første H1-en.
   html = html.replace(/^\s*<h1[^>]*>[\s\S]*?<\/h1>\s*/, '');
   return { html, env, antallSjekk: n };
@@ -164,6 +172,7 @@ fs.mkdirSync(path.join(dist, 'assets', 'fonts'), { recursive: true });
 for (const w of [400, 600, 700]) {
   fs.copyFileSync(path.join(fontDir, `inter-latin-${w}-normal.woff2`), path.join(dist, 'assets', 'fonts', `inter-${w}.woff2`));
 }
+fs.copyFileSync(path.join(root, 'node_modules', '@fontsource', 'bricolage-grotesque', 'files', 'bricolage-grotesque-latin-800-normal.woff2'), path.join(dist, 'assets', 'fonts', 'bricolage-800.woff2'));
 fs.copyFileSync(path.join(root, 'src', 'favicon.svg'), path.join(dist, 'favicon.svg'));
 skriv('robots.txt', `User-agent: *\nAllow: /\n${siteUrl ? `Sitemap: ${siteUrl}/sitemap.xml\n` : ''}`);
 if (siteUrl) {

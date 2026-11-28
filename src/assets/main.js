@@ -11,15 +11,26 @@
   document.querySelectorAll('.kopier-knapp').forEach(function (k) {
     k.addEventListener('click', function () {
       var tekst = k.parentNode.querySelector('code').innerText;
-      var ferdig = function () { k.textContent = 'Kopiert!'; setTimeout(function () { k.textContent = 'Kopier'; }, 2000); };
-      if (navigator.clipboard) navigator.clipboard.writeText(tekst).then(ferdig, function () { k.textContent = 'Merk og kopier selv'; });
-      else k.textContent = 'Merk og kopier selv';
+      var etikett = k.querySelector('span') || k;
+      var ferdig = function () { etikett.textContent = 'Kopiert!'; setTimeout(function () { etikett.textContent = 'Kopier'; }, 2000); };
+      if (navigator.clipboard) navigator.clipboard.writeText(tekst).then(ferdig, function () { etikett.textContent = 'Merk og kopier selv'; });
+      else etikett.textContent = 'Merk og kopier selv';
     });
   });
 
   // Respekter «redusert bevegelse»: stopp autoplay-video
   if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) {
     document.querySelectorAll('video[autoplay]').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+  }
+
+  // Lesestripe øverst på leksjonssider
+  var stripe = document.querySelector('[data-lesestripe]');
+  if (stripe) {
+    var oppdater = function () {
+      var h = document.documentElement.scrollHeight - innerHeight;
+      stripe.style.width = (h > 0 ? Math.min(100, Math.round(100 * scrollY / h)) : 100) + '%';
+    };
+    addEventListener('scroll', oppdater, { passive: true }); oppdater();
   }
 
   // Leksjonsside
@@ -61,18 +72,23 @@
     document.querySelectorAll('[data-kort]').forEach(function (k) {
       var lid = k.getAttribute('data-kort');
       var s = k.querySelector('[data-status]');
-      if (data.fullfort[lid]) { ferdige++; s.textContent = '✓ Fullført'; }
+      if (data.fullfort[lid]) { ferdige++; s.textContent = '✓ Fullført'; k.classList.add('fullfort'); }
       else if ((data.sjekk[lid] || []).some(Boolean)) s.textContent = 'Påbegynt';
     });
     var boks = document.querySelector('[data-fremdrift]');
     if (boks && (ferdige || Object.keys(data.sjekk).length)) {
       boks.hidden = false;
       boks.querySelector('span').style.width = Math.round(100 * ferdige / planlagt) + '%';
-      boks.querySelector('p').textContent = 'Du har fullført ' + ferdige + ' av ' + planlagt + ' leksjoner.';
+      var ftekst = document.querySelector('[data-fremdrift-tekst]');
+      if (ftekst) ftekst.textContent = 'Du har fullført ' + ferdige + ' av ' + planlagt + ' leksjoner. Fortsett der du slapp.';
       var neste = ider.filter(function (x) { return !data.fullfort[x]; })[0];
+      var nesteKort = neste && document.querySelector('[data-kort="' + neste + '"]');
+      if (nesteKort && !nesteKort.querySelector('[data-status]').textContent) nesteKort.querySelector('[data-status]').textContent = 'Neste for deg →';
+      if (nesteKort) nesteKort.classList.add('neste');
       var fortsett = document.querySelector('[data-fortsett]');
-      if (fortsett && neste) { fortsett.href = '/' + neste + '/'; fortsett.textContent = 'Fortsett kurset'; }
-      else if (fortsett) { fortsett.textContent = 'Se leksjonene'; fortsett.href = '#leksjoner'; }
+      var fEtikett = fortsett && (fortsett.querySelector('span') || fortsett);
+      if (fortsett && neste) { fortsett.href = '/' + neste + '/'; fEtikett.textContent = 'Fortsett kurset'; }
+      else if (fortsett) { fEtikett.textContent = 'Se leksjonene'; fortsett.href = '#leksjoner'; }
     }
   }
 

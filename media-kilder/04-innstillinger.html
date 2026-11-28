@@ -1,30 +1,30 @@
-<!doctype html><meta charset="utf-8"><style>
-*{box-sizing:border-box;margin:0}body{width:800px;height:500px;background:#EEF3EF;font-family:Inter,sans-serif;color:#1F2A44;overflow:hidden;position:relative}
-.win{position:absolute;left:40px;top:24px;width:720px;height:420px;background:#fff;border:3px solid #1F2A44;border-radius:22px;overflow:hidden}
-.bar{height:44px;border-bottom:3px solid #1F2A44;display:flex;align-items:center;gap:8px;padding:0 16px}
-.dot{width:12px;height:12px;border-radius:50%}.lbl{margin-left:auto;font-size:13px;color:#8A90A0}
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="stil.css"><style>
+*{box-sizing:border-box;margin:0}body{width:800px;height:500px;background:#E3EEE7;font-family:Inter,sans-serif;color:#1B2733;overflow:hidden;position:relative}
+.win{position:absolute;left:40px;top:24px;width:720px;height:420px;background:#FFFDF8;border:3px solid #1B2733;border-radius:22px;overflow:hidden}
+.bar{height:44px;border-bottom:3px solid #1B2733;display:flex;align-items:center;gap:8px;padding:0 16px}
+.dot{width:12px;height:12px;border-radius:50%}.lbl{margin-left:auto;font-size:13px;color:#4A5764}
 .side{position:absolute;left:0;top:44px;bottom:0;width:180px;border-right:2px solid #E3E7EC;padding:20px 14px}
 .side div{padding:9px 12px;border-radius:10px;font-size:15px;margin-bottom:4px;color:#4A5368}
-.side .on{background:#F6E3CF;color:#1F2A44;font-weight:700}
+.side .on{background:#F6E3CF;color:#1B2733;font-weight:700}
 .main{position:absolute;left:200px;top:64px;right:24px}
 .main h2{font-size:22px;margin-bottom:18px}
 .rowt{display:flex;align-items:center;justify-content:space-between;border:2px solid #E3E7EC;border-radius:14px;padding:16px 18px}
 .rowt b{font-size:16px}.rowt small{display:block;color:#6B7280;font-size:13px;margin-top:4px;max-width:330px}
 .tog{width:54px;height:30px;border-radius:999px;position:relative}
-.knob{position:absolute;top:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #0003}
+.knob{position:absolute;top:3px;width:24px;height:24px;border-radius:50%;background:#FFFDF8;box-shadow:0 1px 3px #0003}
 .chat{position:absolute;inset:44px 0 0 0;padding:26px}
 .ghost{position:absolute;right:18px;top:10px;width:38px;height:38px;border-radius:10px;display:grid;place-items:center}
-.inc{position:absolute;left:18px;top:16px;font-size:14px;font-weight:700;background:#1F2A44;color:#fff;border-radius:8px;padding:5px 10px}
+.inc{position:absolute;left:18px;top:16px;font-size:14px;font-weight:700;background:#1B2733;color:#fff;border-radius:8px;padding:5px 10px}
 .input{position:absolute;left:40px;right:40px;top:200px;height:56px;border:2px solid #D5D9E1;border-radius:14px;padding:0 16px;display:flex;align-items:center;color:#9AA1B0;font-size:15px}
-.cap{position:absolute;left:0;right:0;bottom:18px;text-align:center;font-size:17px;font-weight:700;color:#D97757}
+.cap{position:absolute;left:0;right:0;bottom:18px;text-align:center;font-size:17px;font-weight:700;color:#1E4E79}
 </style>
 <div id="s"></div>
 <script>
 window.DUR=12;
-const cur='<svg width="26" height="26" viewBox="0 0 26 26"><path d="M4 2l16 12-7 1 4 8-3 1-4-8-5 5z" fill="#1F2A44" stroke="#fff" stroke-width="1.5"/></svg>';
+const cur='<svg width="26" height="26" viewBox="0 0 26 26"><path d="M4 2l16 12-7 1 4 8-3 1-4-8-5 5z" fill="#1B2733" stroke="#fff" stroke-width="1.5"/></svg>';
 const ghost=c=>`<svg width="24" height="24" viewBox="0 0 24 24"><path d="M5 21V10a7 7 0 0114 0v11l-2.5-2-2.3 2-2.2-2-2.2 2-2.3-2z" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round"/><circle cx="9.5" cy="11" r="1.3" fill="${c}"/><circle cx="14.5" cy="11" r="1.3" fill="${c}"/></svg>`;
 const e=x=>x<0?0:x>1?1:x*x*(3-2*x);const L=(a,b,k)=>a+(b-a)*e(k);
-function bar(l){return `<div class="bar"><div class="dot" style="background:#D97757"></div><div class="dot" style="background:#E8B04B"></div><div class="dot" style="background:#8FB39A"></div><div class="lbl">${l}</div></div>`;}
+function bar(l){return `<div class="bar"><div class="dot" style="background:#1E4E79"></div><div class="dot" style="background:#F2C14E"></div><div class="dot" style="background:#2F8A5F"></div><div class="lbl">${l}</div></div>`;}
 function render(t){
  let h='',cx,cy,cap,press=false;
  if(t<5.6){
@@ -33,15 +33,15 @@ function render(t){
   const k=Math.min(1,Math.max(0,(t-3.6)/0.25));
   h=`<div class="win">${bar('Forenklet illustrasjon · Settings')}<div class="side"><div>General</div><div>Profile</div><div class="${priv?'on':''}">Privacy</div><div>Billing</div></div>
   <div class="main" style="opacity:${priv?1:0.25}"><h2>Privacy</h2><div class="rowt"><div><b>Help improve our AI models</b><small>Lar Anthropic bruke nye samtaler til å trene modellene.</small></div>
-  <div class="tog" style="background:${off?'#C9CED8':'#D97757'}"><div class="knob" style="left:${3+24*(1-k)}px"></div></div></div></div></div>`;
+  <div class="tog" style="background:${off?'#C9CED8':'#1E4E79'}"><div class="knob" style="left:${3+24*(1-k)}px"></div></div></div></div></div>`;
   if(t<1.4){cx=L(560,90,(t-0.2)/1.0);cy=L(300,170,(t-0.2)/1.0);press=t>1.2;}
   else if(t<3.6){cx=L(90,705,(t-2.2)/1.2);cy=L(170,225,(t-2.2)/1.2);press=t>3.4;}
   else {cx=705;cy=225;}
  } else {
   const on=t>8.0;
   cap='2. Klikk på spøkelset for en inkognito-samtale';
-  h=`<div class="win" style="border-color:${on?'#000':'#1F2A44'};border-width:${on?6:3}px">${bar('Forenklet illustrasjon · Ny samtale')}<div class="chat">
-  ${on?'<div class="inc">Incognito chat</div>':''}<div class="ghost" style="background:${on?'#1F2A44':'#F1F3F6'}">${ghost(on?'#fff':'#1F2A44')}</div>
+  h=`<div class="win" style="border-color:${on?'#000':'#1B2733'};border-width:${on?6:3}px">${bar('Forenklet illustrasjon · Ny samtale')}<div class="chat">
+  ${on?'<div class="inc">Incognito chat</div>':''}<div class="ghost" style="background:${on?'#1B2733':'#F1F3F6'}">${ghost(on?'#fff':'#1B2733')}</div>
   <div style="text-align:center;margin-top:${on?70:60}px;font-size:22px;font-weight:700">${on?'Lagres ikke i historikken':'Hva kan jeg hjelpe med?'}</div>
   ${on?'<div style="text-align:center;margin-top:8px;color:#4A5368">Brukes ikke til trening · slettes etter 30 dager</div>':''}
   <div class="input">Skriv til Claude …</div></div></div>`;
