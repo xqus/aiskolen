@@ -1,0 +1,21 @@
+{
+  "name": "claude-skolen",
+  "private": true,
+  "description": "Claude Skolen: et gratis, norsk nettkurs i Claude for nybegynnere",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "check": "node scripts/build.js --check",
+    "serve": "node scripts/serve.js",
+    "dev": "node scripts/build.js && node scripts/serve.js"
+  },
+  "dependencies": {
+    "@fontsource/inter": "5.1.1",
+    "gray-matter": "4.0.3",
+    "markdown-it": "14.1.0",
+    "markdown-it-anchor": "9.2.0"
+  }
+}

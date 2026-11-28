@@ -1,0 +1,78 @@
+name: Sjekk og publiser
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publiser-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  sjekk:
+    name: Bygg og sjekk leksjoner
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Bygg og sjekk (frontmatter, bilder, alt-tekst, animasjoner, sjekkliste)
+        run: npm run check
+      - name: Last opp ferdig nettside (kan lastes ned fra denne kjøringen)
+        uses: actions/upload-artifact@v4
+        with:
+          name: nettside
+          path: dist
+          retention-days: 7
+
+  publiser:
+    name: Publiser til statichost.eu
+    needs: sjekk
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: produksjon
+    env:
+      BUNNY_STORAGE_ZONE: ${{ secrets.BUNNY_STORAGE_ZONE }}
+      BUNNY_STORAGE_PASSWORD: ${{ secrets.BUNNY_STORAGE_PASSWORD }}
+      BUNNY_STORAGE_HOST: se.storage.bunnycdn.com # Stockholm
+      STATICHOST_SITE: ${{ secrets.STATICHOST_SITE }}
+      STATICHOST_API_TOKEN: ${{ secrets.STATICHOST_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Last opp video (mp4/webm) til Bunny Storage
+        if: env.BUNNY_STORAGE_PASSWORD != ''
+        run: |
+          set -euo pipefail
+          cd innhold/media
+          find . -type f \( -name '*.mp4' -o -name '*.webm' \) -print0 | while IFS= read -r -d '' fil; do
+            rel="${fil#./}"
+            echo "Laster opp $rel"
+            curl --fail --silent --show-error -X PUT \
+              -H "AccessKey: $BUNNY_STORAGE_PASSWORD" \
+              -H "Content-Type: application/octet-stream" \
+              --data-binary "@$fil" \
+              "https://$BUNNY_STORAGE_HOST/$BUNNY_STORAGE_ZONE/$rel"
+          done
+
+      - name: Start bygg og publisering hos statichost.eu
+        run: |
+          set -euo pipefail
+          if [ -z "$STATICHOST_SITE" ]; then
+            echo "::warning::Mangler hemmeligheten STATICHOST_SITE, så ingenting ble publisert. Se README."
+            exit 0
+          fi
+          auth=()
+          if [ -n "$STATICHOST_API_TOKEN" ]; then auth=(-H "Authorization: Bearer $STATICHOST_API_TOKEN"); fi
+          curl --fail --silent --show-error -X POST "${auth[@]}" \
+            "https://builder.statichost.eu/$STATICHOST_SITE"
+          echo "Bygg startet. Følg det i statichost-dashbordet."
