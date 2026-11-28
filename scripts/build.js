@@ -1,4 +1,4 @@
-// Bygger Claude Skolen til en statisk nettside i dist/.
+// Bygger KI-lappen (alle kursene) til en statisk nettside i dist/.
 // Bruk: node scripts/build.js          (bygg)
 //       node scripts/build.js --check  (bygg og avslutt med feil hvis noe mangler)
 import fs from 'node:fs';
@@ -14,30 +14,41 @@ const innhold = path.join(root, 'innhold');
 const dist = path.join(root, 'dist');
 const strict = process.argv.includes('--check');
 
-const kurs = matter('---\n' + fs.readFileSync(path.join(innhold, 'kurs.yml'), 'utf8') + '\n---\n').data;
+const lesYml = (fil) => matter('---\n' + fs.readFileSync(fil, 'utf8') + '\n---\n').data;
+const site = lesYml(path.join(innhold, 'nettsted.yml'));
 
-// Adresser settes i innhold/kurs.yml (kan overstyres med miljøvariablene SITE_URL og MEDIA_CDN_URL).
+// Adresser settes i innhold/nettsted.yml (kan overstyres med miljøvariablene SITE_URL og MEDIA_CDN_URL).
 // media_cdn_url: video (mp4/webm) hentes fra Bunny CDN i stedet for /media.
-const siteUrl = (process.env.SITE_URL ?? kurs.site_url ?? '').replace(/\/$/, '');
-const mediaCdn = (process.env.MEDIA_CDN_URL ?? kurs.media_cdn_url ?? '').replace(/\/$/, '');
+const siteUrl = (process.env.SITE_URL ?? site.site_url ?? '').replace(/\/$/, '');
+const mediaCdn = (process.env.MEDIA_CDN_URL ?? site.media_cdn_url ?? '').replace(/\/$/, '');
 
 const feil = [];
 const advarsler = [];
 
-// ---------- Les leksjoner ----------
-const leksjonDir = path.join(innhold, 'leksjoner');
-const leksjoner = fs.readdirSync(leksjonDir)
-  .filter((f) => /^\d\d-[a-z0-9-]+\.md$/.test(f))
-  .sort()
-  .map((fil) => {
-    const id = fil.replace(/\.md$/, '');
-    const { data, content } = matter(fs.readFileSync(path.join(leksjonDir, fil), 'utf8'));
-    return { id, fil, data, content };
-  });
-const ids = new Set(leksjoner.map((l) => l.id));
-// Antall leksjoner i kurset = publiserte leksjoner + de som står under «kommer» i kurs.yml.
-const antallKommer = Object.values(kurs.kommer || {}).reduce((n, liste) => n + [].concat(liste || []).length, 0);
-kurs.planlagt_antall = leksjoner.length + antallKommer;
+// ---------- Les kursene og leksjonene ----------
+// Hvert kurs er en mappe i innhold/kurs/<kurs-id>/ med kurs.yml og leksjoner/NN-slug.md.
+const kursDir = path.join(innhold, 'kurs');
+const alleKurs = fs.readdirSync(kursDir)
+  .filter((d) => /^[a-z0-9-]+$/.test(d) && fs.existsSync(path.join(kursDir, d, 'kurs.yml')))
+  .map((id) => {
+    const k = { ...lesYml(path.join(kursDir, id, 'kurs.yml')), id };
+    const dir = path.join(kursDir, id, 'leksjoner');
+    k.leksjoner = (fs.existsSync(dir) ? fs.readdirSync(dir) : [])
+      .filter((f) => /^\d\d-[a-z0-9-]+\.md$/.test(f))
+      .sort()
+      .map((fil) => {
+        const lid = fil.replace(/\.md$/, '');
+        const { data, content } = matter(fs.readFileSync(path.join(dir, fil), 'utf8'));
+        return { id: lid, fil, kursId: id, data, content };
+      });
+    k.antallKommer = Object.values(k.kommer || {}).reduce((n, v) => n + [].concat(v || []).length, 0);
+    k.planlagt = k.leksjoner.length + k.antallKommer;
+    return k;
+  })
+  .sort((a, b) => (a.rekkefølge ?? 99) - (b.rekkefølge ?? 99) || a.id.localeCompare(b.id));
+for (const k of alleKurs) if (['om', 'media', 'assets', 'fonts'].includes(k.id)) feil.push(`innhold/kurs/${k.id}: kurs-id-en «${k.id}» er reservert`);
+const kursMap = Object.fromEntries(alleKurs.map((k) => [k.id, k]));
+const finnes = (kursId, lid) => !!kursMap[kursId]?.leksjoner.some((l) => l.id === lid);
 
 // ---------- Markdown ----------
 const md = new MarkdownIt({ html: true, linkify: false, typographer: false });
@@ -63,13 +74,15 @@ const linkOpen = md.renderer.rules.link_open || ((tokens, idx, opt, _env, self) 
 md.renderer.rules.link_open = (tokens, idx, opt, env, self) => {
   const t = tokens[idx];
   const href = t.attrGet('href') || '';
-  const m = href.match(/^(?:\.\/)?(\d\d-[a-z0-9-]+)\/?$/);
+  // «NN-slug» lenker innen samme kurs, «kurs-id/NN-slug» til et annet kurs.
+  const m = href.match(/^(?:\.\/|\/)?(?:([a-z0-9-]+)\/)?(\d\d-[a-z0-9-]+)\/?(#[\w-]*)?$/);
   if (m) {
-    t.attrSet('href', `/${m[1]}/`);
-    if (!ids.has(m[1])) {
+    const kursId = m[1] || env.kursId;
+    t.attrSet('href', `/${kursId}/${m[2]}/${m[3] || ''}`);
+    if (!finnes(kursId, m[2])) {
       t.attrSet('class', 'kommer');
       t.attrSet('title', 'Denne leksjonen kommer snart');
-      env.manglendeLenker.push(m[1]);
+      env.manglendeLenker.push(`${kursId}/${m[2]}`);
     }
   } else if (/^https?:\/\//.test(href)) {
     t.attrSet('rel', 'noopener');
@@ -80,15 +93,15 @@ md.renderer.rules.link_open = (tokens, idx, opt, env, self) => {
 const kopierIkon = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>';
 
 // Kodeblokker får en «Kopier»-knapp (se main.js).
-md.renderer.rules.fence = (tokens, idx) => {
+md.renderer.rules.fence = (tokens, idx, _opt, env) => {
   const t = tokens[idx];
-  return `<div class="kopier-boks"><div class="kopier-topp"><span>Kopier og lim inn i Claude</span>` +
+  return `<div class="kopier-boks"><div class="kopier-topp"><span>${esc(env.kopierTekst || 'Kopier og lim inn i Claude')}</span>` +
     `<button type="button" class="kopier-knapp">${kopierIkon}<span>Kopier</span></button></div>` +
     `<pre><code>${md.utils.escapeHtml(t.content)}</code></pre></div>\n`;
 };
 
 function render(leksjon) {
-  const env = { bilder: [], manglendeLenker: [] };
+  const env = { bilder: [], manglendeLenker: [], kursId: leksjon.kursId, kopierTekst: kursMap[leksjon.kursId].kopier_tekst };
   const kilde = leksjon.content.replace(/<!--[\s\S]*?-->/g, '');
   let html = md.render(kilde, env);
   // Sjekklister: «- [ ] tekst» blir avkrysningsbokser som huskes i nettleseren.
@@ -114,11 +127,12 @@ function render(leksjon) {
 // ---------- Validering ----------
 const påkrevd = ['nummer', 'nivå', 'tittel', 'slug', 'lesetid', 'sist_sjekket', 'kilder'];
 function valider(l, r) {
-  const hvor = `innhold/leksjoner/${l.fil}`;
+  const kurs = kursMap[l.kursId];
+  const hvor = `innhold/kurs/${l.kursId}/leksjoner/${l.fil}`;
   for (const k of påkrevd) if (l.data[k] === undefined || l.data[k] === '') feil.push(`${hvor}: mangler «${k}» i frontmatter`);
   if (l.data.slug && !l.id.endsWith(l.data.slug)) feil.push(`${hvor}: slug «${l.data.slug}» stemmer ikke med filnavnet`);
   if (Number(l.data.nummer) !== Number(l.id.slice(0, 2))) feil.push(`${hvor}: nummer ${l.data.nummer} stemmer ikke med filnavnet`);
-  if (!kurs.nivåer?.[l.data.nivå]) feil.push(`${hvor}: ukjent nivå ${l.data.nivå} (se innhold/kurs.yml)`);
+  if (!kurs.nivåer?.[l.data.nivå]) feil.push(`${hvor}: ukjent nivå ${l.data.nivå} (se innhold/kurs/${l.kursId}/kurs.yml)`);
   const hero = l.data.media?.forsidebilde;
   if (!hero) feil.push(`${hvor}: mangler media.forsidebilde`);
   const alle = [...r.env.bilder];
@@ -126,6 +140,7 @@ function valider(l, r) {
   for (const b of alle) {
     if (!b.alt?.trim()) feil.push(`${hvor}: bildet ${b.src} mangler alt-tekst`);
     if (b.src.startsWith('/media/')) {
+      if (!b.src.startsWith(`/media/${l.kursId}/`)) advarsler.push(`${hvor}: ${b.src} bør ligge i /media/${l.kursId}/${l.id}/`);
       if (!fs.existsSync(path.join(innhold, b.src))) {
         if (erVideo(b.src) && mediaCdn) continue; // ligger på Bunny
         feil.push(`${hvor}: finner ikke ${b.src} (skal ligge i innhold${b.src})`);
@@ -148,21 +163,27 @@ const skriv = (rel, innholdTekst) => {
   fs.writeFileSync(fil, innholdTekst);
 };
 
-const rendret = leksjoner.map((l) => {
-  const r = render(l);
-  valider(l, r);
-  return { ...l, ...r };
-});
+for (const kurs of alleKurs) {
+  kurs.leksjoner = kurs.leksjoner.map((l) => {
+    const r = render(l);
+    valider(l, r);
+    return { ...l, ...r };
+  });
+  for (const f of [].concat(kurs.forutsetter || [])) if (!kursMap[f]) feil.push(`innhold/kurs/${kurs.id}/kurs.yml: forutsetter ukjent kurs «${f}»`);
+  const ls = kurs.leksjoner;
+  ls.forEach((l, i) => {
+    const neste = (l.data.neste && ls.find((x) => x.id === l.data.neste)) || ls[i + 1];
+    skriv(`${kurs.id}/${l.id}/index.html`, layout.leksjon({ l, kurs, site, neste, forrige: ls[i - 1], siteUrl }));
+  });
+  skriv(`${kurs.id}/index.html`, layout.kursside({ kurs, kursMap, site, siteUrl }));
+}
 
-rendret.forEach((l, i) => {
-  const neste = l.data.neste && ids.has(l.data.neste) ? rendret.find((x) => x.id === l.data.neste) : rendret[i + 1];
-  const forrige = rendret[i - 1];
-  skriv(`${l.id}/index.html`, layout.leksjon({ l, kurs, neste, forrige, siteUrl }));
-});
-
-skriv('index.html', layout.forside({ leksjoner: rendret, kurs, siteUrl }));
-skriv('om/index.html', layout.om({ kurs, siteUrl }));
-skriv('404.html', layout.ikkeFunnet({ kurs }));
+skriv('index.html', layout.forside({ alleKurs, site, siteUrl }));
+skriv('om/index.html', layout.om({ alleKurs, site, siteUrl }));
+skriv('404.html', layout.ikkeFunnet({ site }));
+for (const [fra, til] of Object.entries(site.omdirigeringer || {})) {
+  skriv(`${fra.replace(/^\/|\/$/g, '')}/index.html`, layout.omdiriger({ til, siteUrl }));
+}
 
 // Statiske filer
 fs.cpSync(path.join(root, 'src', 'assets'), path.join(dist, 'assets'), { recursive: true });
@@ -179,12 +200,12 @@ fs.copyFileSync(path.join(root, 'node_modules', '@fontsource', 'bricolage-grotes
 fs.copyFileSync(path.join(root, 'src', 'favicon.svg'), path.join(dist, 'favicon.svg'));
 skriv('robots.txt', `User-agent: *\nAllow: /\n${siteUrl ? `Sitemap: ${siteUrl}/sitemap.xml\n` : ''}`);
 if (siteUrl) {
-  const urls = ['/', '/om/', ...rendret.map((l) => `/${l.id}/`)];
+  const urls = ['/', '/om/', ...alleKurs.flatMap((k) => [`/${k.id}/`, ...k.leksjoner.map((l) => `/${k.id}/${l.id}/`)])];
   skriv('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${siteUrl}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 }
 
 // ---------- Rapport ----------
 for (const a of advarsler) console.warn(`Advarsel: ${a}`);
 for (const f of feil) console.error(`Feil: ${f}`);
-console.log(`Bygget ${rendret.length} leksjon(er) til dist/ med ${feil.length} feil og ${advarsler.length} advarsler.`);
+console.log(`Bygget ${alleKurs.length} kurs med ${alleKurs.map((k) => `${k.leksjoner.length} (${k.id})`).join(' og ')} leksjon(er) til dist/ med ${feil.length} feil og ${advarsler.length} advarsler.`);
 if (feil.length && strict) process.exit(1);

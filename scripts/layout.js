@@ -14,12 +14,9 @@ const ikon = {
 const abonnementNavn = { alle: 'Alle abonnement', gratis: 'Gratis', betalt: 'Betalte abonnement', pro: 'Pro', max: 'Max', ultra: 'Ultra', team: 'Team', enterprise: 'Enterprise' };
 const plattformNavn = { nett: 'Nett', pc: 'PC- og Mac-app', mobil: 'Mobil' };
 
-// Navnet på nettstedet (kurs.yml: nettsted) kan være et annet enn navnet på kurset (kurs.yml: tittel).
-const nettsted = (kurs) => kurs.nettsted || kurs.tittel;
-
-function side({ tittel, beskrivelse, kurs, innhold, kanonisk, siteUrl, bilde, kropp = '', etterTopp = '' }) {
-  const navn = nettsted(kurs);
-  const full = tittel ? `${tittel} · ${navn}` : `${navn}: ${kurs.undertittel}`;
+function side({ tittel, beskrivelse, site, innhold, kanonisk, siteUrl, bilde, kropp = '', etterTopp = '', ogTittel }) {
+  const navn = site.nettsted;
+  const full = tittel ? `${tittel} · ${navn}` : `${navn}: ${site.undertittel}`;
   const url = siteUrl && kanonisk ? siteUrl + kanonisk : '';
   return `<!doctype html>
 <html lang="nb">
@@ -27,10 +24,10 @@ function side({ tittel, beskrivelse, kurs, innhold, kanonisk, siteUrl, bilde, kr
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(full)}</title>
-<meta name="description" content="${esc(beskrivelse || kurs.beskrivelse)}">
+<meta name="description" content="${esc(beskrivelse || site.beskrivelse)}">
 ${url ? `<link rel="canonical" href="${esc(url)}">` : ''}
-<meta property="og:title" content="${esc(tittel || kurs.tittel)}">
-<meta property="og:description" content="${esc(beskrivelse || kurs.beskrivelse)}">
+<meta property="og:title" content="${esc(ogTittel || tittel || navn)}">
+<meta property="og:description" content="${esc(beskrivelse || site.beskrivelse)}">
 <meta property="og:site_name" content="${esc(navn)}">
 <meta property="og:locale" content="nb_NO">
 ${siteUrl && bilde ? `<meta property="og:image" content="${esc(siteUrl + bilde)}">` : ''}
@@ -45,15 +42,15 @@ ${siteUrl && bilde ? `<meta property="og:image" content="${esc(siteUrl + bilde)}
 <a class="hopp" href="#innhold">Hopp til innholdet</a>
 <header class="topp"><div class="bredde">
 <a class="logo" href="/">${boble}<span>${esc(navn)}</span></a>
-<nav aria-label="Hovedmeny"><a href="/#leksjoner">Leksjoner</a><a href="/om/">Om kurset</a></nav>
+<nav aria-label="Hovedmeny"><a href="/#kurs">Kursene</a><a href="/om/">Om ${esc(navn)}</a></nav>
 </div>${etterTopp}</header>
 <main id="innhold">
 ${innhold}
 </main>
 <footer class="bunn"><div class="bredde">
-<div><p>${esc(kurs.tittel)} er et gratis kurs. Vi sporer deg ikke og bruker ingen informasjonskapsler. Fremdriften din lagres bare i din egen nettleser.</p>
-<p>Claude er laget av Anthropic. Dette kurset er uavhengig og ikke laget av Anthropic.</p></div>
-<p><a href="/om/">Om kurset og personvern</a></p>
+<div><p>${esc(navn)} er gratis. Vi sporer deg ikke og bruker ingen informasjonskapsler. Fremdriften din lagres bare i din egen nettleser.</p>
+<p>Claude er laget av Anthropic, ChatGPT av OpenAI. ${esc(navn)} er uavhengig og ikke laget av noen av dem.</p></div>
+<p><a href="/om/">Om ${esc(navn)} og personvern</a></p>
 </div></footer>
 </body>
 </html>
@@ -75,100 +72,148 @@ function datoNorsk(d) {
   return dt.toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 }
 
+const pilTekst = (tekst, attr = '') => `<a class="knapp" ${attr}><span>${esc(tekst)}</span>${pil}</a>`;
+const uthev = (t) => esc(t).replace(/\*(.+?)\*/g, '<span class="uthev">$1</span>');
+const kursIder = (kurs) => esc(kurs.leksjoner.map((l) => l.id).join(','));
+
+// Fremdriften lagres per kurs (se main.js). data-kurs, data-ider og data-planlagt leses der.
+function kursvei(kurs) {
+  return Object.entries(kurs.nivåer || {}).map(([nr, navn]) => {
+    const ls = kurs.leksjoner.filter((l) => String(l.data.nivå) === nr);
+    const kort = ls.map((l) => `<li><a class="kort" href="/${kurs.id}/${l.id}/" data-kort="${esc(l.id)}">
+<img src="${esc(l.data.media?.forsidebilde)}" alt="" loading="lazy">
+<span class="kort-tekst"><span class="kort-nr">Leksjon ${esc(l.data.nummer)} · ${esc(l.data.lesetid)}</span>
+<span class="kort-tittel">${esc(l.data.tittel)}</span>
+<span class="kort-status" data-status></span></span></a></li>`).join('\n');
+    const kommer = [].concat(kurs.kommer?.[nr] || []);
+    const kommerListe = kommer.length ? `<ul class="kommer-liste">${kommer.map((k) => `<li>${esc(k)}</li>`).join('')}<li>Kommer snart</li></ul>` : '';
+    return `<section class="niva-gruppe"><h3><span class="niva niva-${nr}">Nivå ${nr}</span> ${esc(navn)}</h3>
+${kort ? `<ul class="kortliste">${kort}</ul>` : ''}${kommerListe || (kort ? '' : '<p class="kommer-tekst">Leksjonene på dette nivået kommer snart.</p>')}</section>`;
+  }).join('\n');
+}
+
 export const layout = {
-  leksjon({ l, kurs, neste, forrige, siteUrl }) {
+  leksjon({ l, kurs, site, neste, forrige, siteUrl }) {
     const d = l.data;
     const hero = d.media?.forsidebilde;
     const kilder = [].concat(d.kilder || []);
-    const innhold = `<article class="leksjon bredde-smal" data-leksjon="${esc(l.id)}">
-<p class="leksjon-meta"><span class="niva niva-${esc(d.nivå)}">Nivå ${esc(d.nivå)} · ${esc(kurs.nivåer[d.nivå])}</span><span>Leksjon ${esc(d.nummer)} av ${esc(kurs.planlagt_antall || '')}</span><span aria-hidden="true">·</span><span>${esc(d.lesetid)}</span></p>
+    const innhold = `<article class="leksjon bredde-smal" data-kurs="${esc(kurs.id)}" data-leksjon="${esc(l.id)}">
+<p class="leksjon-meta"><a class="kurs-lenke" href="/${esc(kurs.id)}/">${esc(kurs.tittel)}</a><span aria-hidden="true">·</span><span class="niva niva-${esc(d.nivå)}">Nivå ${esc(d.nivå)} · ${esc(kurs.nivåer[d.nivå])}</span><span>Leksjon ${esc(d.nummer)} av ${esc(kurs.planlagt)}</span><span aria-hidden="true">·</span><span>${esc(d.lesetid)}</span></p>
 <h1>${esc(d.tittel)}</h1>
 ${merkelapper(d)}
 ${l.html}
 <section class="fullfor" aria-live="polite">
 <div><p class="fullfor-tittel">Ferdig med leksjon ${esc(d.nummer)}?</p>
-<p>${neste ? `Neste: ${esc(neste.data.tittel)} · ${esc(neste.data.lesetid)}` : 'Neste leksjon kommer snart.'}</p>
+<p>${neste ? `Neste: ${esc(neste.data.tittel)} · ${esc(neste.data.lesetid)}` : 'Neste leksjon i dette kurset kommer snart.'}</p>
 <p class="fullfort-tekst" hidden>Bra jobbet! Denne leksjonen er merket som fullført.</p></div>
 <button type="button" class="knapp knapp-sol" data-fullfor>Merk leksjonen som fullført</button>
 </section>
 <nav class="leksjon-nav" aria-label="Leksjoner">
-${forrige ? `<a class="forrige" href="/${forrige.id}/">← ${esc(forrige.data.tittel)}</a>` : '<span></span>'}
-${neste ? `<a class="neste" href="/${neste.id}/">${esc(neste.data.tittel)} →</a>` : '<span class="neste kommer">Neste leksjon kommer snart</span>'}
+${forrige ? `<a class="forrige" href="/${kurs.id}/${forrige.id}/">← ${esc(forrige.data.tittel)}</a>` : `<a class="forrige" href="/${kurs.id}/">← Til ${esc(kurs.tittel)}</a>`}
+${neste ? `<a class="neste" href="/${kurs.id}/${neste.id}/">${esc(neste.data.tittel)} →</a>` : `<a class="neste" href="/${kurs.id}/">Til kursoversikten →</a>`}
 </nav>
 <details class="kilder"><summary>Kilder og sist sjekket</summary>
-<p>Sist sjekket mot Anthropic sine hjelpesider ${datoNorsk(d.sist_sjekket)}.</p>
+<p>Sist sjekket ${datoNorsk(d.sist_sjekket)}.</p>
 <ul>${kilder.map((k) => `<li><a href="${esc(k)}" rel="noopener">${esc(k.replace(/^https?:\/\//, ''))}</a></li>`).join('')}</ul>
 </details>
 </article>`;
     const beskrivelse = (l.content.match(/\*\*I denne leksjonen lærer du\*\*\s*([^\n]+)/) || [])[1];
-    return side({ tittel: d.tittel, beskrivelse: beskrivelse && `Du lærer ${beskrivelse.trim()}`, kurs, innhold, kanonisk: `/${l.id}/`, siteUrl, bilde: hero,
+    return side({ tittel: d.tittel, beskrivelse: beskrivelse && `Du lærer ${beskrivelse.trim()}`, site, innhold, kanonisk: `/${kurs.id}/${l.id}/`, siteUrl, bilde: hero,
       etterTopp: '<div class="lesestripe" aria-hidden="true"><span data-lesestripe></span></div>' });
   },
 
-  forside({ leksjoner, kurs, siteUrl }) {
-    const nivåer = Object.entries(kurs.nivåer);
-    const grupper = nivåer.map(([nr, navn]) => {
-      const ls = leksjoner.filter((l) => String(l.data.nivå) === nr);
-      const kort = ls.map((l) => `<li><a class="kort" href="/${l.id}/" data-kort="${esc(l.id)}">
-<img src="${esc(l.data.media?.forsidebilde)}" alt="" loading="lazy">
-<span class="kort-tekst"><span class="kort-nr">Leksjon ${esc(l.data.nummer)} · ${esc(l.data.lesetid)}</span>
-<span class="kort-tittel">${esc(l.data.tittel)}</span>
-<span class="kort-status" data-status></span></span></a></li>`).join('\n');
-      const kommer = [].concat(kurs.kommer?.[nr] || []);
-      const kommerListe = kommer.length ? `<ul class="kommer-liste">${kommer.map((k) => `<li>${esc(k)}</li>`).join('')}<li>Kommer snart</li></ul>` : '';
-      return `<section class="niva-gruppe"><h3><span class="niva niva-${nr}">Nivå ${nr}</span> ${esc(navn)}</h3>
-${kort ? `<ul class="kortliste">${kort}</ul>` : ''}${kommerListe || (kort ? '' : '<p class="kommer-tekst">Leksjonene på dette nivået kommer snart.</p>')}</section>`;
-    }).join('\n');
-    const planlagt = kurs.planlagt_antall || leksjoner.length;
-    const overskrift = esc(kurs.overskrift || kurs.undertittel).replace(/\*(.+?)\*/g, '<span class="uthev">$1</span>');
+  kursside({ kurs, kursMap, site, siteUrl }) {
+    const forste = kurs.leksjoner[0];
+    const forutsetter = [].concat(kurs.forutsetter || []).map((id) => kursMap[id]).filter(Boolean);
+    const innhold = `<section class="helt kurs-helt"><div class="bredde">
+<div class="helt-tekst">
+<p class="merke">Gratis · Ingen innlogging · ${esc(kurs.planlagt)} korte leksjoner</p>
+<h1>${esc(kurs.tittel)}</h1>
+<p class="ingress">${esc(kurs.beskrivelse)}</p>
+${forutsetter.length ? `<p class="forutsetter">Ny med KI? Ta gjerne ${forutsetter.map((f) => `<a href="/${f.id}/">${esc(f.tittel)}</a>`).join(' og ')} først.</p>` : ''}
+<div class="knapper">
+${forste ? pilTekst('Start med leksjon 1', `href="/${kurs.id}/${forste.id}/" data-fortsett`) : '<p class="kommer-tekst">De første leksjonene kommer snart.</p>'}
+</div></div>
+</div></section>
+<section class="kursvei" id="leksjoner"><div class="bredde" data-kurs="${esc(kurs.id)}" data-planlagt="${esc(kurs.planlagt)}" data-ider="${kursIder(kurs)}">
+<div class="kursvei-topp"><div><h2>Din vei gjennom kurset</h2><p data-fremdrift-tekst>${forste ? 'Start med leksjon 1, så husker nettleseren din hvor langt du har kommet.' : 'Leksjonene kommer snart.'}</p></div>
+<div class="fremdrift" data-fremdrift hidden><div class="fremdrift-linje"><span></span></div></div></div>
+${kursvei(kurs)}
+</div></section>`;
+    return side({ tittel: kurs.tittel, beskrivelse: kurs.beskrivelse, site, innhold, kanonisk: `/${kurs.id}/`, siteUrl, bilde: forste?.data.media?.forsidebilde, kropp: ' class="forside"' });
+  },
+
+  forside({ alleKurs, site, siteUrl }) {
+    const forste = alleKurs[0];
+    const kort = alleKurs.map((k, i) => `<li><article class="kurskort kurskort-${i % 3 + 1}" data-kurskort="${esc(k.id)}" data-planlagt="${esc(k.planlagt)}" data-ider="${kursIder(k)}">
+<div class="kurskort-topp">${k.merke ? `<span class="kurskort-merke">${esc(k.merke)}</span>` : ''}<h3><a href="/${k.id}/">${esc(k.tittel)}</a></h3></div>
+<p>${esc(k.kort || k.beskrivelse)}</p>
+<p class="kurskort-tall">${k.leksjoner.length ? `${k.leksjoner.length} av ${k.planlagt} leksjoner er klare` : `${k.planlagt} leksjoner er på vei`}</p>
+<div class="fremdrift" data-fremdrift hidden><div class="fremdrift-linje"><span></span></div><p data-fremdrift-tekst></p></div>
+<a class="knapp${i ? ' knapp-sekundar' : ''}" href="/${k.id}/" data-kurs-knapp><span>${k.leksjoner.length ? 'Start kurset' : 'Se hva som kommer'}</span>${pil}</a>
+</article></li>`).join('\n');
+    const senere = [].concat(site.kommende_kurs || []);
     const innhold = `<section class="helt"><div class="bredde">
 <div class="helt-tekst">
-<p class="merke">${esc(kurs.tittel)} · Gratis · Ingen innlogging · ${esc(planlagt)} korte leksjoner</p>
-<h1>${overskrift}</h1>
-<p class="ingress">${esc(kurs.beskrivelse)}</p>
+<p class="merke">Gratis · Ingen innlogging · ${esc(alleKurs.length)} kurs</p>
+<h1>${uthev(site.overskrift || site.undertittel)}</h1>
+<p class="ingress">${esc(site.beskrivelse)}</p>
 <div class="knapper">
-${leksjoner[0] ? `<a class="knapp" href="/${leksjoner[0].id}/" data-fortsett><span>Start med leksjon 1</span>${pil}</a>` : ''}
-<a class="knapp knapp-sekundar" href="#leksjoner">Se alle leksjonene</a>
+${forste ? pilTekst(`Start med ${forste.tittel.toLowerCase().startsWith('grunnkurs') ? 'grunnkurset' : forste.tittel}`, `href="/${forste.id}/"`) : ''}
+<a class="knapp knapp-sekundar" href="#kurs">Se alle kursene</a>
 </div></div>
 <img class="helt-bilde" src="/media/forside/helt.svg" alt="" width="520" height="440">
 </div></section>
 <div class="bredde"><ul class="fordeler">
 <li class="fordel">${ikon.klokke}<span><strong>3 til 5 minutter</strong><span>Én idé per leksjon. Passer i lunsjpausen.</span></span></li>
-<li class="fordel">${ikon.kopier}<span><strong>Kopier og prøv</strong><span>Ferdige oppgaver du limer rett inn i Claude.</span></span></li>
+<li class="fordel">${ikon.kopier}<span><strong>Kopier og prøv</strong><span>Ferdige oppgaver du limer rett inn i KI-assistenten.</span></span></li>
 <li class="fordel">${ikon.skjold}<span><strong>Ingen sporing</strong><span>Fremdriften din blir bare i din egen nettleser.</span></span></li>
 </ul></div>
-<section class="kursvei" id="leksjoner" data-antall="${leksjoner.length}" data-planlagt="${esc(planlagt)}" data-ider="${esc(leksjoner.map((l) => l.id).join(','))}"><div class="bredde">
-<div class="kursvei-topp"><div><h2>Din vei gjennom kurset</h2><p data-fremdrift-tekst>Start med leksjon 1, så husker nettleseren din hvor langt du har kommet.</p></div>
-<div class="fremdrift" data-fremdrift hidden><div class="fremdrift-linje"><span></span></div></div></div>
-${grupper}
+<section class="kursvei" id="kurs"><div class="bredde">
+<div class="kursvei-topp"><div><h2>Velg et kurs</h2><p>Start med grunnkurset. Det gjelder uansett hvilken KI-assistent du bruker. Hvert kurs husker sin egen fremdrift.</p></div></div>
+<ul class="kursliste">${kort}
+${senere.length ? `<li><div class="kurskort kurskort-senere"><h3>Flere kurs kommer</h3><p>For eksempel ${esc(senere.join(', '))}.</p></div></li>` : ''}</ul>
 </div></section>`;
-    return side({ kurs, innhold, kanonisk: '/', siteUrl, kropp: ' class="forside"' });
+    return side({ site, innhold, kanonisk: '/', siteUrl, kropp: ' class="forside"', ogTittel: site.nettsted });
   },
 
-  om({ kurs, siteUrl }) {
+  om({ alleKurs, site, siteUrl }) {
+    const navn = site.nettsted;
     const innhold = `<article class="leksjon bredde-smal">
-<h1>Om kurset</h1>
-<p>${esc(kurs.beskrivelse)}</p>
-<h2>Hvem er kurset for?</h2>
-<p>Alle som vil komme i gang med Claude, også deg som aldri har brukt en KI-assistent før. Du trenger ingen tekniske forkunnskaper.</p>
+<h1>Om ${esc(navn)}</h1>
+<p>${esc(site.beskrivelse)}</p>
+<h2>Kursene</h2>
+<ul>${alleKurs.map((k) => `<li><a href="/${k.id}/"><strong>${esc(k.tittel)}</strong></a>: ${esc(k.kort || k.beskrivelse)}</li>`).join('')}</ul>
+<h2>Hvem er kursene for?</h2>
+<p>Alle som vil komme i gang med KI, også deg som aldri har brukt en KI-assistent før. Du trenger ingen tekniske forkunnskaper. Start med grunnkurset, og ta så kurset for verktøyet du bruker.</p>
 <h2>Personvern</h2>
 <ul>
 <li>Vi har ingen kontoer, ingen innlogging og ingen nyhetsbrev.</li>
 <li>Vi bruker ingen analyseverktøy, ingen sporing og ingen informasjonskapsler.</li>
-<li>Fremdriften din (hvilke leksjoner du har fullført og hva du har krysset av) lagres bare i nettleseren din, i det som heter «localStorage». Den sendes aldri til oss.</li>
+<li>Fremdriften din (hvilke leksjoner du har fullført og hva du har krysset av) lagres bare i nettleseren din, i det som heter «localStorage». Hvert kurs har sin egen fremdrift. Den sendes aldri til oss.</li>
 <li>Nettsiden og bildene ligger på servere i EU.</li>
 </ul>
-<p><button type="button" class="knapp knapp-sekundar" data-nullstill>Slett fremdriften min</button></p>
-<h2>Om Claude</h2>
-<p>Claude er en KI-assistent laget av selskapet Anthropic. Dette kurset er uavhengig og er ikke laget av eller tilknyttet Anthropic. Funksjoner og abonnement endrer seg, så hver leksjon viser når den sist ble sjekket mot Anthropic sine hjelpesider.</p>
+<p><button type="button" class="knapp knapp-sekundar" data-nullstill>Slett fremdriften min i alle kursene</button></p>
+<h2>Om verktøyene</h2>
+<p>Claude er en KI-assistent laget av selskapet Anthropic. ChatGPT er laget av OpenAI. ${esc(navn)} er uavhengig og er ikke laget av eller tilknyttet noen av dem. Funksjoner og abonnement endrer seg, så hver leksjon viser når den sist ble sjekket mot hjelpesidene.</p>
 </article>`;
-    return side({ tittel: 'Om kurset', kurs, innhold, kanonisk: '/om/', siteUrl });
+    return side({ tittel: `Om ${navn}`, site, innhold, kanonisk: '/om/', siteUrl });
   },
 
-  ikkeFunnet({ kurs }) {
+  omdiriger({ til, siteUrl }) {
+    return `<!doctype html>
+<html lang="nb"><head><meta charset="utf-8"><title>Flyttet</title>
+<meta name="robots" content="noindex">
+${siteUrl ? `<link rel="canonical" href="${esc(siteUrl + til)}">` : ''}
+<meta http-equiv="refresh" content="0; url=${esc(til)}">
+</head><body><p>Denne leksjonen har flyttet. <a href="${esc(til)}">Gå til den nye adressen</a>.</p></body></html>
+`;
+  },
+
+  ikkeFunnet({ site }) {
     const innhold = `<article class="leksjon bredde-smal"><h1>Denne siden finnes ikke (ennå)</h1>
 <p>Kanskje leksjonen kommer snart, eller så er lenken feil.</p>
 <p><a class="knapp" href="/">Gå til forsiden</a></p></article>`;
-    return side({ tittel: 'Fant ikke siden', kurs, innhold });
+    return side({ tittel: 'Fant ikke siden', site, innhold });
   },
 };

@@ -1,0 +1,21 @@
+# Felles innstillinger for hele nettstedet. Hvert kurs har sin egen kurs.yml i innhold/kurs/<kurs-id>/.
+nettsted: KI-lappen
+undertittel: Lær å bruke KI trygt og smart, steg for steg.
+beskrivelse: Gratis, norske nettkurs i KI for nybegynnere. Korte leksjoner på 3–5 minutter, med eksempler fra hverdagen.
+# Stor overskrift på forsiden. Ord mellom *stjerner* får gul understrek.
+overskrift: Lær å bruke KI, *ett lite steg* om gangen.
+
+# Domenet (gir sitemap og delingslenker).
+site_url: "https://kilappen.no"
+# Fyll inn når Bunny er satt opp, f.eks. https://claude-skolen.b-cdn.net (brukes for MP4/WebM-video).
+media_cdn_url: ""
+
+# Gamle adresser fra før kursene ble delt opp. Byggeren lager små sider som sender videre.
+omdirigeringer:
+  /01-hva-er-claude/: /grunnkurs/01-hva-er-ki/
+  /02-din-forste-samtale/: /grunnkurs/02-din-forste-samtale/
+  /03-hverdagsbruk/: /grunnkurs/03-hverdagsbruk/
+  /04-trygg-bruk/: /grunnkurs/04-trygg-bruk/
+
+# Kurs vi planlegger, vist som et eget kort på forsiden. Fjern når kurset får egen mappe i innhold/kurs/.
+kommende_kurs: [ChatGPT]

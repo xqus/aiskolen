@@ -6,7 +6,7 @@ Hver GIF er en liten HTML-side med en `render(t)`-funksjon. Slik lager du GIF-en
 mkdir -p frames && node frames.cjs "$PWD/01-kopier-og-prov.html" frames 13 15 800 500
 ffmpeg -framerate 15 -i frames/f%04d.png \
   -vf "split[a][b];[a]palettegen=max_colors=128:stats_mode=diff[p];[b][p]paletteuse=dither=none:diff_mode=rectangle" \
-  ../media/01-hva-er-claude/kopier-og-prov.gif
+  ../innhold/media/grunnkurs/01-hva-er-ki/kopier-og-prov.gif
 ```
 
 Argumenter til frames.cjs: html-fil, mappe, varighet (sek), bilder per sek, bredde, høyde. Krever Playwright og ffmpeg.
@@ -49,7 +49,7 @@ Mockup i Claude Design: https://claude.ai/artifact/KFMdg3i1griPZR1gZ4jh6o (tavla
 `chat-motor.js` lager «Kopier og prøv»-animasjoner av en samtale. Lag en liten HTML-fil som setter `window.CFG` (se `02-kopier-og-prov.html`) og laster motoren. Varigheten regnes ut automatisk.
 
 ```bash
-node lag-gif.cjs 02-kopier-og-prov.html ../innhold/media/02-din-forste-samtale/kopier-og-prov.gif
+node lag-gif.cjs 02-kopier-og-prov.html ../innhold/media/grunnkurs/02-din-forste-samtale/kopier-og-prov.gif
 ```
 
 `lag-gif.cjs` tar bildene, lager GIF-en med ffmpeg og leser varigheten fra `window.DUR`. Andre animasjoner kan også bruke den, så lenge de setter `window.DUR` og har en `render(t)`-funksjon.

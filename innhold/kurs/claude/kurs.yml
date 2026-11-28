@@ -1,0 +1,17 @@
+# Claude-kurset: funksjonene som er spesielle for Claude.
+tittel: Claude-kurset
+kort: For deg som bruker Claude og vil mer. Lag dokumenter og verktøy, organiser arbeidet, og koble Claude til andre tjenester.
+beskrivelse: Et gratis, norsk kurs i Claude sine funksjoner, fra Artifacts og Prosjekter til Skills og Claude Code. Korte leksjoner på 3–5 minutter.
+rekkefølge: 2
+# Kurs som bør tas først (id-er). Vises på kurssiden.
+forutsetter: [grunnkurs]
+kopier_tekst: Kopier og lim inn i Claude
+nivåer:
+  1: Lag ting med Artifacts
+  2: Smartere samtaler
+  3: Koble Claude til mer
+  4: For nysgjerrige
+kommer:
+  2: [Prosjekter, Minne, Filer og bilder, Nettsøk og research]
+  3: [Koblinger, Skills]
+  4: [Claude Code, Automatisering]

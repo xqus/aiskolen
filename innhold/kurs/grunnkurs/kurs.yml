@@ -1,0 +1,16 @@
+# Grunnkurset i KI-lappen. Verktøynøytralt, med Claude som eksempel.
+# Mappenavnet (grunnkurs) er kursets id. Den brukes i adressen (/grunnkurs/...) og i mediemappen (innhold/media/grunnkurs/).
+tittel: Grunnkurs i KI
+kort: Det alle bør kunne, uansett hvilken KI-assistent du bruker. Gode prompter, kildekritikk, personvern og trygg bruk på jobb.
+beskrivelse: Et gratis, norsk grunnkurs i KI for nybegynnere. Du lærer hva KI er, hvordan du skriver gode prompter, og hvordan du bruker KI trygt hjemme og på jobb.
+# Plassering på forsiden (lavest først).
+rekkefølge: 1
+merke: Start her
+# Teksten over «Kopier»-knappen i leksjonene.
+kopier_tekst: Kopier og lim inn i Claude eller en annen KI-assistent
+nivåer:
+  1: Grunnlaget
+  2: Trygg KI hjemme og på jobb
+# Leksjoner som ikke er skrevet ennå, vist som «kommer snart». Fjern dem når de publiseres.
+kommer:
+  2: [Hva skjer med det du skriver?, Personvern og GDPR, Privat konto eller jobbkonto?, Hva du ikke limer inn på jobb, KI-svindel og falske stemmer]
