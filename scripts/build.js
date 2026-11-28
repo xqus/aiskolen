@@ -165,7 +165,7 @@ function valider(l, r) {
   for (const m of r.env.manglendeLenker) advarsler.push(`${hvor}: lenker til ${m}, som ikke finnes ennå (vises som «kommer snart»)`);
 }
 
-const bloggPåkrevd = ['tittel', 'dato', 'beskrivelse', 'kilder'];
+const bloggPåkrevd = ['tittel', 'dato', 'beskrivelse', 'kilder', 'illustrasjon', 'illustrasjon_alt'];
 function validerInnlegg(p) {
   const hvor = `innhold/blogg/${p.fil}`;
   if (!/^\d{4}-\d\d-\d\d-[a-z0-9-]+\.md$/.test(p.fil)) feil.push(`${hvor}: filnavnet skal være ÅÅÅÅ-MM-DD-slug.md (små bokstaver, uten æøå)`);
@@ -177,7 +177,9 @@ function validerInnlegg(p) {
     const url = typeof k === 'string' ? k : k?.url;
     if (!/^https?:\/\//.test(url || '')) feil.push(`${hvor}: kilden ${JSON.stringify(k)} mangler gyldig url`);
   }
-  for (const b of p.env.bilder) {
+  const ill = p.data.illustrasjon;
+  if (ill && !String(ill).startsWith(`/media/blogg/${p.id}/`)) advarsler.push(`${hvor}: illustrasjonen bør ligge i /media/blogg/${p.id}/`);
+  for (const b of [...p.env.bilder, ...(ill ? [{ src: String(ill), alt: p.data.illustrasjon_alt }] : [])]) {
     if (!b.alt?.trim()) feil.push(`${hvor}: bildet ${b.src} mangler alt-tekst`);
     if (b.src.startsWith('/media/') && !fs.existsSync(path.join(innhold, b.src)) && !(erVideo(b.src) && mediaCdn)) feil.push(`${hvor}: finner ikke ${b.src}`);
   }
@@ -192,6 +194,7 @@ alleKurs.forEach((k, i) => {
   delingsbilder.push({ fil: `${k.id}.png`, overlinje: 'Gratis kurs', tittel: k.tittel, under: `${k.planlagt} korte leksjoner`, farge });
   for (const l of k.leksjoner) delingsbilder.push({ fil: `${k.id}/${l.id}.png`, overlinje: `${k.tittel} · Leksjon ${l.data.nummer}`, tittel: l.data.tittel, under: l.data.lesetid, farge });
 });
+for (const p of innlegg) delingsbilder.push({ fil: `blogg/${p.id}.png`, overlinje: `Bloggen · ${new Date(p.id.slice(0, 10) + 'T12:00:00Z').toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}`, tittel: String(p.data.tittel || ''), farge: '#DCE7F1' });
 delingsbilder.push({ fil: 'blogg.png', overlinje: 'Bloggen', tittel: 'Nytt om KI, forklart enkelt', under: 'Nye funksjoner, lover og regler, sikkerhet og svindel', farge: '#DCE7F1' });
 // Gir adressen til delingsbildet, eller det nærmeste som finnes (leksjon → kurs → forside).
 const delingsbilde = (...kandidater) => {
@@ -236,7 +239,7 @@ for (const p of innlegg) {
 }
 const bloggBilde = delingsbilde('blogg.png', 'forside.png');
 innlegg.forEach((p, i) => {
-  skriv(`blogg/${p.id}/index.html`, layout.innlegg({ p, site, siteUrl, nyere: innlegg[i - 1], eldre: innlegg[i + 1], bilde: p.data.bilde || bloggBilde }));
+  skriv(`blogg/${p.id}/index.html`, layout.innlegg({ p, site, siteUrl, nyere: innlegg[i - 1], eldre: innlegg[i + 1], bilde: delingsbilde(`blogg/${p.id}.png`, 'blogg.png', 'forside.png') }));
 });
 skriv('blogg/index.html', layout.bloggliste({ innlegg, site, siteUrl, bilde: bloggBilde }));
 skriv('blogg/feed.xml', layout.rss({ innlegg: innlegg.slice(0, 30), site, siteUrl }));

@@ -112,6 +112,7 @@ const kilde = (k) => (typeof k === 'string' ? { url: k, tittel: k.replace(/^http
 const stikkord = (p) => [].concat(p.data.stikkord || []);
 function innleggKort(p) {
   return `<li><article class="innleggkort">
+${p.data.illustrasjon ? `<img src="${esc(p.data.illustrasjon)}" alt="" loading="lazy" width="1200" height="520">` : ''}
 <p class="innlegg-meta"><time datetime="${esc(isoDato(innleggDato(p)))}">${datoNorsk(innleggDato(p))}</time>${stikkord(p).length ? ` · ${esc(stikkord(p).join(', '))}` : ''}</p>
 <h3><a href="/blogg/${esc(p.id)}/">${esc(p.data.tittel)}</a></h3>
 <p>${esc(p.data.beskrivelse)}</p>
@@ -128,6 +129,7 @@ export const layout = {
 <p class="leksjon-meta"><a class="kurs-lenke" href="/blogg/">Bloggen</a><span aria-hidden="true">·</span><time datetime="${esc(isoDato(d.dato))}">${datoNorsk(d.dato)}</time>${stikkord(p).length ? `<span aria-hidden="true">·</span><span>${esc(stikkord(p).join(', '))}</span>` : ''}</p>
 <h1>${esc(d.tittel)}</h1>
 <p class="ingress">${esc(d.beskrivelse)}</p>
+${d.illustrasjon ? `<img class="media innlegg-bilde" src="${esc(d.illustrasjon)}" alt="${esc(d.illustrasjon_alt)}" width="1200" height="520">` : ''}
 ${p.html}
 <section class="boks innlegg-kilder"><h2>Kilder</h2>
 <ul>${kilder.map((k) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`).join('')}</ul>
@@ -157,7 +159,9 @@ ${nyere ? `<a class="neste" href="/blogg/${nyere.id}/">${esc(nyere.data.tittel)}
 <h1>Nytt om KI, *forklart enkelt*</h1>
 <p class="ingress">Nye funksjoner og modeller, lover og regler, sikkerhet og svindel. Vi plukker ut det som betyr noe for deg, og lenker alltid til kildene.</p>
 <div class="knapper"><a class="knapp knapp-sekundar" href="/blogg/feed.xml">Følg med RSS</a></div>
-</div></div></section>
+</div>
+<img class="helt-bilde" src="/media/blogg/hero.svg" alt="" width="1200" height="520">
+</div></section>
 <section class="kursvei"><div class="bredde">
 ${innlegg.length ? `<ul class="innleggsliste">${innlegg.map(innleggKort).join('\n')}</ul>` : '<p class="kommer-tekst">Det første innlegget kommer snart.</p>'}
 </div></section>`.replace('*forklart enkelt*', '<span class="uthev">forklart enkelt</span>');

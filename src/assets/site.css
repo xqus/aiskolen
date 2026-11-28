@@ -207,3 +207,5 @@ hr { border: 0; border-top: 1px solid var(--linje); margin: 32px 0; }
 .dempet { color: var(--dempet); font-size: 1rem; }
 .blogg-forside { padding: 48px 0 56px; }
 .blogg-forside .kursvei-topp { display: flex; justify-content: space-between; align-items: end; gap: 12px; flex-wrap: wrap; }
+.innleggkort img { width: 100%; height: auto; aspect-ratio: 1200 / 520; object-fit: cover; border-radius: var(--radius-liten); border: 1px solid var(--linje); }
+.innlegg-bilde { width: 100%; height: auto; border-radius: var(--radius); margin: 8px 0 24px; }
