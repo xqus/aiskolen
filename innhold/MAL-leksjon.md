@@ -35,8 +35,8 @@ Regler (fra prosjektbriefen):
   * 1 illustrasjon til «Vanlig feil».
   * Gjerne 1 animasjon eller illustrasjon til «Ideen på ett minutt».
   GIF: maks ca. 15 sek, 800 px bred, 15 bilder/sek, helst under 300 kB.
-  Kilder og oppskrift ligger i kurs/media-kilder/ (stil, farger, frames.cjs).
-  Bruk vår egen stjerne-figur, ikke Anthropic sin logo. Ekte skjermopptak av claude.ai kan erstatte
+  Følg stilguiden i media-kilder/README.md (farger, strek, skrift, maskoten Boble).
+  Boble står for Claude. Bruk aldri Anthropic sin logo. Ekte skjermopptak av claude.ai kan erstatte
   animasjonene senere; ta dem opp på nytt når grensesnittet endres.
 -->
 

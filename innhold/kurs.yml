@@ -12,3 +12,13 @@ planlagt_antall: 13
 site_url: ""
 # Fyll inn når Bunny er satt opp, f.eks. https://claude-skolen.b-cdn.net (brukes for MP4/WebM-video).
 media_cdn_url: ""
+
+# Navnet på nettstedet (i toppen, fanen og delingslenker). Kurset heter fortsatt «tittel» over.
+# Bytt her når nettstedet får nytt navn.
+nettsted: Claude Skolen
+# Stor overskrift på forsiden. Ord mellom *stjerner* får gul understrek.
+overskrift: Lær å bruke Claude, *ett lite steg* om gangen.
+# Leksjoner som ikke er skrevet ennå, vist som «kommer snart» på forsiden. Fjern dem når de publiseres.
+kommer:
+  2: [Artifacts, Prosjekter, Minne, Filer og bilder, Nettsøk og research, Koblinger, Skills]
+  3: [Claude Code, Automatisering]

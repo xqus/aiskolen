@@ -11,5 +11,35 @@ ffmpeg -framerate 15 -i frames/f%04d.png \
 
 Argumenter til frames.cjs: html-fil, mappe, varighet (sek), bilder per sek, bredde, høyde. Krever Playwright og ffmpeg.
 
-Stil: bakgrunn #FBF3E6 / #EEF3EF, mørkeblå #1F2A44, terrakotta #D97757, salvie #8FB39A, sennep #E8B04B, skrift Inter.
-Bruk vår egen stjerne-figur, ikke Anthropic sin logo.
+Kildene laster `stil.css` (skrifter fra node_modules, så kjør `npm ci` først). Fargene kan også kopieres fra `farger.sed`, som oversetter den gamle paletten til den nye.
+
+## Stilguide for illustrasjoner og GIF-er
+
+Mockup i Claude Design: https://claude.ai/artifact/KFMdg3i1griPZR1gZ4jh6o (tavla «Illustrasjonsstil»).
+
+**Formspråk.** Flate former, mørk strek på 4–5 px (`#1B2733`) med runde ender og hjørner, store runde hjørner på flater. Én varm aksentfarge per bilde. Ingen gradienter, skygger eller emoji.
+
+**Maskoten Boble.** En gul snakkeboble med to øyne og et smil (se `src/favicon.svg`). Boble står for Claude i illustrasjonene. Glad (gul) for tips, tenker (blå `#DCE7F1`) for forklaringer, varsler (rosa `#F6DDD3`, åpen munn) for «vær på vakt». Bruk aldri Anthropic sin logo eller stjerne, og ikke kopier knapper eller logoer fra Claude-appen.
+
+**Folk.** Hverdagsfolk med varierte hudtoner, alder og frisyrer. Bare øyne og munn, ingen detaljerte ansikter.
+
+**Skjermer.** Enkle rammer i `#FFFDF8` med mørk strek. Tekst som ikke skal leses er grå streker (`#B7C3CE`).
+
+**Farger**
+
+| Navn | Hex | Bruk |
+|---|---|---|
+| Papir | `#F7F3EC` | bakgrunn |
+| Hvit | `#FFFDF8` | kort, vinduer |
+| Blekk | `#1B2733` | strek og tekst |
+| Fjord | `#1E4E79` | hovedfarge, knapper, fremheving |
+| Is | `#DCE7F1` | lys blå flate, brukerens meldinger |
+| Sol | `#F2C14E` | Boble, gule markeringer (lys: `#FCEFD0`) |
+| Mose | `#2F8A5F` | riktig, fullført (lys: Lyng `#E3EEE7`) |
+| Rogn | `#E36B4B` | advarsel, «vær på vakt» (lys: `#F6DDD3`) |
+
+**Skrift.** Overskrifter: Bricolage Grotesque 800. Brødtekst: Inter. Begge er selvhostet. I SVG-filer som vises med `<img>` lastes ikke skriftene, så bruk `font-family="Inter, Arial, sans-serif"` og la god plass rundt teksten.
+
+**GIF-er.** 800 × 500, 15 bilder per sekund, 6–14 sekunder, rolig tempo og ingen blinking. Hold dem under 300 kB.
+
+**Alt-tekst.** Hver illustrasjon har `<title>` og `<desc>` i SVG-en, og alt-tekst i leksjonen som sier hva bildet viser.
