@@ -123,7 +123,7 @@ ${kort ? `<ul class="kortliste">${kort}</ul>` : ''}${kommerListe || (kort ? '' :
     const overskrift = esc(kurs.overskrift || kurs.undertittel).replace(/\*(.+?)\*/g, '<span class="uthev">$1</span>');
     const innhold = `<section class="helt"><div class="bredde">
 <div class="helt-tekst">
-<p class="merke">Gratis · Ingen innlogging · ${esc(planlagt)} korte leksjoner</p>
+<p class="merke">${esc(kurs.tittel)} · Gratis · Ingen innlogging · ${esc(planlagt)} korte leksjoner</p>
 <h1>${overskrift}</h1>
 <p class="ingress">${esc(kurs.beskrivelse)}</p>
 <div class="knapper">
