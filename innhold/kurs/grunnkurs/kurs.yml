@@ -11,6 +11,3 @@ kopier_tekst: Kopier og lim inn i Claude eller en annen KI-assistent
 nivåer:
   1: Grunnlaget
   2: Trygg KI hjemme og på jobb
-# Leksjoner som ikke er skrevet ennå, vist som «kommer snart». Fjern dem når de publiseres.
-kommer:
-  2: [Hva skjer med det du skriver?, Personvern og GDPR, Privat konto eller jobbkonto?, Hva du ikke limer inn på jobb, KI-svindel og falske stemmer]
