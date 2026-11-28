@@ -209,3 +209,8 @@ hr { border: 0; border-top: 1px solid var(--linje); margin: 32px 0; }
 .blogg-forside .kursvei-topp { display: flex; justify-content: space-between; align-items: end; gap: 12px; flex-wrap: wrap; }
 .innleggkort img { width: 100%; height: auto; aspect-ratio: 1200 / 520; object-fit: cover; border-radius: var(--radius-liten); border: 1px solid var(--linje); }
 .innlegg-bilde { width: 100%; height: auto; border-radius: var(--radius); margin: 8px 0 24px; }
+.byline { display: flex; align-items: center; gap: 12px; margin: 0 0 16px; }
+.byline img { width: 56px; height: 56px; border-radius: 50%; flex: none; }
+.byline > span { display: flex; flex-direction: column; line-height: 1.35; min-width: 0; }
+.byline-navn { font-weight: 700; }
+.byline-om { color: var(--dempet); font-size: .95rem; }

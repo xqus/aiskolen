@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t">
+<title id="t">Illustrasjon av Audun: mørkt, bustete hår, stort smil og tommel opp</title>
+<defs><clipPath id="sirkel"><circle cx="120" cy="120" r="116"/></clipPath></defs>
+<circle cx="120" cy="120" r="116" fill="#DCE7F1"/>
+<g clip-path="url(#sirkel)" stroke="#1B2733" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <circle cx="200" cy="44" r="30" fill="#E3EEE7" stroke="none"/>
+  <path d="M196 22c3 10 6 13 16 16-10 3-13 6-16 16-3-10-6-13-16-16 10-3 13-6 16-16z" fill="#F2C14E" stroke="none"/>
+  <!-- kropp, mørk t-skjorte -->
+  <path d="M36 250v-36c0-30 30-48 84-48s84 18 84 48v36z" fill="#2B3A48"/>
+  <path d="M98 168q22 16 44 0" fill="none" stroke-width="3.5"/>
+  <!-- hals -->
+  <path d="M104 146v22q16 10 32 0v-22z" fill="#F2C7A8"/>
+  <!-- ører -->
+  <ellipse cx="72" cy="104" rx="10" ry="15" fill="#F2C7A8"/>
+  <ellipse cx="168" cy="104" rx="10" ry="15" fill="#F2C7A8"/>
+  <!-- ansikt, smalt og langt -->
+  <path d="M74 86c0-30 20-48 46-48s46 18 46 48v26c0 30-20 48-46 48s-46-18-46-48z" fill="#F7D3B6"/>
+  <!-- hår: kort, mørkebrunt og bustete, med en tust som står opp -->
+  <path d="M72 100c-8-30 4-52 22-60l-2-10 12 6 6-14 8 12 10-12 4 14 14-8-2 14c14 6 24 22 22 48l-4 12c-4-14-8-22-14-28l-8 6-6-10-10 8-8-10-10 8-8-8-8 8c-8 6-12 14-16 24z" fill="#3B2A22"/>
+  <path d="M118 30l-4-18 10 14" fill="#3B2A22"/>
+  <!-- øyenbryn løftet -->
+  <path d="M90 84q10-7 20-1M130 83q10-6 20 1" fill="none"/>
+  <!-- øyne, glade -->
+  <circle cx="100" cy="100" r="4.5" fill="#1B2733" stroke="none"/><circle cx="140" cy="100" r="4.5" fill="#1B2733" stroke="none"/>
+  <path d="M91 96q9-6 18 0M131 96q9-6 18 0" fill="none" stroke-width="3"/>
+  <!-- nese -->
+  <path d="M120 100v16q-4 3-8 1" fill="none" stroke-width="3.5"/>
+  <!-- stort smil med tenner -->
+  <path d="M96 124q24 24 48 0z" fill="#FFFDF8"/>
+  <path d="M100 128h40" stroke-width="3"/>
+  <!-- smilerynker -->
+  <path d="M90 120q-3 6 0 12M150 120q3 6 0 12" fill="none" stroke-width="3"/>
+  <!-- tommel opp: knyttneve med tommelen rett opp -->
+  <g transform="translate(14 160) rotate(-8 40 50)">
+    <path d="M22 44c-2-14 2-28 8-34 6-6 14-2 13 6l-3 22" fill="#F7D3B6"/>
+    <rect x="10" y="38" width="70" height="20" rx="10" fill="#F7D3B6"/>
+    <rect x="12" y="56" width="66" height="18" rx="9" fill="#F7D3B6"/>
+    <rect x="14" y="72" width="62" height="18" rx="9" fill="#F7D3B6"/>
+    <rect x="16" y="88" width="56" height="18" rx="9" fill="#F7D3B6"/>
+  </g>
+</g>
+<circle cx="120" cy="120" r="116" fill="none" stroke="#1B2733" stroke-width="4"/>
+</svg>

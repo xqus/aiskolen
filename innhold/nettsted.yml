@@ -19,3 +19,9 @@ omdirigeringer:
 
 # Kurs vi planlegger, vist som et eget kort på forsiden. Fjern når kurset får egen mappe i innhold/kurs/.
 kommende_kurs: [ChatGPT]
+
+# Hvem som skriver bloggen (kan overstyres med «forfatter:» i et innlegg).
+blogg_forfatter:
+  navn: Audun
+  bilde: /media/forfatter/audun.svg
+  om: Lager KI-lappen og skriver om nytt innen KI hver morgen.

@@ -110,14 +110,15 @@ ${kort ? `<ul class="kortliste">${kort}</ul>` : ''}${kommerListe || (kort ? '' :
 const innleggDato = (p) => p.data.dato;
 const kilde = (k) => (typeof k === 'string' ? { url: k, tittel: k.replace(/^https?:\/\//, '').replace(/\/$/, '') } : { url: k.url, tittel: k.tittel || k.url });
 const stikkord = (p) => [].concat(p.data.stikkord || []);
-function innleggKort(p) {
+function innleggKort(p, site) {
   return `<li><article class="innleggkort">
 ${p.data.illustrasjon ? `<img src="${esc(p.data.illustrasjon)}" alt="" loading="lazy" width="1200" height="520">` : ''}
-<p class="innlegg-meta"><time datetime="${esc(isoDato(innleggDato(p)))}">${datoNorsk(innleggDato(p))}</time>${stikkord(p).length ? ` · ${esc(stikkord(p).join(', '))}` : ''}</p>
+<p class="innlegg-meta">${forfatter(site, p).navn ? `${esc(forfatter(site, p).navn)} · ` : ''}<time datetime="${esc(isoDato(innleggDato(p)))}">${datoNorsk(innleggDato(p))}</time>${stikkord(p).length ? ` · ${esc(stikkord(p).join(', '))}` : ''}</p>
 <h3><a href="/blogg/${esc(p.id)}/">${esc(p.data.tittel)}</a></h3>
 <p>${esc(p.data.beskrivelse)}</p>
 </article></li>`;
 }
+const forfatter = (site, p) => ({ ...(site.blogg_forfatter || {}), ...(typeof p.data.forfatter === 'string' ? { navn: p.data.forfatter, bilde: undefined } : p.data.forfatter || {}) });
 const xml = (s) => esc(s).replace(/'/g, '&apos;');
 
 export const layout = {
@@ -125,9 +126,11 @@ export const layout = {
     const d = p.data;
     const kilder = [].concat(d.kilder || []).map(kilde);
     const url = `/blogg/${p.id}/`;
+    const f = forfatter(site, p);
     const innhold = `<article class="leksjon bredde-smal innlegg">
 <p class="leksjon-meta"><a class="kurs-lenke" href="/blogg/">Bloggen</a><span aria-hidden="true">·</span><time datetime="${esc(isoDato(d.dato))}">${datoNorsk(d.dato)}</time>${stikkord(p).length ? `<span aria-hidden="true">·</span><span>${esc(stikkord(p).join(', '))}</span>` : ''}</p>
 <h1>${esc(d.tittel)}</h1>
+${f.navn ? `<p class="byline">${f.bilde ? `<img src="${esc(f.bilde)}" alt="" width="56" height="56">` : ''}<span><span class="byline-navn">Skrevet av ${esc(f.navn)}</span>${f.om ? `<span class="byline-om">${esc(f.om)}</span>` : ''}</span></p>` : ''}
 <p class="ingress">${esc(d.beskrivelse)}</p>
 ${d.illustrasjon ? `<img class="media innlegg-bilde" src="${esc(d.illustrasjon)}" alt="${esc(d.illustrasjon_alt)}" width="1200" height="520">` : ''}
 ${p.html}
@@ -146,7 +149,7 @@ ${nyere ? `<a class="neste" href="/blogg/${nyere.id}/">${esc(nyere.data.tittel)}
       ...(siteUrl && { url: siteUrl + url, mainEntityOfPage: siteUrl + url }),
       ...(siteUrl && bilde && { image: siteUrl + bilde }),
       ...(stikkord(p).length && { keywords: stikkord(p).join(', ') }),
-      author: utgiver(site, siteUrl), publisher: utgiver(site, siteUrl),
+      author: f.navn ? { '@type': 'Person', name: f.navn, ...(siteUrl && f.bilde && { image: siteUrl + f.bilde }) } : utgiver(site, siteUrl), publisher: utgiver(site, siteUrl),
       citation: kilder.map((k) => k.url),
     }, brødsmuler(siteUrl, [[site.nettsted, '/'], ['Bloggen', '/blogg/'], [d.tittel, url]])];
     return side({ tittel: d.tittel, beskrivelse: d.beskrivelse, ogType: 'article', jsonld, site, innhold, kanonisk: url, siteUrl, bilde,
@@ -163,7 +166,7 @@ ${nyere ? `<a class="neste" href="/blogg/${nyere.id}/">${esc(nyere.data.tittel)}
 <img class="helt-bilde" src="/media/blogg/hero.svg" alt="" width="1200" height="520">
 </div></section>
 <section class="kursvei"><div class="bredde">
-${innlegg.length ? `<ul class="innleggsliste">${innlegg.map(innleggKort).join('\n')}</ul>` : '<p class="kommer-tekst">Det første innlegget kommer snart.</p>'}
+${innlegg.length ? `<ul class="innleggsliste">${innlegg.map((p) => innleggKort(p, site)).join('\n')}</ul>` : '<p class="kommer-tekst">Det første innlegget kommer snart.</p>'}
 </div></section>`.replace('*forklart enkelt*', '<span class="uthev">forklart enkelt</span>');
     const jsonld = [{
       '@context': 'https://schema.org', '@type': 'Blog', name: `${site.nettsted}: bloggen`, inLanguage: 'nb',
@@ -178,7 +181,7 @@ ${innlegg.length ? `<ul class="innleggsliste">${innlegg.map(innleggKort).join('\
     const u = siteUrl || '';
     const rfc = (d) => new Date(isoDato(d) + 'T06:00:00Z').toUTCString();
     return `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
 <title>${xml(site.nettsted)}: bloggen</title>
 <link>${u}/blogg/</link>
@@ -192,6 +195,7 @@ ${innlegg.map((p) => `<item>
 <guid isPermaLink="true">${u}/blogg/${p.id}/</guid>
 <pubDate>${rfc(p.data.dato)}</pubDate>
 <description>${xml(p.data.beskrivelse)}</description>
+${forfatter(site, p).navn ? `<dc:creator>${xml(forfatter(site, p).navn)}</dc:creator>` : ''}
 ${stikkord(p).map((s) => `<category>${xml(s)}</category>`).join('')}
 <content:encoded><![CDATA[${p.html.replace(/]]>/g, ']]&gt;')}]]></content:encoded>
 </item>`).join('\n')}
@@ -311,7 +315,7 @@ ${senere.length ? `<li><div class="kurskort kurskort-senere"><h3>Flere kurs komm
 </div></section>
 ${innlegg.length ? `<section class="blogg-forside"><div class="bredde">
 <div class="kursvei-topp"><div><h2>Nytt fra bloggen</h2><p>Det viktigste som skjer med KI, forklart enkelt.</p></div><a class="knapp-lenke" href="/blogg/">Alle innleggene</a></div>
-<ul class="innleggsliste">${innlegg.map(innleggKort).join('\n')}</ul>
+<ul class="innleggsliste">${innlegg.map((p) => innleggKort(p, site)).join('\n')}</ul>
 </div></section>` : ''}`;
     const jsonld = [
       { '@context': 'https://schema.org', '@type': 'WebSite', name: site.nettsted, inLanguage: 'nb', ...(siteUrl && { url: `${siteUrl}/` }), description: site.beskrivelse, publisher: utgiver(site, siteUrl) },

@@ -56,6 +56,7 @@ Flytter du en leksjon, legg den gamle adressen inn under `omdirigeringer` i `inn
 Bloggen ligger på `/blogg/` (lenke i toppmenyen), med RSS på `/blogg/feed.xml`. De tre nyeste innleggene vises også på forsiden.
 
 - Et innlegg er `innhold/blogg/ÅÅÅÅ-MM-DD-slug.md`. Kopier `innhold/blogg/_MAL-innlegg.md`. Filer som starter med `_` publiseres ikke.
+- Forfatter: `blogg_forfatter` i `innhold/nettsted.yml` (Audun, avatar `innhold/media/forfatter/audun.svg`). Kan overstyres med `forfatter:` i et innlegg.
 - Påkrevd frontmatter: `tittel`, `dato` (samme som i filnavnet), `beskrivelse` (under 200 tegn), `kilder` (liste med `tittel` og `url`), `illustrasjon` og `illustrasjon_alt`. Valgfritt: `stikkord`, `oppdatert`.
 - Illustrasjon: `python3 media-kilder/blogg-illustrasjoner.py ÅÅÅÅ-MM-DD-slug lover sikkerhet modeller` lager `innhold/media/blogg/<id>/illustrasjon.svg` i samme stil som kursene (Boble, flate former, 4 px strek) og foreslår alt-tekst. Motiver: funksjoner, modeller, lover, sikkerhet, svindel, norge, forskning, bilde, jobb, skole. `--hero` lager toppbildet til `/blogg/`.
 - Delingsbilde (PNG): `npm run build && node scripts/lag-delingsbilder.cjs` lager `innhold/media/deling/blogg/<id>.png`.
