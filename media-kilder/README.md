@@ -63,3 +63,7 @@ node lag-gif.cjs claude-01-kopier-og-prov.html ../innhold/media/claude/01-artifa
 ```
 
 Illustrasjonene (hero, vanlig feil) til Claude-kurset lages av `claude-illustrasjoner.py` (`python3 claude-illustrasjoner.py`).
+
+## Grunnkurset, leksjon 5–9 (trygg KI hjemme og på jobb)
+
+Illustrasjonene lages av `grunnkurs/lag-svg.py` (kjør `python3 media-kilder/grunnkurs/lag-svg.py` fra repo-roten). GIF-ene lages fra `grunnkurs-NN-kopier-og-prov.html` med `lag-gif.cjs`. Samtale-animasjonene i grunnkurset setter `plassholder: 'Skriv til KI-assistenten …'` siden kurset er verktøynøytralt.

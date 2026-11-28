@@ -45,7 +45,7 @@ mark{background:#FCEFD0;border-radius:4px;padding:0 3px;color:inherit}
   const fade = (t, s) => { const k = Math.max(0, Math.min(1, (t - s) / 0.35)); return `opacity:${k};transform:translateY(${8 * (1 - k)}px)`; };
   window.render = function (t) {
     const body = document.getElementById('body'), inp = document.getElementById('in'), it = document.getElementById('it'), send = document.getElementById('send'), ex = document.getElementById('extra');
-    let html = '', inputTxt = 'Skriv til Claude …', fokus = false, sendOn = false, cx = 600, cy = 220, trykk = false, badge = '';
+    let html = '', inputTxt = C.plassholder || 'Skriv til Claude …', fokus = false, sendOn = false, cx = 600, cy = 220, trykk = false, badge = '';
     R.forEach((x, i) => {
       const r = C.runder[i];
       if (t < x.start) return;
