@@ -35,6 +35,9 @@ const leksjoner = fs.readdirSync(leksjonDir)
     return { id, fil, data, content };
   });
 const ids = new Set(leksjoner.map((l) => l.id));
+// Antall leksjoner i kurset = publiserte leksjoner + de som står under «kommer» i kurs.yml.
+const antallKommer = Object.values(kurs.kommer || {}).reduce((n, liste) => n + [].concat(liste || []).length, 0);
+kurs.planlagt_antall = leksjoner.length + antallKommer;
 
 // ---------- Markdown ----------
 const md = new MarkdownIt({ html: true, linkify: false, typographer: false });
