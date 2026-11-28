@@ -154,6 +154,20 @@ function valider(l, r) {
   for (const m of r.env.manglendeLenker) advarsler.push(`${hvor}: lenker til ${m}, som ikke finnes ennå (vises som «kommer snart»)`);
 }
 
+// ---------- Delingsbilder (PNG, lages av scripts/lag-delingsbilder.cjs) ----------
+const kursFarger = ['#FCEFD0', '#DCE7F1', '#E3EEE7'];
+const delingsbilder = [{ fil: 'forside.png', overlinje: 'Gratis, norske nettkurs i KI', tittel: site.overskrift?.replace(/\*/g, '') || site.nettsted, farge: '#FCEFD0' }];
+alleKurs.forEach((k, i) => {
+  const farge = kursFarger[i % kursFarger.length];
+  delingsbilder.push({ fil: `${k.id}.png`, overlinje: 'Gratis kurs', tittel: k.tittel, under: `${k.planlagt} korte leksjoner`, farge });
+  for (const l of k.leksjoner) delingsbilder.push({ fil: `${k.id}/${l.id}.png`, overlinje: `${k.tittel} · Leksjon ${l.data.nummer}`, tittel: l.data.tittel, under: l.data.lesetid, farge });
+});
+// Gir adressen til delingsbildet, eller det nærmeste som finnes (leksjon → kurs → forside).
+const delingsbilde = (...kandidater) => {
+  for (const f of kandidater) if (f && fs.existsSync(path.join(innhold, 'media', 'deling', f))) return `/media/deling/${f}`;
+  return undefined;
+};
+
 // ---------- Skriv filer ----------
 fs.rmSync(dist, { recursive: true, force: true });
 fs.mkdirSync(dist, { recursive: true });
@@ -173,12 +187,16 @@ for (const kurs of alleKurs) {
   const ls = kurs.leksjoner;
   ls.forEach((l, i) => {
     const neste = (l.data.neste && ls.find((x) => x.id === l.data.neste)) || ls[i + 1];
-    skriv(`${kurs.id}/${l.id}/index.html`, layout.leksjon({ l, kurs, site, neste, forrige: ls[i - 1], siteUrl }));
+    const bilde = delingsbilde(`${kurs.id}/${l.id}.png`, `${kurs.id}.png`, 'forside.png');
+    skriv(`${kurs.id}/${l.id}/index.html`, layout.leksjon({ l, kurs, site, neste, forrige: ls[i - 1], siteUrl, bilde }));
   });
-  skriv(`${kurs.id}/index.html`, layout.kursside({ kurs, kursMap, site, siteUrl }));
+  skriv(`${kurs.id}/index.html`, layout.kursside({ kurs, kursMap, site, siteUrl, bilde: delingsbilde(`${kurs.id}.png`, 'forside.png') }));
 }
 
-skriv('index.html', layout.forside({ alleKurs, site, siteUrl }));
+skriv('index.html', layout.forside({ alleKurs, site, siteUrl, bilde: delingsbilde('forside.png') }));
+skriv('delingsbilder.json', JSON.stringify(delingsbilder, null, 1));
+const mangler = delingsbilder.filter((b) => !fs.existsSync(path.join(innhold, 'media', 'deling', b.fil)));
+if (mangler.length) advarsler.push(`${mangler.length} side(r) mangler eget delingsbilde. Kjør: node scripts/lag-delingsbilder.cjs`);
 skriv('om/index.html', layout.om({ alleKurs, site, siteUrl }));
 skriv('404.html', layout.ikkeFunnet({ site }));
 for (const [fra, til] of Object.entries(site.omdirigeringer || {})) {
@@ -200,8 +218,11 @@ fs.copyFileSync(path.join(root, 'node_modules', '@fontsource', 'bricolage-grotes
 fs.copyFileSync(path.join(root, 'src', 'favicon.svg'), path.join(dist, 'favicon.svg'));
 skriv('robots.txt', `User-agent: *\nAllow: /\n${siteUrl ? `Sitemap: ${siteUrl}/sitemap.xml\n` : ''}`);
 if (siteUrl) {
-  const urls = ['/', '/om/', ...alleKurs.flatMap((k) => [`/${k.id}/`, ...k.leksjoner.map((l) => `/${k.id}/${l.id}/`)])];
-  skriv('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${siteUrl}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
+  const dato = (d) => { const t = d instanceof Date ? d : new Date(d); return Number.isNaN(t.getTime()) ? '' : t.toISOString().slice(0, 10); };
+  const nyest = (ls) => ls.map((l) => dato(l.data.sist_sjekket)).filter(Boolean).sort().pop() || '';
+  const urls = [['/', nyest(alleKurs.flatMap((k) => k.leksjoner))], ['/om/', ''],
+    ...alleKurs.flatMap((k) => [[`/${k.id}/`, nyest(k.leksjoner)], ...k.leksjoner.map((l) => [`/${k.id}/${l.id}/`, dato(l.data.sist_sjekket)])])];
+  skriv('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, d]) => `  <url><loc>${siteUrl}${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`);
 }
 
 // ---------- Rapport ----------

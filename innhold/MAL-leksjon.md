@@ -1,7 +1,6 @@
 ---
 nummer: NN
-nivå: 1            # 1 = Grunnlaget, 2 = Avanserte funksjoner, 3 = For nysgjerrige
-nivånavn: Grunnlaget
+nivå: 1            # nivåene står i kursets kurs.yml (innhold/kurs/<kurs-id>/kurs.yml)
 tittel: Tittel som et spørsmål eller en handling
 slug: kort-slug
 lesetid: 4 minutter
@@ -9,15 +8,15 @@ gjelder: [alle]    # f.eks. [alle] | [betalt] | [pro, max, ultra] | [team, enter
 plattform: [nett, pc, mobil]   # fjern det som ikke støttes
 sist_sjekket: ÅÅÅÅ-MM-DD
 media:
-  forsidebilde: /media/NN-slug/hero.svg
+  forsidebilde: /media/KURS-ID/NN-slug/hero.svg
 kilder:
   - https://support.claude.com/...
-neste: NN-neste-slug
+neste: NN-neste-slug   # valgfritt; uten går leksjonen videre til neste nummer i kurset
 ---
 
 <!--
-LEKSJONSMAL for Claude-kurset
-Kopier denne fila til leksjoner/NN-kort-slug.md og fyll ut. Slett alle kommentarer.
+LEKSJONSMAL for KI-lappen (alle kursene)
+Kopier denne fila til kurs/<kurs-id>/leksjoner/NN-kort-slug.md og fyll ut. Slett alle kommentarer.
 
 Regler (fra prosjektbriefen):
 - 3–5 minutter, ÉN idé per leksjon. Rundt 400–600 ord i hoveddelen.
@@ -29,7 +28,7 @@ Regler (fra prosjektbriefen):
   og før opp kildene og datoen i frontmatter.
 - Merk abonnement og plattform i frontmatter (gjelder, plattform) og med «Gjelder»-boksen. Ikke oppgi priser
   (de endres og varierer per land); lenk heller til claude.com/pricing om nødvendig.
-- Medier (påkrevd i HVER leksjon), egenhostet under /media/NN-slug/, alltid med alt-tekst:
+- Medier (påkrevd i HVER leksjon), egenhostet under /media/KURS-ID/NN-slug/, alltid med alt-tekst:
   * 1 forsidebilde (hero.svg) øverst, i kursets illustrasjonsstil.
   * Minst 1 GIF-animasjon som viser handlingen i «Kopier og prøv» eller «Slik gjør du det».
   * 1 illustrasjon til «Vanlig feil».
@@ -43,7 +42,7 @@ Regler (fra prosjektbriefen):
 
 # Tittel
 
-![Alt-tekst: hva bildet viser](/media/NN-slug/hero.svg)
+![Alt-tekst: hva bildet viser](/media/KURS-ID/NN-slug/hero.svg)
 
 > **I denne leksjonen lærer du** … (én setning).
 
@@ -59,13 +58,13 @@ Regler (fra prosjektbriefen):
 ## Slik gjør du det
 
 <!-- Valgfri seksjon. Nummererte steg, maks 5. Én GIF per steg-gruppe.
-![Alt-tekst som beskriver hva som skjer](/media/NN-slug/steg-1.gif) -->
+![Alt-tekst som beskriver hva som skjer](/media/KURS-ID/NN-slug/steg-1.gif) -->
 
 ## Kopier og prøv
 
 Åpne Claude, lim inn teksten under, og trykk send:
 
-![Animasjon: hva som skjer steg for steg](/media/NN-slug/kopier-og-prov.gif)
+![Animasjon: hva som skjer steg for steg](/media/KURS-ID/NN-slug/kopier-og-prov.gif)
 
 ```text
 Prompten her. Konkret hverdagsoppgave. Kort nok til å lese på ti sekunder.
@@ -79,7 +78,7 @@ Prompten her. Konkret hverdagsoppgave. Kort nok til å lese på ti sekunder.
 
 **Feilen i én setning.**
 
-![Alt-tekst: illustrasjon av feilen og det riktige alternativet](/media/NN-slug/vanlig-feil.svg)
+![Alt-tekst: illustrasjon av feilen og det riktige alternativet](/media/KURS-ID/NN-slug/vanlig-feil.svg)
 
 Hvorfor det skjer, og hva som går galt.
 

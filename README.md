@@ -1,15 +1,17 @@
-# Claude Skolen
+# KI-lappen
 
-Et gratis, norsk nettkurs i Claude for nybegynnere. Korte leksjoner (3–5 min), én idé per leksjon, med illustrasjoner og animasjoner. Ingen kontoer, ingen sporing: fremdriften lagres bare i nettleseren (localStorage).
+Gratis, norske nettkurs i KI for nybegynnere: et verktøynøytralt grunnkurs og et Claude-kurs, med plass til flere (f.eks. ChatGPT). Korte leksjoner (3–5 min), én idé per leksjon, med illustrasjoner og animasjoner. Ingen kontoer, ingen sporing: fremdriften lagres bare i nettleseren (localStorage).
 
 ## Slik er repoet bygd opp
 
 | Mappe / fil | Hva |
 |---|---|
-| `innhold/leksjoner/` | Leksjonene som Markdown, `NN-slug.md` |
-| `innhold/media/NN-slug/` | Bilder (SVG) og animasjoner (GIF, eller MP4/WebM) for hver leksjon |
+| `innhold/nettsted.yml` | Navn, forsidetekst, domene, Bunny-adresse og omdirigeringer fra gamle adresser |
+| `innhold/kurs/<kurs-id>/kurs.yml` | Ett kurs: tittel, tekst, nivåer og leksjoner som «kommer» |
+| `innhold/kurs/<kurs-id>/leksjoner/` | Leksjonene som Markdown, `NN-slug.md`. Nummereringen starter på 01 i hvert kurs |
+| `innhold/media/<kurs-id>/NN-slug/` | Bilder (SVG) og animasjoner (GIF, eller MP4/WebM) for hver leksjon |
+| `innhold/media/deling/` | Delingsbilder (PNG 1200×630) for Facebook, LinkedIn o.l. |
 | `innhold/MAL-leksjon.md` | Malen for nye leksjoner |
-| `innhold/kurs.yml` | Kursnavn, nivåer, domene og Bunny-adresse |
 | `media-kilder/` | HTML-kildene som GIF-ene lages fra |
 | `scripts/` | Nettsidegeneratoren (Node, ingen rammeverk) |
 | `src/assets/` | CSS og JavaScript (fremdrift, kopier-knapp) |
@@ -26,12 +28,39 @@ npm run check    # bygger og feiler hvis en leksjon mangler noe
 
 `npm run check` stopper bygget hvis en leksjon mangler frontmatter (`nummer`, `nivå`, `tittel`, `slug`, `lesetid`, `sist_sjekket`, `kilder`), forsidebilde, alt-tekst, minst én animasjon, eller sjekkliste, eller hvis et bilde det lenkes til ikke finnes.
 
+## Kursene
+
+| Kurs-id | Adresse | Hva |
+|---|---|---|
+| `grunnkurs` | `/grunnkurs/` | Grunnkurs i KI. Verktøynøytralt, med Claude som eksempel |
+| `claude` | `/claude/` | Claude-kurset: Artifacts, Prosjekter, Minne, Koblinger, Skills, Claude Code |
+
+Hvert kurs har egen fremdrift i nettleseren (`localStorage`-nøkkelen `ki-lappen:<kurs-id>:v1`).
+
+**Nytt kurs** (f.eks. ChatGPT): lag `innhold/kurs/chatgpt/kurs.yml` (kopier fra et annet kurs og sett `rekkefølge`), og fjern kurset fra `kommende_kurs` i `innhold/nettsted.yml`. Forsiden får et nytt kurskort automatisk.
+
 ## Ny leksjon
 
-1. Kopier `innhold/MAL-leksjon.md` til `innhold/leksjoner/NN-slug.md`.
-2. Legg bildene i `innhold/media/NN-slug/` og lenk til dem som `/media/NN-slug/fil.svg`.
-3. Lenk til andre leksjoner med bare id-en, f.eks. `[Trygg bruk](04-trygg-bruk)`. Leksjoner som ikke finnes ennå vises som «kommer snart».
-4. Åpne en PR. GitHub Actions sjekker leksjonen. Når PR-en flettes til `main`, publiseres siden.
+1. Kopier `innhold/MAL-leksjon.md` til `innhold/kurs/<kurs-id>/leksjoner/NN-slug.md`.
+2. Legg bildene i `innhold/media/<kurs-id>/NN-slug/` og lenk til dem som `/media/<kurs-id>/NN-slug/fil.svg`.
+3. Lenk til leksjoner i samme kurs med bare id-en, f.eks. `[Trygg bruk](04-trygg-bruk)`, og til et annet kurs med `[Artifacts](claude/01-artifacts)`. Leksjoner som ikke finnes ennå vises som «kommer snart».
+4. Fjern leksjonen fra `kommer:` i kursets `kurs.yml`.
+5. Lag delingsbilde: `npm run build && node scripts/lag-delingsbilder.cjs` (krever Playwright).
+6. Kjør `npm run check` og commit til `main`. Siden publiseres først når du lager en release.
+
+Flytter du en leksjon, legg den gamle adressen inn under `omdirigeringer` i `innhold/nettsted.yml`.
+
+## Søkemotorer (SEO)
+
+Byggeren lager dette automatisk:
+
+- Korte, norske adresser: `/<kurs>/<NN-slug>/`, med `lang="nb"`.
+- `<title>`, `meta description` (fra «I denne leksjonen lærer du …»), `canonical` mot `site_url`.
+- Open Graph og Twitter-kort med PNG-delingsbilde (leksjon → kurs → forside, det nærmeste som finnes).
+- Strukturerte data (JSON-LD): `WebSite` og `ItemList` på forsiden, `Course` på kurssidene, `LearningResource` og `BreadcrumbList` på leksjonene.
+- `sitemap.xml` med `lastmod` fra `sist_sjekket`, og `robots.txt` som peker til den.
+- Sider som sender gamle adresser videre (med `canonical` og `noindex`), og `noindex` på 404-siden.
+- Raske sider: ingen rammeverk, ingen sporing, egne skrifter, bilder med `loading="lazy"`.
 
 ## Publisering (CI/CD)
 

@@ -14,7 +14,7 @@ const ikon = {
 const abonnementNavn = { alle: 'Alle abonnement', gratis: 'Gratis', betalt: 'Betalte abonnement', pro: 'Pro', max: 'Max', ultra: 'Ultra', team: 'Team', enterprise: 'Enterprise' };
 const plattformNavn = { nett: 'Nett', pc: 'PC- og Mac-app', mobil: 'Mobil' };
 
-function side({ tittel, beskrivelse, site, innhold, kanonisk, siteUrl, bilde, kropp = '', etterTopp = '', ogTittel }) {
+function side({ tittel, beskrivelse, site, innhold, kanonisk, siteUrl, bilde, kropp = '', etterTopp = '', ogTittel, ogType = 'website', jsonld, noindex = false }) {
   const navn = site.nettsted;
   const full = tittel ? `${tittel} · ${navn}` : `${navn}: ${site.undertittel}`;
   const url = siteUrl && kanonisk ? siteUrl + kanonisk : '';
@@ -30,7 +30,15 @@ ${url ? `<link rel="canonical" href="${esc(url)}">` : ''}
 <meta property="og:description" content="${esc(beskrivelse || site.beskrivelse)}">
 <meta property="og:site_name" content="${esc(navn)}">
 <meta property="og:locale" content="nb_NO">
-${siteUrl && bilde ? `<meta property="og:image" content="${esc(siteUrl + bilde)}">` : ''}
+<meta property="og:type" content="${ogType}">
+${url ? `<meta property="og:url" content="${esc(url)}">` : ''}
+${siteUrl && bilde ? `<meta property="og:image" content="${esc(siteUrl + bilde)}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(ogTittel || tittel || navn)}">
+<meta name="twitter:card" content="summary_large_image">` : ''}
+${noindex ? '<meta name="robots" content="noindex">' : ''}
+${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : ''}
 <meta name="theme-color" content="#F7F3EC">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -72,6 +80,12 @@ function datoNorsk(d) {
   return dt.toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 }
 
+const isoDato = (d) => { const t = d instanceof Date ? d : new Date(d); return Number.isNaN(t.getTime()) ? undefined : t.toISOString().slice(0, 10); };
+const utgiver = (site, siteUrl) => ({ '@type': 'Organization', name: site.nettsted, ...(siteUrl && { url: `${siteUrl}/`, logo: `${siteUrl}/favicon.svg` }) });
+const brødsmuler = (siteUrl, ledd) => ({
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: ledd.map(([name, url], i) => ({ '@type': 'ListItem', position: i + 1, name, ...(siteUrl && { item: siteUrl + url }) })),
+});
 const pilTekst = (tekst, attr = '') => `<a class="knapp" ${attr}><span>${esc(tekst)}</span>${pil}</a>`;
 const uthev = (t) => esc(t).replace(/\*(.+?)\*/g, '<span class="uthev">$1</span>');
 const kursIder = (kurs) => esc(kurs.leksjoner.map((l) => l.id).join(','));
@@ -93,7 +107,7 @@ ${kort ? `<ul class="kortliste">${kort}</ul>` : ''}${kommerListe || (kort ? '' :
 }
 
 export const layout = {
-  leksjon({ l, kurs, site, neste, forrige, siteUrl }) {
+  leksjon({ l, kurs, site, neste, forrige, siteUrl, bilde }) {
     const d = l.data;
     const hero = d.media?.forsidebilde;
     const kilder = [].concat(d.kilder || []);
@@ -118,11 +132,24 @@ ${neste ? `<a class="neste" href="/${kurs.id}/${neste.id}/">${esc(neste.data.tit
 </details>
 </article>`;
     const beskrivelse = (l.content.match(/\*\*I denne leksjonen lærer du\*\*\s*([^\n]+)/) || [])[1];
-    return side({ tittel: d.tittel, beskrivelse: beskrivelse && `Du lærer ${beskrivelse.trim()}`, site, innhold, kanonisk: `/${kurs.id}/${l.id}/`, siteUrl, bilde: hero,
+    const minutter = parseInt(d.lesetid, 10);
+    const jsonld = [{
+      '@context': 'https://schema.org', '@type': 'LearningResource', name: d.tittel, inLanguage: 'nb',
+      ...(beskrivelse && { description: `Du lærer ${beskrivelse.trim()}` }),
+      ...(siteUrl && { url: `${siteUrl}/${kurs.id}/${l.id}/` }),
+      ...(siteUrl && bilde && { image: siteUrl + bilde }),
+      ...(minutter && { timeRequired: `PT${minutter}M` }),
+      ...(d.sist_sjekket && { dateModified: isoDato(d.sist_sjekket) }),
+      learningResourceType: 'Leksjon', educationalLevel: 'Nybegynner', isAccessibleForFree: true,
+      position: Number(d.nummer),
+      isPartOf: { '@type': 'Course', name: kurs.tittel, ...(siteUrl && { url: `${siteUrl}/${kurs.id}/` }) },
+      publisher: utgiver(site, siteUrl),
+    }, brødsmuler(siteUrl, [[site.nettsted, '/'], [kurs.tittel, `/${kurs.id}/`], [d.tittel, `/${kurs.id}/${l.id}/`]])];
+    return side({ tittel: d.tittel, ogType: 'article', jsonld, beskrivelse: beskrivelse && `Du lærer ${beskrivelse.trim()}`, site, innhold, kanonisk: `/${kurs.id}/${l.id}/`, siteUrl, bilde,
       etterTopp: '<div class="lesestripe" aria-hidden="true"><span data-lesestripe></span></div>' });
   },
 
-  kursside({ kurs, kursMap, site, siteUrl }) {
+  kursside({ kurs, kursMap, site, siteUrl, bilde }) {
     const forste = kurs.leksjoner[0];
     const forutsetter = [].concat(kurs.forutsetter || []).map((id) => kursMap[id]).filter(Boolean);
     const innhold = `<section class="helt kurs-helt"><div class="bredde">
@@ -140,10 +167,20 @@ ${forste ? pilTekst('Start med leksjon 1', `href="/${kurs.id}/${forste.id}/" dat
 <div class="fremdrift" data-fremdrift hidden><div class="fremdrift-linje"><span></span></div></div></div>
 ${kursvei(kurs)}
 </div></section>`;
-    return side({ tittel: kurs.tittel, beskrivelse: kurs.beskrivelse, site, innhold, kanonisk: `/${kurs.id}/`, siteUrl, bilde: forste?.data.media?.forsidebilde, kropp: ' class="forside"' });
+    const jsonld = [{
+      '@context': 'https://schema.org', '@type': 'Course', name: kurs.tittel, description: kurs.beskrivelse, inLanguage: 'nb',
+      ...(siteUrl && { url: `${siteUrl}/${kurs.id}/` }),
+      ...(siteUrl && bilde && { image: siteUrl + bilde }),
+      isAccessibleForFree: true, educationalLevel: 'Nybegynner',
+      provider: utgiver(site, siteUrl),
+      offers: { '@type': 'Offer', price: 0, priceCurrency: 'NOK', category: 'Free' },
+      hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'Online', courseWorkload: `PT${Math.max(1, kurs.leksjoner.reduce((n, l) => n + (parseInt(l.data.lesetid, 10) || 4), 0))}M` },
+      hasPart: kurs.leksjoner.map((l) => ({ '@type': 'LearningResource', name: l.data.tittel, ...(siteUrl && { url: `${siteUrl}/${kurs.id}/${l.id}/` }) })),
+    }, brødsmuler(siteUrl, [[site.nettsted, '/'], [kurs.tittel, `/${kurs.id}/`]])];
+    return side({ tittel: `${kurs.tittel}: gratis kurs på norsk`, ogTittel: kurs.tittel, jsonld, beskrivelse: kurs.beskrivelse, site, innhold, kanonisk: `/${kurs.id}/`, siteUrl, bilde, kropp: ' class="forside"' });
   },
 
-  forside({ alleKurs, site, siteUrl }) {
+  forside({ alleKurs, site, siteUrl, bilde }) {
     const forste = alleKurs[0];
     const kort = alleKurs.map((k, i) => `<li><article class="kurskort kurskort-${i % 3 + 1}" data-kurskort="${esc(k.id)}" data-planlagt="${esc(k.planlagt)}" data-ider="${kursIder(k)}">
 <div class="kurskort-topp">${k.merke ? `<span class="kurskort-merke">${esc(k.merke)}</span>` : ''}<h3><a href="/${k.id}/">${esc(k.tittel)}</a></h3></div>
@@ -174,7 +211,11 @@ ${forste ? pilTekst(`Start med ${forste.tittel.toLowerCase().startsWith('grunnku
 <ul class="kursliste">${kort}
 ${senere.length ? `<li><div class="kurskort kurskort-senere"><h3>Flere kurs kommer</h3><p>For eksempel ${esc(senere.join(', '))}.</p></div></li>` : ''}</ul>
 </div></section>`;
-    return side({ site, innhold, kanonisk: '/', siteUrl, kropp: ' class="forside"', ogTittel: site.nettsted });
+    const jsonld = [
+      { '@context': 'https://schema.org', '@type': 'WebSite', name: site.nettsted, inLanguage: 'nb', ...(siteUrl && { url: `${siteUrl}/` }), description: site.beskrivelse, publisher: utgiver(site, siteUrl) },
+      { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Kursene', itemListElement: alleKurs.map((k, i) => ({ '@type': 'ListItem', position: i + 1, name: k.tittel, ...(siteUrl && { url: `${siteUrl}/${k.id}/` }) })) },
+    ];
+    return side({ site, innhold, kanonisk: '/', siteUrl, bilde, jsonld, kropp: ' class="forside"', ogTittel: site.nettsted });
   },
 
   om({ alleKurs, site, siteUrl }) {
@@ -214,6 +255,6 @@ ${siteUrl ? `<link rel="canonical" href="${esc(siteUrl + til)}">` : ''}
     const innhold = `<article class="leksjon bredde-smal"><h1>Denne siden finnes ikke (ennå)</h1>
 <p>Kanskje leksjonen kommer snart, eller så er lenken feil.</p>
 <p><a class="knapp" href="/">Gå til forsiden</a></p></article>`;
-    return side({ tittel: 'Fant ikke siden', site, innhold });
+    return side({ tittel: 'Fant ikke siden', site, innhold, noindex: true });
   },
 };
