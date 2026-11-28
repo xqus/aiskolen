@@ -1,0 +1,28 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="stil.css"><style>
+*{box-sizing:border-box;margin:0}body{width:800px;height:500px;background:#F7F3EC;font-family:Inter,sans-serif;color:#1B2733;overflow:hidden;position:relative}
+.btns{position:absolute;left:0;right:0;top:30px;display:flex;justify-content:center;gap:16px}
+.b{padding:10px 22px;border-radius:999px;border:3px solid #1B2733;font-weight:700;font-size:17px;background:#FFFDF8;transition:none}
+.b.on{background:#1B2733;color:#fff}
+.card{position:absolute;top:96px;width:330px;height:320px;background:#FFFDF8;border:3px solid #1B2733;border-radius:18px;padding:18px 20px;font-size:15.5px;line-height:1.5}
+.card h3{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:#4A5764;margin-bottom:8px}
+.arrow{position:absolute;left:383px;top:230px;font-size:34px;color:#1E4E79}
+.cap{position:absolute;left:0;right:0;bottom:30px;text-align:center;font-size:18px;font-weight:700;color:#1E4E79}
+</style>
+<div class="btns" id="b"></div>
+<div class="card" style="left:40px"><h3>Din tekst</h3>hei, vi har fått brev om at søppeltømmingen flyttes til fredag men vi har fortsatt ikke fått ny dunk for papir som vi bestilte i august, kan dere sjekke det? mvh Kari</div>
+<div class="arrow">→</div>
+<div class="card" style="left:430px" id="o"></div>
+<div class="cap">Samme tekst, tre oppgaver</div>
+<script>
+window.DUR=11;
+const O=[['Forbedre','Hei!<br><br>Vi har fått beskjed om at søppeltømmingen flyttes til fredag. Takk for det.<br><br>Vi bestilte en ny papirdunk i august, men har ikke fått den ennå. Kan dere sjekke bestillingen?<br><br>Vennlig hilsen<br>Kari'],
+['Oppsummer','<ul style="padding-left:18px"><li>Tømming flyttes til fredag.</li><li>Papirdunk bestilt i august er ikke kommet.</li><li>Kari ber kommunen sjekke bestillingen.</li></ul>'],
+['Oversett','Hi!<br>We have been told that waste collection is moving to Friday.<br>We ordered a new paper bin in August, but it has not arrived yet. Could you check the order?<br>Kind regards,<br>Kari']];
+function render(t){
+ const i=Math.min(2,Math.floor(Math.max(0,t-0.5)/3.4));const loc=t-0.5-i*3.4;
+ document.getElementById('b').innerHTML=O.map((o,j)=>`<div class="b${j===i&&t>=0.5?' on':''}">${o[0]}</div>`).join('');
+ const k=t<0.5?0:Math.max(0,Math.min(1,(loc-0.3)/0.5));
+ document.getElementById('o').innerHTML=`<h3>${t<0.5?'Resultat':O[i][0]}</h3><div style="opacity:${k};transform:translateY(${8*(1-k)}px)">${O[i][1]}</div>`;
+}
+render(0);
+</script>

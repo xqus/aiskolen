@@ -43,3 +43,13 @@ Mockup i Claude Design: https://claude.ai/artifact/KFMdg3i1griPZR1gZ4jh6o (tavla
 **GIF-er.** 800 × 500, 15 bilder per sekund, 6–14 sekunder, rolig tempo og ingen blinking. Hold dem under 300 kB.
 
 **Alt-tekst.** Hver illustrasjon har `<title>` og `<desc>` i SVG-en, og alt-tekst i leksjonen som sier hva bildet viser.
+
+## Samtale-animasjoner (fra leksjon 2)
+
+`chat-motor.js` lager «Kopier og prøv»-animasjoner av en samtale. Lag en liten HTML-fil som setter `window.CFG` (se `02-kopier-og-prov.html`) og laster motoren. Varigheten regnes ut automatisk.
+
+```bash
+node lag-gif.cjs 02-kopier-og-prov.html ../innhold/media/02-din-forste-samtale/kopier-og-prov.gif
+```
+
+`lag-gif.cjs` tar bildene, lager GIF-en med ffmpeg og leser varigheten fra `window.DUR`. Andre animasjoner kan også bruke den, så lenge de setter `window.DUR` og har en `render(t)`-funksjon.
