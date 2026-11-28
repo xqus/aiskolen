@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}body{width:800px;height:500px;background:#EEF3EF;font-family:Inter,sans-serif;color:#1F2A44;overflow:hidden;position:relative}
+h1{position:absolute;left:60px;top:36px;font-size:26px}
+.card{position:absolute;left:60px;top:90px;width:680px;background:#fff;border:3px solid #1F2A44;border-radius:20px;padding:22px 26px;min-height:280px}
+.row{display:flex;gap:16px;align-items:flex-start;margin-bottom:16px}
+.chip{flex:none;width:110px;text-align:center;font-size:14px;font-weight:700;color:#fff;border-radius:999px;padding:6px 0}
+.txt{font-size:20px;line-height:1.4}
+.vag{font-size:24px;color:#1F2A44}
+.res{position:absolute;left:0;right:0;bottom:34px;text-align:center;font-size:22px;font-weight:700;color:#D97757}
+</style>
+<h1 id="h"></h1><div class="card" id="c"></div><div class="res" id="r"></div>
+<script>
+window.DUR=10;
+const rows=[['Oppgave','#D97757','Lag en matplan for fem hverdager.',1.6],['Bakgrunn','#4F7A6B','Vi er fire, og barna liker ikke fisk. Maks 30 minutter.',3.6],['Form','#C9902B','Skriv en liste, og lag en handleliste til slutt.',5.6]];
+function f(t,s){const k=Math.max(0,Math.min(1,(t-s)/0.4));return `opacity:${k};transform:translateY(${10*(1-k)}px)`;}
+function render(t){
+ document.getElementById('h').textContent=t<1.4?'Før: en kort prompt':'Etter: oppgave + bakgrunn + form';
+ let h='';
+ if(t<1.4){h='<div class="vag" style="'+f(t,0.1)+'">Lag en matplan.</div><div style="margin-top:18px;font-size:17px;color:#8A90A0;'+f(t,0.6)+'">Claude må gjette resten …</div>';}
+ else rows.forEach(([n,c,s,st])=>{const shown=Math.max(0,Math.floor((t-st-0.2)*40));h+=`<div class="row" style="${f(t,st)}"><div class="chip" style="background:${c}">${n}</div><div class="txt">${s.slice(0,shown)}</div></div>`;});
+ document.getElementById('c').innerHTML=h;
+ document.getElementById('r').innerHTML=t>7.6?`<span style="${f(t,7.6)};display:inline-block">Nå vet Claude nok til å gi et godt svar ✓</span>`:'';
+}
+render(0);
+</script>
