@@ -185,3 +185,8 @@ hr { border: 0; border-top: 1px solid var(--linje); margin: 32px 0; }
 .forutsetter { margin: -12px 0 24px; color: var(--dempet); }
 .kurs-lenke { font-weight: 600; }
 .niva-4 { background: var(--lyng); color: var(--mose-mork); }
+.kurskort-knapper { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; }
+.kurskort-knapper .knapp { margin-top: 0; }
+.knapp-lenke { font-weight: 600; min-height: 44px; display: inline-flex; align-items: center; }
+.alle-leksjoner { margin: 32px 0 0; }
+#leksjoner { scroll-margin-top: 16px; }

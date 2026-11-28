@@ -126,6 +126,7 @@ ${l.html}
 ${forrige ? `<a class="forrige" href="/${kurs.id}/${forrige.id}/">← ${esc(forrige.data.tittel)}</a>` : `<a class="forrige" href="/${kurs.id}/">← Til ${esc(kurs.tittel)}</a>`}
 ${neste ? `<a class="neste" href="/${kurs.id}/${neste.id}/">${esc(neste.data.tittel)} →</a>` : `<a class="neste" href="/${kurs.id}/">Til kursoversikten →</a>`}
 </nav>
+<p class="alle-leksjoner"><a class="knapp knapp-sekundar" href="/${kurs.id}/#leksjoner">Se alle leksjonene i ${esc(kurs.tittel)}</a></p>
 <details class="kilder"><summary>Kilder og sist sjekket</summary>
 <p>Sist sjekket ${datoNorsk(d.sist_sjekket)}.</p>
 <ul>${kilder.map((k) => `<li><a href="${esc(k)}" rel="noopener">${esc(k.replace(/^https?:\/\//, ''))}</a></li>`).join('')}</ul>
@@ -160,10 +161,11 @@ ${neste ? `<a class="neste" href="/${kurs.id}/${neste.id}/">${esc(neste.data.tit
 ${forutsetter.length ? `<p class="forutsetter">Ny med KI? Ta gjerne ${forutsetter.map((f) => `<a href="/${f.id}/">${esc(f.tittel)}</a>`).join(' og ')} først.</p>` : ''}
 <div class="knapper">
 ${forste ? pilTekst('Start med leksjon 1', `href="/${kurs.id}/${forste.id}/" data-fortsett`) : '<p class="kommer-tekst">De første leksjonene kommer snart.</p>'}
+<a class="knapp knapp-sekundar" href="#leksjoner">Se alle leksjonene</a>
 </div></div>
 </div></section>
 <section class="kursvei" id="leksjoner"><div class="bredde" data-kurs="${esc(kurs.id)}" data-planlagt="${esc(kurs.planlagt)}" data-ider="${kursIder(kurs)}">
-<div class="kursvei-topp"><div><h2>Din vei gjennom kurset</h2><p data-fremdrift-tekst>${forste ? 'Start med leksjon 1, så husker nettleseren din hvor langt du har kommet.' : 'Leksjonene kommer snart.'}</p></div>
+<div class="kursvei-topp"><div><h2>Alle leksjonene</h2><p data-fremdrift-tekst>${forste ? 'Start med leksjon 1, så husker nettleseren din hvor langt du har kommet.' : 'Leksjonene kommer snart.'}</p></div>
 <div class="fremdrift" data-fremdrift hidden><div class="fremdrift-linje"><span></span></div></div></div>
 ${kursvei(kurs)}
 </div></section>`;
@@ -187,7 +189,10 @@ ${kursvei(kurs)}
 <p>${esc(k.kort || k.beskrivelse)}</p>
 <p class="kurskort-tall">${k.leksjoner.length ? `${k.leksjoner.length} av ${k.planlagt} leksjoner er klare` : `${k.planlagt} leksjoner er på vei`}</p>
 <div class="fremdrift" data-fremdrift hidden><div class="fremdrift-linje"><span></span></div><p data-fremdrift-tekst></p></div>
-<a class="knapp${i ? ' knapp-sekundar' : ''}" href="/${k.id}/" data-kurs-knapp><span>${k.leksjoner.length ? 'Start kurset' : 'Se hva som kommer'}</span>${pil}</a>
+<div class="kurskort-knapper">
+<a class="knapp${i ? ' knapp-sekundar' : ''}" href="/${k.id}/${k.leksjoner[0] ? `${k.leksjoner[0].id}/` : ''}" data-kurs-knapp><span>${k.leksjoner.length ? 'Start kurset' : 'Se hva som kommer'}</span>${pil}</a>
+<a class="knapp-lenke" href="/${k.id}/#leksjoner">Se alle leksjonene</a>
+</div>
 </article></li>`).join('\n');
     const senere = [].concat(site.kommende_kurs || []);
     const innhold = `<section class="helt"><div class="bredde">
