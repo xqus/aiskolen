@@ -1,0 +1,63 @@
+name: Blogg-release
+
+# Når en PR som endrer bloggen (innhold/blogg/) merges til main:
+# 1. lager en ny release med neste patch-versjon (f.eks. v1.5.0 → v1.5.1)
+# 2. publiserer den med publiser.yml (kalles direkte, fordi en release laget med
+#    GITHUB_TOKEN ikke starter andre flyter av seg selv).
+# Andre PR-er og direkte commits til main publiseres fortsatt bare ved manuell release.
+on:
+  pull_request:
+    types: [closed]
+    branches: [main]
+    paths:
+      - 'innhold/blogg/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blogg-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Lag release
+    if: github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+    outputs:
+      tag: ${{ steps.tag.outputs.tag }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.pull_request.merge_commit_sha }}
+          fetch-depth: 0
+      - name: Finn neste versjon
+        id: tag
+        run: |
+          set -euo pipefail
+          git fetch --tags --force
+          siste=$(git tag -l 'v*.*.*' --sort=-v:refname | head -n1)
+          siste=${siste:-v1.0.0}
+          IFS=. read -r maj min pat <<< "${siste#v}"
+          tag="v${maj}.${min}.$((pat + 1))"
+          while git rev-parse -q --verify "refs/tags/$tag" >/dev/null; do pat=$((pat + 1)); tag="v${maj}.${min}.$((pat + 1))"; done
+          echo "Forrige: $siste, ny: $tag"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+      - name: Lag release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.tag.outputs.tag }}
+          TITTEL: ${{ github.event.pull_request.title }}
+          PR: ${{ github.event.pull_request.number }}
+          SHA: ${{ github.event.pull_request.merge_commit_sha }}
+        run: |
+          gh release create "$TAG" --target "$SHA" --title "$TAG: $TITTEL" \
+            --notes "Publisert automatisk etter at #$PR ble merget." --latest
+
+  publiser:
+    name: Publiser
+    needs: release
+    uses: ./.github/workflows/publiser.yml
+    with:
+      tag: ${{ needs.release.outputs.tag }}
+    secrets: inherit

@@ -12,11 +12,12 @@ Gratis, norske nettkurs i KI for nybegynnere: et verktøynøytralt grunnkurs og 
 | `innhold/media/<kurs-id>/NN-slug/` | Bilder (SVG) og animasjoner (GIF, eller MP4/WebM) for hver leksjon |
 | `innhold/media/deling/` | Delingsbilder (PNG 1200×630) for Facebook, LinkedIn o.l. |
 | `innhold/MAL-leksjon.md` | Malen for nye leksjoner |
+| `innhold/blogg/` | Blogginnleggene som Markdown, `ÅÅÅÅ-MM-DD-slug.md`. Malen er `_MAL-innlegg.md` |
 | `media-kilder/` | HTML-kildene som GIF-ene lages fra |
 | `scripts/` | Nettsidegeneratoren (Node, ingen rammeverk) |
 | `src/assets/` | CSS og JavaScript (fremdrift, kopier-knapp) |
 | `statichost.yml` | Byggeoppsett for statichost.eu |
-| `.github/workflows/publiser.yml` | Sjekk på hver PR, publisering ved push til `main` |
+| `.github/workflows/` | `sjekk.yml` (sjekk på PR og main), `publiser.yml` (publisering ved release), `blogg-release.yml` (release når en blogg-PR merges) |
 
 ## Lokalt
 
@@ -50,6 +51,15 @@ Hvert kurs har egen fremdrift i nettleseren (`localStorage`-nøkkelen `ki-lappen
 
 Flytter du en leksjon, legg den gamle adressen inn under `omdirigeringer` i `innhold/nettsted.yml`.
 
+## Bloggen
+
+Bloggen ligger på `/blogg/` (lenke i toppmenyen), med RSS på `/blogg/feed.xml`. De tre nyeste innleggene vises også på forsiden.
+
+- Et innlegg er `innhold/blogg/ÅÅÅÅ-MM-DD-slug.md`. Kopier `innhold/blogg/_MAL-innlegg.md`. Filer som starter med `_` publiseres ikke.
+- Påkrevd frontmatter: `tittel`, `dato` (samme som i filnavnet), `beskrivelse` (under 200 tegn) og `kilder` (liste med `tittel` og `url`). Valgfritt: `stikkord`, `oppdatert`, `bilde`.
+- Lenk til leksjoner med `kurs-id/NN-slug`, f.eks. `[Trygg bruk](grunnkurs/04-trygg-bruk)`.
+- En planlagt oppgave i Claude skriver et nytt innlegg hver morgen og åpner en PR. Når en PR som endrer `innhold/blogg/` merges, lager `blogg-release.yml` en ny release (neste patch-versjon) og publiserer den med en gang.
+
 ## Søkemotorer (SEO)
 
 Byggeren lager dette automatisk:
@@ -58,6 +68,7 @@ Byggeren lager dette automatisk:
 - `<title>`, `meta description` (fra «I denne leksjonen lærer du …»), `canonical` mot `site_url`.
 - Open Graph og Twitter-kort med PNG-delingsbilde (leksjon → kurs → forside, det nærmeste som finnes).
 - Strukturerte data (JSON-LD): `WebSite` og `ItemList` på forsiden, `Course` på kurssidene, `LearningResource` og `BreadcrumbList` på leksjonene.
+- Bloggen: `BlogPosting` og `Blog`, `article:published_time` og RSS-feed med `<link rel="alternate">` på alle sider.
 - `sitemap.xml` med `lastmod` fra `sist_sjekket`, og `robots.txt` som peker til den.
 - Sider som sender gamle adresser videre (med `canonical` og `noindex`), og `noindex` på 404-siden.
 - Raske sider: ingen rammeverk, ingen sporing, egne skrifter, bilder med `loading="lazy"`.
@@ -70,7 +81,7 @@ Release   ──► Publiser: sjekk taggen ──► video til Bunny (Stockholm)
               ──► statichost.eu bygger og publiserer «publisert» (Sverige)
 ```
 
-Merging til `main` publiserer ikke. Nettsiden oppdateres bare når du lager en release.
+Merging til `main` publiserer ikke. Nettsiden oppdateres bare når du lager en release. Unntak: når en PR som endrer bloggen merges, lages releasen automatisk (se Bloggen over).
 
 ### Slik publiserer du en ny versjon
 

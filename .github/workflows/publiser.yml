@@ -11,6 +11,13 @@ on:
       tag:
         description: Taggen som skal publiseres på nytt (f.eks. v1.0.0)
         required: true
+  # Kalles fra blogg-release.yml. En release laget med GITHUB_TOKEN starter ikke
+  # «release»-hendelsen over, så den flyten kaller denne direkte i stedet.
+  workflow_call:
+    inputs:
+      tag:
+        type: string
+        required: true
 
 permissions:
   contents: write # for å flytte grenen «publisert»

@@ -14,7 +14,7 @@ const ikon = {
 const abonnementNavn = { alle: 'Alle abonnement', gratis: 'Gratis', betalt: 'Betalte abonnement', pro: 'Pro', max: 'Max', ultra: 'Ultra', team: 'Team', enterprise: 'Enterprise' };
 const plattformNavn = { nett: 'Nett', pc: 'PC- og Mac-app', mobil: 'Mobil' };
 
-function side({ tittel, beskrivelse, site, innhold, kanonisk, siteUrl, bilde, kropp = '', etterTopp = '', ogTittel, ogType = 'website', jsonld, noindex = false }) {
+function side({ tittel, beskrivelse, site, innhold, kanonisk, siteUrl, bilde, kropp = '', etterTopp = '', ogTittel, ogType = 'website', jsonld, noindex = false, ekstraHead = '' }) {
   const navn = site.nettsted;
   const full = tittel ? `${tittel} · ${navn}` : `${navn}: ${site.undertittel}`;
   const url = siteUrl && kanonisk ? siteUrl + kanonisk : '';
@@ -41,6 +41,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : ''}
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : ''}
 <meta name="theme-color" content="#F7F3EC">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="${esc(navn)}: bloggen" href="/blogg/feed.xml">${ekstraHead}
 <link rel="preload" href="/assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/bricolage-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
@@ -50,7 +51,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(
 <a class="hopp" href="#innhold">Hopp til innholdet</a>
 <header class="topp"><div class="bredde">
 <a class="logo" href="/">${boble}<span>${esc(navn)}</span></a>
-<nav aria-label="Hovedmeny"><a href="/#kurs">Kursene</a><a href="/om/">Om ${esc(navn)}</a></nav>
+<nav aria-label="Hovedmeny"><a href="/#kurs">Kursene</a><a href="/blogg/">Blogg</a><a href="/om/">Om ${esc(navn)}</a></nav>
 </div>${etterTopp}</header>
 <main id="innhold">
 ${innhold}
@@ -58,7 +59,7 @@ ${innhold}
 <footer class="bunn"><div class="bredde">
 <div><p>${esc(navn)} er gratis. Vi sporer deg ikke og bruker ingen informasjonskapsler. Fremdriften din lagres bare i din egen nettleser.</p>
 <p>Claude er laget av Anthropic, ChatGPT av OpenAI. ${esc(navn)} er uavhengig og ikke laget av noen av dem.</p></div>
-<p><a href="/om/">Om ${esc(navn)} og personvern</a></p>
+<p><a href="/blogg/">Bloggen</a> · <a href="/blogg/feed.xml">RSS</a> · <a href="/om/">Om ${esc(navn)} og personvern</a></p>
 </div></footer>
 </body>
 </html>
@@ -106,7 +107,95 @@ ${kort ? `<ul class="kortliste">${kort}</ul>` : ''}${kommerListe || (kort ? '' :
   }).join('\n');
 }
 
+const innleggDato = (p) => p.data.dato;
+const kilde = (k) => (typeof k === 'string' ? { url: k, tittel: k.replace(/^https?:\/\//, '').replace(/\/$/, '') } : { url: k.url, tittel: k.tittel || k.url });
+const stikkord = (p) => [].concat(p.data.stikkord || []);
+function innleggKort(p) {
+  return `<li><article class="innleggkort">
+<p class="innlegg-meta"><time datetime="${esc(isoDato(innleggDato(p)))}">${datoNorsk(innleggDato(p))}</time>${stikkord(p).length ? ` · ${esc(stikkord(p).join(', '))}` : ''}</p>
+<h3><a href="/blogg/${esc(p.id)}/">${esc(p.data.tittel)}</a></h3>
+<p>${esc(p.data.beskrivelse)}</p>
+</article></li>`;
+}
+const xml = (s) => esc(s).replace(/'/g, '&apos;');
+
 export const layout = {
+  innlegg({ p, site, siteUrl, nyere, eldre, bilde }) {
+    const d = p.data;
+    const kilder = [].concat(d.kilder || []).map(kilde);
+    const url = `/blogg/${p.id}/`;
+    const innhold = `<article class="leksjon bredde-smal innlegg">
+<p class="leksjon-meta"><a class="kurs-lenke" href="/blogg/">Bloggen</a><span aria-hidden="true">·</span><time datetime="${esc(isoDato(d.dato))}">${datoNorsk(d.dato)}</time>${stikkord(p).length ? `<span aria-hidden="true">·</span><span>${esc(stikkord(p).join(', '))}</span>` : ''}</p>
+<h1>${esc(d.tittel)}</h1>
+<p class="ingress">${esc(d.beskrivelse)}</p>
+${p.html}
+<section class="boks innlegg-kilder"><h2>Kilder</h2>
+<ul>${kilder.map((k) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`).join('')}</ul>
+<p class="dempet">Innlegget er skrevet med hjelp av KI og sjekket mot kildene over.</p></section>
+<nav class="leksjon-nav" aria-label="Flere innlegg">
+${eldre ? `<a class="forrige" href="/blogg/${eldre.id}/">← ${esc(eldre.data.tittel)}</a>` : '<span></span>'}
+${nyere ? `<a class="neste" href="/blogg/${nyere.id}/">${esc(nyere.data.tittel)} →</a>` : '<a class="neste" href="/blogg/">Alle innleggene →</a>'}
+</nav>
+<p class="alle-leksjoner"><a class="knapp knapp-sekundar" href="/#kurs">Lær mer i kursene våre</a></p>
+</article>`;
+    const jsonld = [{
+      '@context': 'https://schema.org', '@type': 'BlogPosting', headline: d.tittel, description: d.beskrivelse, inLanguage: 'nb',
+      datePublished: isoDato(d.dato), dateModified: isoDato(d.oppdatert || d.dato),
+      ...(siteUrl && { url: siteUrl + url, mainEntityOfPage: siteUrl + url }),
+      ...(siteUrl && bilde && { image: siteUrl + bilde }),
+      ...(stikkord(p).length && { keywords: stikkord(p).join(', ') }),
+      author: utgiver(site, siteUrl), publisher: utgiver(site, siteUrl),
+      citation: kilder.map((k) => k.url),
+    }, brødsmuler(siteUrl, [[site.nettsted, '/'], ['Bloggen', '/blogg/'], [d.tittel, url]])];
+    return side({ tittel: d.tittel, beskrivelse: d.beskrivelse, ogType: 'article', jsonld, site, innhold, kanonisk: url, siteUrl, bilde,
+      ekstraHead: `\n<meta property="article:published_time" content="${esc(isoDato(d.dato))}">` });
+  },
+
+  bloggliste({ innlegg, site, siteUrl, bilde }) {
+    const innhold = `<section class="helt kurs-helt"><div class="bredde"><div class="helt-tekst">
+<p class="merke">Bloggen · Nytt hver morgen</p>
+<h1>Nytt om KI, *forklart enkelt*</h1>
+<p class="ingress">Nye funksjoner og modeller, lover og regler, sikkerhet og svindel. Vi plukker ut det som betyr noe for deg, og lenker alltid til kildene.</p>
+<div class="knapper"><a class="knapp knapp-sekundar" href="/blogg/feed.xml">Følg med RSS</a></div>
+</div></div></section>
+<section class="kursvei"><div class="bredde">
+${innlegg.length ? `<ul class="innleggsliste">${innlegg.map(innleggKort).join('\n')}</ul>` : '<p class="kommer-tekst">Det første innlegget kommer snart.</p>'}
+</div></section>`.replace('*forklart enkelt*', '<span class="uthev">forklart enkelt</span>');
+    const jsonld = [{
+      '@context': 'https://schema.org', '@type': 'Blog', name: `${site.nettsted}: bloggen`, inLanguage: 'nb',
+      description: 'Nytt om KI forklart enkelt på norsk: funksjoner, modeller, lover og regler, sikkerhet og svindel.',
+      ...(siteUrl && { url: `${siteUrl}/blogg/` }), publisher: utgiver(site, siteUrl),
+      blogPost: innlegg.slice(0, 20).map((p) => ({ '@type': 'BlogPosting', headline: p.data.tittel, datePublished: isoDato(p.data.dato), ...(siteUrl && { url: `${siteUrl}/blogg/${p.id}/` }) })),
+    }, brødsmuler(siteUrl, [[site.nettsted, '/'], ['Bloggen', '/blogg/']])];
+    return side({ tittel: 'Bloggen: nytt om KI, forklart enkelt', ogTittel: 'Nytt om KI, forklart enkelt', beskrivelse: 'Nytt om KI forklart enkelt på norsk: nye funksjoner og modeller, lover og regler, sikkerhet og svindel. Med lenker til kildene.', jsonld, site, innhold, kanonisk: '/blogg/', siteUrl, bilde, kropp: ' class="forside"' });
+  },
+
+  rss({ innlegg, site, siteUrl }) {
+    const u = siteUrl || '';
+    const rfc = (d) => new Date(isoDato(d) + 'T06:00:00Z').toUTCString();
+    return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>${xml(site.nettsted)}: bloggen</title>
+<link>${u}/blogg/</link>
+<atom:link href="${u}/blogg/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Nytt om KI, forklart enkelt på norsk.</description>
+<language>nb</language>
+${innlegg[0] ? `<lastBuildDate>${rfc(innlegg[0].data.oppdatert || innlegg[0].data.dato)}</lastBuildDate>` : ''}
+${innlegg.map((p) => `<item>
+<title>${xml(p.data.tittel)}</title>
+<link>${u}/blogg/${p.id}/</link>
+<guid isPermaLink="true">${u}/blogg/${p.id}/</guid>
+<pubDate>${rfc(p.data.dato)}</pubDate>
+<description>${xml(p.data.beskrivelse)}</description>
+${stikkord(p).map((s) => `<category>${xml(s)}</category>`).join('')}
+<content:encoded><![CDATA[${p.html.replace(/]]>/g, ']]&gt;')}]]></content:encoded>
+</item>`).join('\n')}
+</channel>
+</rss>
+`;
+  },
+
   leksjon({ l, kurs, site, neste, forrige, siteUrl, bilde }) {
     const d = l.data;
     const hero = d.media?.forsidebilde;
@@ -182,7 +271,7 @@ ${kursvei(kurs)}
     return side({ tittel: `${kurs.tittel}: gratis kurs på norsk`, ogTittel: kurs.tittel, jsonld, beskrivelse: kurs.beskrivelse, site, innhold, kanonisk: `/${kurs.id}/`, siteUrl, bilde, kropp: ' class="forside"' });
   },
 
-  forside({ alleKurs, site, siteUrl, bilde }) {
+  forside({ alleKurs, site, siteUrl, bilde, innlegg = [] }) {
     const forste = alleKurs[0];
     const kort = alleKurs.map((k, i) => `<li><article class="kurskort kurskort-${i % 3 + 1}" data-kurskort="${esc(k.id)}" data-planlagt="${esc(k.planlagt)}" data-ider="${kursIder(k)}">
 <div class="kurskort-topp">${k.merke ? `<span class="kurskort-merke">${esc(k.merke)}</span>` : ''}<h3><a href="/${k.id}/">${esc(k.tittel)}</a></h3></div>
@@ -215,7 +304,11 @@ ${forste ? pilTekst(`Start med ${forste.tittel.toLowerCase().startsWith('grunnku
 <div class="kursvei-topp"><div><h2>Velg et kurs</h2><p>Start med grunnkurset. Det gjelder uansett hvilken KI-assistent du bruker. Hvert kurs husker sin egen fremdrift.</p></div></div>
 <ul class="kursliste">${kort}
 ${senere.length ? `<li><div class="kurskort kurskort-senere"><h3>Flere kurs kommer</h3><p>For eksempel ${esc(senere.join(', '))}.</p></div></li>` : ''}</ul>
-</div></section>`;
+</div></section>
+${innlegg.length ? `<section class="blogg-forside"><div class="bredde">
+<div class="kursvei-topp"><div><h2>Nytt fra bloggen</h2><p>Det viktigste som skjer med KI, forklart enkelt.</p></div><a class="knapp-lenke" href="/blogg/">Alle innleggene</a></div>
+<ul class="innleggsliste">${innlegg.map(innleggKort).join('\n')}</ul>
+</div></section>` : ''}`;
     const jsonld = [
       { '@context': 'https://schema.org', '@type': 'WebSite', name: site.nettsted, inLanguage: 'nb', ...(siteUrl && { url: `${siteUrl}/` }), description: site.beskrivelse, publisher: utgiver(site, siteUrl) },
       { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Kursene', itemListElement: alleKurs.map((k, i) => ({ '@type': 'ListItem', position: i + 1, name: k.tittel, ...(siteUrl && { url: `${siteUrl}/${k.id}/` }) })) },
