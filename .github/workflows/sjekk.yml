@@ -1,0 +1,36 @@
+name: Sjekk
+
+# Bygger og sjekker leksjonene på hver PR og hver push til main.
+# Publiserer ingenting. Publisering skjer bare ved release (se publiser.yml).
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sjekk-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  sjekk:
+    name: Bygg og sjekk leksjoner
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Bygg og sjekk (frontmatter, bilder, alt-tekst, animasjoner, sjekkliste)
+        run: npm run check
+      - name: Last opp ferdig nettside (kan lastes ned fra denne kjøringen)
+        uses: actions/upload-artifact@v5
+        with:
+          name: nettside
+          path: dist
+          retention-days: 7
