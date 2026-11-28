@@ -9,13 +9,13 @@ nivåer:
 planlagt_antall: 13
 
 # Fyll inn når domenet er kjøpt, f.eks. https://claudeskolen.no (gir sitemap og delingslenker).
-site_url: ""
+site_url: "https://kilappen.no"
 # Fyll inn når Bunny er satt opp, f.eks. https://claude-skolen.b-cdn.net (brukes for MP4/WebM-video).
 media_cdn_url: ""
 
 # Navnet på nettstedet (i toppen, fanen og delingslenker). Kurset heter fortsatt «tittel» over.
 # Bytt her når nettstedet får nytt navn.
-nettsted: Claude Skolen
+nettsted: KI-lappen
 # Stor overskrift på forsiden. Ord mellom *stjerner* får gul understrek.
 overskrift: Lær å bruke Claude, *ett lite steg* om gangen.
 # Leksjoner som ikke er skrevet ennå, vist som «kommer snart» på forsiden. Fjern dem når de publiseres.
