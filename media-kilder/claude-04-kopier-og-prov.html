@@ -1,0 +1,22 @@
+<!doctype html><html><head><script>
+const quiz = (poeng) => `<div style="background:#DCE7F1;border-radius:16px;padding:18px;text-align:center">
+${poeng ? '<div class="ny" style="font-weight:800;font-size:15px;color:#1E4E79;margin-bottom:6px;display:inline-block;padding:2px 8px">Poeng: 5 av 5</div>' : ''}
+<div style="font-size:12px;color:#4A5764;font-weight:700;letter-spacing:.08em">HVA HETER DETTE PÅ ENGELSK?</div>
+<div style="font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:800;font-size:44px;margin:6px 0 12px">${poeng ? 'bok' : 'katt'}</div>
+<div style="display:flex;gap:10px;justify-content:center"><div style="background:#fff;border:3px solid #1B2733;border-radius:12px;width:160px;height:48px;display:grid;place-items:center;font-size:20px">${poeng ? 'book' : 'cat'}</div>
+<div style="background:#F2C14E;border:3px solid #1B2733;border-radius:12px;padding:0 18px;height:48px;display:grid;place-items:center;font-weight:800;font-size:18px">Sjekk</div></div>
+<div style="margin-top:12px;color:#2F8A5F;font-weight:800;font-size:17px">✓ Riktig!</div>
+${poeng ? '<div class="ny" style="margin-top:8px;background:#2F8A5F;color:#fff;border-radius:12px;padding:8px;font-weight:800;font-size:20px;display:inline-block">Bra jobba!</div>' : ''}</div>`;
+window.CFG = {
+  bildetekst: 'Du beskriver verktøyet med vanlige ord, og Claude lager det',
+  type: 'Verktøy', tittel: 'Gloseøving', blokkTid: 0.6,
+  runder: [
+    { modus: 'lim', bruker: 'Lag et lite verktøy for gloseøving for et barn på 9 år. Ukas ord er: katt = cat, hund = dog, hus = house, sol = sun, bok = book. Vis ett norsk ord om gangen, la barnet skrive det engelske ordet og trykke «Sjekk». Bruk store knapper og glade farger.',
+      svar: ['Her er gloseøvingen. Skriv svaret og trykk «Sjekk».'],
+      art: [quiz(false)] },
+    { modus: 'skriv', bruker: 'Legg til en poengteller, og vis «Bra jobba!» når alle ordene er riktige.',
+      svar: ['Ferdig! Poengene vises øverst.'],
+      art: [quiz(true)] }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

@@ -1,0 +1,22 @@
+<!doctype html><html><head><script>
+const rader = [['Husleie','14 500','27,9 %'],['Strøm','1 800','3,5 %'],['Mat','9 000','17,3 %'],['Transport','2 400','4,6 %'],['Forsikring','1 100','2,1 %'],['Barnehage','3 300','6,3 %']];
+const ark = (igjen) => `<table><tr><th style="width:30px"></th><th>A</th><th>B</th><th>C</th></tr>
+<tr><th>1</th><td><b>Post</b></td><td><b>Kr per måned</b></td><td><b>Andel</b></td></tr>
+<tr><th>2</th><td>Inntekt</td><td>52 000</td><td></td></tr>
+${rader.map((r, i) => `<tr><th>${i + 3}</th><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')}
+<tr><th>9</th><td><b>Sum utgifter</b></td><td><b>32 100</b></td><td><b>61,7 %</b></td></tr>
+${igjen ? '<tr class="ny"><th>10</th><td><b>Igjen</b></td><td style="background:#E3EEE7"><b>19 900</b></td><td>38,3 %</td></tr>' : ''}</table>
+${igjen ? '<div class="ny" style="margin-top:10px;font-family:monospace;font-size:12px;background:#F7F3EC;border-radius:6px;padding:6px 9px;width:fit-content">B10 = B2 − B9</div>' : ''}`;
+window.CFG = {
+  bildetekst: 'Claude lager regnearket med formler, og du kan se hvordan alt er regnet ut',
+  type: 'Regneark', tittel: 'Husholdningsbudsjett', blokkTid: 0.6,
+  runder: [
+    { modus: 'lim', bruker: 'Lag et regneark for husholdningsbudsjettet vårt. Inntekt: 52 000 kr i måneden. Utgifter: husleie 14 500, strøm 1 800, mat 9 000, transport 2 400, forsikring 1 100, barnehage 3 300. Vis hver utgift i prosent av inntekten.',
+      svar: ['Her er budsjettet. Prosentene er regnet ut med formler.'],
+      art: [ark(false)] },
+    { modus: 'skriv', bruker: 'Legg til en rad nederst som viser hvor mye som er igjen hver måned.',
+      svar: ['Lagt til! Raden «Igjen» trekker utgiftene fra inntekten.'],
+      art: [ark(true)] }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>
