@@ -6,7 +6,6 @@ nivåer:
   1: Grunnlaget
   2: Avanserte funksjoner
   3: For nysgjerrige
-planlagt_antall: 13
 
 # Fyll inn når domenet er kjøpt, f.eks. https://claudeskolen.no (gir sitemap og delingslenker).
 site_url: "https://kilappen.no"
@@ -19,6 +18,7 @@ nettsted: KI-lappen
 # Stor overskrift på forsiden. Ord mellom *stjerner* får gul understrek.
 overskrift: Lær å bruke Claude, *ett lite steg* om gangen.
 # Leksjoner som ikke er skrevet ennå, vist som «kommer snart» på forsiden. Fjern dem når de publiseres.
+# Totalt antall leksjoner regnes ut: publiserte leksjoner + listene under.
 kommer:
   2: [Artifacts, Prosjekter, Minne, Filer og bilder, Nettsøk og research, Koblinger, Skills]
   3: [Claude Code, Automatisering]

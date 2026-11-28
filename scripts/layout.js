@@ -137,7 +137,7 @@ ${leksjoner[0] ? `<a class="knapp" href="/${leksjoner[0].id}/" data-fortsett><sp
 <li class="fordel">${ikon.kopier}<span><strong>Kopier og prøv</strong><span>Ferdige oppgaver du limer rett inn i Claude.</span></span></li>
 <li class="fordel">${ikon.skjold}<span><strong>Ingen sporing</strong><span>Fremdriften din blir bare i din egen nettleser.</span></span></li>
 </ul></div>
-<section class="kursvei" id="leksjoner"><div class="bredde" data-antall="${leksjoner.length}" data-planlagt="${esc(planlagt)}" data-ider="${esc(leksjoner.map((l) => l.id).join(','))}">
+<section class="kursvei" id="leksjoner" data-antall="${leksjoner.length}" data-planlagt="${esc(planlagt)}" data-ider="${esc(leksjoner.map((l) => l.id).join(','))}"><div class="bredde">
 <div class="kursvei-topp"><div><h2>Din vei gjennom kurset</h2><p data-fremdrift-tekst>Start med leksjon 1, så husker nettleseren din hvor langt du har kommet.</p></div>
 <div class="fremdrift" data-fremdrift hidden><div class="fremdrift-linje"><span></span></div></div></div>
 ${grupper}
