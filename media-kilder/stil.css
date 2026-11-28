@@ -1,0 +1,6 @@
+/* Felles skrifter og farger for GIF-kildene. Se README.md for stilguiden. */
+@font-face { font-family: Inter; font-weight: 400; src: url(../node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2); }
+@font-face { font-family: Inter; font-weight: 600; src: url(../node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2); }
+@font-face { font-family: Inter; font-weight: 700; src: url(../node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2); }
+@font-face { font-family: Bricolage; font-weight: 800; src: url(../node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-800-normal.woff2); }
+:root { --papir:#F7F3EC; --hvit:#FFFDF8; --blekk:#1B2733; --dempet:#4A5764; --fjord:#1E4E79; --is:#DCE7F1; --sol:#F2C14E; --sol-lys:#FCEFD0; --mose:#2F8A5F; --lyng:#E3EEE7; --rogn:#E36B4B; --rogn-lys:#F6DDD3; }
