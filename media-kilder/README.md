@@ -53,3 +53,13 @@ node lag-gif.cjs 02-kopier-og-prov.html ../innhold/media/02-din-forste-samtale/k
 ```
 
 `lag-gif.cjs` tar bildene, lager GIF-en med ffmpeg og leser varigheten fra `window.DUR`. Andre animasjoner kan også bruke den, så lenge de setter `window.DUR` og har en `render(t)`-funksjon.
+
+## Artifact-animasjoner (Claude-kurset)
+
+`artefakt-motor.js` virker som `chat-motor.js`, men åpner et panel til høyre der artifacten bygges opp. Hver runde i `window.CFG.runder` har `art`: en liste med HTML-blokker. Blokker eller deler med `class="ny"` blir markert i gult når de endres. Se `claude-01-kopier-og-prov.html`.
+
+```bash
+node lag-gif.cjs claude-01-kopier-og-prov.html ../innhold/media/claude/01-artifacts/kopier-og-prov.gif
+```
+
+Illustrasjonene (hero, vanlig feil) til Claude-kurset lages av `claude-illustrasjoner.py` (`python3 claude-illustrasjoner.py`).
