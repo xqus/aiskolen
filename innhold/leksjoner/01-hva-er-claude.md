@@ -2,7 +2,7 @@
 nummer: 1
 nivå: 1
 nivånavn: Grunnlaget
-tittel: Hva er Claude, og hva kan det (og ikke)?
+tittel: Hva er Claude, og hva kan Claude (og ikke)?
 slug: hva-er-claude
 lesetid: 4 minutter
 sist_sjekket: 2026-11-28
@@ -15,17 +15,17 @@ media:
   forsidebilde: /media/01-hva-er-claude/hero.svg
 ---
 
-# Hva er Claude, og hva kan det (og ikke)?
+# Hva er Claude, og hva kan Claude (og ikke)?
 
 ![En person ved en PC snakker med en KI-assistent om en e-post, en matplan og et brev til kommunen](/media/01-hva-er-claude/hero.svg)
 
-> **I denne leksjonen lærer du** hva Claude er, hva det er godt til, og hvor du må være litt på vakt.
+> **I denne leksjonen lærer du** hva Claude er, hva Claude er god til, og hvor du må være litt på vakt.
 
 ## Ideen på ett minutt
 
 Claude er en **KI-assistent** laget av selskapet Anthropic. Du skriver til Claude på vanlig norsk, og Claude svarer, omtrent som når du sender en melding til en kunnskapsrik venn.
 
-Claude har lest enorme mengder tekst og har lært mønstre i språk. Derfor er det flinkt til å jobbe med **tekst og ideer**:
+Claude har lest enorme mengder tekst og har lært mønstre i språk. Derfor er assistenten flink til å jobbe med **tekst og ideer**:
 
 - skrive og forbedre e-poster, søknader og brev
 - forklare vanskelige ting enkelt, for eksempel et brev fra Skatteetaten
@@ -33,7 +33,7 @@ Claude har lest enorme mengder tekst og har lært mønstre i språk. Derfor er d
 - komme med forslag, som en ukesmeny eller en plan for eksamenslesing
 - oversette mellom språk
 
-Men Claude er **ikke et oppslagsverk og ikke et menneske**. Det kan ta feil, og det kan høres helt sikkert ut selv når det tar feil. Det kjenner deg heller ikke, og vet bare det du forteller det i samtalen.
+Men Claude er **ikke et oppslagsverk og ikke et menneske**. Claude kan ta feil, og svaret kan høres helt sikkert ut selv når det er feil. Claude kjenner deg heller ikke, og vet bare det du forteller i samtalen.
 
 ![Animasjon: «Godt til» viser skrive e-poster og brev, forklare vanskelige brev, oppsummere, foreslå matplaner og oversette. «Vær på vakt» viser at Claude kan ta feil, kan finne på kilder og tall, ikke kjenner deg, og ikke er lege, advokat eller NAV.](/media/01-hva-er-claude/godt-til-og-pa-vakt.gif)
 
@@ -41,7 +41,7 @@ Men Claude er **ikke et oppslagsverk og ikke et menneske**. Det kan ta feil, og 
 
 ## Hvor finner du Claude?
 
-Du kan bruke Claude på tre måter. Det er den samme Claude overalt:
+Du kan bruke Claude på tre måter. Du møter den samme Claude overalt:
 
 ![Claude i nettleseren, på PC eller Mac og på mobilen. Samme Claude, samme konto.](/media/01-hva-er-claude/enheter.svg)
 

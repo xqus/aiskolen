@@ -21,6 +21,8 @@ Kopier denne fila til leksjoner/NN-kort-slug.md og fyll ut. Slett alle kommentar
 
 Regler (fra prosjektbriefen):
 - 3–5 minutter, ÉN idé per leksjon. Rundt 400–600 ord i hoveddelen.
+- Omtale av Claude: skriv «Claude» der det går. Trenger du et pronomen, bruk «assistenten» eller «KI-en»,
+  og «det» bare der det ikke skurrer (aldri rett etter navnet). Aldri «han»/«hun», Claude er ikke et menneske.
 - Enkelt, vennlig bokmål. Si «du». Korte setninger. Forklar ord som «prompt» første gang.
 - Hverdagseksempler: e-poster, brev til kommunen/NAV/Skatteetaten, matplaner, studier.
 - Avanserte funksjoner: sjekk support.claude.com samme dag, beskriv bare det som finnes nå,
