@@ -1,53 +1,50 @@
-name: Sjekk og publiser
+name: Publiser
 
+# Publiserer en ny versjon av nettsiden når du publiserer en release i GitHub.
+# Flyten flytter grenen «publisert» til den taggede versjonen og ber statichost.eu
+# bygge den. statichost skal derfor bygge fra grenen «publisert», ikke «main».
 on:
-  pull_request:
-  push:
-    branches: [main]
+  release:
+    types: [published]
   workflow_dispatch:
+    inputs:
+      tag:
+        description: Taggen som skal publiseres på nytt (f.eks. v1.0.0)
+        required: true
 
 permissions:
-  contents: read
+  contents: write # for å flytte grenen «publisert»
 
 concurrency:
-  group: publiser-${{ github.ref }}
-  cancel-in-progress: true
+  group: publiser
+  cancel-in-progress: false
 
 jobs:
-  sjekk:
-    name: Bygg og sjekk leksjoner
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version-file: .nvmrc
-          cache: npm
-      - run: npm ci
-      - name: Bygg og sjekk (frontmatter, bilder, alt-tekst, animasjoner, sjekkliste)
-        run: npm run check
-      - name: Last opp ferdig nettside (kan lastes ned fra denne kjøringen)
-        uses: actions/upload-artifact@v4
-        with:
-          name: nettside
-          path: dist
-          retention-days: 7
-
   publiser:
-    name: Publiser til statichost.eu
-    needs: sjekk
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    name: Publiser release til statichost.eu
     runs-on: ubuntu-latest
     environment:
       name: produksjon
     env:
+      TAG: ${{ github.event.release.tag_name || inputs.tag }}
       BUNNY_STORAGE_ZONE: ${{ secrets.BUNNY_STORAGE_ZONE }}
       BUNNY_STORAGE_PASSWORD: ${{ secrets.BUNNY_STORAGE_PASSWORD }}
       BUNNY_STORAGE_HOST: se.storage.bunnycdn.com # Stockholm
       STATICHOST_SITE: ${{ secrets.STATICHOST_SITE }}
       STATICHOST_API_TOKEN: ${{ secrets.STATICHOST_API_TOKEN }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+        with:
+          ref: refs/tags/${{ env.TAG }}
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Bygg og sjekk versjonen som skal publiseres
+        run: npm run check
 
       - name: Last opp video (mp4/webm) til Bunny Storage
         if: env.BUNNY_STORAGE_PASSWORD != ''
@@ -64,15 +61,19 @@ jobs:
               "https://$BUNNY_STORAGE_HOST/$BUNNY_STORAGE_ZONE/$rel"
           done
 
-      - name: Start bygg og publisering hos statichost.eu
+      - name: Flytt grenen «publisert» til ${{ env.TAG }}
+        run: git push --force origin "HEAD:refs/heads/publisert"
+
+      - name: Be statichost.eu bygge og publisere
         run: |
           set -euo pipefail
           if [ -z "$STATICHOST_SITE" ]; then
-            echo "::warning::Mangler hemmeligheten STATICHOST_SITE, så ingenting ble publisert. Se README."
-            exit 0
+            echo "::error::Mangler hemmeligheten STATICHOST_SITE. Se README."
+            exit 1
           fi
           auth=()
           if [ -n "$STATICHOST_API_TOKEN" ]; then auth=(-H "Authorization: Bearer $STATICHOST_API_TOKEN"); fi
           curl --fail --silent --show-error -X POST "${auth[@]}" \
             "https://builder.statichost.eu/$STATICHOST_SITE"
-          echo "Bygg startet. Følg det i statichost-dashbordet."
+          echo
+          echo "Versjon $TAG er sendt til statichost. Følg bygget i statichost-dashbordet." >> "$GITHUB_STEP_SUMMARY"

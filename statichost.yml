@@ -1,5 +1,6 @@
 # Byggeoppsett for statichost.eu (Sverige). statichost henter repoet og kjører dette.
-# Bygget startes av GitHub Actions (.github/workflows/publiser.yml) etter at sjekkene er grønne.
+# statichost skal bygge fra grenen «publisert». Den grenen flyttes bare av
+# .github/workflows/publiser.yml når en release publiseres i GitHub.
 image: node:22.12.0-slim
 command: npm ci && npm run check
 public: dist

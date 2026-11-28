@@ -36,9 +36,21 @@ npm run check    # bygger og feiler hvis en leksjon mangler noe
 ## Publisering (CI/CD)
 
 ```
-PR  ──► GitHub Actions: npm run check (+ nedlastbar forhåndsvisning av dist/)
-main ──► GitHub Actions: sjekk ──► video til Bunny (Stockholm) ──► statichost.eu bygger og publiserer (Sverige)
+PR / main ──► Sjekk: npm run check (+ nedlastbar forhåndsvisning av dist/). Ingenting publiseres.
+Release   ──► Publiser: sjekk taggen ──► video til Bunny (Stockholm) ──► grenen «publisert» flyttes til taggen
+              ──► statichost.eu bygger og publiserer «publisert» (Sverige)
 ```
+
+Merging til `main` publiserer ikke. Nettsiden oppdateres bare når du lager en release.
+
+### Slik publiserer du en ny versjon
+
+1. Gå til **Releases → Draft a new release** i GitHub.
+2. Under *Choose a tag*, skriv en ny tag, f.eks. `v1.2.0`, og velg *Create new tag on publish*. Target er `main`.
+3. Klikk *Generate release notes* (valgfritt), og så **Publish release**.
+4. Følg kjøringen under **Actions → Publiser**. Etter et halvt minutt er den nye versjonen ute.
+
+Vil du rulle tilbake, kjører du **Actions → Publiser → Run workflow** med en eldre tag, f.eks. `v1.1.0`.
 
 ### Hemmeligheter i GitHub
 
@@ -53,8 +65,8 @@ Legg dem inn under **Settings → Secrets and variables → Actions → New repo
 
 ### Engangsoppsett hos statichost.eu
 
-1. Lag konto og en ny site som peker på `https://github.com/xqus/aiskolen` (branch `main`). Er repoet privat, legg sitens SSH-nøkkel inn som *Deploy key* i GitHub.
-2. Ikke legg til statichost som webhook i GitHub. Publiseringen startes av Actions etter at sjekkene er grønne.
+1. Lag konto og en ny site som peker på `https://github.com/xqus/aiskolen` (branch **`publisert`**, ikke `main`). Er repoet privat, legg sitens SSH-nøkkel inn som *Deploy key* i GitHub.
+2. Ikke legg til statichost som webhook i GitHub, og slå ikke på automatisk bygg ved push. Publiseringen startes av Actions når en release publiseres.
 3. Domene: site → *Settings → Domains*. Pek DNS til `SITENAME.statichost.page.` (CNAME for `www`, ALIAS/ANAME eller A/AAAA for roten). HTTPS ordnes automatisk.
 4. Sett `site_url` i `innhold/kurs.yml` til domenet.
 
