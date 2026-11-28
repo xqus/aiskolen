@@ -1,5 +1,5 @@
 // Felles motor for «samtale»-animasjoner. Sett window.CFG før denne lastes.
-// CFG = { tittel, bildetekst, svarSomListe, runder: [{ bruker, modus: 'lim'|'skriv', svar: ['html', ...] }] }
+// CFG = { tittel, bildetekst, svarSomListe, runder: [{ bruker, modus: 'lim'|'skriv', vedlegg: 'html (valgfritt)', svar: ['html', ...] }] }
 (function () {
   const css = `@import url(stil.css);*{box-sizing:border-box;margin:0}body{width:800px;height:500px;background:#F7F3EC;font-family:Inter,sans-serif;color:#1B2733;overflow:hidden}
 .win{position:absolute;left:40px;top:24px;width:720px;height:440px;background:#FFFDF8;border:3px solid #1B2733;border-radius:22px;overflow:hidden}
@@ -50,6 +50,7 @@ mark{background:#FCEFD0;border-radius:4px;padding:0 3px;color:inherit}
       const r = C.runder[i];
       if (t < x.start) return;
       if (t >= x.send) {
+        if (r.vedlegg) html += `<div class="user" style="background:#fff;border:2px solid #1B2733;display:flex;gap:8px;align-items:center;font-weight:700">${r.vedlegg}</div>`;
         html += `<div class="user">${r.bruker}</div>`;
         if (t < x.svarStart) html += `<div class="ai"><div class="av">${star}</div><div class="typing" style="padding-top:10px">${[0, 1, 2].map((j) => `<span style="opacity:${0.35 + 0.65 * Math.abs(Math.sin(t * 3 + j * 0.8))}"></span>`).join('')}</div></div>`;
         else {

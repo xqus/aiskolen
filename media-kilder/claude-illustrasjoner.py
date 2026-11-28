@@ -176,3 +176,85 @@ h = (person(140, 70, *folk[0], 0.6) + person(300, 70, *folk[1], 0.6)
      + tekst(220, 290, 'når delingen ikke trengs lenger', 15, 600, '#4A5764', 'middle'))
 skriv('05-dele-artifacts', 'vanlig-feil.svg', feil('En lenke kan sendes videre', 'Til venstre en lenke som går fra person til person i en lang kjede, «og videre til hvem som helst», merket med rødt kryss. Til høyre en lenke som bare går til to personer, og en bryter satt til «Only you» når delingen ikke trengs lenger, merket med grønn hake.', v, h))
 print('ferdig')
+
+# ================= Nivå 2: Smartere samtaler =================
+def mappe(x, y, w, h, navn, farge=SOL):
+    return (f'<path d="M{x} {y + 30}v-12a12 12 0 0 1 12-12h{w * 0.3}l18 22h{w * 0.7 - 30}a12 12 0 0 1 12 12v{h - 40}a12 12 0 0 1-12 12H{x + 12}a12 12 0 0 1-12-12z" fill="{farge}" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>'
+            + (tekst(x + w / 2, y + h * 0.62, navn, 24, 800, INK, 'middle') if navn else ''))
+def boblemelding(x, y, w, t, fyll=IS, size=16):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="40" rx="14" fill="{fyll}"/>' + tekst(x + 14, y + 26, t, size, 600)
+
+# ---------- 06 Prosjekter ----------
+s = (minidok(330, 70, 190, 200, 'Budsjett', -10, (0.6, 0.45, 0.55, 0.4)) + minidok(520, 60, 190, 200, 'Tegning', 8, (0.5, 0.6))
+     + f'<g transform="rotate(-2 780 160)">{kort(700, 90, 210, 150, IS, INK, 4, 16)}{boble(716, 104, 0.8)}{linjer(760, 112, [120, 90])}<rect x="760" y="160" width="130" height="30" rx="10" fill="#fff"/></g>'
+     + mappe(280, 220, 640, 250, 'Oppussing av bad') + boble(860, 160, 2.2) + gnist(140, 120) + gnist(1100, 380, 0.8) + gnist(220, 430, 0.6))
+skriv('06-prosjekter', 'hero.svg', hero('Prosjekter i Claude', 'En gul mappe merket «Oppussing av bad». Ut av mappa stikker et budsjett, en tegning og en samtale, og Boble sitter på kanten av mappa.', s))
+v = (kort(70, 18, 300, 240, '#fff', INK, 3, 14) + ''.join((boblemelding(160, 28 + i * 44, 196, '', IS) if i % 2 == 0 else linjer(90, 42 + i * 44, [230, 180], 14, GRA, 8)) for i in range(5))
+     + f'<path d="M110 240h220" stroke="{GRA}" stroke-width="6" stroke-dasharray="2 14" stroke-linecap="round"/>' + tekst(220, 285, '… og 300 meldinger til', 17, 600, ROGN, 'middle'))
+h = (mappe(40, 120, 360, 160, '', SOL) + minidok(70, 30, 110, 120, None, -6, (0.6, 0.5, 0.6)) + tekst(125, 175, 'Filer', 17, 800, INK, 'middle')
+     + kort(195, 40, 110, 100, '#fff', INK, 3, 12) + linjer(210, 62, [80, 60, 75], 18, FJORD, 8) + tekst(250, 175, 'Instruks', 17, 800, INK, 'middle')
+     + ''.join(boblemelding(80 + i * 105, 200, 95, '', '#fff') for i in range(3)) + tekst(220, 270, 'Korte samtaler', 17, 800, INK, 'middle'))
+skriv('06-prosjekter', 'vanlig-feil.svg', feil('Bruk et prosjekt i stedet for én lang samtale', 'Til venstre en samtale som er så lang at den går ut av skjermen, «og 300 meldinger til», merket med rødt kryss. Til høyre en mappe med filer, instruksjoner og flere korte samtaler, merket med grønn hake.', v, h))
+
+# ---------- 07 Minne ----------
+def lapp(x, y, t, fyll=SOLL, rot=0, strek=False):
+    out = f'<g transform="rotate({rot} {x + 130} {y + 25})">{kort(x, y, 260, 50, fyll, INK, 3, 10)}{tekst(x + 18, y + 32, t, 18, 600)}'
+    if strek: out += f'<path d="M{x + 10} {y + 25}h240" stroke="{ROGN}" stroke-width="5" stroke-linecap="round"/>'
+    return out + '</g>'
+s = (kort(300, 70, 360, 400, HVIT, INK, 4, 20) + f'<path d="M300 130h360" stroke="{INK}" stroke-width="4"/>' + tekst(480, 110, 'Dette husker Claude', 22, 800, INK, 'middle')
+     + ''.join(f'<circle cx="{340 + i * 45}" cy="70" r="10" fill="{PAPIR}" stroke="{INK}" stroke-width="4"/>' for i in range(7))
+     + lapp(350, 160, 'Har to barn', SOLL, -2) + lapp(350, 230, 'Vegetarianer', LYNG, 1, True) + lapp(350, 300, 'Liker korte svar', IS, -1) + lapp(350, 370, 'Skriver nynorsk', SOLL, 2)
+     + boble(720, 250, 3.4, IS) + gnist(180, 120) + gnist(1080, 400, 0.8) + gnist(250, 420, 0.6))
+skriv('07-minne', 'hero.svg', hero('Minne i Claude', 'En notatblokk med overskriften «Dette husker Claude» og fire lapper: «Har to barn», «Vegetarianer» (krysset ut), «Liker korte svar» og «Skriver nynorsk». Boble står ved siden av og tenker.', s))
+v = lapp(60, 30, 'Kollega Per er sykmeldt', ROGNL) + lapp(80, 100, 'Krangel med svigermor', ROGNL, 2) + lapp(60, 170, 'Liker korte svar', IS, -1) + lapp(90, 240, 'Gjeld på kredittkort', ROGNL, 1)
+h = lapp(90, 50, 'Liker korte svar', IS) + lapp(90, 120, 'Bor i Bergen', LYNG) + lapp(90, 190, 'Har to barn', SOLL) + tekst(220, 280, 'Rydd i Settings → Your Claude', 16, 600, '#4A5764', 'middle')
+skriv('07-minne', 'vanlig-feil.svg', feil('Se over og rydd i minnet', 'Til venstre en minneliste med ting brukeren ikke vil at Claude skal huske, som «Kollega Per er sykmeldt» og «Krangel med svigermor», merket med rødt kryss. Til høyre en kort og ryddig liste med «Liker korte svar», «Bor i Bergen» og «Har to barn», merket med grønn hake.', v, h))
+
+# ---------- 08 Filer og bilder ----------
+s = (kort(150, 100, 300, 360, '#fff', INK, 5, 20) + f'<path d="M150 230h300" stroke="{INK}" stroke-width="5"/><rect x="170" y="120" width="260" height="96" fill="{IS}"/><rect x="170" y="244" width="260" height="200" fill="{IS}"/>'
+     + f'<ellipse cx="220" cy="190" rx="22" ry="28" fill="#fff" stroke="{INK}" stroke-width="4"/><ellipse cx="262" cy="190" rx="22" ry="28" fill="#fff" stroke="{INK}" stroke-width="4"/>'
+     + f'<path d="M300 300q20-40 50 0q-25 50-50 0z" fill="{ROGN}" stroke="{INK}" stroke-width="4"/><path d="M325 285v-14" stroke="{MOSE}" stroke-width="5" stroke-linecap="round"/>'
+     + f'<path d="M200 380l70-30 50 30z" fill="{SOL}" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/><circle cx="240" cy="370" r="5" fill="{SOLL}"/>'
+     + f'<g transform="rotate(12 470 300)">{kort(400, 160, 150, 270, INK, INK, 4, 24)}<rect x="412" y="185" width="126" height="210" rx="10" fill="{IS}"/><circle cx="475" cy="290" r="40" fill="none" stroke="#fff" stroke-width="5"/><circle cx="475" cy="412" r="9" fill="#fff"/></g>'
+     + minidok(640, 90, 170, 210, 'PDF', -6) + f'<g transform="rotate(5 820 380)">{kort(700, 320, 230, 140, HVIT, INK, 4, 14)}<rect x="720" y="345" width="190" height="34" rx="6" fill="{ROGNL}"/>{tekst(732, 368, "Feilkode 0x80", 16, 700, ROGN)}{linjer(722, 400, [150, 110], 20)}</g>'
+     + boble(930, 150, 2.6) + gnist(100, 110) + gnist(1100, 420, 0.8))
+skriv('08-filer-og-bilder', 'hero.svg', hero('Filer og bilder', 'En mobil som tar bilde av et åpent kjøleskap med egg, paprika og ost. Ved siden av ligger en PDF og et skjermbilde med en feilkode, og Boble kikker på dem.', s))
+def kvittering(x, y, rot, uskarp=False):
+    f = ' filter="url(#blur)"' if uskarp else ''
+    rader = [('Melk', '24,90'), ('Brød', '39,00'), ('Egg', '54,50')]
+    out = f'<g transform="rotate({rot} {x + 100} {y + 130})"{f}>{kort(x, y, 200, 260, "#fff", INK, 3, 6)}{tekst(x + 100, y + 36, "KVITTERING", 16, 800, INK, "middle")}'
+    out += ''.join(tekst(x + 20, y + 76 + i * 34, a, 16) + tekst(x + 180, y + 76 + i * 34, b, 16, 400, INK, 'end') for i, (a, b) in enumerate(rader))
+    out += f'<path d="M{x + 20} {y + 186}h160" stroke="{INK}" stroke-width="2"/>' + tekst(x + 20, y + 214, 'Sum', 17, 800) + tekst(x + 180, y + 214, '118,40', 17, 800, INK, 'end') + '</g>'
+    return out
+v = f'<defs><filter id="blur"><feGaussianBlur stdDeviation="2.2"/></filter></defs><rect x="20" y="20" width="400" height="260" rx="14" fill="#3A4652" opacity=".55"/>' + kvittering(120, 25, -18, True)
+h = kvittering(120, 20, 0)
+skriv('08-filer-og-bilder', 'vanlig-feil.svg', feil('Ta skarpe bilder rett ovenfra', 'Til venstre et skjevt og uskarpt bilde av en kvittering i dårlig lys, merket med rødt kryss. Til høyre et rett og skarpt bilde av den samme kvitteringen, tatt rett ovenfra, merket med grønn hake.', v, h))
+
+# ---------- 09 Nettsøk ----------
+def nr(x, y, n): return f'<circle cx="{x}" cy="{y}" r="14" fill="{FJORD}"/>' + tekst(x, y + 5, str(n), 14, 800, '#fff', 'middle')
+s = (kort(140, 80, 560, 370) + f'<path d="M140 140h560" stroke="{INK}" stroke-width="4"/><rect x="230" y="98" width="380" height="26" rx="13" fill="{IS}"/>'
+     + boble(170, 170, 1.1) + linjer(230, 180, [380, 300], 26, GRA, 12) + nr(560, 237, 1) + linjer(230, 260, [340, 260], 26, GRA, 12) + nr(520, 291, 2) + linjer(230, 330, [360, 200], 26, GRA, 12) + nr(460, 361, 3)
+     + ''.join(f'<path d="M{574 if i == 0 else (534 if i == 1 else 474)} {237 + i * 62}C700 {237 + i * 62} 720 {130 + i * 120} 790 {130 + i * 120}" fill="none" stroke="{FJORD}" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>'
+               + kort(790, 95 + i * 120, 190, 80, HVIT, INK, 4, 14) + nr(818, 135 + i * 120, i + 1) + linjer(844, 118 + i * 120, [110, 80], 22, GRA, 10) for i in range(3))
+     + f'<circle cx="1050" cy="400" r="48" fill="#fff" stroke="{FJORD}" stroke-width="12"/><path d="M1084 434l40 40" stroke="{FJORD}" stroke-width="14" stroke-linecap="round"/>' + boble(1000, 210, 2.0) + gnist(100, 110) + gnist(740, 480, 0.7))
+skriv('09-nettsok', 'hero.svg', hero('Nettsøk i Claude', 'Et nettleservindu med et svar fra Claude. Tre nummererte kilder i svaret har lenker til tre nettsider. Boble står ved siden av, og et forstørrelsesglass ligger nede i hjørnet.', s))
+v = boble(40, 40, 1.1) + linjer(100, 50, [280, 220], 26) + f'<rect x="96" y="110" width="200" height="40" rx="8" fill="{SOLL}"/>' + tekst(110, 138, 'Åpent til kl. 20', 20, 800) + linjer(100, 175, [260, 180, 230], 26) + tekst(220, 290, 'Ingen kilder å sjekke', 16, 600, ROGN, 'middle')
+h = (boble(30, 30, 1.0) + f'<rect x="86" y="34" width="190" height="36" rx="8" fill="{SOLL}"/>' + tekst(98, 60, 'Åpent til kl. 18', 19, 800) + nr(296, 52, 1)
+     + f'<path d="M296 66v40" stroke="{FJORD}" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>'
+     + kort(150, 110, 270, 170, HVIT, INK, 3, 12) + f'<path d="M150 140h270" stroke="{INK}" stroke-width="3"/><rect x="170" y="120" width="140" height="12" rx="6" fill="{IS}"/>'
+     + tekst(170, 180, 'Åpningstider', 17, 800) + tekst(170, 214, 'Lørdag: 10–18', 17, 600) + linjer(170, 236, [180, 120], 20, GRA, 8)
+     + f'<path d="M290 92l16 12-7 1 4 8-3 1-4-8-5 5z" transform="translate(-60 -50) scale(1.4)" fill="{INK}" stroke="#fff" stroke-width="1.5"/>')
+skriv('09-nettsok', 'vanlig-feil.svg', feil('Klikk på kilden', 'Til venstre et svar med «Åpent til kl. 20» i fet skrift og ingen kilder, merket med rødt kryss. Til høyre et svar med kilde nummer 1, og nettsiden som åpner seg viser «Lørdag: 10–18», merket med grønn hake.', v, h))
+
+# ---------- 10 Research ----------
+s = (''.join(f'<g transform="rotate({r} {x + 70} {y + 50})">{kort(x, y, 140, 100, HVIT, INK, 4, 12)}{linjer(x + 16, y + 24, [100, 80, 90], 20, GRA, 8)}</g>' for x, y, r in [(120, 330, -8), (250, 360, 6), (380, 340, -4), (180, 250, 10), (320, 260, -10), (450, 270, 5)])
+     + boble(340, 160, 2.6) + f'<rect x="372" y="150" width="40" height="18" rx="6" fill="{INK}"/><circle cx="392" cy="159" r="7" fill="{SOL}"/><path d="M392 168l-40 90M392 168l40 90" stroke="{SOL}" stroke-width="3" opacity=".7"/>'
+     + kort(700, 70, 320, 400, HVIT, INK, 4, 18) + tekst(730, 120, 'Rapport', 28, 800) + tekst(730, 165, 'Fordeler', 17, 800, FJORD) + linjer(730, 178, [240, 200], 22, GRA, 10)
+     + tekst(730, 250, 'Ulemper', 17, 800, FJORD) + linjer(730, 263, [220, 180], 22, GRA, 10) + tekst(730, 335, 'Kilder', 17, 800, FJORD)
+     + ''.join(nr(745 + i * 40, 368, i + 1) for i in range(5)) + gnist(130, 110) + gnist(1100, 120, 0.8) + gnist(620, 470, 0.6))
+skriv('10-research', 'hero.svg', hero('Research i Claude', 'Boble med hodelykt over en haug med nettsider. Ved siden av ligger en ferdig rapport med overskriftene Fordeler, Ulemper og Kilder, og fem nummererte kilder.', s))
+v = (boblemelding(40, 30, 220, 'Når stenger Rema?', IS, 17) + f'<path d="M330 40h50l-50 70h50z" fill="{SOLL}" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>'
+     + kort(60, 110, 300, 190, HVIT, INK, 3, 12) + tekst(80, 145, 'Rapport, 12 sider', 18, 800) + linjer(80, 165, [250, 220, 240, 200, 230], 22, GRA, 9))
+h = boblemelding(40, 40, 220, 'Når stenger Rema?', IS, 17) + boble(40, 120, 1.1) + f'<rect x="100" y="124" width="200" height="40" rx="8" fill="{SOLL}"/>' + tekst(114, 151, 'I dag kl. 23', 19, 800) + nr(320, 144, 1) + tekst(220, 250, 'Vanlig nettsøk holder', 17, 700, MOSE, 'middle')
+skriv('10-research', 'vanlig-feil.svg', feil('Spar Research til store spørsmål', 'Til venstre det enkle spørsmålet «Når stenger Rema?» med et timeglass og en rapport på tolv sider, merket med rødt kryss. Til høyre det samme spørsmålet med vanlig nettsøk og et kort svar med én kilde, merket med grønn hake.', v, h))
+print('nivå 2 ferdig')

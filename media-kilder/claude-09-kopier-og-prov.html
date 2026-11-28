@@ -1,0 +1,10 @@
+<!doctype html><html><head><script>
+const kilde = (n) => `<span style="display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#1E4E79;color:#fff;font-size:11px;font-weight:700;vertical-align:1px">${n}</span>`;
+window.CFG = {
+  bildetekst: 'Med nettsøk får du ferske svar og lenker til kildene',
+  runder: [
+    { modus: 'lim', bruker: 'Søk på nettet: Når har nærmeste gjenbruksstasjon i Trondheim åpent på lørdag, og hva kan jeg levere gratis? Vis kildene.',
+      svar: ['<span style="color:#4A5764">Søker på nettet … leste 3 sider</span>', 'Gjenbruksstasjonen har åpent <mark>lørdag kl. 10–15</mark> ' + kilde(1), 'Du kan levere sortert avfall som papp, metall, glass og klær gratis. Restavfall og bygningsavfall koster ' + kilde(2), '<span style="font-size:12.5px;color:#4A5764">1 Renovasjonsselskapet · åpningstider &nbsp; 2 Renovasjonsselskapet · priser</span>'] }
+  ]
+};
+</script></head><body><script src="chat-motor.js"></script></body></html>
