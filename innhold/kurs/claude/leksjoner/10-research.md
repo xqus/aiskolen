@@ -12,6 +12,7 @@ media:
 kilder:
   - https://support.claude.com/en/articles/11088861-use-research-on-claude
   - https://support.claude.com/en/articles/10684626-enable-and-use-web-search
+neste: 11-koblinger
 ---
 
 # Research: la Claude grave dypt for deg

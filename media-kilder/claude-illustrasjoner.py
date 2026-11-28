@@ -258,3 +258,47 @@ v = (boblemelding(40, 30, 220, 'Når stenger Rema?', IS, 17) + f'<path d="M330 4
 h = boblemelding(40, 40, 220, 'Når stenger Rema?', IS, 17) + boble(40, 120, 1.1) + f'<rect x="100" y="124" width="200" height="40" rx="8" fill="{SOLL}"/>' + tekst(114, 151, 'I dag kl. 23', 19, 800) + nr(320, 144, 1) + tekst(220, 250, 'Vanlig nettsøk holder', 17, 700, MOSE, 'middle')
 skriv('10-research', 'vanlig-feil.svg', feil('Spar Research til store spørsmål', 'Til venstre det enkle spørsmålet «Når stenger Rema?» med et timeglass og en rapport på tolv sider, merket med rødt kryss. Til høyre det samme spørsmålet med vanlig nettsøk og et kort svar med én kilde, merket med grønn hake.', v, h))
 print('nivå 2 ferdig')
+
+# ================= Nivå 3: Koble Claude til mer =================
+def konvolutt(cx, cy, s=1):
+    return f'<g transform="translate({cx} {cy}) scale({s})">{kort(-60, -40, 120, 80, "#fff", INK, 4, 10)}<path d="M-56-34L0 8l56-42" fill="none" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/></g>'
+def kalender(cx, cy, s=1):
+    return (f'<g transform="translate({cx} {cy}) scale({s})">{kort(-55, -50, 110, 100, "#fff", INK, 4, 10)}<path d="M-55-22h110" stroke="{INK}" stroke-width="4"/><rect x="-53" y="-48" width="106" height="24" rx="8" fill="{ROGN}"/>'
+            + ''.join(f'<rect x="{-40 + (i % 4) * 22}" y="{-10 + (i // 4) * 20}" width="14" height="12" rx="3" fill="{SOL if i == 5 else IS}"/>' for i in range(8)) + f'<path d="M-30-60v20M30-60v20" stroke="{INK}" stroke-width="5" stroke-linecap="round"/></g>')
+def driv(cx, cy, s=1):
+    return f'<g transform="translate({cx} {cy}) scale({s})"><path d="M-60-30v-10a8 8 0 0 1 8-8h34l10 12h60a8 8 0 0 1 8 8v58a8 8 0 0 1-8 8h-104a8 8 0 0 1-8-8z" fill="{SOL}" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/></g>'
+def laas(x, y):
+    return f'<rect x="{x - 12}" y="{y - 4}" width="24" height="20" rx="4" fill="{MOSE}" stroke="{INK}" stroke-width="3"/><path d="M{x - 7} {y - 4}v-6a7 7 0 0 1 14 0v6" fill="none" stroke="{INK}" stroke-width="3"/>'
+
+# ---------- 11 Koblinger ----------
+s = ''
+for (tx, ty, f), (lx, ly) in zip([(220, 130, konvolutt), (230, 380, kalender), (960, 260, driv)], [(380, 180), (390, 350), (800, 270)]):
+    s += f'<path d="M600 270C{(600 + tx) / 2} 270 {(600 + tx) / 2} {ty} {tx} {ty}" fill="none" stroke="{FJORD}" stroke-width="6" stroke-linecap="round"/>' + f(tx, ty, 1.1) + laas(lx, ly)
+s += boble(520, 190, 4) + tekst(220, 205, 'Gmail', 18, 800, INK, 'middle') + tekst(230, 465, 'Kalender', 18, 800, INK, 'middle') + tekst(960, 340, 'Drive', 18, 800, INK, 'middle') + gnist(1100, 100, 0.8) + gnist(700, 470, 0.6)
+skriv('11-koblinger', 'hero.svg', hero('Koblinger i Claude', 'Boble i midten med kabler ut til tre apper: Gmail (en konvolutt), Kalender og Drive (en mappe). På hver kabel sitter en liten grønn lås.', s))
+v = boble(40, 120, 1.5) + ''.join(konvolutt(200 + i * 70, 90 + i * 60, 0.6) + f'<path d="M{110 + i * 70} {150 + i * 30}l{40} {-20 + i * 20}" stroke="{ROGN}" stroke-width="4" stroke-linecap="round"/>' for i in range(3)) + tekst(220, 290, 'Sendt, sendt, sendt …', 17, 700, ROGN, 'middle')
+h = (kort(60, 25, 320, 180, '#fff', INK, 3, 12) + tekst(80, 58, 'Utkast til e-post', 17, 800) + linjer(80, 78, [260, 220, 240, 160], 22)
+     + f'<rect x="80" y="225" width="120" height="44" rx="12" fill="{FJORD}" stroke="{INK}" stroke-width="3"/>' + tekst(140, 254, 'Tillat', 18, 800, '#fff', 'middle')
+     + f'<rect x="220" y="225" width="120" height="44" rx="12" fill="#fff" stroke="{INK}" stroke-width="3"/>' + tekst(280, 254, 'Avvis', 18, 800, INK, 'middle')
+     + f'<circle cx="390" cy="120" r="30" fill="#fff" stroke="{FJORD}" stroke-width="7"/><path d="M411 141l20 20" stroke="{FJORD}" stroke-width="9" stroke-linecap="round"/>')
+skriv('11-koblinger', 'vanlig-feil.svg', feil('Se over før Claude sender', 'Til venstre Claude som sender tre e-poster på rad uten at noen ser over, «Sendt, sendt, sendt», merket med rødt kryss. Til høyre et utkast til e-post med knappene «Tillat» og «Avvis» og en lupe som leser gjennom, merket med grønn hake.', v, h))
+
+# ---------- 12 Skills ----------
+kortene = [('Word', IS), ('Excel', LYNG), ('PowerPoint', ROGNL), ('PDF', SOLL), ('Middagsplan', SOL)]
+s = f'<rect x="120" y="190" width="620" height="16" rx="6" fill="{INK}"/><rect x="120" y="380" width="620" height="16" rx="6" fill="{INK}"/>'
+for i, (t, f) in enumerate(kortene):
+    x, y = (150 + i * 190, 70) if i < 3 else (150 + (i - 3) * 260, 260)
+    w = 170 if i < 3 else 230
+    s += f'<g transform="rotate({(-1) ** i * 3} {x + w / 2} {y + 60})">{kort(x, y, w, 120, f, INK, 4, 14)}{tekst(x + w / 2, y + 45, t, 22, 800, INK, "middle")}{linjer(x + 22, y + 66, [w - 60, w - 90], 20, "#fff", 9)}</g>'
+s += (boble(850, 240, 3.4) + f'<g transform="translate(-42 28)"><path d="M895 238c-20-40 10-70 40-55 10-30 60-30 70 0 30-15 60 15 40 55z" fill="#fff" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/></g>'
+      + gnist(1110, 110, 0.8) + gnist(90, 440, 0.6))
+skriv('12-skills', 'hero.svg', hero('Skills i Claude', 'Boble med kokkelue ved siden av en hylle med oppskriftskort merket Word, Excel, PowerPoint, PDF og Middagsplan.', s))
+v = (kort(60, 30, 320, 120, '#fff', INK, 3, 12) + f'<rect x="60" y="30" width="320" height="36" rx="12" fill="{ROGNL}"/>' + tekst(80, 55, 'gratis-skills.example', 15, 700, ROGN)
+     + tekst(80, 100, '100 smarte skills!', 20, 800) + linjer(80, 115, [200], 20)
+     + f'<path d="M160 180h60l12 14h50v80h-122z" fill="{SOLL}" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>' + tekst(220, 245, 'ZIP', 20, 800, INK, 'middle')
+     + f'<path d="M330 170l40 70h-80z" fill="{SOL}" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>' + tekst(330, 230, '!', 30, 800, INK, 'middle'))
+h = (kort(60, 30, 280, 250, '#fff', INK, 3, 12) + tekst(80, 64, 'SKILL.md', 18, 800) + tekst(80, 100, 'name: middagsplan', 15, 600, FJORD)
+     + linjer(80, 120, [220, 180, 200, 150, 190], 24)
+     + f'<circle cx="330" cy="190" r="44" fill="#fff" fill-opacity=".6" stroke="{FJORD}" stroke-width="9"/><path d="M362 222l34 34" stroke="{FJORD}" stroke-width="12" stroke-linecap="round"/>')
+skriv('12-skills', 'vanlig-feil.svg', feil('Bruk skills du stoler på', 'Til venstre en ZIP-fil fra en ukjent nettside som lover «100 smarte skills», med et varseltrekant, merket med rødt kryss. Til høyre en SKILL.md brukeren har laget selv, med en lupe som leser teksten, merket med grønn hake.', v, h))
+print('nivå 3 ferdig')

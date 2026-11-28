@@ -1,0 +1,13 @@
+<!doctype html><html><head><script>
+const verktoy = (t) => `<span style="display:inline-block;background:#E3EEE7;border:1.5px solid #2F8A5F;border-radius:8px;padding:2px 9px;font-size:12.5px;font-weight:700;color:#2F8A5F">${t}</span>`;
+const knapp = (t, f, c) => `<span style="display:inline-block;margin-right:8px;background:${f};color:${c};border:2px solid #1B2733;border-radius:9px;padding:4px 14px;font-weight:700;font-size:13px">${t}</span>`;
+window.CFG = {
+  bildetekst: 'Claude leser kalenderen, og spør om lov før noe endres',
+  runder: [
+    { modus: 'lim', bruker: 'Se i kalenderen min neste uke, og finn to kvelder etter kl. 17 der jeg er ledig for middag med venner. Ikke legg inn noe ennå.',
+      svar: [verktoy('Leser Google Calendar'), 'Du er ledig disse kveldene:', '• <b>Tirsdag</b> fra kl. 17.30 (fotballtrening er ferdig 17.15)<br>• <b>Torsdag</b> hele kvelden'] },
+    { modus: 'skriv', bruker: 'Legg inn middag torsdag kl. 18.',
+      svar: ['Jeg vil lage avtalen <mark>«Middag med venner», torsdag kl. 18–21</mark>. Er det greit?', knapp('Tillat', '#1E4E79', '#fff') + knapp('Avvis', '#fff', '#1B2733')] }
+  ]
+};
+</script></head><body><script src="chat-motor.js"></script></body></html>

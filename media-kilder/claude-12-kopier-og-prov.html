@@ -1,0 +1,11 @@
+<!doctype html><html><head><script>
+const fil = '<div style="display:flex;gap:10px;align-items:center;border:2px solid #1B2733;border-radius:10px;padding:7px 10px;width:fit-content;background:#fff"><svg width="26" height="30" viewBox="0 0 26 30"><path d="M3 2h14l6 6v20H3z" fill="#FCEFD0" stroke="#1B2733" stroke-width="2" stroke-linejoin="round"/><path d="M11 2v4M11 9v3M11 15v3" stroke="#1B2733" stroke-width="2.5"/></svg><div><b>middagsplan.zip</b><br><span style="font-size:12px;color:#4A5764">Skill · klar til opplasting</span></div></div>';
+const md = '<div style="font-family:monospace;font-size:12px;background:#F7F3EC;border-radius:8px;padding:8px 10px;line-height:1.45">name: middagsplan<br>description: Brukes når jeg ber om ukas middager.<br><br>- Fisk minst to ganger<br>- Taco på fredag<br>- Maks 30 min på hverdager<br>- Handleliste etter avdeling</div>';
+window.CFG = {
+  bildetekst: 'Claude kan skrive en skill for deg, som du laster opp selv',
+  runder: [
+    { modus: 'lim', bruker: 'Hjelp meg å lage en skill som heter «middagsplan». Den skal brukes når jeg ber om ukas middager. Regler: to voksne og to barn, fisk minst to ganger, taco på fredag, maks 30 minutter på hverdager, og en handleliste sortert etter butikkens avdelinger. Lag SKILL.md-fila og pakk den som en ZIP jeg kan laste opp.',
+      svar: ['Her er skillen din. Slik ser SKILL.md ut:', md, fil, 'Last den opp under <mark>Customize → Skills</mark>.'] }
+  ]
+};
+</script></head><body><script src="chat-motor.js"></script></body></html>
