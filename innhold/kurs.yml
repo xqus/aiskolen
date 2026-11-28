@@ -1,0 +1,14 @@
+# Felles innstillinger for Claude Skolen
+tittel: Claude Skolen
+undertittel: Lær å bruke KI-assistenten Claude, steg for steg.
+beskrivelse: Et gratis, norsk nettkurs i Claude for nybegynnere. Korte leksjoner på 3–5 minutter, med eksempler fra hverdagen.
+nivåer:
+  1: Grunnlaget
+  2: Avanserte funksjoner
+  3: For nysgjerrige
+planlagt_antall: 13
+
+# Fyll inn når domenet er kjøpt, f.eks. https://claudeskolen.no (gir sitemap og delingslenker).
+site_url: ""
+# Fyll inn når Bunny er satt opp, f.eks. https://claude-skolen.b-cdn.net (brukes for MP4/WebM-video).
+media_cdn_url: ""

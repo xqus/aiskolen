@@ -1,0 +1,24 @@
+<!doctype html><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}body{width:800px;height:500px;background:#FBF3E6;font-family:Inter,sans-serif;color:#1F2A44;overflow:hidden;position:relative}
+.col{position:absolute;top:32px;width:340px}
+h2{font-size:24px;margin-bottom:16px;display:flex;align-items:center;gap:10px}
+.it{display:flex;align-items:center;gap:12px;background:#fff;border-radius:14px;padding:10px 14px;margin-bottom:10px;font-size:17px;border:3px solid}
+.ic{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800}
+.g .it{border-color:#8FB39A}.g .ic{background:#8FB39A}
+.w .it{border-color:#E8B04B}.w .ic{background:#E8B04B}
+.foot{position:absolute;left:0;right:0;bottom:20px;text-align:center;font-size:20px;font-weight:700;color:#D97757}
+</style>
+<div class="col g" style="left:40px" id="g"></div><div class="col w" style="left:420px" id="w"></div><div class="foot" id="f"></div>
+<script>
+const G=['Skrive e-poster og brev','Forklare vanskelige brev','Oppsummere lange tekster','Foreslå matplaner og ideer','Oversette'];
+const W=['Kan ta feil, men høres sikker ut','Kan finne på kilder og tall','Kjenner ikke deg eller livet ditt','Er ikke lege, advokat eller NAV'];
+const ck='<svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+function pop(t,start){const x=(t-start)/0.35;if(x<=0)return 'opacity:0;transform:translateY(14px) scale(.96)';if(x>=1)return '';const e=1-Math.pow(1-x,3);return `opacity:${e};transform:translateY(${14*(1-e)}px) scale(${.96+.04*e})`;}
+function render(t){
+ let g='<h2 style="'+pop(t,0.2)+'">Godt til</h2>';G.forEach((s,i)=>g+=`<div class="it" style="${pop(t,0.6+i*0.45)}"><div class="ic">${ck}</div>${s}</div>`);
+ let w='<h2 style="'+pop(t,3.1)+'">Vær på vakt</h2>';W.forEach((s,i)=>w+=`<div class="it" style="${pop(t,3.5+i*0.5)}"><div class="ic">!</div>${s}</div>`);
+ document.getElementById('g').innerHTML=g;document.getElementById('w').innerHTML=w;
+ document.getElementById('f').innerHTML=`<span style="${pop(t,6.0)};display:inline-block">Du er sjefen. Claude er medhjelperen.</span>`;
+}
+render(0);
+</script>

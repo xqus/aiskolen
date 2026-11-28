@@ -1,0 +1,108 @@
+/* Claude Skolen. Farger fra kurs/media-kilder/README.md */
+@font-face { font-family: Inter; font-weight: 400; font-display: swap; src: url(/assets/fonts/inter-400.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 600; font-display: swap; src: url(/assets/fonts/inter-600.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 700; font-display: swap; src: url(/assets/fonts/inter-700.woff2) format("woff2"); }
+
+:root {
+  --krem: #FBF3E6; --krem-2: #F6E3CF; --mint: #EEF3EF;
+  --bla: #1F2A44; --bla-2: #3A4766; --terrakotta: #D97757; --terrakotta-mork: #B4553A;
+  --salvie: #8FB39A; --salvie-mork: #4F7A6B; --sennep: #E8B04B;
+  --hvit: #FFFDF9; --linje: #E7D8C3;
+  --radius: 14px;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--krem); color: var(--bla); font: 400 1.125rem/1.65 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+img, video { max-width: 100%; height: auto; }
+a { color: var(--terrakotta-mork); text-underline-offset: 3px; }
+a:hover { color: var(--bla); }
+:focus-visible { outline: 3px solid var(--sennep); outline-offset: 2px; border-radius: 4px; }
+h1, h2, h3 { line-height: 1.25; letter-spacing: -0.01em; }
+h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); margin: .2em 0 .5em; }
+h2 { font-size: 1.5rem; margin: 2em 0 .6em; }
+
+.bredde { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+.bredde-smal { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+.hopp { position: absolute; left: -999px; }
+.hopp:focus { left: 16px; top: 8px; background: var(--hvit); padding: 8px 12px; z-index: 10; }
+
+.topp { background: var(--krem); border-bottom: 1px solid var(--linje); }
+.topp .bredde { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; flex-wrap: wrap; }
+.logo { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--bla); text-decoration: none; font-size: 1.15rem; }
+.logo-stjerne { width: 30px; height: 30px; }
+.topp nav { display: flex; gap: 20px; }
+.topp nav a { color: var(--bla); text-decoration: none; font-weight: 600; font-size: 1rem; }
+.topp nav a:hover { color: var(--terrakotta-mork); }
+
+.knapp { display: inline-block; background: var(--terrakotta); color: #fff; border: 0; border-radius: 999px; padding: 12px 24px; font: 600 1.05rem Inter, system-ui, sans-serif; text-decoration: none; cursor: pointer; }
+.knapp:hover { background: var(--terrakotta-mork); color: #fff; }
+.knapp-sekundar { background: transparent; color: var(--bla); border: 2px solid var(--bla); }
+.knapp-sekundar:hover { background: var(--bla); color: #fff; }
+
+/* Forside */
+.helt { background: linear-gradient(135deg, var(--krem), var(--krem-2)); padding: 48px 0; }
+.helt .bredde { display: grid; grid-template-columns: 1.1fr 1fr; gap: 32px; align-items: center; }
+.helt h1 { margin-top: 0; }
+.ingress { font-size: 1.25rem; color: var(--bla-2); }
+.helt-bilde { border-radius: var(--radius); }
+@media (max-width: 760px) { .helt .bredde { grid-template-columns: 1fr; } .helt { padding: 28px 0; } }
+.fremdrift { margin-top: 16px; max-width: 420px; }
+.fremdrift-linje { height: 10px; background: var(--hvit); border-radius: 999px; overflow: hidden; border: 1px solid var(--linje); }
+.fremdrift-linje span { display: block; height: 100%; width: 0; background: var(--salvie-mork); transition: width .4s; }
+.fremdrift p { margin: 6px 0 0; font-size: .95rem; color: var(--bla-2); }
+
+.niva-gruppe h2 { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.niva { display: inline-block; font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; padding: 3px 10px; border-radius: 999px; background: var(--salvie); color: var(--bla); }
+.niva-2 { background: var(--sennep); }
+.niva-3 { background: var(--terrakotta); color: #fff; }
+.kortliste { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+.kort { display: flex; flex-direction: column; height: 100%; background: var(--hvit); border: 1px solid var(--linje); border-radius: var(--radius); overflow: hidden; color: var(--bla); text-decoration: none; transition: transform .15s, box-shadow .15s; }
+.kort:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(31,42,68,.1); color: var(--bla); }
+.kort img { aspect-ratio: 2 / 1; object-fit: cover; width: 100%; background: var(--mint); }
+.kort-tekst { padding: 14px 18px 18px; display: flex; flex-direction: column; gap: 4px; }
+.kort-nr { font-size: .9rem; color: var(--bla-2); }
+.kort-tittel { font-weight: 700; font-size: 1.1rem; line-height: 1.35; }
+.kort-status { font-size: .9rem; font-weight: 600; color: var(--salvie-mork); min-height: 1.4em; }
+.kommer-tekst { color: var(--bla-2); background: var(--mint); border-radius: var(--radius); padding: 16px 20px; }
+
+/* Leksjon */
+.leksjon { padding: 32px 16px 48px; }
+.leksjon-meta { margin: 0; color: var(--bla-2); font-size: 1rem; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.leksjon .media { display: block; margin: 24px auto; border-radius: var(--radius); background: var(--hvit); }
+.leksjon .animasjon, .leksjon video.media { box-shadow: 0 4px 18px rgba(31,42,68,.08); }
+.leksjon blockquote { margin: 24px 0; padding: 14px 20px; background: var(--mint); border-left: 5px solid var(--salvie-mork); border-radius: 0 var(--radius) var(--radius) 0; }
+.leksjon blockquote p { margin: .4em 0; }
+.gjelder { background: #FCEBD0; border-left: 5px solid var(--sennep); padding: 10px 16px; border-radius: 0 var(--radius) var(--radius) 0; }
+.tabell { overflow-x: auto; margin: 20px 0; }
+table { border-collapse: collapse; width: 100%; background: var(--hvit); border-radius: var(--radius); overflow: hidden; font-size: 1rem; }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--linje); vertical-align: top; }
+th { background: var(--krem-2); }
+
+.kopier-boks { position: relative; margin: 20px 0; }
+.kopier-boks pre { margin: 0; background: var(--bla); color: #F4EEE4; padding: 20px; padding-right: 100px; border-radius: var(--radius); white-space: pre-wrap; word-wrap: break-word; font: 400 1rem/1.6 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+.kopier-knapp { position: absolute; top: 12px; right: 12px; background: var(--sennep); color: var(--bla); border: 0; border-radius: 999px; padding: 6px 14px; font: 600 .95rem Inter, system-ui, sans-serif; cursor: pointer; }
+.kopier-knapp:hover { background: #fff; }
+@media (max-width: 520px) { .kopier-boks pre { padding-right: 20px; padding-top: 52px; } }
+code { background: var(--krem-2); padding: 1px 6px; border-radius: 6px; font-size: .95em; }
+pre code { background: none; padding: 0; }
+
+.sjekkliste { list-style: none; padding: 0; }
+.sjekk { display: flex; gap: 12px; align-items: flex-start; background: var(--hvit); border: 1px solid var(--linje); border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; }
+.sjekk input { width: 22px; height: 22px; margin-top: 3px; flex: none; accent-color: var(--salvie-mork); cursor: pointer; }
+.sjekk label { cursor: pointer; }
+.sjekk input:checked + label { color: var(--bla-2); text-decoration: line-through; text-decoration-color: var(--salvie); }
+
+.fullfor { margin: 32px 0; text-align: center; }
+.fullfort-tekst { font-weight: 600; color: var(--salvie-mork); }
+.leksjon-nav { display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid var(--linje); padding-top: 20px; flex-wrap: wrap; }
+.leksjon-nav a { font-weight: 600; }
+a.kommer, .leksjon-nav .kommer { color: var(--bla-2); }
+.kilder { margin-top: 32px; font-size: .95rem; color: var(--bla-2); }
+.kilder summary { cursor: pointer; font-weight: 600; }
+.kilder a { word-break: break-all; }
+hr { border: 0; border-top: 1px solid var(--linje); margin: 32px 0; }
+
+.bunn { border-top: 1px solid var(--linje); background: var(--mint); padding: 24px 0; font-size: .95rem; color: var(--bla-2); margin-top: 48px; }
+.bunn p { margin: .4em 0; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
