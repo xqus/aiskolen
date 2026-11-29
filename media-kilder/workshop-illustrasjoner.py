@@ -612,3 +612,74 @@ va_hero('06-gjor-det-til-en-skill', 'Gjør det til en skill', 'Et oppskriftskort
         + ''.join(kort(760 + i * 16, 140 + i * 20, 160, 110, INK, 12) + f'<path d="M{830 + i * 16} {180 + i * 20}v30l26-15z" fill="{SOL}"/>' for i in range(3))
         + boble(980, 310, 2.0) + f'<g transform="translate(1010 318)"><path d="M-10 0q-20-30 10-40 10-20 30-5 25-10 30 15 20 10 0 30z" fill="{HVIT}" {S}/><rect x="-6" y="-6" width="56" height="14" rx="4" fill="{HVIT}" {S}/></g>')
 print('Skrev bildene til «Video og animasjon»')
+
+
+# ---------- Stegene i «Middag: ukemeny og handleliste» ----------
+def um_hero(nr, tittel, desc, innhold, bg=SOLL):
+    skriv(f'ukemeny/{nr}/hero.svg', bilde(nr, tittel, desc, innhold, bg))
+
+
+def sleiv(x, y, rot=0):
+    return f'<g transform="rotate({rot} {x} {y})"><ellipse cx="{x}" cy="{y}" rx="22" ry="30" fill="#D9A76A" {S}/><path d="M{x} {y + 30}v110" stroke="#8A5A33" stroke-width="12" stroke-linecap="round"/></g>'
+
+
+def boks(x, y, c, merket=False):
+    return (f'<rect x="{x}" y="{y}" width="24" height="24" rx="6" fill="{MOSE if merket else HVIT}" stroke="{INK}" stroke-width="3"/>'
+            + (f'<path d="M{x + 5} {y + 12}l5 5 9-10" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>' if merket else ''))
+
+
+um_hero('01-lag-matprosjektet', 'Lag matprosjektet: smak, allergier og budsjett', 'En gul mappe merket «Middag» med en lapp der det står hvem som spiser, at én er allergisk mot nøtter, og budsjettet. Boble sitter på mappa med en tresleiv.',
+        mappe(220, 160, 440, 280, SOL, 'Middag')
+        + f'<g transform="rotate(5 830 260)">{kort(710, 100, 270, 300, HVIT, 16)}{tekst(735, 145, "Instruksjoner", 20, 800)}'
+        + ''.join(f'<circle cx="742" cy="{185 + i * 48}" r="7" fill="{c}"/>' + tekst(760, 192 + i * 48, s, 17, 700 if c == ROGN else 400) for i, (s, c) in enumerate([('2 voksne, 2 barn', FJORD), ('Nøtteallergi!', ROGN), ('30 min på hverdager', FJORD), ('1 200 kr i uka', FJORD), ('Fisk to ganger', FJORD)])) + '</g>'
+        + boble(520, 110, 1.8) + sleiv(640, 90, 30) + gnist(140, 120) + gnist(1080, 450, 0.7))
+
+dager = [('Man', 'Fiskegrateng'), ('Tir', 'Tacosuppe'), ('Ons', 'Laks og poteter'), ('Tor', 'Grønnsakspasta'), ('Fre', 'Pizza'), ('Lør', 'Lammegryte'), ('Søn', 'Rester')]
+um_hero('02-ukemeny-pa-fem-minutter', 'Ukemeny på fem minutter', 'Et kort med ukemenyen fra mandag til søndag, der torsdag er markert i gult og byttet ut. En klokke viser fem minutter. Boble smiler.',
+        kort(170, 60, 400, 400, HVIT, 18) + tekst(200, 108, 'Ukemeny uke 49', 26, 800)
+        + ''.join((f'<rect x="190" y="{124 + i * 44}" width="360" height="38" rx="8" fill="{SOLL}" stroke="{SOL}" stroke-width="3"/>' if d == 'Tor' else '') + tekst(205, 150 + i * 44, d, 17, 800, FJORD) + tekst(265, 150 + i * 44, r, 17) for i, (d, r) in enumerate(dager))
+        + f'<circle cx="780" cy="250" r="110" fill="{HVIT}" {S}/><path d="M780 250V170" stroke="{INK}" stroke-width="6" stroke-linecap="round"/><path d="M780 250l30-52" stroke="{INK}" stroke-width="6" stroke-linecap="round"/>'
+        + f'<path d="M780 140a110 110 0 0 1 55 15L780 250z" fill="{SOL}" opacity=".7"/><circle cx="780" cy="250" r="8" fill="{INK}"/>' + tekst(780, 400, '5 minutter', 22, 800, INK, 'middle')
+        + boble(960, 330, 2.2) + gnist(120, 120) + gnist(660, 90, 0.7))
+
+avd = [('Frukt og grønt', [('Gulrøtter', True), ('Løk', True), ('Paprika', False)]), ('Kjøtt og fisk', [('Laks', False), ('Kyllingfilet', False)]), ('Meieri', [('Melk', False)])]
+liste = ''
+yy = 150
+for navn, varer in avd:
+    liste += tekst(560, yy, navn, 15, 800, FJORD)
+    yy += 12
+    for v, m in varer:
+        liste += boks(560, yy, MOSE, m) + tekst(596, yy + 19, v, 16, 400, '#7A8591' if m else INK)
+        if m:
+            liste += f'<path d="M594 {yy + 13}h{len(v) * 9}" stroke="#7A8591" stroke-width="2"/>'
+        yy += 34
+    yy += 14
+um_hero('03-handleliste-sortert-etter-butikken', 'Handleliste sortert etter butikken', 'En handlevogn ved siden av en mobil med en handleliste delt i frukt og grønt, kjøtt og fisk og meieri. To varer er krysset av. Boble sitter i vogna.',
+        f'<path d="M120 170h50l40 190h250l40-150H190" fill="none" stroke="{INK}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>'
+        + f'<path d="M195 220h290l-30 110H220z" fill="{IS}" {S}/>' + ''.join(f'<path d="M{250 + i * 50} 222v106" stroke="{INK}" stroke-width="3"/>' for i in range(4))
+        + f'<circle cx="230" cy="410" r="20" fill="{INK}"/><circle cx="430" cy="410" r="20" fill="{INK}"/>'
+        + boble(270, 120, 2.0)
+        + f'<rect x="530" y="70" width="290" height="390" rx="34" fill="{HVIT}" {S}/><rect x="625" y="86" width="100" height="10" rx="5" fill="{GRA}"/>' + liste
+        + gnist(950, 150) + gnist(1050, 380, 0.8) + f'<path d="M880 260q60-40 120 0" fill="none" stroke="{MOSE}" stroke-width="5" stroke-dasharray="10 10" stroke-linecap="round"/>' + hake(1040, 250, 26))
+
+um_hero('04-bruk-opp-restene', 'Ta bilde av kjøleskapet og bruk opp restene', 'Et åpent kjøleskap med en halv paprika, en boks med ris og noen egg, og en mobil som tar bilde av det. Boble foreslår en omelett.',
+        f'<rect x="160" y="60" width="320" height="390" rx="20" fill="{HVIT}" {S}/><path d="M160 180h320" {S}/><path d="M180 290h280M180 370h280" stroke="{INK}" stroke-width="3"/>'
+        + f'<path d="M190 120v30" stroke="{INK}" stroke-width="6" stroke-linecap="round"/>'
+        + f'<path d="M210 290q0-50 40-50t40 50z" fill="{ROGN}" {S}/><rect x="320" y="240" width="110" height="50" rx="10" fill="{SOLL}" {S}/>' + ''.join(f'<circle cx="{333 + i * 28}" cy="263" r="5" fill="{HVIT}"/>' for i in range(4))
+        + ''.join(f'<ellipse cx="{215 + i * 40}" cy="350" rx="16" ry="20" fill="{HVIT}" {S}/>' for i in range(3)) + f'<rect x="350" y="320" width="90" height="50" rx="10" fill="{IS}" {S}/>'
+        + f'<rect x="560" y="140" width="170" height="290" rx="24" fill="{INK}"/><rect x="574" y="160" width="142" height="230" rx="12" fill="{IS}"/><circle cx="645" cy="410" r="9" fill="{HVIT}"/>'
+        + f'<path d="M600 300q0-40 30-40t30 40z" fill="{ROGN}" stroke="{INK}" stroke-width="3"/><circle cx="680" cy="230" r="14" fill="{HVIT}" stroke="{INK}" stroke-width="3"/>'
+        + f'<path d="M500 250l40 0" stroke="{SOL}" stroke-width="6" stroke-linecap="round"/><path d="M505 210l30 20M505 290l30-20" stroke="{SOL}" stroke-width="6" stroke-linecap="round"/>'
+        + kort(790, 120, 240, 130, HVIT, 18) + tekst(815, 165, 'Forslag', 20, 800) + tekst(815, 200, 'Omelett med', 18, 600, FJORD) + tekst(815, 226, 'paprika og ris', 18, 600, FJORD)
+        + boble(880, 300, 2.4) + gnist(1100, 120, 0.7) + gnist(120, 470, 0.6))
+
+um_hero('05-samle-favorittene', 'Samle favorittene i en oppskriftsbok', 'En åpen oppskriftsbok med «Familiens favoritter» på forsiden, et hjerte og en tresleiv. En pil går fra boka til mappa «Middag». Boble smiler.',
+        f'<path d="M150 130q120-30 220 10v300q-100-40-220-10z" fill="{ROGNL}" {S}/><path d="M590 130q-120-30-220 10v300q100-40 220-10z" fill="{HVIT}" {S}/>'
+        + tekst(260, 200, 'Familiens', 24, 800, INK, 'middle') + tekst(260, 232, 'favoritter', 24, 800, INK, 'middle')
+        + f'<path d="M260 330c-30-20-50-40-30-60 12-12 26-6 30 6 4-12 18-18 30-6 20 20 0 40-30 60z" fill="{ROGN}" {S}/>'
+        + tekst(400, 200, 'Fiskegrateng', 17, 800, FJORD) + linjer(400, 215, [150, 120, 160], 24, GRA, 10) + tekst(400, 320, 'Lapskaus', 17, 800, FJORD) + linjer(400, 335, [140, 160], 24, GRA, 10)
+        + sleiv(640, 120, -20)
+        + f'<path d="M660 340h120M760 320l22 20-22 20" fill="none" stroke="{INK}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'
+        + mappe(810, 240, 250, 180, SOL, 'Middag')
+        + boble(900, 90, 2.0) + gnist(120, 100) + gnist(1100, 470, 0.6))
+print('Skrev 5 steg-bilder til ukemeny')

@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const rett = (navn, tid, notat, ny) => `<div style="font-size:12.5px;margin-bottom:8px"${ny ? ' class="ny"' : ''}><b style="color:#1E4E79">${navn}</b> <span style="color:#4A5764">· ${tid}</span><br><span style="color:#4A5764">Ingredienser · Slik gjør du det</span>${notat ? `<br><i>Vårt notat: ${notat}</i>` : ''}</div>`;
+const bok = (lapskaus) => [
+  rett('Pasta med tomatsaus og linser', '25 min', 'Dobbel saus'),
+  rett('Taco med kylling', '30 min', 'Mild salsa til barna'),
+  rett('Fiskegrateng', '50 min', ''),
+  ...(lapskaus ? [rett('Lapskaus', '1 t 30 min', 'Bestemors, mye kålrot', true)] : [])
+];
+window.CFG = {
+  bildetekst: 'Favorittene samlet i én oppskriftsbok',
+  type: 'Docs', tittel: 'Familiens favoritter', blokkTid: 0.55,
+  runder: [
+    { modus: 'lim', bruker: 'Lag en oppskriftsbok som et dokument med tittelen «Familiens favoritter»: fiskegrateng, taco med kylling og pasta med tomatsaus og linser. Sorter etter tid.',
+      svar: ['Her er oppskriftsboka, sortert fra raskest til tregest. Hver rett har et felt for deres notater.'],
+      art: bok(false) },
+    { modus: 'skriv', bruker: 'Legg til lapskaus. Notat: bestemors, mye kålrot.',
+      svar: ['Lagt til sist, siden den tar lengst tid.'],
+      art: bok(true) }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

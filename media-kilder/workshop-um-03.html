@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const b = (t, m) => `<div style="display:flex;align-items:center;gap:8px;margin:3px 0;${m ? 'color:#7A8591;text-decoration:line-through' : ''}"><span style="width:15px;height:15px;border:2px solid #1B2733;border-radius:4px;background:${m ? '#2F8A5F' : '#fff'}"></span>${t}</div>`;
+const liste = (egg) => [
+  `<div style="font-size:12.5px"><b style="color:#1E4E79">Frukt og grønt</b>${b('Løk, 4 stk', true)}${b('Gulrøtter, 1 kg')}${b('Brokkoli, 2 stk')}${b('Paprika, 3 stk')}</div>`,
+  `<div style="font-size:12.5px;margin-top:6px"><b style="color:#1E4E79">Kjøtt og fisk</b>${b('Laks, 600 g')}${b('Kyllingfilet, 800 g')}${b('Lammekjøtt, 1 kg')}</div>`,
+  `<div style="font-size:12.5px;margin-top:6px"${egg ? ' class="ny"' : ''}><b style="color:#1E4E79">Meieri</b>${b('Melk, 2 l')}${b('Revet ost')}${egg ? '' : b('Egg, 12 stk')}</div>`
+];
+window.CFG = {
+  bildetekst: 'En handleliste i samme rekkefølge som butikken',
+  type: 'Verktøy', tittel: 'Handleliste uke 49', blokkTid: 0.6,
+  runder: [
+    { modus: 'lim', bruker: 'Lag en handleliste for hele ukemenyen. Slå sammen like varer og sorter etter avdelingene i butikken. Lag den som en avkrysningsliste.',
+      svar: ['Her er handlelista. Jeg har tatt bort ris, pasta, mel, olje og krydder, som du har fra før.'],
+      art: liste(false) },
+    { modus: 'skriv', bruker: 'Vi har egg fra før.',
+      svar: ['Da tar jeg eggene ut av lista.'],
+      art: liste(true) }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

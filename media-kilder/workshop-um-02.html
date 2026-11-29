@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const d = [['Man', 'Fiskegrateng', '40 min', '150 kr'], ['Tir', 'Tacosuppe', '20 min', '140 kr'], ['Ons', 'Laks, poteter og brokkoli', '30 min', '220 kr'], ['Tor', 'Kyllingwok med ris', '20 min', '170 kr'], ['Fre', 'Hjemmelaget pizza', '45 min', '160 kr'], ['Lør', 'Lammegryte med besteforeldrene', '2 t', '310 kr'], ['Søn', 'Rester fra lørdag', '10 min', '0 kr']];
+const meny = (bytt) => `<div style="font-size:12.5px;line-height:1.5"><table style="border-collapse:collapse;width:100%">${d.map(([a, b, c, e], i) => {
+  const ny = bytt && i === 3; if (ny) { b = 'Ovnsbakt grønnsakspasta'; c = '25 min'; e = '120 kr'; }
+  return `<tr${ny ? ' class="ny"' : ''}><td style="padding:3px 6px;font-weight:800;color:#1E4E79">${a}</td><td style="padding:3px 6px">${b}</td><td style="padding:3px 6px;color:#4A5764">${c}</td><td style="padding:3px 6px;text-align:right">${e}</td></tr>`; }).join('')}</table>
+<p style="margin-top:6px"><b>Sum: ca. ${bytt ? '1 150' : '1 200'} kr</b></p></div>`;
+window.CFG = {
+  bildetekst: 'Ukemenyen blir et dokument du kan endre',
+  type: 'Docs', tittel: 'Ukemeny uke 49', blokkTid: 0.6,
+  runder: [
+    { modus: 'lim', bruker: 'Lag ukemeny for neste uke som et dokument. Tirsdag og torsdag må det gå fort. Lørdag kommer besteforeldrene. Skriv ca. tid og pris.',
+      svar: ['Her er ukemenyen. Tirsdag og torsdag tar under 20 minutter, og søndag bruker opp restene fra lørdag.'],
+      art: [meny(false)] },
+    { modus: 'skriv', bruker: 'Bytt torsdag til noe uten kjøtt.',
+      svar: ['Byttet til ovnsbakt grønnsakspasta. Den er klar på 25 minutter.'],
+      art: [meny(true)] }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

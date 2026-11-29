@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const bilde = '<svg width="54" height="40" viewBox="0 0 54 40"><rect x="1.5" y="1.5" width="51" height="37" rx="6" fill="#DCE7F1" stroke="#1B2733" stroke-width="2.5"/><rect x="8" y="8" width="38" height="24" rx="2" fill="#fff" stroke="#1B2733" stroke-width="2"/><circle cx="17" cy="18" r="4" fill="#F2C14E"/><circle cx="28" cy="20" r="4" fill="#E36B4B"/><rect x="34" y="14" width="8" height="10" rx="2" fill="#2F8A5F"/></svg>';
+window.CFG = {
+  tittel: 'Prosjekt: Middag',
+  bildetekst: 'Claude ser hva som er igjen, og foreslår middag',
+  runder: [
+    { modus: 'lim', vedlegg: bilde + '<span>kjoleskap.jpg</span>', bruker: 'Her er kjøleskapet vårt. Foreslå to middager som bruker opp mest mulig. I fryseren har vi fiskeboller og erter.',
+      svar: ['Jeg ser en halv paprika, en boks med kokt ris, seks egg og to pølser.', '<b>1. Stekt ris med egg, pølse og paprika</b> (20 min)<br><b>2. Fiskeboller i hvit saus med erter</b> (25 min). Du trenger bare poteter.', '<mark>Lukt og se på risen før du bruker den.</mark> Kokt ris bør spises innen et par dager.'] }
+  ]
+};
+</script></head><body><script src="chat-motor.js"></script></body></html>
