@@ -1,0 +1,90 @@
+name: KI-posten til Ghost
+
+# Morgenoppgaven skriver dagens innlegg i innhold/blogg/ og pusher det til en egen gren (claude/…).
+# Denne flyten sender nye innlegg til Ghost som UTKAST. Audun ser over og trykker Publish i Ghost.
+# Innlegg som allerede finnes i Ghost røres ikke (--bare-nye), så endringer gjort i Ghost blir aldri overskrevet.
+# Kan også startes for hånd med ett filnavn.
+on:
+  push:
+    branches: ['claude/**', 'utkast/**']
+    paths: ['innhold/blogg/**']
+  workflow_dispatch:
+    inputs:
+      fil:
+        description: Innlegget som skal sendes, f.eks. innhold/blogg/2026-11-30-ki-nytt.md
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ghost-utkast
+  cancel-in-progress: false
+
+jobs:
+  utkast:
+    runs-on: ubuntu-latest
+    env:
+      GHOST_URL: ${{ vars.GHOST_URL || 'https://kilappen.no' }}
+      GHOST_ADMIN_API_KEY: ${{ secrets.GHOST_ADMIN_API_KEY }}
+      GHOST_PAUSE: '1'
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: Finn nye innlegg
+        id: filer
+        env:
+          FIL: ${{ inputs.fil }}
+        run: |
+          set -euo pipefail
+          if [ -n "${FIL:-}" ]; then
+            filer="$FIL"
+          else
+            git fetch -q origin main
+            # Innlegg på denne grenen som ikke finnes på main
+            filer=$(git diff --name-only --diff-filter=AM origin/main...HEAD -- 'innhold/blogg/*.md' | grep -v '/_' || true)
+          fi
+          echo "Innlegg: ${filer:-ingen}"
+          { echo 'filer<<SLUTT'; echo "$filer"; echo 'SLUTT'; } >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v5
+        if: steps.filer.outputs.filer != ''
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - if: steps.filer.outputs.filer != ''
+        run: npm ci
+      - name: Sjekk innlegget
+        if: steps.filer.outputs.filer != ''
+        run: npm run check
+      - name: Sjekk at nøkkelen finnes
+        if: steps.filer.outputs.filer != ''
+        run: |
+          if [ -z "$GHOST_ADMIN_API_KEY" ]; then
+            echo "::error::Mangler hemmeligheten GHOST_ADMIN_API_KEY. Legg den inn under Settings → Secrets and variables → Actions."
+            exit 1
+          fi
+      - uses: actions/cache/restore@v4
+        if: steps.filer.outputs.filer != ''
+        with:
+          path: ghost/.bildekart-*.json
+          key: ghost-bildekart-${{ github.run_id }}
+          restore-keys: ghost-bildekart-
+      - name: Send til Ghost som utkast
+        if: steps.filer.outputs.filer != ''
+        env:
+          FILER: ${{ steps.filer.outputs.filer }}
+        run: |
+          set -euo pipefail
+          while IFS= read -r f; do
+            [ -z "$f" ] && continue
+            echo "→ $f"
+            node ghost/flytt.mjs --fil="$f" --utkast --bare-nye
+            slug=$(basename "$f" .md)
+            echo "- Utkast i Ghost: [$slug]($GHOST_URL/ghost/#/posts) (finn det under Drafts)" >> "$GITHUB_STEP_SUMMARY"
+          done <<< "$FILER"
+      - uses: actions/cache/save@v4
+        if: always() && steps.filer.outputs.filer != ''
+        with:
+          path: ghost/.bildekart-*.json
+          key: ghost-bildekart-${{ github.run_id }}

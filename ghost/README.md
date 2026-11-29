@@ -56,6 +56,8 @@ Du trenger verken GitHub, skript eller Claude for dette. Temaet finner kurs, niv
 
 **Blogginnlegg:** et helt vanlig innlegg uten `#leksjon`/`#steg`. Det havner på `/blogg/` automatisk.
 
+**KI-posten (morgenoppgaven):** Hver morgen kl. 06:41 skriver Claude dagens KI-posten i `innhold/blogg/` og pusher det til en egen gren. Flyten **KI-posten til Ghost** (`.github/workflows/ghost-utkast.yml`) sender nye innlegg til Ghost som **utkast** med illustrasjonen som feature image. Du finner det under Posts → Drafts, ser over og trykker Publish (og sender som nyhetsbrev hvis du vil). Innlegg som finnes i Ghost fra før røres ikke. Flyten kan også startes for hånd med ett filnavn.
+
 ## Det jeg trenger fra deg
 
 1. **Ghost 6** satt opp og nåbar på en adresse (gjerne en testadresse først, f.eks. `https://ny.kilappen.no`). Fortell meg versjonen (Settings → About).
