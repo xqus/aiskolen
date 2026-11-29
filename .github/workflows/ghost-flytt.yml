@@ -1,60 +1,75 @@
-name: Flytt til Ghost
+name: Synk til Ghost
 
-# Sender innholdet i innhold/ til Ghost (kilappen.no) med ghost/flytt.mjs.
-# Startes for hånd: Actions → Flytt til Ghost → Run workflow.
-# Trenger hemmeligheten GHOST_ADMIN_API_KEY (Settings → Secrets and variables → Actions).
-# Nøkkelen er en «Staff access token» fra Ghost (Settings → Staff → deg). Den skal aldri inn i repoet.
+# Sender innholdet i innhold/ og temaet i ghost/tema/ til Ghost (kilappen.no) med ghost/flytt.mjs.
+#
+# Går av seg selv ved push til main. Bare det som er endret siden forrige synk sendes:
+# hva som er sendt huskes i ghost/tilstand/, som denne flyten committer tilbake til main.
+# - Nye sider og innlegg blir utkast i Ghost. Audun publiserer dem der.
+# - Det Audun har endret direkte i Ghost etter forrige synk, blir ikke overskrevet (se oppsummeringen på kjøringen).
+#
+# Kan også startes for hånd (Actions → Synk til Ghost → Run workflow) med et mål, f.eks. «claude» eller «claude/07-minne».
+# Trenger hemmeligheten GHOST_ADMIN_API_KEY: en «Staff access token» fra Ghost. Den skal aldri inn i repoet.
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'innhold/**'
+      - 'ghost/tema/**'
+      - 'ghost/flytt.mjs'
+      - 'ghost/ghost-api.mjs'
+      - 'ghost/lag-tema.mjs'
   workflow_dispatch:
     inputs:
-      hva:
-        description: Hva skal sendes
-        type: choice
-        options: [alt, kurs, blogg]
-        default: alt
-      med_tema:
-        description: Last også opp og aktiver temaet
+      mal:
+        description: 'Hva skal sendes? Tomt = alt som er endret. Ellers komma-liste: kurs (claude), leksjon (claude/07-minne), fil (innhold/blogg/….md), blogg, om, innstillinger, ruter, kurs, alt'
+        type: string
+        default: ''
+      tving:
+        description: Overskriv også det som er endret direkte i Ghost
         type: boolean
-        default: true
-      bare_nye:
-        description: Hopp over det som finnes i Ghost fra før (ikke overskriv endringer gjort i Ghost)
+        default: false
+      alt_pa_nytt:
+        description: Send på nytt selv om det ikke er endret
+        type: boolean
+        default: false
+      publiser_nye:
+        description: Publiser nye sider og innlegg med en gang (ellers blir de utkast)
         type: boolean
         default: false
       pause:
         description: Sekunder pause mellom hvert kall til Ghost (opplastinger venter dobbelt så lenge)
         type: string
         default: '1'
-      alt_pa_nytt:
-        description: Send alt på nytt (ellers hoppes det over som ikke er endret siden forrige vellykkede kjøring)
-        type: boolean
-        default: false
       torrkjoring:
         description: Tørrkjøring (send ingenting, bare vis hva som ville blitt sendt)
         type: boolean
         default: false
 
 permissions:
-  contents: read
+  contents: write
 
+# Én synk om gangen. En ny push venter til forrige synk er ferdig.
 concurrency:
-  group: ghost-flytt
+  group: ghost-synk
   cancel-in-progress: false
 
 jobs:
-  flytt:
+  synk:
     runs-on: ubuntu-latest
     env:
       GHOST_URL: ${{ vars.GHOST_URL || 'https://kilappen.no' }}
       GHOST_ADMIN_API_KEY: ${{ secrets.GHOST_ADMIN_API_KEY }}
-      GHOST_PAUSE: ${{ inputs.pause }}
+      GHOST_PAUSE: ${{ inputs.pause || '1' }}
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main
       - uses: actions/setup-node@v5
         with:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
-      # Husker hvilke bilder som er lastet opp og hva som er sendt, så neste kjøring hopper over det som ikke er endret.
+      # Bare for overgangen: eldre kjøringer lagret tilstanden i Actions-cachen. Brukes hvis ghost/tilstand/ mangler.
       - uses: actions/cache/restore@v4
         with:
           path: |
@@ -71,30 +86,35 @@ jobs:
           fi
       - name: Pakk temaet
         run: npm run ghost:tema
-      - name: Flytt innholdet
+      - name: Send til Ghost
+        env:
+          MAL: ${{ inputs.mal }}
         run: |
-          ARGS="--bare=${{ inputs.hva }}"
-          [ "${{ inputs.hva }}" = "alt" ] && ARGS=""
-          ${{ inputs.med_tema }} && ARGS="$ARGS --med-tema"
-          ${{ inputs.bare_nye }} && ARGS="$ARGS --bare-nye"
-          ${{ inputs.alt_pa_nytt }} && ARGS="$ARGS --alt-på-nytt"
-          ${{ inputs.torrkjoring }} && ARGS="$ARGS --tørrkjøring"
-          node ghost/flytt.mjs $ARGS
+          set -euo pipefail
+          ARGS=(--med-tema)
+          [ -n "${MAL:-}" ] && ARGS+=("--mål=$MAL")
+          ${{ inputs.tving || false }} && ARGS+=(--tving)
+          ${{ inputs.alt_pa_nytt || false }} && ARGS+=(--alt-på-nytt)
+          ${{ inputs.publiser_nye || false }} && ARGS+=(--publiser-nye)
+          ${{ inputs.torrkjoring || false }} && ARGS+=(--tørrkjøring)
+          node ghost/flytt.mjs "${ARGS[@]}"
       # Lagres også når kjøringen feiler, så neste kjøring fortsetter der denne stoppet.
-      - uses: actions/cache/save@v4
+      - name: Lagre tilstanden i repoet
         if: always() && !inputs.torrkjoring
-        with:
-          path: |
-            ghost/.bildekart-*.json
-            ghost/.flyttet-*.json
-          key: ghost-bildekart-${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          git add ghost/tilstand
+          git diff --cached --quiet && { echo "Tilstanden er uendret."; exit 0; }
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Synk til Ghost: oppdater tilstand [skip ci]"
+          for i in 1 2 3 4; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          echo "::error::Fikk ikke lagret tilstanden i repoet."; exit 1
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && inputs.torrkjoring
         with:
-          name: ghost-flytting
-          path: |
-            ghost/bygg/ki-lappen-tema.zip
-            ghost/routes.yaml
-            ghost/redirects.yaml
-            ghost/bygg/tørrkjøring/
+          name: torrkjoring
+          path: ghost/bygg/tørrkjøring/
           if-no-files-found: ignore

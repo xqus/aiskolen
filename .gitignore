@@ -6,3 +6,4 @@ ghost/.env
 ghost/.bildekart*.json
 ghost/bygg/
 ghost/.flyttet*.json
+ghost/tilstand/*localhost*

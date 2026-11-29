@@ -1,13 +1,21 @@
-// Flytter innholdet i innhold/ (kurs, leksjoner, workshops, blogg, Om-siden) inn i Ghost via Admin-API-et.
-// Kan kjøres så mange ganger du vil: det som finnes fra før, oppdateres (finnes ut fra slug).
+// Sender innholdet i innhold/ (kurs, leksjoner, workshops, KI-posten, Om-siden) til Ghost via Admin-API-et.
+// GitHub-flyten «Synk til Ghost» kjører det automatisk ved push til main. Kan kjøres så mange ganger du vil.
+//
+// Slik oppfører det seg:
+// - Det som ikke er endret siden forrige synk, hoppes over uten at Ghost spørres (ghost/tilstand/sendt-<vert>.json).
+// - Det som er endret direkte i Ghost etter forrige synk, blir IKKE overskrevet (bruk --tving).
+// - Nye sider og innlegg blir utkast. Audun publiserer dem i Ghost (eller bruk --publiser-nye).
+// - Status (publisert/utkast) endres aldri på det som finnes fra før.
 //
 // Bruk:
-//   npm run ghost:flytt                                   alt (innstillinger, bilder, kurs, blogg, ruter, omdirigeringer)
+//   npm run ghost:flytt                                   alt som er endret (innstillinger, ruter, kurs, leksjoner, KI-posten, Om)
+//   npm run ghost:flytt -- --mål=claude                   bare ett kurs (kurssiden og leksjonene). Komma-liste for flere mål:
+//                          --mål=claude/07-minne,innhold/blogg/2026-11-29-x.md,om,blogg,innstillinger,ruter,tagger,kurs,alt
+//   npm run ghost:flytt -- --bare=blogg                   bare KI-posten (eller --bare=kurs)
+//   npm run ghost:flytt -- --tving                        overskriv også det som er endret i Ghost
+//   npm run ghost:flytt -- --alt-på-nytt                  send på nytt selv om det ikke er endret
 //   npm run ghost:flytt -- --tørrkjøring                  ingenting sendes; skriver det som ville blitt sendt til ghost/bygg/tørrkjøring/
-//   npm run ghost:flytt -- --bare=blogg                   bare blogginnleggene (eller --bare=kurs)
-//   npm run ghost:flytt -- --fil=innhold/blogg/2026-11-29-x.md   ett innlegg eller én leksjon
-//   npm run ghost:flytt -- --bare-nye                     hopp over det som finnes i Ghost fra før (ikke overskriv endringer gjort i Ghost)
-//   npm run ghost:flytt -- --utkast                       nye blogginnlegg lagres som utkast i stedet for å publiseres
+//   npm run ghost:flytt -- --bare-nye                     bare lag det som mangler i Ghost
 //   npm run ghost:flytt -- --med-tema                     last også opp og aktiver temaet (ghost/bygg/ki-lappen-tema.zip)
 //
 // Trenger GHOST_URL og GHOST_ADMIN_API_KEY (miljøvariabler eller ghost/.env). Valgfritt: GHOST_FORFATTER (slug, standard «audun»).
@@ -27,8 +35,13 @@ const bareNye = !!arg['bare-nye'];
 // --alt-på-nytt: send alt, også det som ikke er endret siden forrige vellykkede kjøring
 const altPåNytt = !!(arg['alt-på-nytt'] || arg['alt-pa-nytt']);
 const utkast = !!arg.utkast;
-const bare = arg.bare || (arg.fil ? 'fil' : 'alt');
-const enFil = arg.fil ? path.resolve(root, arg.fil) : null;
+// --tving: overskriv også det som er endret direkte i Ghost siden forrige synk
+const tving = !!arg.tving;
+// --publiser-nye: nye sider/innlegg publiseres med en gang (ellers blir de utkast som Audun publiserer i Ghost)
+const publiserNye = !!(arg['publiser-nye'] || arg.publiser);
+const bare = arg.bare || 'alt';
+// --mål=claude,grunnkurs/03-hverdagsbruk,innhold/blogg/x.md,om,blogg,innstillinger … (komma-liste). --fil=… er det samme.
+const målListe = [arg['mål'], arg.maal, arg.fil].filter((x) => typeof x === 'string').join(',').split(',').map((x) => x.trim()).filter(Boolean);
 
 lesEnv(path.join(root, 'ghost', '.env'));
 const GHOST_URL = (process.env.GHOST_URL || '').replace(/\/$/, '');
@@ -92,9 +105,14 @@ function bildestørrelse(fil) {
   return null;
 }
 
-// ---------- Bilder: lastes opp én gang, adressen huskes i ghost/.bildekart-<vert>.json ----------
-const kartFil = path.join(root, 'ghost', `.bildekart-${(GHOST_URL || 'torr').replace(/^https?:\/\//, '').replace(/[^a-z0-9.-]/gi, '_')}.json`);
-const bildekart = fs.existsSync(kartFil) ? JSON.parse(fs.readFileSync(kartFil, 'utf8')) : {};
+// ---------- Tilstand: hva som er lastet opp og sendt. Ligger i ghost/tilstand/ og committes av GitHub-flyten. ----------
+const vert = (GHOST_URL || 'torr').replace(/^https?:\/\//, '').replace(/[^a-z0-9.-]/gi, '_');
+const tilstandDir = path.join(root, 'ghost', 'tilstand');
+const lesJson = (...filer) => { for (const f of filer) if (fs.existsSync(f)) return JSON.parse(fs.readFileSync(f, 'utf8')); return {}; };
+const skrivJson = (f, d) => { if (tørr) return; fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(d, null, 1) + '\n'); };
+// Bilder lastes opp én gang. Adressen huskes per fil sammen med et fingeravtrykk av innholdet.
+const kartFil = path.join(tilstandDir, `bilder-${vert}.json`);
+const bildekart = lesJson(kartFil, path.join(root, 'ghost', `.bildekart-${vert}.json`));
 async function bilde(src) {
   if (!src || !String(src).startsWith('/media/')) return src;
   const fil = path.join(innhold, src);
@@ -110,7 +128,7 @@ async function bilde(src) {
     ? await api.lastOpp('/files/upload/', 'file', fil, { ref: src })
     : await api.lastOpp('/images/upload/', 'file', fil, { purpose: 'image', ref: src });
   bildekart[src] = { hash, url: (somFil ? r.files : r.images)[0].url };
-  fs.writeFileSync(kartFil, JSON.stringify(bildekart, null, 1));
+  skrivJson(kartFil, bildekart);
   logg(`  ↑ ${src}`);
   return bildekart[src].url;
 }
@@ -174,22 +192,28 @@ async function finn(type, slug) {
   } catch (e) { if (e.status === 404) return null; throw e; }
 }
 
-// Husker hva som er sendt (et fingeravtrykk per side/innlegg/tagg) i ghost/.flyttet-<vert>.json.
-// Neste kjøring hopper over alt som ikke er endret, og fortsetter der en kjøring som krasjet stoppet.
-const flyttetFil = kartFil.replace('.bildekart-', '.flyttet-');
-const flyttet = !tørr && fs.existsSync(flyttetFil) ? JSON.parse(fs.readFileSync(flyttetFil, 'utf8')) : {};
+// Husker hva som er sendt: per side/innlegg/tagg et fingeravtrykk (a) og Ghosts updated_at etter lagring (u).
+// - Er fingeravtrykket likt, hoppes det over uten å spørre Ghost (rask, og fortsetter der en krasjet kjøring stoppet).
+// - Har noen endret saken i Ghost etter forrige synk (updated_at er ikke lenger u), blir den IKKE overskrevet.
+const sendtFil = path.join(tilstandDir, `sendt-${vert}.json`);
+const sendt = tørr ? {} : lesJson(sendtFil, path.join(root, 'ghost', `.flyttet-${vert}.json`));
 const avtrykk = (data) => crypto.createHash('sha256').update(JSON.stringify(data)).digest('hex').slice(0, 20);
+const forrigeAvtrykk = (x) => (typeof x === 'string' ? x : x?.a);
 let hoppetOver = 0;
+const endret = [];
+const konflikter = [];
 
 async function lagre(type, data, valg = {}) {
   const nøkkel = `${type}/${data.slug}`;
   const a = avtrykk({ data, valg });
-  if (!tørr && !altPåNytt && !bareNye && flyttet[nøkkel] === a) { hoppetOver++; return data; }
+  if (!tørr && !altPåNytt && !bareNye && forrigeAvtrykk(sendt[nøkkel]) === a) { hoppetOver++; return data; }
   // Ghost kan svare 500 eller 409 når serveren er presset. Da venter vi, slår opp på nytt og prøver igjen.
   for (let forsøk = 1; ; forsøk++) {
     try {
       const r = await lagreEn(type, data, valg);
-      if (!tørr) { flyttet[nøkkel] = a; fs.writeFileSync(flyttetFil, JSON.stringify(flyttet, null, 1)); }
+      // Ved konflikt huskes fingeravtrykket også, så samme konflikt ikke meldes hver gang. Endres filen i repoet, sjekkes den på nytt.
+      if (!tørr && r && r.konflikt) { sendt[nøkkel] = { ...(typeof sendt[nøkkel] === 'object' ? sendt[nøkkel] : {}), a, konflikt: true }; skrivJson(sendtFil, sendt); }
+      else if (!tørr && r) { sendt[nøkkel] = { a, u: r.updated_at }; skrivJson(sendtFil, sendt); }
       return r;
     } catch (e) {
       if (![409, 500, 503].includes(e.status) || forsøk >= 4) throw e;
@@ -206,19 +230,31 @@ async function lagreEn(type, data, { erstattInnhold = true } = {}) {
     logg(`  · ${type}/${data.slug}`);
     return data;
   }
+  const nøkkel = `${type}/${data.slug}`;
   const finnes = await finn(type, data.slug);
   const q = type === 'tags' ? undefined : { source: 'html' };
   if (finnes) {
-    if (bareNye) { logg(`  = ${type}/${data.slug} (finnes, hoppet over)`); return finnes; }
+    if (bareNye) { logg(`  = ${nøkkel} (finnes, hoppet over)`); return finnes; }
+    // Ikke overskriv det Audun har endret i Ghost. Gjelder sider og innlegg, ikke tagger.
+    if (type !== 'tags' && !tving) {
+      const f = sendt[nøkkel];
+      const iGhost = `endret i Ghost ${finnes.updated_at.slice(0, 16).replace('T', ' ')}`;
+      const grunn = !f ? 'finnes i Ghost, men er ikke sendt herfra før'
+        : f.konflikt ? (f.u ? iGhost : 'finnes i Ghost, men er ikke sendt herfra før')
+        : (typeof f === 'object' && f.u && f.u !== finnes.updated_at) ? iGhost : null;
+      if (grunn) { logg(`  ! ${nøkkel}: ${grunn}. Ikke overskrevet.`); konflikter.push(`${nøkkel} (${grunn})`); return { ...finnes, konflikt: true }; }
+    }
     const ny = { ...data, updated_at: finnes.updated_at };
     if (!erstattInnhold) delete ny.html;
-    if (type !== 'tags' && finnes.status === 'published' && ny.status === 'draft') ny.status = 'published';
+    // Status (publisert/utkast) bestemmes i Ghost. Synken endrer bare innholdet.
+    if (type !== 'tags') ny.status = finnes.status;
     const r = await api.put(`/${type}/${finnes.id}/`, { [type]: [ny] }, q);
-    logg(`  ✎ ${type}/${data.slug}`);
+    logg(`  ✎ ${nøkkel}`); endret.push(`✎ ${nøkkel}`);
     return r[type][0];
   }
-  const r = await api.post(`/${type}/`, { [type]: [data] }, q);
-  logg(`  + ${type}/${data.slug}`);
+  const nyData = type !== 'tags' && !publiserNye ? { ...data, status: 'draft' } : data;
+  const r = await api.post(`/${type}/`, { [type]: [nyData] }, q);
+  logg(`  + ${nøkkel}${nyData.status === 'draft' ? ' (utkast)' : ''}`); endret.push(`+ ${nøkkel}${nyData.status === 'draft' ? ' (utkast)' : ''}`);
   return r[type][0];
 }
 
@@ -281,8 +317,11 @@ async function innstillinger() {
     if (n && n.name !== 'KI-posten') await api.put(`/newsletters/${n.id}/`, { newsletters: [{ name: 'KI-posten', description: 'Det viktigste som skjer med KI, forklart enkelt. Hver morgen.' }] });
   }, 'Navnet på nyhetsbrevet', 'Gi det navnet «KI-posten» i Ghost: Settings → Newsletters.');
   if (tørr) { fs.writeFileSync(path.join(tørrDir, 'innstillinger.json'), JSON.stringify(settings, null, 1)); return; }
-  await kreverStab(() => api.put('/settings/', { settings }), 'Innstillingene (tittel, språk nb, tidssone, menyer)',
+  const a = avtrykk(settings);
+  if (!altPåNytt && forrigeAvtrykk(sendt['innstillinger']) === a) { hoppetOver++; return; }
+  const ok = await kreverStab(async () => { await api.put('/settings/', { settings }); return true; }, 'Innstillingene (tittel, språk nb, tidssone, menyer)',
     'Sett dem i Ghost: Settings → General (tittel, beskrivelse, språk «nb», tidssone Europe/Oslo) og Settings → Navigation (se ghost/README.md).');
+  if (ok) { sendt['innstillinger'] = { a }; skrivJson(sendtFil, sendt); endret.push('✎ innstillinger'); }
 }
 
 // ---------- Tagger ----------
@@ -441,8 +480,15 @@ async function ruter() {
   fs.writeFileSync(rFil, lagRuter());
   fs.writeFileSync(oFil, lagOmdirigeringer());
   if (tørr) return;
-  await kreverStab(() => api.lastOpp('/settings/routes/yaml/', 'routes', rFil), 'routes.yaml', 'Last opp ghost/routes.yaml i Ghost: Settings → Labs → Routes → Upload routes file.');
-  await kreverStab(() => api.lastOpp('/redirects/upload/', 'redirects', oFil), 'Omdirigeringene', 'Last opp ghost/redirects.yaml i Ghost: Settings → Labs → Redirects → Upload redirects file.');
+  for (const [nøkkel, fil, sti, felt, hva, hjelp] of [
+    ['ruter', rFil, '/settings/routes/yaml/', 'routes', 'routes.yaml', 'Last opp ghost/routes.yaml i Ghost: Settings → Labs → Routes → Upload routes file.'],
+    ['omdirigeringer', oFil, '/redirects/upload/', 'redirects', 'Omdirigeringene', 'Last opp ghost/redirects.yaml i Ghost: Settings → Labs → Redirects → Upload redirects file.'],
+  ]) {
+    const a = avtrykk(fs.readFileSync(fil, 'utf8'));
+    if (!altPåNytt && forrigeAvtrykk(sendt[nøkkel]) === a) { hoppetOver++; continue; }
+    const ok = await kreverStab(async () => { await api.lastOpp(sti, felt, fil); return true; }, hva, hjelp);
+    if (ok) { sendt[nøkkel] = { a }; skrivJson(sendtFil, sendt); endret.push(`✎ ${nøkkel}`); }
+  }
 }
 
 // ---------- Kjør ----------
@@ -450,6 +496,16 @@ const tid = Date.now();
 logg(tørr ? 'Tørrkjøring: ingenting sendes til Ghost.' : `Ghost: ${GHOST_URL}`);
 forfatter = await hentForfatter();
 
+// Temaet lastes bare opp når noe i ghost/tema/ (eller lag-tema.mjs) er endret siden forrige gang.
+const temaAvtrykk = () => {
+  const h = crypto.createHash('sha256');
+  const gå = (d) => fs.readdirSync(d, { withFileTypes: true }).sort((x, y) => x.name.localeCompare(y.name)).forEach((e) => {
+    const f = path.join(d, e.name); if (e.isDirectory()) gå(f); else h.update(path.relative(root, f)).update(fs.readFileSync(f));
+  });
+  gå(path.join(root, 'ghost', 'tema')); h.update(fs.readFileSync(path.join(root, 'ghost', 'lag-tema.mjs')));
+  return h.digest('hex').slice(0, 20);
+};
+if (arg['med-tema'] && !tørr && !altPåNytt && forrigeAvtrykk(sendt.tema) === temaAvtrykk()) { hoppetOver++; arg['med-tema'] = false; }
 if (arg['med-tema'] && !tørr) {
   const zip = path.join(root, 'ghost', 'bygg', 'ki-lappen-tema.zip');
   if (!fs.existsSync(zip)) { console.error('Finner ikke temaet. Kjør npm run ghost:tema først.'); process.exit(1); }
@@ -459,31 +515,57 @@ if (arg['med-tema'] && !tørr) {
   await api.put(`/themes/${navn}/activate/`);
   const feil = r.themes[0].errors || r.themes[0].gscan?.errors || [];
   logg(`  ✓ ${navn} er lastet opp og aktivert${feil.length ? ` (${feil.length} feil fra gscan)` : ''}`);
+  sendt.tema = { a: temaAvtrykk() }; skrivJson(sendtFil, sendt); endret.push('✎ temaet');
 }
 
-if (bare === 'fil') {
-  const p = innlegg.find((x) => x.fil === enFil);
-  const k = alleKurs.find((x) => x.leksjoner.some((l) => l.fil === enFil));
-  if (p) await blogginnlegg(p);
-  else if (k) { const rekke = kursRekke(); await leksjon(k, k.leksjoner.find((l) => l.fil === enFil), rekke.indexOf(k)); }
-  else { console.error(`Fant ikke ${arg.fil} blant leksjonene eller blogginnleggene.`); process.exit(1); }
+// Hva skal sendes? Uten --mål: alt (eller --bare=kurs|blogg). Med --mål: bare det som er nevnt.
+const rekke = kursRekke();
+const plan = { innstillinger: false, ruter: false, tagger: false, om: false, kurs: new Set(), leksjoner: new Set(), blogg: new Set() };
+const heltKurs = (k) => { plan.kurs.add(k.id); for (const l of k.leksjoner) plan.leksjoner.add(l.fil); };
+if (!målListe.length) {
+  if (bare === 'alt') plan.innstillinger = true;
+  if (bare === 'alt' || bare === 'kurs') { plan.ruter = plan.tagger = plan.om = true; rekke.forEach(heltKurs); }
+  if (bare === 'alt' || bare === 'blogg') innlegg.forEach((p) => plan.blogg.add(p.fil));
 } else {
-  if (bare === 'alt') await innstillinger();
-  if (bare === 'alt' || bare === 'kurs') {
-    await ruter(); // først, så kurssidene får riktig oppsett med en gang
-    await tagger();
-    logg('Kurs og workshops');
-    const rekke = kursRekke();
-    for (const [i, k] of rekke.entries()) await kursside(k, i);
-    logg('Leksjoner og steg');
-    for (const [i, k] of rekke.entries()) for (const l of k.leksjoner) await leksjon(k, l, i);
-    await omSiden();
-  }
-  if (bare === 'alt' || bare === 'blogg') {
-    logg('Blogginnlegg');
-    for (const p of innlegg) await blogginnlegg(p);
+  for (const m of målListe) {
+    const fil = path.resolve(root, m);
+    const rel = path.relative(innhold, fil).split(path.sep);
+    if (m === 'alt') { plan.innstillinger = plan.ruter = plan.tagger = plan.om = true; rekke.forEach(heltKurs); innlegg.forEach((p) => plan.blogg.add(p.fil)); }
+    else if (m === 'kurs') { plan.tagger = true; rekke.forEach(heltKurs); }
+    else if (m === 'blogg' || m === 'ki-posten') innlegg.forEach((p) => plan.blogg.add(p.fil));
+    else if (['innstillinger', 'ruter', 'tagger', 'om'].includes(m)) plan[m] = true;
+    else if (kursMap[m]) { plan.tagger = true; heltKurs(kursMap[m]); }
+    else if (m.includes('/') && kursMap[m.split('/')[0]] && !m.startsWith('innhold')) {
+      const [kid, lid] = m.split('/'); const l = kursMap[kid].leksjoner.find((x) => x.id === lid);
+      if (!l) { console.error(`Fant ikke leksjonen ${m}.`); process.exit(1); }
+      plan.leksjoner.add(l.fil);
+    } else if (rel[0] === 'blogg' && innlegg.some((p) => p.fil === fil)) plan.blogg.add(fil);
+    else if (rel[0] === 'kurs' && kursMap[rel[1]]) {
+      const k = kursMap[rel[1]]; const l = k.leksjoner.find((x) => x.fil === fil);
+      if (l) plan.leksjoner.add(fil); else { plan.kurs.add(k.id); plan.tagger = true; } // kurs.yml o.l. → kurssiden
+    } else if (rel[0] === 'nettsted.yml') { plan.innstillinger = plan.ruter = plan.om = true; }
+    else if (rel[0] === 'media') { /* bildene sendes sammen med sidene som bruker dem */ }
+    else { console.error(`Skjønner ikke målet «${m}». Bruk et kurs (f.eks. claude), kurs/leksjon, en fil under innhold/, blogg, om, innstillinger, ruter eller alt.`); process.exit(1); }
   }
 }
+
+if (plan.innstillinger) await innstillinger();
+if (plan.ruter) await ruter(); // før kurssidene, så de får riktig oppsett med en gang
+if (plan.tagger) await tagger();
+if (plan.kurs.size) { logg('Kurs og workshops'); for (const [i, k] of rekke.entries()) if (plan.kurs.has(k.id)) await kursside(k, i); }
+if (plan.leksjoner.size) { logg('Leksjoner og steg'); for (const [i, k] of rekke.entries()) for (const l of k.leksjoner) if (plan.leksjoner.has(l.fil)) await leksjon(k, l, i); }
+if (plan.om) await omSiden();
+if (plan.blogg.size) { logg('KI-posten'); for (const p of innlegg) if (plan.blogg.has(p.fil)) await blogginnlegg(p); }
+
+// Oppsummering for GitHub (vises på kjøringen)
+if (process.env.GITHUB_STEP_SUMMARY && !tørr) {
+  const linjer = ['## Synk til Ghost', '', endret.length ? endret.map((x) => `- ${x}`).join('\n') : 'Ingenting nytt å sende.', ''];
+  if (hoppetOver) linjer.push(`${hoppetOver} uendret, hoppet over.`, '');
+  if (konflikter.length) linjer.push('### Ikke overskrevet (endret i Ghost)', 'Kjør med «tving» hvis versjonen i repoet skal vinne.', '', ...konflikter.map((x) => `- ${x}`), '');
+  if (manuelt.length) linjer.push('### Må gjøres for hånd', '', ...manuelt.map((x) => `- ${x}`), '');
+  fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, linjer.join('\n'));
+}
 if (hoppetOver) logg(`Hoppet over ${hoppetOver} som ikke var endret siden forrige kjøring (bruk --alt-på-nytt for å sende alt).`);
+if (konflikter.length) logg(`\n${konflikter.length} ble ikke overskrevet fordi de er endret i Ghost (bruk --tving for å overskrive):\n- ${konflikter.join('\n- ')}`);
 logg(`Ferdig på ${Math.round((Date.now() - tid) / 1000)} sekunder.`);
 if (manuelt.length) logg(`\nDette må gjøres for hånd (eller kjør på nytt med en Staff access token, se ghost/README.md):\n- ${manuelt.join('\n- ')}`);

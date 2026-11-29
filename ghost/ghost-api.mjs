@@ -22,7 +22,7 @@ export function ghost({ url, key, versjon = 'v6.0' }) {
   // Pause før hvert kall, så en liten server ikke får for mye på en gang. Kallene går alltid ett om gangen.
   // GHOST_PAUSE = sekunder mellom kall (standard 0.5). Opplastinger venter dobbelt så lenge.
   const pause = Math.max(0, Number(process.env.GHOST_PAUSE ?? 0.5)) * 1000;
-  async function kall(metode, sti, { json, form, query } = {}) {
+  async function kall(metode, sti, { json, form, query, råTekst = false } = {}) {
     if (pause) await new Promise((r) => setTimeout(r, form ? pause * 2 : pause));
     const q = query ? '?' + new URLSearchParams(query) : '';
     const headers = { Authorization: `Ghost ${token(key)}`, 'Accept-Version': versjon };
@@ -49,12 +49,14 @@ export function ghost({ url, key, versjon = 'v6.0' }) {
         e.status = res.status;
         throw e;
       }
+      if (råTekst) return tekst;
       return tekst ? JSON.parse(tekst) : {};
     }
   }
   return {
     kall,
     get: (sti, query) => kall('GET', sti, { query }),
+    hentTekst: (sti, query) => kall('GET', sti, { query, råTekst: true }),
     post: (sti, json, query) => kall('POST', sti, { json, query }),
     put: (sti, json, query) => kall('PUT', sti, { json, query }),
     async lastOpp(sti, felt, fil, ekstra = {}) {

@@ -1,0 +1,46 @@
+name: Sikkerhetskopi av Ghost
+
+# Henter alt innhold fra Ghost (kilappen.no) og lagrer det i ghost/backup/ i repoet, hver natt.
+# Da ligger også det Audun lager eller endrer direkte i Ghost i Git, med full historikk.
+# Medlemmer, e-postadresser og brukerkontoer tas ikke med. Se ghost/backup.mjs.
+on:
+  schedule:
+    - cron: '17 2 * * *'   # 03:17 norsk vintertid
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ghost-backup
+  cancel-in-progress: false
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    env:
+      GHOST_URL: ${{ vars.GHOST_URL || 'https://kilappen.no' }}
+      GHOST_ADMIN_API_KEY: ${{ secrets.GHOST_ADMIN_API_KEY }}
+      GHOST_PAUSE: '1'
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+      - name: Hent fra Ghost
+        run: node ghost/backup.mjs
+      - name: Lagre i repoet
+        run: |
+          set -euo pipefail
+          git add ghost/backup
+          git diff --cached --quiet && { echo "Ingen endringer i Ghost siden sist."; exit 0; }
+          git diff --cached --stat | tail -1
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Sikkerhetskopi av Ghost $(date -u +%F) [skip ci]"
+          for i in 1 2 3 4; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          echo "::error::Fikk ikke lagret sikkerhetskopien i repoet."; exit 1

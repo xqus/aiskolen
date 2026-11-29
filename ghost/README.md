@@ -69,7 +69,7 @@ Nøkkelen skal **aldri** inn i repoet eller i en chat. Du kan bruke den på to m
 
 **A. Med GitHub Actions (enklest, du trenger ikke noe på egen maskin):**
 1. GitHub → repoet → **Settings → Secrets and variables → Actions → New repository secret**. Navn: `GHOST_ADMIN_API_KEY`, verdi: tokenen.
-2. **Actions → Flytt til Ghost → Run workflow.** Velg gjerne «Tørrkjøring» først for å se at alt ser riktig ut.
+2. Det er alt. **Synk til Ghost** går av seg selv ved hver push til main (se under).
 Adressen er `https://kilappen.no`. Vil du teste mot en annen adresse, legg inn variabelen `GHOST_URL` under *Variables* i samme meny.
 
 **B. Fra din egen maskin:** kopier `ghost/.env.eksempel` til `ghost/.env` i din egen klone av repoet og fyll inn. Filen finnes bare hos deg, git tar den aldri med:
@@ -79,18 +79,39 @@ GHOST_URL=https://ny.kilappen.no
 GHOST_ADMIN_API_KEY=6512…:a1b2…
 ```
 
-## Flytte innholdet
+## Synk mellom GitHub og Ghost
+
+Repoet er kilden for det Claude lager, og Ghost er der du publiserer og retter. Tre GitHub-flyter holder dem i takt:
+
+| Flyt | Når | Hva |
+|---|---|---|
+| **Synk til Ghost** (`ghost-flytt.yml`) | Ved push til main som endrer `innhold/` eller `ghost/tema/`. Kan også startes for hånd. | Sender bare det som er endret siden forrige synk: kurssider, leksjoner, steg, KI-posten, Om-siden, bilder, innstillinger, ruter og temaet. |
+| **Sikkerhetskopi av Ghost** (`ghost-backup.yml`) | Hver natt kl. 03:17. Kan også startes for hånd. | Henter alt innhold fra Ghost til `ghost/backup/`, også det du har laget eller endret i Ghost. |
+| **KI-posten til Ghost** (`ghost-utkast.yml`) | Når morgenoppgaven pusher et nytt innlegg til en `claude/…`-gren. | Lager innlegget som utkast i Ghost. |
+
+**Reglene for synken:**
+- Det som ikke er endret, hoppes over uten å spørre Ghost. Hva som er sendt, huskes i `ghost/tilstand/` (committes av flyten). Krasjer en kjøring, fortsetter neste der den stoppet.
+- **Det du har endret i Ghost blir ikke overskrevet.** Har en side eller et innlegg fått en ny `updated_at` i Ghost etter forrige synk, hoppes den over, og oppsummeringen på kjøringen sier hvilke. Skal versjonen i repoet vinne, start flyten for hånd med målet og «tving».
+- Nye sider og innlegg blir **utkast**. Du publiserer dem i Ghost. Status (publisert/utkast) endres aldri på noe som finnes fra før.
+- Ghost kan svare 500 eller 503 når serveren er presset. Da venter skriptet og prøver igjen.
+
+**Starte for hånd** (Actions → Synk til Ghost → Run workflow). Feltet «mål» tar en komma-liste:
+`claude` (et helt kurs) · `claude/07-minne` (én leksjon) · `innhold/blogg/2026-11-29-x.md` (én fil) · `blogg` · `om` · `innstillinger` · `ruter` · `kurs` · `alt`. Tomt betyr alt som er endret.
+
+**Sikkerhetskopien** ligger i `ghost/backup/`: én JSON-fil per innlegg (`innlegg/`) og side (`sider/`) med HTML og Lexical, pluss `tagger.json`, `innstillinger.json`, `routes.yaml`, `redirects.yaml` og bilder du har lastet opp i Ghost (`filer/`). Bilder som kommer fra `innhold/media/`, ligger der fra før og kopieres ikke. Medlemmer, e-postadresser og brukerkontoer tas ikke med, siden repoet er offentlig. Merk at utkast i Ghost også havner i den offentlige sikkerhetskopien. Git-historikken gir deg alle tidligere versjoner.
+
+**Fra egen maskin:**
 
 ```bash
 npm ci
-npm run ghost:sjekk                       # pakker temaet og sjekker det med gscan
-npm run ghost:flytt -- --tørrkjøring      # viser hva som ville blitt sendt (ghost/bygg/tørrkjøring/)
-npm run ghost:flytt -- --med-tema         # laster opp temaet og flytter alt
+npm run ghost:sjekk                                  # pakker temaet og sjekker det med gscan
+npm run ghost:flytt -- --tørrkjøring                 # viser hva som ville blitt sendt (ghost/bygg/tørrkjøring/)
+npm run ghost:flytt -- --med-tema                    # sender det som er endret, også temaet
+npm run ghost:flytt -- --mål=claude/07-minne --tving # én leksjon, også om den er endret i Ghost
+npm run ghost:backup                                 # sikkerhetskopi til ghost/backup/
 ```
 
-Kallene går ett om gangen med en liten pause imellom (`GHOST_PAUSE`, sekunder, standard 0.5. I GitHub-flyten velger du pausen når du starter den, standard 1). Første gang tar det noen minutter, fordi alle bildene og GIF-ene lastes opp. Skriptet husker dem i `ghost/.bildekart-<vert>.json`, så neste gang går det fort. Du kan kjøre det så ofte du vil: det som finnes, oppdateres. Endringer du har gjort i Ghost blir da overskrevet. Vil du unngå det, bruk `--bare-nye`.
-
-Andre valg: `--bare=kurs`, `--bare=blogg`, `--fil=innhold/blogg/2026-11-29-x.md` (ett innlegg eller én leksjon) og `--utkast` (nye blogginnlegg som utkast).
+Andre valg: `--alt-på-nytt` (send selv om det ikke er endret), `--publiser-nye` (nye sider og innlegg publiseres med en gang), `--bare-nye` (bare lag det som mangler). Kallene går ett om gangen med en pause imellom (`GHOST_PAUSE`, sekunder, standard 0.5, i GitHub-flyten 1).
 
 Temaet alene kan også lastes opp for hånd: Settings → Design & branding → Change theme → Upload theme → `ghost/bygg/ki-lappen-tema.zip`.
 
@@ -118,16 +139,10 @@ SEO tar Ghost seg av: `canonical`, Open Graph og Twitter-kort (delingsbildene la
 ## Bytte over
 
 1. Test alt på testadressen.
-2. Sett `url` i Ghost til `https://kilappen.no` og kjør `npm run ghost:flytt` en gang til, slik at lenkene i innholdet peker riktig.
+2. Sett `url` i Ghost til `https://kilappen.no` og kjør Synk til Ghost for hånd med «send på nytt», slik at lenkene i innholdet peker riktig.
 3. Pek DNS for kilappen.no til Ghost-serveren.
 4. Den statiske siden kan ligge i ro på statichost som reserve til du er sikker.
 
 ## Den daglige bloggjobben
 
-Den planlagte oppgaven lager i dag en PR med et Markdown-innlegg, og en release publiserer det. Forslaget er å beholde PR-en som «godkjenning», men la en GitHub Action sende innlegget til Ghost når PR-en merges:
-
-1. Legg `GHOST_URL` og `GHOST_ADMIN_API_KEY` (en integrasjonsnøkkel holder) inn som hemmeligheter i GitHub.
-2. Bytt release-steget i `.github/workflows/blogg-release.yml` med `node ghost/flytt.mjs --fil=innhold/blogg/<nytt innlegg>.md`.
-3. Oppgaven trenger ikke endres, siden den fortsatt skriver Markdown og åpner PR.
-
-Alternativt kan oppgaven sende innlegget rett til Ghost som **utkast** (`--utkast`), så godkjenner du det i Ghost i stedet for i GitHub. Da må nøkkelen ligge som hemmelighet i miljøet oppgaven kjører i. Ingen av delene er endret ennå.
+Morgenoppgaven skriver innlegget i `innhold/blogg/` på en `claude/…`-gren, og «KI-posten til Ghost» lager det som utkast i Ghost. Du ser over og publiserer i Ghost. Når innlegget senere kommer på main, rører ikke synken det, fordi det allerede finnes i Ghost og ikke ble sendt av synken. Skal en rettelse fra repoet inn i et slikt innlegg, start synken for hånd med filen som mål og «tving».
