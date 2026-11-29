@@ -254,5 +254,24 @@
     ],
   };
 
+  const verktoy = (ui, innhold, meny) => H(ui, `<div style="display:flex;align-items:center;gap:6px;margin-bottom:12px"><b style="font-size:16px">Gloseøving</b><span class="knapp lys" data-id="tittelmeny" style="padding:2px 9px">⌄</span><span class="knapp" style="margin-left:auto">Share</span></div><div class="kort" style="height:270px;text-align:center">${innhold}</div>${meny || ''}`, 'artifacts');
+  const glose = '<div style="font-size:12px;color:#7A8591;margin-top:20px">Poeng: 3</div><div style="font-family:\'Bricolage Grotesque\',Inter;font-weight:800;font-size:34px;margin:18px 0">katt</div><div class="felt" style="width:200px;margin:0 auto;min-height:34px"></div><div style="margin-top:12px"><span class="knapp">Sjekk</span></div>';
+  const feil = '<div style="margin-top:60px;color:#E36B4B;font-weight:700">⚠ Noe gikk galt</div><div style="font-family:monospace;font-size:12px;color:#4A5764;margin:8px 0 16px">poeng is not defined</div><span class="knapp" data-id="fiks">Try fixing with Claude</span>';
+  R['04-sma-verktoy'] = {
+    skjermer: {
+      feil: (ui) => verktoy(ui, feil),
+      fikset: (ui) => verktoy(ui, glose),
+      meny: (ui) => verktoy(ui, glose, ui.meny(330, 46, [{ id: 'installer', t: 'Install as app' }])),
+      ferdig: (ui) => verktoy(ui, glose) + '<div class="kort" style="position:absolute;right:20px;bottom:16px;font-size:13px;font-weight:700;border-color:#2F8A5F;color:#2F8A5F">✓ Gloseøving er lagt til som app</div>',
+    },
+    steg: [
+      { skjerm: 'feil', pek: 'fiks', tekst: 'Feilmelding? Trykk <b>Try fixing with Claude</b>' },
+      { skjerm: 'fikset', tekst: 'Claude retter feilen, og verktøyet virker igjen', utenNummer: true, hold: 2 },
+      { skjerm: 'fikset', pek: 'tittelmeny', tekst: 'Bonus på PC og Mac: åpne menyen ved tittelen' },
+      { skjerm: 'meny', pek: 'installer', tekst: 'Velg <b>Install as app</b> (beta)' },
+      { skjerm: 'ferdig', tekst: 'Nå har verktøyet eget ikon på maskinen din', utenNummer: true, hold: 2.6 },
+    ],
+  };
+
   window.CFG = R[window.OPPSKRIFT];
 })();

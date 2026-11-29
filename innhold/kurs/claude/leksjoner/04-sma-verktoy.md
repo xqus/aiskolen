@@ -46,6 +46,8 @@ Du kan lage slike verktøy i alle abonnement. Med betalt abonnement kan et verkt
 
 **Bonus på PC og Mac (beta):** I Claude-appen for Mac og Windows kan du gjøre et verktøy om til en egen app med eget ikon. Åpne verktøyet, åpne menyen ved tittelen, og velg **Install as app**. Det virker ikke på nett eller mobil. Appen kan be om tillatelser. Svar **Don't allow** på **Full access to this computer** hvis du ikke vet hvorfor appen trenger det.
 
+![Animasjon: Et verktøy viser feilmeldingen «Noe gikk galt». Brukeren trykker Try fixing with Claude, og gloseøvingen virker igjen. Så åpner brukeren menyen ved tittelen og velger Install as app, og verktøyet blir lagt til som app. Grensesnittet er forenklet.](/media/claude/04-sma-verktoy/klikk-fiks-og-installer.gif)
+
 ## Kopier og prøv
 
 Åpne Claude, lim inn teksten under, og trykk send:
