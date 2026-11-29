@@ -26,8 +26,17 @@ export function ghost({ url, key, versjon = 'v6.0' }) {
     if (json) { headers['Content-Type'] = 'application/json'; body = JSON.stringify(json); }
     if (form) body = form;
     for (let forsok = 1; ; forsok++) {
-      const res = await fetch(base + sti + q, { method: metode, headers, body });
-      if (res.status === 429 && forsok < 5) { await new Promise((r) => setTimeout(r, 2000 * forsok)); continue; }
+      let res;
+      try { res = await fetch(base + sti + q, { method: metode, headers, body }); } catch (e) {
+        if (forsok >= 6) throw e;
+        console.log(`  … ${metode} ${sti} feilet (${e.cause?.code || e.message}), prøver igjen om ${5 * forsok} sekunder`);
+        await new Promise((r) => setTimeout(r, 5000 * forsok)); continue;
+      }
+      // 429 = for mange kall, 502/503/504 = Ghost eller proxyen foran er opptatt eller starter på nytt. Prøv igjen litt senere.
+      if ([429, 502, 503, 504].includes(res.status) && forsok < 6) {
+        console.log(`  … ${metode} ${sti} ga ${res.status}, prøver igjen om ${5 * forsok} sekunder`);
+        await new Promise((r) => setTimeout(r, 5000 * forsok)); continue;
+      }
       const tekst = await res.text();
       if (!res.ok) {
         const e = new Error(`${metode} ${sti} → ${res.status}: ${tekst.slice(0, 500)}`);

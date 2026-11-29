@@ -101,11 +101,16 @@ async function bilde(src) {
   const n = bildekart[src];
   if (n && n.hash === hash) return n.url;
   if (tørr) return `${GHOST_URL || 'https://ghost.example'}/content/images${src}`;
-  const r = await api.lastOpp('/images/upload/', 'file', fil, { purpose: 'image', ref: src });
-  bildekart[src] = { hash, url: r.images[0].url };
+  // GIF-animasjoner lastes opp som filer: Ghost lager da ikke nedskalerte kopier av hver bildeserie,
+  // noe som tar lang tid og kan få en liten server til å gå tom for minne (502).
+  const somFil = /\.(gif|mp4|webm)$/i.test(fil);
+  const r = somFil
+    ? await api.lastOpp('/files/upload/', 'file', fil, { ref: src })
+    : await api.lastOpp('/images/upload/', 'file', fil, { purpose: 'image', ref: src });
+  bildekart[src] = { hash, url: (somFil ? r.files : r.images)[0].url };
   fs.writeFileSync(kartFil, JSON.stringify(bildekart, null, 1));
   logg(`  ↑ ${src}`);
-  return r.images[0].url;
+  return bildekart[src].url;
 }
 
 // ---------- Markdown → HTML som Ghost gjør om til vanlige kort i editoren ----------
