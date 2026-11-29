@@ -29,7 +29,10 @@
  "pages/grunnkurs": "9299908e053b1e9ae082",
  "pages/claude": "99b69a9f7e15ae8afc52",
  "pages/husholdningsregnskap": "c97dc1e308e564ef2b22",
- "pages/styrearbeid": "ea1bbf93bf6d3e7fdd6e",
+ "pages/styrearbeid": {
+  "a": "b8879b45c2d1446ef4f4",
+  "u": "2026-11-29T12:37:12.000Z"
+ },
  "pages/hus-og-hjem": "f2983c99a0411be432c4",
  "pages/bilen": "449bc083e1fffd343a48",
  "pages/sykkelen": "b91e94db90d19f321c41",
@@ -140,5 +143,29 @@
  "posts/2026-11-28-velkommen-til-ki-posten": {
   "a": "5fa7863d350fc3b9637f",
   "u": "2026-11-29T12:26:32.000Z"
+ },
+ "posts/01-lag-styreprosjektet": {
+  "a": "262de22786fa8842721c",
+  "u": "2026-11-29T12:37:27.000Z"
+ },
+ "posts/02-skriv-innkallingen": {
+  "a": "a233545c02902fa15c5a",
+  "u": "2026-11-29T12:37:40.000Z"
+ },
+ "posts/03-fra-stikkord-til-referat": {
+  "a": "aee5c5a683670ccc45dc",
+  "u": "2026-11-29T12:37:50.000Z"
+ },
+ "posts/04-svar-pa-e-post": {
+  "a": "7242032b45a9491d12a2",
+  "u": "2026-11-29T12:37:59.000Z"
+ },
+ "posts/05-lag-arshjulet": {
+  "a": "b601f634e527289e7cae",
+  "u": "2026-11-29T12:38:09.000Z"
+ },
+ "posts/06-skriv-arsberetningen": {
+  "a": "371e18758aa1548a0845",
+  "u": "2026-11-29T12:38:19.000Z"
  }
 }
