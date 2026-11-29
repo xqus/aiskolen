@@ -506,3 +506,49 @@ ns_hero('06-sjekk-og-publiser', 'Sjekk siden og publiser den', 'En nettside på 
         + f'<g transform="translate(1010 100) rotate(35)"><path d="M0-50q30 30 20 80h-40q-10-50 20-80z" fill="{HVIT}" {S}/><circle cx="0" cy="-10" r="10" fill="{IS}" {S}/><path d="M-20 30l-16 20h20M20 30l16 20h-20" fill="{ROGN}" {S}/></g>'
         + boble(960, 280, 2.2))
 print('Skrev bildene til «Nettside med inspirasjon»')
+
+
+# ---------- Stegene i «Bilder til sosiale medier» ----------
+def sm_hero(nr, tittel, desc, innhold, bg=ROGNL):
+    skriv(f'sosiale-medier-bilder/{nr}/hero.svg', bilde(nr, tittel, desc, innhold, bg))
+
+
+def innlegg(x, y, w=120, h=120, fyll=SOLL, tekstlinjer=True, rot=0):
+    return (f'<g transform="rotate({rot} {x + w / 2} {y + h / 2})">' + kort(x, y, w, h, HVIT, 14) + f'<rect x="{x + 10}" y="{y + 10}" width="{w - 20}" height="{h * 0.55}" rx="8" fill="{fyll}"/>'
+            + (linjer(x + 10, y + h * 0.55 + 22, [w - 30, w - 50], 14, GRA, 7) if tekstlinjer else '') + '</g>')
+
+
+def hjerte(x, y, s=1, c=ROGN):
+    return f'<path transform="translate({x} {y}) scale({s})" d="M0-6c-6-12-24-8-24 4 0 12 24 24 24 24s24-12 24-24c0-12-18-16-24-4z" fill="{c}" {S}/>'
+
+
+sm_hero('01-hva-claude-kan-tegne', 'Hva Claude kan tegne, og hva det ikke kan', 'To kolonner. Til venstre, med grønn hake: et innlegg med stor tekst, en karusell med tre ruter og en infografikk med søyler. Til høyre, med en liten kamera-merkelapp: et foto av en kake og et portrett. Boble står i midten.',
+        kort(70, 60, 420, 380, HVIT, 22) + hake(470, 70) + kort(100, 90, 160, 160, SOLL, 14) + tekst(180, 160, 'TIPS', 34, 800, FJORD, 'middle') + tekst(180, 200, 'nr. 1', 24, 700, INK, 'middle')
+        + ''.join(kort(290 + i * 22, 100 + i * 14, 140, 140, c, 12) for i, c in enumerate([IS, LYNG, SOLL]))
+        + kort(100, 280, 360, 130, HVIT, 14) + ''.join(f'<rect x="{130 + i * 70}" y="{390 - h}" width="40" height="{h}" fill="{c}" {S}/>' for i, (h, c) in enumerate([(40, FJORD), (70, MOSE), (90, SOL), (60, ROGN), (100, FJORD)]))
+        + boble(530, 230, 2.2)
+        + kort(690, 60, 420, 380, HVIT, 22)
+        + f'<rect x="720" y="90" width="180" height="180" rx="14" fill="{SOLL}" {S}/><ellipse cx="810" cy="210" rx="60" ry="26" fill="#EAD7B7" {S}/><path d="M760 200q50-80 100 0" fill="{HVIT}" {S}/><circle cx="810" cy="140" r="10" fill="{ROGN}" {S}/>'
+        + f'<rect x="920" y="90" width="160" height="180" rx="14" fill="{IS}" {S}/><circle cx="1000" cy="160" r="34" fill="#C68B67" {S}/><path d="M940 270q0-60 60-60t60 60z" fill="{FJORD}" {S}/>'
+        + f'<g transform="translate(830 320)"><rect width="140" height="80" rx="16" fill="{INK}"/><circle cx="70" cy="40" r="22" fill="{IS}" stroke="{HVIT}" stroke-width="4"/>{tekst(70, 110, "trenger kamera", 18, 700, INK, "middle")}</g>')
+sm_hero('02-referanser-og-budskap', 'Gi referanser og skriv ned budskapet', 'Tre innlegg med hjerter og tall under, der det beste har flest hjerter og en gul stjerne. Ved siden av en gul lapp full av stikkord. Boble leser lappen.',
+        ''.join(innlegg(90 + i * 160, 120, 140, 160, c) + hjerte(130 + i * 160, 320, 0.7) + tekst(160 + i * 160, 330, n, 22, 800) for i, (c, n) in enumerate([(IS, '48'), (SOLL, '212'), (LYNG, '61')]))
+        + gnist(400, 110, 0.9)
+        + f'<g transform="rotate(4 720 240)"><rect x="590" y="100" width="280" height="290" rx="10" fill="{SOLL}" {S}/>' + ''.join(tekst(615, 150 + i * 40, t, 22, 700) for i, t in enumerate(['julekaker!!', 'bestill før 15.', '7 slag', 'glutenfritt også', 'Kari 30 år'])) + '</g>'
+        + boble(930, 230, 2.6))
+sm_hero('03-mange-varianter', 'Be om mange varianter og velg favorittene', 'Et stort rutenett med tolv små innlegg med nummer. To av dem har gul ring og hjerte. Boble holder et forstørrelsesglass.',
+        ''.join(innlegg(90 + (i % 6) * 130, 90 + (i // 6) * 160, 110, 130, [SOLL, IS, LYNG, ROGNL][i % 4], True) + tekst(100 + (i % 6) * 130, 112 + (i // 6) * 160, str(i + 1), 14, 800, INK) for i in range(12))
+        + ''.join(f'<rect x="{82 + (i % 6) * 130}" y="{82 + (i // 6) * 160}" width="126" height="146" rx="18" fill="none" stroke="{SOL}" stroke-width="7"/>' + hjerte(180 + (i % 6) * 130, 94 + (i // 6) * 160, 0.6) for i in [3, 8])
+        + boble(930, 250, 2.4) + f'<g transform="translate(1060 200)"><circle r="34" fill="{HVIT}" {S}/><path d="M24 24l34 34" stroke="{INK}" stroke-width="9" stroke-linecap="round"/></g>')
+sm_hero('04-nar-du-trenger-en-bildemodell', 'Når du trenger en bildemodell', 'Boble sitter ved et bord med en kobling formet som en støpsel, som går til en boks med et lite fjell og en sol, og ut kommer tre fotorealistiske bilder av kaker i en vifte. En liten mynt med «kreditter» ligger ved siden av.',
+        boble(90, 200, 2.4) + f'<path d="M210 290q60 0 80-40" stroke="{INK}" stroke-width="5" fill="none"/><g transform="translate(290 220)"><rect x="-6" y="-20" width="40" height="40" rx="8" fill="{SOL}" {S}/><path d="M34-10h14M34 10h14" {S}/></g>'
+        + f'<rect x="350" y="150" width="200" height="160" rx="22" fill="{FJORD}" {S}/><path d="M380 280l50-60 35 35 25-20 40 45z" fill="{LYNG}" {S}/><circle cx="500" cy="190" r="16" fill="{SOL}" {S}/>'
+        + f'<path d="M560 230h60" {S}/><path d="M612 218l14 12-14 12" {S} fill="none"/>'
+        + ''.join(f'<g transform="rotate({r} {720 + i * 130} 230)">' + kort(660 + i * 130, 140, 130, 170, HVIT, 12) + f'<rect x="{670 + i * 130}" y="150" width="110" height="120" rx="8" fill="{c}"/><ellipse cx="{725 + i * 130}" cy="240" rx="40" ry="16" fill="#E6C79A" {S}/><path d="M{695 + i * 130} 232q30-40 60 0" fill="#C8553D" {S}/></g>' for i, (r, c) in enumerate([(-8, SOLL), (0, ROGNL), (8, IS)]))
+        + f'<g transform="translate(450 390)"><circle r="30" fill="{SOL}" {S}/>{tekst(0, 8, "kr", 20, 800, INK, "middle")}{tekst(50, 8, "kreditter", 20, 700)}</g>')
+sm_hero('05-lag-en-skill', 'Gjør det til en skill du kan bruke igjen', 'Et oppskriftskort merket «Ukens innlegg» med fire punkter, og en pil til en stabel med ferdige innlegg. Boble med kokkelue holder kortet.',
+        f'<g transform="rotate(-4 340 250)">' + kort(170, 90, 340, 300, SOLL, 18) + tekst(200, 140, 'Ukens innlegg', 30, 800, FJORD) + ''.join(hake(215, 185 + i * 50, 14) + linjer(245, 180 + i * 50, [200], 22, INK, 8) for i in range(4)) + '</g>'
+        + f'<path d="M540 250h90" {S}/><path d="M620 236l16 14-16 14" {S} fill="none"/>'
+        + ''.join(innlegg(680 + i * 18, 110 + i * 22, 180, 180, c) for i, c in enumerate([IS, LYNG, ROGNL, SOLL]))
+        + boble(950, 290, 2.4) + f'<g transform="translate(985 300)"><path d="M-10 0q-20-30 10-40 10-20 30-5 25-10 30 15 20 10 0 30z" fill="{HVIT}" {S}/><rect x="-6" y="-6" width="56" height="14" rx="4" fill="{HVIT}" {S}/></g>')
+print('Skrev bildene til «Bilder til sosiale medier»')

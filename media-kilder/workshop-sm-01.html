@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="ds-felles.js"></script><script src="sm-felles.js"></script><script>
+const k = ['<small>BAKERIET</small>5 ting du ikke visste om surdeig <span style="font-family:Inter;font-size:9px">bla →</span>', '<small>1</small>Den kan bli over 100 år gammel', '<small>2</small>Den trenger mat hver dag', '<small>3</small>Den gir sprøere skorpe', '<small>FØLG OSS</small>for flere bakertips'];
+window.CFG = {
+  css: DS.css + SM.css,
+  bildetekst: 'Tekst, tall og lister lager Claude godt, i ditt eget design',
+  type: 'Design', tittel: 'Karusell: surdeig', blokkTid: 0.45,
+  runder: [
+    { modus: 'lim', bruker: 'Lag en karusell på 5 bilder til Instagram (1080 × 1350) i designsystemet vårt. Tema: «5 ting du ikke visste om surdeig» …',
+      svar: ['Her er karusellen. Første bilde har en pil, så folk blar videre.'],
+      art: ['<h1>Karusell: 5 bilder</h1>', '<div style="display:flex;gap:6px;flex-wrap:wrap">' + k.map((h, i) => SM.post({ html: h, bg: ['#E8873A', '#FFF8EC', '#DCE7F1', '#FFF8EC', '#1E4E79'][i], stil: i === 4 ? 'color:#fff' : '', w: 76, h: 96, fs: 12 })).join('') + '</div>',
+        '<div style="font-size:11.5px;color:#4A5764;margin-top:10px">Klikk på en tekst for å endre den. Trykk <b>Export</b> for å laste ned som bilder.</div>'] }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="ds-felles.js"></script><script src="sm-felles.js"></script><script>
+window.CFG = {
+  css: DS.css + SM.css + '.pkt{font-size:12px;margin:4px 0;padding-left:18px;position:relative}.pkt:before{content:"✓";position:absolute;left:0;color:#2F8A5F;font-weight:800}',
+  bildetekst: 'Claude skriver oppskriften. Neste gang starter du rett på stikkordene',
+  type: 'Dokument', tittel: 'Skill: ukens-innlegg', blokkTid: 0.5,
+  runder: [
+    { modus: 'lim', bruker: 'Lag en skill som heter «ukens-innlegg», ut fra det vi har gjort i denne samtalen. Den skal bruke designsystemet vårt …',
+      svar: ['Skillen er lagret. Her er oppskriften den følger.'],
+      art: ['<h1>ukens-innlegg</h1>', '<div class="pkt">Bruk designsystemet «Bakeriet»</div>', '<div class="pkt">Spør om stikkord og format</div>', '<div class="pkt">Lag budskapet i én setning</div>', '<div class="pkt">Vis 12 varianter med nummer, og la brukeren velge</div>', '<div class="pkt">Aldri ekte personer. Spør før Higgsfield brukes</div>'] },
+    { modus: 'skriv', bruker: '/ukens-innlegg lussekatter, lørdag 13. des, 20 kr stk',
+      svar: ['Budskap: «Lussekatter på Luciadagen. 20 kr stykket.» Her er 12 varianter.'],
+      art: ['<h1>12 varianter</h1>', '<div class="ny" style="display:grid;grid-template-columns:repeat(6,1fr);gap:5px">' + [...Array(12)].map((_, i) => SM.post({ nr: i + 1, html: ['Lussekatter', '13. des', '20 kr'][i % 3], bg: ['#FCEFD0', '#E8873A', '#DCE7F1', '#FFF8EC'][i % 4], w: 62, h: 62, fs: 10 })).join('') + '</div>'] },
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

@@ -89,3 +89,7 @@ find ../innhold/media -name '*.siste.png' -delete
 ## Workshopen «Nettside med inspirasjon»
 
 Som over, men med `workshop-ns-NN.html` og `ns-felles.js` (lager landingssiden til «Bakeriet»). Klikk-GIF-en for eksport er oppskriften `ns-eksport` (`ui-ns-eksport.html`).
+
+## Workshopen «Bilder til sosiale medier»
+
+`workshop-sm-NN.html` med `sm-felles.js` (små innlegg i Bakeriets design) og `ds-felles.js`.

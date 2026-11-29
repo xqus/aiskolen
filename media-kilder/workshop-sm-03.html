@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="ds-felles.js"></script><script src="sm-felles.js"></script><script>
+const tekster = ['7 slag julekaker', 'Bestill før 15.12', '7 slag. Én frist.', 'Julekakene er her', 'Sju slag fra Kari', 'Bestill julekaker'];
+const bg = ['#FFF8EC', '#DCE7F1', '#E8873A', '#1E4E79', '#E3EEE7', '#FCEFD0'];
+const rute = (fra) => '<div style="display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin-top:5px">' + [0, 1, 2, 3, 4, 5].map((j) => { const i = fra + j; return SM.post({ nr: i + 1, html: tekster[(i * 5) % 6], bg: bg[(i * 7) % 6], stil: [3].includes((i * 7) % 6) ? 'color:#fff' : '', w: 62, h: 62, fs: 10 }); }).join('') + '</div>';
+window.CFG = {
+  css: DS.css + SM.css,
+  bildetekst: 'Med mange varianter er det nesten alltid en som treffer. Velg med nummer',
+  type: 'Design', tittel: 'Innlegg: julekaker', blokkTid: 0.5,
+  runder: [
+    { modus: 'lim', bruker: 'Lag 12 varianter av et Facebook-innlegg i designsystemet vårt, med budskapet «7 slag julekaker. Bestill før 15. desember.» …',
+      svar: ['Her er 12 varianter med nummer.'], art: ['<h1>12 varianter</h1>', rute(0), rute(6)] },
+    { modus: 'skriv', bruker: 'Nummer 4 og 9, men med fristen større.',
+      svar: ['Her er 4 og 9 med fristen større.'],
+      art: ['<h1>Favorittene, justert</h1>', '<div class="ny" style="display:flex;gap:12px;margin-top:8px">' + SM.post({ nr: '4b', html: '<small>BAKERIET</small>7 slag julekaker<div style="background:#F2C14E;border:2px solid #1B2733;border-radius:6px;padding:3px;margin-top:6px;font-family:Inter;font-size:13px">Bestill før 15. des</div>', bg: '#1E4E79', stil: 'color:#fff', w: 170, h: 120, fs: 20 }) + SM.post({ nr: '9b', html: '<small>BAKERIET</small>Sju slag fra Kari<div style="background:#F2C14E;border:2px solid #1B2733;border-radius:6px;padding:3px;margin-top:6px;font-family:Inter;font-size:13px">Bestill før 15. des</div>', bg: '#FCEFD0', w: 170, h: 120, fs: 20 }) + '</div>'] },
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

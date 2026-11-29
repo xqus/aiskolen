@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="ds-felles.js"></script><script src="sm-felles.js"></script><script>
+const gal = (n) => '<div class="gal" style="grid-template-columns:repeat(3,1fr)">' + [1, 2, 3, 4, 5, 6].slice(0, n).map((i) => `<div class="foto" style="background:${['#FCEFD0', '#F6DDD3', '#FFF8EC', '#E3EEE7', '#FCEFD0', '#DCE7F1'][i - 1]}"><b>${i} · ${i <= 3 ? 'A' : 'B'}</b><i></i></div>`).join('') + '</div>';
+window.CFG = {
+  css: DS.css + SM.css,
+  bildetekst: 'Claude spør om pris først, lager bildene og legger dem i et galleri med nummer',
+  type: 'Design', tittel: 'Galleri: kanelboller', blokkTid: 0.55,
+  runder: [
+    { modus: 'lim', bruker: 'Bruk Higgsfield til å lage 6 bilder til en annonse for kanelbollene våre … Prøv to ulike bildemodeller … Si hva det koster før du starter.',
+      svar: ['Seks bilder koster omtrent 12 kreditter hos Higgsfield. Skal jeg sette i gang?'], art: ['<h1>Galleri</h1><div style="font-size:12px;color:#7A8591">Venter på svar …</div>'] },
+    { modus: 'skriv', bruker: 'Ja, sett i gang.',
+      svar: ['Ferdig. Modell A ga varmest lys. Jeg anbefaler nummer 2.'],
+      art: ['<h1>Galleri: 6 bilder</h1><div style="font-size:11px;color:#4A5764;margin-bottom:6px">Rad 1: modell A · Rad 2: modell B</div>', '<div class="ny">' + gal(6) + '</div>'] },
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>
