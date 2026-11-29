@@ -6,7 +6,7 @@ Audun bestemte 2026-11-29 at voiceover lages med Higgsfield, ikke med egen stemm
 
 | | |
 |---|---|
-| Stemme | *ikke valgt ennå*: velges i første video (se under), og skrives inn her |
+| Stemme | *valgt av Audun 2026-11-29 i Higgsfield*: navn/ID skrives inn her ved første video |
 | Modell i Higgsfield | *fylles inn* |
 | Innstillinger | *fylles inn* (fart, stabilitet, stil) |
 | Språk | norsk bokmål, østnorsk uttale |
@@ -14,7 +14,7 @@ Audun bestemte 2026-11-29 at voiceover lages med Higgsfield, ikke med egen stemm
 
 Når stemmen er valgt, brukes den i **alle** videoer. Bytt bare om Audun ber om det, og oppdater da denne fila.
 
-## Slik velges stemmen (én gang)
+## Hvis stemmen skal byttes
 
 1. Be Claude Code liste stemmene i Higgsfield som kan norsk, og si hva en prøve koster.
 2. Lag den samme prøvesetningen med 3 stemmer:

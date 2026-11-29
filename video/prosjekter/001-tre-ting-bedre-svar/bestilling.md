@@ -10,10 +10,8 @@ Lag prosjektet i prosjekter/2026-11-tre-ting-bedre-svar/. Gjør det i denne rekk
 
 1. Les manus.md og leksjonen den bygger på. Si fra hvis noe i manuset ikke stemmer med leksjonen. Jeg godkjenner manuset.
 
-2. Stemme (bare denne gangen): stemme.md sier at stemmen ikke er valgt ennå.
-   Bruk Higgsfield til å finne stemmer som kan norsk. Si hva en prøve koster.
-   Lag prøvesetningen fra stemme.md med 3 stemmer, og la meg høre dem. STOPP til jeg har valgt.
-   Skriv valget og innstillingene inn i aiskolen/video/stemme.md.
+2. Stemme: jeg har allerede valgt stemmen i Higgsfield. Finn den i oppsettet ditt (navn/ID og innstillinger),
+   og skriv den inn i aiskolen/video/stemme.md hvis den ikke står der. Ikke lag prøver med andre stemmer.
 
 3. Voiceover: si hva hele talen koster først. Lag så én lydfil per rute (7 filer) med uttaleteksten (U:) der den finnes.
    La meg høre alle sammen. STOPP. Lag på nytt bare de rutene jeg ber om.
@@ -37,4 +35,4 @@ Lag prosjektet i prosjekter/2026-11-tre-ting-bedre-svar/. Gjør det i denne rekk
    og commit dem (sammen med stemme.md) til main i aiskolen etter at jeg har sett dem. Ingen videofiler i git.
 ```
 
-**Forventet kostnad:** 3 stemmeprøver + ca. 45 s tale i Higgsfield, og eventuelt musikk. Claude Code sier prisen før hvert steg.
+**Forventet kostnad:** ca. 45 s tale i Higgsfield, og eventuelt musikk. Claude Code sier prisen før hvert steg.
