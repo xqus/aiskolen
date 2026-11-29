@@ -824,8 +824,8 @@
   "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-67.gif"
  },
  "/media/designsystem/03-finn-stilen-med-referanser/hero.svg": {
-  "hash": "2238e100b730",
-  "url": "https://kilappen.no/content/images/2026/11/hero-70.svg"
+  "hash": "abb0d8e2af84",
+  "url": "https://kilappen.no/content/images/2026/11/hero-125.svg"
  },
  "/media/designsystem/03-finn-stilen-med-referanser/kopier-og-prov.gif": {
   "hash": "442e32a71347",
@@ -1178,5 +1178,85 @@
  "/media/deling/ukemeny/05-samle-favorittene.png": {
   "hash": "4f3767cd5d3b",
   "url": "https://kilappen.no/content/images/2026/11/05-samle-favorittene.png"
+ },
+ "/media/hus-og-hjem/01-lag-boligprosjektet/hero.svg": {
+  "hash": "248f9f5b4498",
+  "url": "https://kilappen.no/content/images/2026/11/hero-119.svg"
+ },
+ "/media/hus-og-hjem/01-lag-boligprosjektet/lag-prosjekt.gif": {
+  "hash": "631c4c6a0f7e",
+  "url": "https://kilappen.no/content/files/2026/11/lag-prosjekt-4.gif"
+ },
+ "/media/hus-og-hjem/01-lag-boligprosjektet/kopier-og-prov.gif": {
+  "hash": "fb4eb146af91",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-117.gif"
+ },
+ "/media/deling/hus-og-hjem/01-lag-boligprosjektet.png": {
+  "hash": "112163cf874b",
+  "url": "https://kilappen.no/content/images/2026/11/01-lag-boligprosjektet.png"
+ },
+ "/media/hus-og-hjem/02-vedlikeholdsplan-gjennom-aret/hero.svg": {
+  "hash": "27cf2e44463f",
+  "url": "https://kilappen.no/content/images/2026/11/hero-120.svg"
+ },
+ "/media/hus-og-hjem/02-vedlikeholdsplan-gjennom-aret/kopier-og-prov.gif": {
+  "hash": "40282d67e529",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-118.gif"
+ },
+ "/media/deling/hus-og-hjem/02-vedlikeholdsplan-gjennom-aret.png": {
+  "hash": "dda1af5504a3",
+  "url": "https://kilappen.no/content/images/2026/11/02-vedlikeholdsplan-gjennom-aret.png"
+ },
+ "/media/hus-og-hjem/03-fikse-selv-eller-ringe-fagfolk/hero.svg": {
+  "hash": "e8425d453938",
+  "url": "https://kilappen.no/content/images/2026/11/hero-121.svg"
+ },
+ "/media/hus-og-hjem/03-fikse-selv-eller-ringe-fagfolk/last-opp.gif": {
+  "hash": "3d1ac29f0b87",
+  "url": "https://kilappen.no/content/files/2026/11/last-opp-3.gif"
+ },
+ "/media/hus-og-hjem/03-fikse-selv-eller-ringe-fagfolk/kopier-og-prov.gif": {
+  "hash": "864d59459ede",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-119.gif"
+ },
+ "/media/deling/hus-og-hjem/03-fikse-selv-eller-ringe-fagfolk.png": {
+  "hash": "c5e6da1e48c9",
+  "url": "https://kilappen.no/content/images/2026/11/03-fikse-selv-eller-ringe-fagfolk.png"
+ },
+ "/media/hus-og-hjem/04-sammenlign-tilbud/hero.svg": {
+  "hash": "ecfd425d1179",
+  "url": "https://kilappen.no/content/images/2026/11/hero-122.svg"
+ },
+ "/media/hus-og-hjem/04-sammenlign-tilbud/kopier-og-prov.gif": {
+  "hash": "57e46477502e",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-120.gif"
+ },
+ "/media/deling/hus-og-hjem/04-sammenlign-tilbud.png": {
+  "hash": "15123e645b70",
+  "url": "https://kilappen.no/content/images/2026/11/04-sammenlign-tilbud.png"
+ },
+ "/media/hus-og-hjem/05-budsjett-for-oppussingen/hero.svg": {
+  "hash": "d275664d808c",
+  "url": "https://kilappen.no/content/images/2026/11/hero-123.svg"
+ },
+ "/media/hus-og-hjem/05-budsjett-for-oppussingen/kopier-og-prov.gif": {
+  "hash": "42f31f5881fb",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-121.gif"
+ },
+ "/media/deling/hus-og-hjem/05-budsjett-for-oppussingen.png": {
+  "hash": "eea89281a506",
+  "url": "https://kilappen.no/content/images/2026/11/05-budsjett-for-oppussingen.png"
+ },
+ "/media/hus-og-hjem/06-logg-over-hva-som-er-gjort/hero.svg": {
+  "hash": "074d642b05a4",
+  "url": "https://kilappen.no/content/images/2026/11/hero-124.svg"
+ },
+ "/media/hus-og-hjem/06-logg-over-hva-som-er-gjort/kopier-og-prov.gif": {
+  "hash": "81fb93248e32",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-122.gif"
+ },
+ "/media/deling/hus-og-hjem/06-logg-over-hva-som-er-gjort.png": {
+  "hash": "d6a2312de29a",
+  "url": "https://kilappen.no/content/images/2026/11/06-logg-over-hva-som-er-gjort.png"
  }
 }
