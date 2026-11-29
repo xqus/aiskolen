@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="ds-felles.js"></script><script src="ns-felles.js"></script><script>
+window.CFG = {
+  css: DS.css + NS.css,
+  bildetekst: 'Claude bruker dine egne bilder, og sier fra hvis noe mangler',
+  type: 'Design', tittel: 'Landingsside: Bakeriet', blokkTid: 0.6,
+  runder: [
+    { modus: 'lim', bruker: 'Bruk bildene jeg har lastet opp på landingssiden: kakebildet øverst, de tre små i kakekortene … Skriv alt-tekst til hvert bilde.',
+      svar: ['Bildene er på plass, med alt-tekst.', 'Det mangler et bilde av de glutenfrie kakene. Ta gjerne et av en hel kake ovenfra.'],
+      art: ['<div style="margin-top:4px"></div>', '<div class="ny">' + NS.side({ foto: true, gf: true }) + '</div>', '<div style="font-size:11px;color:#4A5764;margin-top:8px"><b>Alt-tekst toppbilde:</b> Hvit bløtkake med jordbær på et kakefat.</div>'] }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

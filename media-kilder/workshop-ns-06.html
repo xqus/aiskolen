@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="ds-felles.js"></script><script src="ns-felles.js"></script><script>
+window.CFG = {
+  css: DS.css + NS.css,
+  bildetekst: 'Claude går gjennom siden som en designer og retter feilene',
+  type: 'Design', tittel: 'Landingsside: Bakeriet', blokkTid: 0.55,
+  runder: [
+    { modus: 'lim', bruker: 'Gå gjennom landingssiden som en erfaren designer. Sjekk hierarki, avstand, fonter, kontrast og hvordan den ser ut på mobil …',
+      svar: ['Fire funn, viktigst først. Alle er rettet.'],
+      art: ['<h1>Gjennomgang</h1>', '<div class="funn"><b>1.</b> Grå tekst på krem har for lav kontrast. Gjort mørkere.</div>', '<div class="funn"><b>2.</b> «Bestill kake» er for liten på mobil. Gjort større.</div>', '<div class="funn"><b>3.</b> To bilder manglet alt-tekst. Lagt til.</div>', '<div class="funn"><b>4.</b> Ujevn avstand mellom kakekortene. Rettet.</div>',
+        '<div class="ny" style="display:flex;gap:12px;align-items:flex-start;margin-top:8px"><div style="zoom:.55;flex:1">' + NS.side({ foto: true }) + '</div><div style="zoom:.55;width:200px">' + NS.side({ foto: true, utenBilde: true, storKnapp: true, kaker: [['Bursdag', '450 kr']] }) + '</div></div>'] }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

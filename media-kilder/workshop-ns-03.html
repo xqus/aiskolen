@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="ds-felles.js"></script><script src="ns-felles.js"></script><script>
+window.CFG = {
+  css: DS.css + NS.css,
+  bildetekst: 'Claude finner mønstre hos de beste i bransjen, og skriver teksten om',
+  type: 'Design', tittel: 'Landingsside: Bakeriet', blokkTid: 0.6,
+  runder: [
+    { modus: 'skriv', bruker: 'Gjør overskriften mer spennende.',
+      svar: ['Her er et forslag.'], art: [NS.side({ tittel: 'Lås opp en sømløs kakeopplevelse', ingress: 'Opplev magien i hver bit.' })] },
+    { modus: 'lim', bruker: 'Se på nettsidene til fem av de beste bakeriene i Norge. Finn mønstrene i hvordan de skriver … Unngå «sømløs», «lås opp» …',
+      svar: ['Tre mønstre: <b>korte overskrifter med et konkret løfte</b>, <b>pris tidlig</b> og <b>knapper med verb</b>.', 'Jeg har skrevet om toppen etter dem.'],
+      art: [NS.side({ tittel: '<span class="ny">Kaken er klar på lørdag</span>', ingress: 'Bestill innen onsdag. Fra 450 kr.' })] },
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

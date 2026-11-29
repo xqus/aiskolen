@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="ds-felles.js"></script><script src="ns-felles.js"></script><script>
+const mini = (o, l, valgt) => `<div style="flex:1"><div style="font-weight:800;font-size:12px;margin-bottom:3px">${l}${valgt ? ' <span class=\"tag\">Valgt</span>' : ''}</div><div style="zoom:.5;${valgt ? 'outline:6px solid #F2C14E;border-radius:12px' : ''}">${NS.side(o)}</div></div>`;
+window.CFG = {
+  css: DS.css + NS.css,
+  bildetekst: 'Tre varianter side om side gjør det lettere å velge',
+  type: 'Design', tittel: 'Landingsside: varianter', blokkTid: 0.6,
+  runder: [
+    { modus: 'lim', bruker: 'Lag tre varianter av landingssiden, A, B og C, side om side på lerretet. A: stort bilde over hele toppen. B: bilde til høyre. C: ingen bilde …',
+      svar: ['Her er A, B og C.'],
+      art: ['<h1>Tre varianter</h1>', '<div style="display:flex;gap:8px">' + mini({ bildeVenstre: true }, 'A') + mini({}, 'B') + mini({ utenBilde: true }, 'C') + '</div>'] },
+    { modus: 'skriv', bruker: 'Vi tar B, men med kakekortene fra C.',
+      svar: ['Gjort. B er nå hovedversjonen.'],
+      art: ['<h1>Variant B</h1>', '<div class="ny">' + NS.side({ kaker: [['Bursdag', '450 kr'], ['Dåp', '590 kr'], ['Bryllup', '890 kr']] }) + '</div>'] },
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

@@ -330,5 +330,20 @@
     ],
   };
 
+  R['ns-eksport'] = {
+    skjermer: {
+      a: (ui) => artifact(ui, 'Landingsside: Bakeriet', 'Design', '<div style="font-family:Georgia,serif;font-size:24px;font-weight:800">Kaken er klar på lørdag</div><div style="font-size:12px;color:#4A5764;margin:6px 0 10px">Bestill innen onsdag. Fra 450 kr.</div><span class="knapp" style="background:#E8873A;color:#1B2733;border:2px solid #1B2733">Bestill kake</span>'),
+      meny: (ui) => artifact(ui, 'Landingsside: Bakeriet', 'Design', '', ui.meny(300, 60, [{ t: 'Download as .zip' }, { t: 'Export as PDF' }, { id: 'html', t: 'Export as standalone HTML' }, { id: 'sendto', t: 'Send to', pil: true }])),
+      send: (ui) => artifact(ui, 'Landingsside: Bakeriet', 'Design', '', ui.meny(300, 60, [{ t: 'Download as .zip' }, { t: 'Export as PDF' }, { id: 'html', t: 'Export as standalone HTML' }, { id: 'sendto', t: 'Send to', pil: true }]) + ui.meny(530, 190, [{ t: 'Netlify' }, { t: 'Vercel' }, { id: 'wix', t: 'Wix' }, { t: 'Canva' }], 'min-width:150px')),
+      ferdig: (ui) => artifact(ui, 'Landingsside: Bakeriet', 'Design', '<div style="font-family:Georgia,serif;font-size:24px;font-weight:800">Kaken er klar på lørdag</div>') + '<div class="kort" style="position:absolute;right:20px;bottom:16px;font-size:13px;font-weight:700;border-color:#2F8A5F;color:#2F8A5F">✓ bakeriet.html er lastet ned</div>',
+    },
+    steg: [
+      { skjerm: 'a', pek: 'export', tekst: 'Trykk <b>Export</b> oppe til høyre' },
+      { skjerm: 'meny', pek: 'sendto', tekst: '<b>Send to</b> sender siden til en tjeneste, f.eks. Wix' },
+      { skjerm: 'send', pek: 'html', tekst: 'Eller velg <b>Export as standalone HTML</b>' },
+      { skjerm: 'ferdig', tekst: 'Gi filen til den som drifter nettsiden, eller last den opp selv', utenNummer: true, hold: 2.8 },
+    ],
+  };
+
   window.CFG = R[window.OPPSKRIFT];
 })();

@@ -454,3 +454,55 @@ ds_hero('06-lagre-og-gjenbruk', 'Lagre designsystemet og bruk det igjen', 'Et de
         + kort(860, 260, 110, 180, HVIT, 20) + f'<rect x="874" y="280" width="82" height="80" rx="10" fill="{FJORD}" {S}/><circle cx="915" cy="320" r="16" fill="{SOL}" {S}/>' + linjer(874, 378, [80, 60], 18)
         + boble(1010, 330, 2.0) + f'<g transform="translate(1070 430)"><circle r="16" fill="{SOL}" {S}/><path d="M16 0h40M44 0v14M54 0v10" {S} fill="none"/></g>')
 print('Skrev bildene til de avanserte workshopene')
+
+
+# ---------- Stegene i «Nettside med inspirasjon» ----------
+def ns_hero(nr, tittel, desc, innhold, bg=IS):
+    skriv(f'nettside-med-inspirasjon/{nr}/hero.svg', bilde(nr, tittel, desc, innhold, bg))
+
+
+def side(x, y, w=200, h=150, topp=FJORD, bilde_farge=SOLL, rot=0):
+    """En liten nettside: topplinje, overskrift, bilde og knapp."""
+    return (f'<g transform="rotate({rot} {x + w / 2} {y + h / 2})">' + kort(x, y, w, h, HVIT, 14, 4) + f'<path d="M{x} {y + 24}h{w}" {S}/>'
+            + f'<rect x="{x + 14}" y="{y + 38}" width="{w * 0.45}" height="14" rx="5" fill="{INK}"/>' + linjer(x + 14, y + 62, [w * 0.4, w * 0.3], 16, GRA, 8)
+            + f'<rect x="{x + 14}" y="{y + h - 36}" width="{w * 0.3}" height="22" rx="7" fill="{topp}"/>'
+            + f'<rect x="{x + w * 0.56}" y="{y + 36}" width="{w * 0.36}" height="{h - 54}" rx="10" fill="{bilde_farge}" {S}/></g>')
+
+
+def stift(x, y, c=ROGN):
+    return f'<circle cx="{x}" cy="{y}" r="10" fill="{c}" {S}/>'
+
+
+ns_hero('01-samle-sider-du-liker', 'Samle sider du liker', 'Tre skjermbilder av nettsider festet på en oppslagstavle med tegnestifter, og en lapp der det står «Helt øverst, så bilder, så bestill». Boble peker på tavla.',
+        f'<rect x="80" y="50" width="760" height="380" rx="20" fill="{SAND}" {S}/>' + side(120, 90, 200, 150, FJORD, SOLL, -3) + stift(220, 92) + side(350, 80, 200, 150, MOSE, IS, 2) + stift(450, 82, SOL)
+        + side(580, 100, 200, 150, ROGN, LYNG, -2) + stift(680, 102, MOSE)
+        + f'<g transform="rotate(-3 300 340)"><rect x="200" y="280" width="320" height="120" rx="10" fill="{SOLL}" {S}/>{tekst(220, 320, "Helt øverst,", 22, 700)}{tekst(220, 350, "så bilder,", 22, 700)}{tekst(220, 380, "så bestill", 22, 700)}</g>'
+        + boble(900, 260, 2.6))
+ns_hero('02-forklar-malet', 'Forklar målet og hvem siden er for', 'En blink med en pil midt i, merket «Bestill kake», og tre små personer under: en bestemor, en ung far og en kollega. Boble holder pilen.',
+        ''.join(f'<circle cx="420" cy="190" r="{r}" fill="{c}" {S}/>' for r, c in [(140, HVIT), (100, ROGNL), (60, HVIT), (24, ROGN)])
+        + f'<path d="M420 190l220-120" stroke="{INK}" stroke-width="8" stroke-linecap="round"/><path d="M625 60l30-10-8 30" fill="{SOL}" {S}/>'
+        + f'<rect x="330" y="350" width="180" height="40" rx="12" fill="{FJORD}" {S}/>' + tekst(420, 377, 'Bestill kake', 18, 800, HVIT, 'middle')
+        + ''.join(f'<g transform="translate({x} 330)"><circle cx="0" cy="0" r="22" fill="{hud}" {S}/><path d="M-30 70q0-40 30-40t30 40z" fill="{c}" {S}/><circle cx="-7" cy="-2" r="3" fill="{INK}"/><circle cx="7" cy="-2" r="3" fill="{INK}"/></g>' for x, hud, c in [(620, '#F1C7A3', ROGN), (720, '#8D5A3B', MOSE), (820, '#E0AC8A', FJORD)])
+        + boble(940, 150, 2.4))
+ns_hero('03-tekst-som-ikke-hores-ki-skrevet-ut', 'Få tekst som ikke høres KI-skrevet ut', 'To overskrifter side om side. Til venstre «Lås opp en sømløs kakeopplevelse» med rødt kryss. Til høyre «Kaken er klar på lørdag» med grønn hake. Boble holder en rød penn.',
+        kort(80, 120, 380, 220, HVIT, 20) + tekst(110, 190, 'Lås opp en sømløs', 28, 800, '#7A8591') + tekst(110, 228, 'kakeopplevelse', 28, 800, '#7A8591') + linjer(110, 260, [300, 240], 22)
+        + f'<path d="M100 200q130 30 340-10" stroke="{ROGN}" stroke-width="6" fill="none" stroke-linecap="round"/>'
+        + f'<circle cx="455" cy="125" r="22" fill="{ROGN}"/><path d="M446 116l18 18M464 116l-18 18" stroke="#fff" stroke-width="5" stroke-linecap="round"/>'
+        + kort(520, 120, 380, 220, HVIT, 20) + tekst(550, 190, 'Kaken er klar', 32, 800, FJORD) + tekst(550, 230, 'på lørdag', 32, 800, FJORD) + linjer(550, 262, [300, 240], 22) + hake(895, 125)
+        + boble(950, 260, 2.2) + f'<path d="M1040 330l60-70" stroke="{ROGN}" stroke-width="10" stroke-linecap="round"/>')
+ns_hero('04-varianter-og-finpuss', 'Be om varianter og finpuss på lerretet', 'Tre små versjoner av samme nettside side om side, merket A, B og C. Versjon B har en gul ring rundt seg og en grønn hake. Boble peker på B.',
+        ''.join(side(90 + i * 260, 140, 220, 170, FJORD, c) + tekst(200 + i * 260, 360, l, 30, 800, INK, 'middle') for i, (l, c) in enumerate([('A', SOLL), ('B', IS), ('C', LYNG)]))
+        + f'<rect x="336" y="126" width="248" height="198" rx="20" fill="none" stroke="{SOL}" stroke-width="8"/>' + hake(580, 130) + boble(900, 260, 2.6))
+ns_hero('05-legg-til-ekte-bilder', 'Legg til ekte bilder', 'En nettside der bildefeltet øverst er en grå boks med et kryss. En pil fra et kamera og en pil fra et lite bildemodell-ikon peker inn i boksen. Boble holder kameraet.',
+        kort(360, 70, 420, 330, HVIT, 20) + f'<path d="M360 110h420" {S}/>' + f'<rect x="390" y="130" width="360" height="160" rx="12" fill="{GRA}" {S}/><path d="M390 130l360 160M750 130L390 290" stroke="{HVIT}" stroke-width="4"/>'
+        + linjer(390, 312, [260, 200], 20) + f'<rect x="390" y="352" width="110" height="30" rx="8" fill="{FJORD}"/>'
+        + f'<g transform="translate(130 160)"><rect x="0" y="20" width="150" height="100" rx="18" fill="{FJORD}" {S}/><rect x="45" y="0" width="60" height="28" rx="8" fill="{FJORD}" {S}/><circle cx="75" cy="70" r="30" fill="{IS}" {S}/><circle cx="75" cy="70" r="12" fill="{INK}"/></g>'
+        + f'<path d="M290 220h80" {S} fill="none"/><path d="M360 206l16 14-16 14" {S} fill="none"/>'
+        + f'<g transform="translate(860 120)"><rect width="120" height="90" rx="14" fill="{SOLL}" {S}/><path d="M14 76l30-34 22 22 16-14 24 26z" fill="{MOSE}" {S}/><circle cx="90" cy="26" r="10" fill="{SOL}" {S}/></g>'
+        + f'<path d="M850 190l-60 20" {S} fill="none"/><path d="M800 196l-14 16 20 4" {S} fill="none"/>' + boble(900, 300, 2.2))
+ns_hero('06-sjekk-og-publiser', 'Sjekk siden og publiser den', 'En nettside på PC og den samme på mobil, med en sjekkliste ved siden av med fire grønne haker: lesbar, kontrast, mobil, fakta. En rakett letter i hjørnet. Boble holder en sjekkliste.',
+        side(90, 110, 360, 250, FJORD, SOLL) + kort(480, 160, 130, 230, HVIT, 22) + f'<rect x="496" y="190" width="98" height="80" rx="10" fill="{SOLL}" {S}/>' + linjer(496, 286, [90, 70], 18) + f'<rect x="496" y="340" width="98" height="30" rx="8" fill="{FJORD}"/>'
+        + kort(660, 100, 260, 280, HVIT, 20) + ''.join(hake(700, 150 + i * 60, 18) + tekst(735, 158 + i * 60, t, 22, 700) for i, t in enumerate(['Lesbar', 'Kontrast', 'Mobil', 'Fakta']))
+        + f'<g transform="translate(1010 100) rotate(35)"><path d="M0-50q30 30 20 80h-40q-10-50 20-80z" fill="{HVIT}" {S}/><circle cx="0" cy="-10" r="10" fill="{IS}" {S}/><path d="M-20 30l-16 20h20M20 30l16 20h-20" fill="{ROGN}" {S}/></g>'
+        + boble(960, 280, 2.2))
+print('Skrev bildene til «Nettside med inspirasjon»')
