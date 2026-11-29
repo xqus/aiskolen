@@ -56,11 +56,26 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(
 <main id="innhold">
 ${innhold}
 </main>
-<footer class="bunn"><div class="bredde">
-<div><p>${esc(navn)} er gratis. Vi sporer deg ikke og bruker ingen informasjonskapsler. Fremdriften din lagres bare i din egen nettleser.</p>
-<p>Claude er laget av Anthropic, ChatGPT av OpenAI. ${esc(navn)} er uavhengig og ikke laget av noen av dem.</p></div>
-<p><a href="/blogg/">Bloggen</a> · <a href="/blogg/feed.xml">RSS</a> · <a href="/om/">Om ${esc(navn)} og personvern</a></p>
-</div></footer>
+<footer class="bunn">
+<div class="bredde bunn-innhold">
+<section class="bunn-forfatter" aria-label="Hvem står bak">
+${site.blogg_forfatter?.bilde ? `<img src="${esc(site.blogg_forfatter.bilde)}" alt="" width="88" height="88" loading="lazy">` : ''}
+<div><p class="bunn-hei">Hei, jeg er ${esc(site.blogg_forfatter?.navn || navn)}!</p>
+<p>Jeg lager ${esc(navn)} for at alle skal kunne bruke KI trygt og smart, uten fagprat. På bloggen skriver jeg om det viktigste som skjer, hver morgen.</p>
+<p><a href="/blogg/">Les bloggen</a> · <a href="/blogg/feed.xml">Følg med RSS</a></p></div>
+</section>
+<nav class="bunn-lenker" aria-label="Bunnmeny">
+<p class="bunn-tittel">Utforsk</p>
+<ul><li><a href="/#kurs">Kursene</a></li><li><a href="/blogg/">Bloggen</a></li><li><a href="/om/">Om ${esc(navn)}</a></li><li><a href="/om/#personvern">Personvern</a></li></ul>
+</nav>
+<div class="bunn-personvern">
+<p class="bunn-tittel">Ingen sporing</p>
+<p>${esc(navn)} er gratis. Vi sporer deg ikke og bruker ingen informasjonskapsler. Fremdriften din lagres bare i din egen nettleser.</p>
+<p>Claude er laget av Anthropic, ChatGPT av OpenAI. ${esc(navn)} er uavhengig og ikke laget av noen av dem.</p>
+</div>
+</div>
+<div class="bunn-landskap" aria-hidden="true"></div>
+</footer>
 </body>
 </html>
 `;
@@ -333,7 +348,7 @@ ${innlegg.length ? `<section class="blogg-forside"><div class="bredde">
 <ul>${alleKurs.map((k) => `<li><a href="/${k.id}/"><strong>${esc(k.tittel)}</strong></a>: ${esc(k.kort || k.beskrivelse)}</li>`).join('')}</ul>
 <h2>Hvem er kursene for?</h2>
 <p>Alle som vil komme i gang med KI, også deg som aldri har brukt en KI-assistent før. Du trenger ingen tekniske forkunnskaper. Start med grunnkurset, og ta så kurset for verktøyet du bruker.</p>
-<h2>Personvern</h2>
+<h2 id="personvern">Personvern</h2>
 <ul>
 <li>Vi har ingen kontoer, ingen innlogging og ingen nyhetsbrev.</li>
 <li>Vi bruker ingen analyseverktøy, ingen sporing og ingen informasjonskapsler.</li>

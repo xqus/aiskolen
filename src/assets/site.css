@@ -159,9 +159,21 @@ a.kommer, .leksjon-nav .kommer { color: var(--dempet); }
 .kilder a { word-break: break-all; }
 hr { border: 0; border-top: 1px solid var(--linje); margin: 32px 0; }
 
-.bunn { padding: 40px 0 56px; font-size: .95rem; color: var(--dempet); }
-.bunn .bredde { display: flex; flex-wrap: wrap; gap: 8px 32px; justify-content: space-between; }
-.bunn p { margin: .3em 0; max-width: 40em; }
+.bunn { margin-top: 64px; font-size: .95rem; color: var(--dempet); background: var(--papir); }
+.bunn-innhold { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, .7fr) minmax(0, 1fr); gap: 32px 40px; align-items: start; padding-top: 8px; padding-bottom: 32px; }
+.bunn p { margin: .3em 0; }
+.bunn-forfatter { display: flex; gap: 20px; align-items: flex-start; padding: 22px 24px; background: var(--hvit); border: 2px solid var(--blekk); border-radius: var(--radius); box-shadow: 0 6px 0 var(--blekk); color: var(--blekk); }
+.bunn-forfatter img { width: 88px; height: 88px; flex: none; border-radius: 50%; }
+.bunn-forfatter > div { min-width: 0; }
+.bunn-hei { font: 800 1.35rem/1.2 var(--overskrift); letter-spacing: -0.01em; margin-top: 0 !important; }
+.bunn-tittel { font-weight: 700; color: var(--blekk); text-transform: uppercase; letter-spacing: .06em; font-size: .8rem; }
+.bunn-lenker ul { list-style: none; padding: 0; margin: .3em 0 0; display: grid; gap: 6px; }
+.bunn-lenker a { font-weight: 600; }
+.bunn-landskap { height: clamp(120px, 16vw, 220px); background: url(/media/forside/bunn-landskap.svg) center bottom / cover no-repeat; }
+@media (max-width: 820px) {
+  .bunn-innhold { grid-template-columns: 1fr; }
+  .bunn-forfatter { flex-direction: column; }
+}
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } .kort:hover { transform: none; } }
 
