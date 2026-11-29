@@ -14,12 +14,7 @@ const zipFil = path.join(root, 'ghost', 'bygg', 'ki-lappen-tema.zip');
 fs.rmSync(ut, { recursive: true, force: true });
 fs.cpSync(tema, ut, { recursive: true });
 
-// Skrifter (samme som den statiske siden) og faste illustrasjoner
-const fonter = path.join(ut, 'assets', 'fonts');
-fs.mkdirSync(fonter, { recursive: true });
-const fs_ = path.join(root, 'node_modules', '@fontsource');
-for (const w of [400, 600, 700]) fs.copyFileSync(path.join(fs_, 'inter', 'files', `inter-latin-${w}-normal.woff2`), path.join(fonter, `inter-${w}.woff2`));
-fs.copyFileSync(path.join(fs_, 'bricolage-grotesque', 'files', 'bricolage-grotesque-latin-800-normal.woff2'), path.join(fonter, 'bricolage-800.woff2'));
+// Skriftene (Amulya og Synonym fra Fontshare) og logo/maskot ligger i ghost/tema/assets. Her legges bare de faste illustrasjonene til.
 const bilder = path.join(ut, 'assets', 'bilder');
 fs.mkdirSync(bilder, { recursive: true });
 const media = path.join(root, 'innhold', 'media');

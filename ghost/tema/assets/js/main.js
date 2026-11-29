@@ -97,6 +97,24 @@
     }
   }
 
+  // Workshop: faktaboksen blir «lappen» (et førerkort) med Boble, og «Du bruker» blir små merkelapper
+  var bildeMappe = ((document.currentScript && document.currentScript.src) || '').replace(/js\/main\.js.*$/, 'bilder/');
+  document.querySelectorAll('dl.ws-fakta').forEach(function (dl) {
+    var kort = document.createElement('div'); kort.className = 'ws-fakta har-boble';
+    kort.innerHTML = '<div class="lappen-hode"><b><span class="l-skilt" aria-hidden="true">L</span>KI-lappen</b><span>Workshop</span></div>';
+    dl.parentNode.insertBefore(kort, dl);
+    dl.className = 'lappen-felt';
+    kort.appendChild(dl);
+    if (bildeMappe) { var img = document.createElement('img'); img.className = 'lappen-boble'; img.alt = ''; img.width = 92; img.height = 92; img.src = bildeMappe + 'boble-lappen.svg'; kort.appendChild(img); }
+    Array.prototype.forEach.call(dl.querySelectorAll('dt'), function (dt) {
+      if (tekstAv(dt) !== 'Du bruker') return;
+      var dd = dt.nextElementSibling; if (!dd) return;
+      var deler = tekstAv(dd).split(/,\s*|\s+og\s+/).filter(Boolean);
+      dd.textContent = ''; dd.className = 'verktoy';
+      deler.forEach(function (d) { var sp = document.createElement('span'); sp.textContent = d; dd.appendChild(sp); });
+    });
+  });
+
   // Kopier-knapper
   document.querySelectorAll('.kopier-knapp').forEach(function (k) {
     k.addEventListener('click', function () {

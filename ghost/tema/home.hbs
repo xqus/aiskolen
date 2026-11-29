@@ -1,23 +1,33 @@
 {{!< default}}
 {{!-- Forsiden. Kursene er Ghost-sider med den interne taggen #kurs, workshopene har #workshop. --}}
-<section class="helt"><div class="bredde">
+<section class="helt helt-a"><div class="bredde">
 <div class="helt-tekst">
-<p class="merke">Gratis · Kurs uten innlogging · Workshops på norsk</p>
+<img class="helt-boble" src="{{asset "bilder/boble-hei.svg"}}" alt="" width="108" height="108">
+<p class="merke"><span class="l-skilt">L</span>Gratis · Kurs uten innlogging · Workshops på norsk</p>
 <h1>{{@custom.overskrift_start}} <span class="uthev">{{@custom.overskrift_uthevet}}</span> {{@custom.overskrift_slutt}}</h1>
 <p class="ingress">{{@site.description}}</p>
 <div class="knapper">
 {{#get "pages" filter="tag:hash-kurs+featured:true" limit="1" as |forste|}}{{#foreach forste}}<a class="knapp" href="{{url}}"><span>Start med {{title}}</span>{{> pil}}</a>{{/foreach}}{{/get}}
 <a class="knapp knapp-sekundar" href="#kurs">Se alle kursene</a>
 </div></div>
+{{!-- KI-posten-spalten: de tre nyeste innleggene (bare det nyeste på mobil). Uten innlegg vises illustrasjonen. --}}
+{{#get "posts" filter="tag:-hash-leksjon+tag:-hash-steg" limit="3" include="tags" as |innlegg|}}{{#if innlegg}}
+<aside class="posten" aria-labelledby="posten-tittel">
+<div class="posten-topp"><b id="posten-tittel">KI-posten</b><span>Nytt hver morgen</span></div>
+<ol>{{#foreach innlegg}}<li><a href="{{url}}">{{#if @first}}<span class="posten-meta"><span class="posten-ny">Nyest</span><time datetime="{{date format="YYYY-MM-DD"}}">{{date format="D. MMMM"}}</time>{{#primary_tag}} · {{name}}{{/primary_tag}}</span>{{else}}<span class="posten-meta"><time datetime="{{date format="YYYY-MM-DD"}}">{{date format="D. MMMM"}}</time>{{#primary_tag}} · {{name}}{{/primary_tag}}</span>{{/if}}<b>{{title}}</b></a></li>{{/foreach}}</ol>
+<div class="posten-knapper">{{#if @site.members_enabled}}{{#if @custom.vis_ki_posten}}{{#unless @member}}<a class="knapp" href="#/portal/signup" data-portal="signup">Få den på e-post</a>{{/unless}}{{/if}}{{/if}}<a class="posten-alle" href="{{@site.url}}/ki-posten/">Alle innleggene</a></div>
+</aside>
+{{else}}
 <img class="helt-bilde" src="{{asset "bilder/helt.svg"}}" alt="" width="520" height="440">
+{{/if}}{{/get}}
 </div></section>
 {{> fordeler}}
 <section class="kursvei" id="kurs"><div class="bredde">
-<div class="kursvei-topp"><div><h2>Velg et kurs</h2><p>Start med grunnkurset. Det gjelder uansett hvilken KI-assistent du bruker. Hvert kurs husker sin egen fremdrift.</p></div></div>
+<div class="kursvei-topp"><div><p class="seksjon-etikett">Kurs · åpne for alle</p><h2>Velg et kurs</h2><p>Start med grunnkurset. Det gjelder uansett hvilken KI-assistent du bruker. Hvert kurs husker sin egen fremdrift.</p></div></div>
 <ul class="kursliste">
 {{#get "pages" filter="tag:hash-kurs" order="published_at asc" limit="100" as |kurs|}}{{#foreach kurs}}{{> kurskort}}{{/foreach}}{{/get}}
 {{#if @custom.kommende_kurs}}<li class="kort-kommer"><div class="kurskort kurskort-senere">
-<div class="kortbilde"><span class="kort-merke">Kommer</span><img class="kortbilde-boble" src="{{asset "bilder/favicon.svg"}}" alt="" width="88" height="88"></div>
+<div class="kortbilde"><span class="kort-merke">Kommer</span><img class="kortbilde-boble" src="{{asset "bilder/boble-titter.svg"}}" alt="" width="88" height="88"></div>
 <div class="kort-tekst"><p class="kort-meta">Flere kurs på vei</p><h3>Flere kurs kommer</h3>
 <p class="kort-ingress">For eksempel {{@custom.kommende_kurs}}.{{#if @site.members_enabled}} Meld deg på KI-posten, så får du beskjed når de er klare.{{/if}}</p>
 {{#if @site.members_enabled}}<a class="knapp knapp-sekundar kort-knapp" href="#/portal/signup" data-portal="signup">Få KI-posten</a>{{/if}}</div>
@@ -26,13 +36,7 @@
 </div></section>
 {{#get "pages" filter="tag:hash-workshop" order="published_at asc" limit="6" as |ws|}}{{#if ws}}
 <section class="workshops-forside" id="workshops"><div class="bredde">
-<div class="kursvei-topp"><div><h2>Workshops: lær ved å gjøre</h2><p>Hver workshop er et lite kurs der du bygger noe du faktisk får bruk for, steg for steg. Workshopene krever et gratis medlemskap. Ta gjerne grunnkurset først.</p></div><a class="knapp-lenke" href="{{@site.url}}/workshops/">Alle workshops</a></div>
+<div class="kursvei-topp"><div><p class="seksjon-etikett">Workshops · gratis medlemskap</p><h2>Lær ved å gjøre</h2><p>Hver workshop er et lite kurs der du bygger noe du faktisk får bruk for, steg for steg. Ta gjerne grunnkurset først.</p>{{#unless @member}}<p class="ws-medlemsmerke"><span class="l-skilt">L</span>Stegene krever et gratis medlemskap</p>{{/unless}}</div><a class="knapp-lenke" href="{{@site.url}}/workshops/">Alle workshops</a></div>
 <ul class="wsliste">{{#foreach ws}}{{> wskort}}{{/foreach}}</ul>
-</div></section>
-{{/if}}{{/get}}
-{{#get "posts" filter="tag:-hash-leksjon+tag:-hash-steg" limit="3" include="tags,authors" as |innlegg|}}{{#if innlegg}}
-<section class="blogg-forside"><div class="bredde">
-<div class="kursvei-topp"><div><h2>Nytt fra KI-posten</h2><p>Det viktigste som skjer med KI, forklart enkelt.</p></div><a class="knapp-lenke" href="{{@site.url}}/ki-posten/">Alle innleggene</a></div>
-<ul class="innleggsliste">{{#foreach innlegg}}{{> innleggkort}}{{/foreach}}</ul>
 </div></section>
 {{/if}}{{/get}}
