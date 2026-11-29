@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="felles.css">
+<style>
+ body { width:800px; height:800px; }
+ .flate { width:800px; height:800px; position:relative; background:var(--bg, var(--papir)); }
+ .flate img { position:absolute; width:540px; height:540px; left:118px; top:140px; }
+</style>
+<div class="flate" id="f"><img src="../../../ghost/tema/assets/bilder/merke.svg" alt=""></div>
+<script>const b=new URLSearchParams(location.search).get('bg'); if(b) document.getElementById('f').style.setProperty('--bg', b);</script>

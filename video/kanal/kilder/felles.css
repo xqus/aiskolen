@@ -1,0 +1,6 @@
+@font-face { font-family: Amulya; font-weight: 700; src: url(../../look/fonts/Amulya-Bold.woff2) format('woff2'); }
+@font-face { font-family: Synonym; font-weight: 400; src: url(../../look/fonts/Synonym-Regular.woff2) format('woff2'); }
+:root { --papir:#F7F3EC; --flate:#FFFDF8; --blekk:#1B2733; --demp:#4A5764; --harstrek:#DDD5C8; --fjord:#1E4E79; --fjord-lys:#DCE7F1; --sol:#F2C14E; --sol-lys:#FBEBC0; --mose:#2F8A5F; }
+html, body { margin:0; padding:0; }
+body { background: transparent; }
+img { display:block; }

@@ -15,6 +15,7 @@ Alt som trengs for å lage videoer til KI-lappen på YouTube (lange og Shorts) o
 | [formater.md](formater.md) | YouTube lang, Shorts, Reels, karusell og Stories: mål, lengde og oppbygging |
 | [stemme.md](stemme.md) | Fortellerstemmen: valgt stemme, innstillinger og uttaleliste |
 | [CLAUDE.md](CLAUDE.md) | Instruks til Claude Code (kopieres til arbeidsmappen) |
+| [kanal/](kanal/) | YouTube-kanalen: profilbilde, banner, vannmerke, beskrivelse, lenker, nøkkelord, opplastingsmal og trailer-idé |
 | [prosjekter/](prosjekter/) | Manus, storyboard og bestilling per video (ikke videofilene) |
 | [maler/](maler/) | Manus (lang og kort), storyboard, workshop-trailer, karusell, publisering og ferdige bestillinger |
 | [look/](look/) | CSS med farger, fonter og byggeklosser (`.kl-*`) til HyperFrames |

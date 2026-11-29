@@ -1,0 +1,38 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="felles.css">
+<style>
+ body { width:2560px; height:1440px; }
+ .lerret { position:relative; width:2560px; height:1440px; overflow:hidden; background:var(--papir); color:var(--blekk); font-family:Synonym, sans-serif; }
+ /* Vei med stiplet midtstripe: synlig nederst i stripa på alle skjermer */
+ .vei { position:absolute; left:0; right:0; top:872px; height:150px; background:var(--fjord); border-top:8px solid var(--blekk); border-bottom:8px solid var(--blekk); }
+ .vei::after { content:""; position:absolute; left:0; right:0; top:62px; height:14px;
+   background: repeating-linear-gradient(90deg, var(--sol) 0 90px, transparent 90px 170px); }
+ /* Bakgrunn utenfor stripa (TV) */
+ .himmel { position:absolute; left:0; right:0; top:0; height:872px; background:var(--papir); }
+ .jord { position:absolute; left:0; right:0; top:1030px; bottom:0; background:var(--fjord-lys); }
+ .prikker { position:absolute; inset:0; background-image: radial-gradient(var(--harstrek) 4px, transparent 5px); background-size:56px 56px; opacity:.7; }
+ /* Innhold i trygg sone: x 507–2053, y 508–931 */
+ .innhold { position:absolute; left:507px; width:1546px; top:548px; height:300px; display:flex; align-items:center; justify-content:center; gap:56px; }
+ .merke { width:270px; height:270px; flex:none; }
+ h1 { font-family:Amulya, sans-serif; font-weight:700; font-size:158px; line-height:.95; margin:0; letter-spacing:-0.01em; }
+ .linje { font-size:52px; line-height:1.15; margin:10px 0 0; }
+ .uthev { background: linear-gradient(transparent 55%, var(--sol) 55% 92%, transparent 92%); padding:0 4px; }
+ .lapp { display:inline-block; margin-top:18px; font-size:38px; background:var(--flate); border:5px solid var(--blekk); border-radius:22px; padding:8px 26px 10px; box-shadow:0 7px 0 0 var(--blekk); }
+ .lapp b { font-weight:400; color:var(--fjord); }
+ .figur { position:absolute; }
+</style>
+<div class="lerret">
+ <div class="himmel"><div class="prikker"></div></div>
+ <div class="jord"></div>
+ <div class="vei"></div>
+ <!-- pynt utenfor trygg sone (vises på PC og TV) -->
+ <img class="figur" src="../../figurer/svg/l-skilt.svg" style="left:160px;top:600px;width:300px;height:300px">
+ <img class="figur" src="../../figurer/svg/stempel-tommel.svg" style="left:2130px;top:590px;width:290px;height:290px">
+ <div class="innhold">
+  <img class="merke" src="../../../ghost/tema/assets/bilder/merke.svg" alt="">
+  <div>
+   <h1>KI-lappen</h1>
+   <p class="linje">Lær <span class="uthev">KI på enkel norsk</span>. Én ting om gangen.</p>
+   <span class="lapp">Korte videoer · gratis kurs på <b>kilappen.no</b></span>
+  </div>
+ </div>
+</div>
