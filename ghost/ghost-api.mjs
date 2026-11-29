@@ -37,7 +37,9 @@ export function ghost({ url, key, versjon = 'v6.0' }) {
         await new Promise((r) => setTimeout(r, 15000 * forsok)); continue;
       }
       // 429 = for mange kall, 502/503/504 = Ghost eller proxyen foran er opptatt eller starter på nytt. Prøv igjen litt senere.
-      if ([429, 502, 503, 504].includes(res.status) && forsok < 6) {
+      // 500 på et GET betyr som regel at serveren er overbelastet («cannot read post»), så det prøves også på nytt.
+      // 500 på et PUT/POST prøves ikke her, for endringen kan ha gått gjennom. Det håndteres i flytt.mjs.
+      if (([429, 502, 503, 504].includes(res.status) || (res.status === 500 && metode === 'GET')) && forsok < 6) {
         console.log(`  … ${metode} ${sti} ga ${res.status}, prøver igjen om ${15 * forsok} sekunder`);
         await new Promise((r) => setTimeout(r, 15000 * forsok)); continue;
       }

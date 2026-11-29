@@ -24,6 +24,10 @@ on:
         description: Sekunder pause mellom hvert kall til Ghost (opplastinger venter dobbelt så lenge)
         type: string
         default: '1'
+      alt_pa_nytt:
+        description: Send alt på nytt (ellers hoppes det over som ikke er endret siden forrige vellykkede kjøring)
+        type: boolean
+        default: false
       torrkjoring:
         description: Tørrkjøring (send ingenting, bare vis hva som ville blitt sendt)
         type: boolean
@@ -50,10 +54,12 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
-      # Husker hvilke bilder som allerede er lastet opp, så de ikke lastes opp på nytt hver gang.
+      # Husker hvilke bilder som er lastet opp og hva som er sendt, så neste kjøring hopper over det som ikke er endret.
       - uses: actions/cache/restore@v4
         with:
-          path: ghost/.bildekart-*.json
+          path: |
+            ghost/.bildekart-*.json
+            ghost/.flyttet-*.json
           key: ghost-bildekart-${{ github.run_id }}
           restore-keys: ghost-bildekart-
       - name: Sjekk at nøkkelen finnes
@@ -71,13 +77,16 @@ jobs:
           [ "${{ inputs.hva }}" = "alt" ] && ARGS=""
           ${{ inputs.med_tema }} && ARGS="$ARGS --med-tema"
           ${{ inputs.bare_nye }} && ARGS="$ARGS --bare-nye"
+          ${{ inputs.alt_pa_nytt }} && ARGS="$ARGS --alt-på-nytt"
           ${{ inputs.torrkjoring }} && ARGS="$ARGS --tørrkjøring"
           node ghost/flytt.mjs $ARGS
       # Lagres også når kjøringen feiler, så neste kjøring fortsetter der denne stoppet.
       - uses: actions/cache/save@v4
         if: always() && !inputs.torrkjoring
         with:
-          path: ghost/.bildekart-*.json
+          path: |
+            ghost/.bildekart-*.json
+            ghost/.flyttet-*.json
           key: ghost-bildekart-${{ github.run_id }}
       - uses: actions/upload-artifact@v4
         if: always()

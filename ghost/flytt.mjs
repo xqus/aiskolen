@@ -24,6 +24,8 @@ const innhold = path.join(root, 'innhold');
 const arg = Object.fromEntries(process.argv.slice(2).map((a) => { const [k, ...v] = a.replace(/^--/, '').split('='); return [k, v.length ? v.join('=') : true]; }));
 const tørr = !!(arg['tørrkjøring'] || arg['torrkjoring'] || arg['dry-run']);
 const bareNye = !!arg['bare-nye'];
+// --alt-på-nytt: send alt, også det som ikke er endret siden forrige vellykkede kjøring
+const altPåNytt = !!(arg['alt-på-nytt'] || arg['alt-pa-nytt']);
 const utkast = !!arg.utkast;
 const bare = arg.bare || (arg.fil ? 'fil' : 'alt');
 const enFil = arg.fil ? path.resolve(root, arg.fil) : null;
@@ -164,13 +166,39 @@ function merkelapper(d) {
 }
 
 // ---------- Ghost: finn eller lag ----------
+// Henter bare id, updated_at og status (ikke hele innholdet), så serveren slipper tunge oppslag.
 async function finn(type, slug) {
   try {
-    const r = await api.get(`/${type}/slug/${encodeURIComponent(slug)}/`, type === 'tags' ? undefined : { formats: 'lexical' });
+    const r = await api.get(`/${type}/slug/${encodeURIComponent(slug)}/`, { fields: type === 'tags' ? 'id,slug,updated_at' : 'id,slug,updated_at,status' });
     return r[type][0];
   } catch (e) { if (e.status === 404) return null; throw e; }
 }
-async function lagre(type, data, { erstattInnhold = true } = {}) {
+
+// Husker hva som er sendt (et fingeravtrykk per side/innlegg/tagg) i ghost/.flyttet-<vert>.json.
+// Neste kjøring hopper over alt som ikke er endret, og fortsetter der en kjøring som krasjet stoppet.
+const flyttetFil = kartFil.replace('.bildekart-', '.flyttet-');
+const flyttet = !tørr && fs.existsSync(flyttetFil) ? JSON.parse(fs.readFileSync(flyttetFil, 'utf8')) : {};
+const avtrykk = (data) => crypto.createHash('sha256').update(JSON.stringify(data)).digest('hex').slice(0, 20);
+let hoppetOver = 0;
+
+async function lagre(type, data, valg = {}) {
+  const nøkkel = `${type}/${data.slug}`;
+  const a = avtrykk({ data, valg });
+  if (!tørr && !altPåNytt && !bareNye && flyttet[nøkkel] === a) { hoppetOver++; return data; }
+  // Ghost kan svare 500 eller 409 når serveren er presset. Da venter vi, slår opp på nytt og prøver igjen.
+  for (let forsøk = 1; ; forsøk++) {
+    try {
+      const r = await lagreEn(type, data, valg);
+      if (!tørr) { flyttet[nøkkel] = a; fs.writeFileSync(flyttetFil, JSON.stringify(flyttet, null, 1)); }
+      return r;
+    } catch (e) {
+      if (![409, 500, 503].includes(e.status) || forsøk >= 4) throw e;
+      logg(`  … ${nøkkel} ga ${e.status}, venter ${30 * forsøk} sekunder og prøver igjen`);
+      await new Promise((r) => setTimeout(r, 30000 * forsøk));
+    }
+  }
+}
+async function lagreEn(type, data, { erstattInnhold = true } = {}) {
   if (tørr) {
     const dir = path.join(tørrDir, type); fs.mkdirSync(dir, { recursive: true });
     fs.writeFileSync(path.join(dir, `${data.slug}.json`), JSON.stringify(data, null, 1));
@@ -456,5 +484,6 @@ if (bare === 'fil') {
     for (const p of innlegg) await blogginnlegg(p);
   }
 }
+if (hoppetOver) logg(`Hoppet over ${hoppetOver} som ikke var endret siden forrige kjøring (bruk --alt-på-nytt for å sende alt).`);
 logg(`Ferdig på ${Math.round((Date.now() - tid) / 1000)} sekunder.`);
 if (manuelt.length) logg(`\nDette må gjøres for hånd (eller kjør på nytt med en Staff access token, se ghost/README.md):\n- ${manuelt.join('\n- ')}`);

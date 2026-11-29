@@ -5,3 +5,4 @@ media-kilder/frames/
 ghost/.env
 ghost/.bildekart*.json
 ghost/bygg/
+ghost/.flyttet*.json
