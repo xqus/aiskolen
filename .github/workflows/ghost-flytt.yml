@@ -1,0 +1,80 @@
+name: Flytt til Ghost
+
+# Sender innholdet i innhold/ til Ghost (kilappen.no) med ghost/flytt.mjs.
+# Startes for hånd: Actions → Flytt til Ghost → Run workflow.
+# Trenger hemmeligheten GHOST_ADMIN_API_KEY (Settings → Secrets and variables → Actions).
+# Nøkkelen er en «Staff access token» fra Ghost (Settings → Staff → deg). Den skal aldri inn i repoet.
+on:
+  workflow_dispatch:
+    inputs:
+      hva:
+        description: Hva skal sendes
+        type: choice
+        options: [alt, kurs, blogg]
+        default: alt
+      med_tema:
+        description: Last også opp og aktiver temaet
+        type: boolean
+        default: true
+      bare_nye:
+        description: Hopp over det som finnes i Ghost fra før (ikke overskriv endringer gjort i Ghost)
+        type: boolean
+        default: false
+      torrkjoring:
+        description: Tørrkjøring (send ingenting, bare vis hva som ville blitt sendt)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ghost-flytt
+  cancel-in-progress: false
+
+jobs:
+  flytt:
+    runs-on: ubuntu-latest
+    env:
+      GHOST_URL: ${{ vars.GHOST_URL || 'https://kilappen.no' }}
+      GHOST_ADMIN_API_KEY: ${{ secrets.GHOST_ADMIN_API_KEY }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      # Husker hvilke bilder som allerede er lastet opp, så de ikke lastes opp på nytt hver gang.
+      - uses: actions/cache@v4
+        with:
+          path: ghost/.bildekart-*.json
+          key: ghost-bildekart-${{ github.run_id }}
+          restore-keys: ghost-bildekart-
+      - name: Sjekk at nøkkelen finnes
+        if: ${{ !inputs.torrkjoring }}
+        run: |
+          if [ -z "$GHOST_ADMIN_API_KEY" ]; then
+            echo "::error::Mangler hemmeligheten GHOST_ADMIN_API_KEY. Legg den inn under Settings → Secrets and variables → Actions."
+            exit 1
+          fi
+      - name: Pakk temaet
+        run: npm run ghost:tema
+      - name: Flytt innholdet
+        run: |
+          ARGS="--bare=${{ inputs.hva }}"
+          [ "${{ inputs.hva }}" = "alt" ] && ARGS=""
+          ${{ inputs.med_tema }} && ARGS="$ARGS --med-tema"
+          ${{ inputs.bare_nye }} && ARGS="$ARGS --bare-nye"
+          ${{ inputs.torrkjoring }} && ARGS="$ARGS --tørrkjøring"
+          node ghost/flytt.mjs $ARGS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ghost-flytting
+          path: |
+            ghost/bygg/ki-lappen-tema.zip
+            ghost/routes.yaml
+            ghost/redirects.yaml
+            ghost/bygg/tørrkjøring/
+          if-no-files-found: ignore

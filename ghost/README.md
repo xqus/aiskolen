@@ -45,7 +45,14 @@ Ny leksjon rett i Ghost: lag et innlegg, gi det slug `16-noe`, legg kurs-taggen 
    Vil du heller bruke en vanlig integrasjon (Settings → Integrations → Add custom integration → *Admin API key*), går innhold og tema fint, men innstillinger, `routes.yaml` og `redirects.yaml` må du laste opp selv. Skriptet sier fra om hva.
 3. **Profilen din** i Ghost (Settings → Staff): navn «Audun», slug `audun`, bio og profilbilde (avataren ligger i `innhold/media/forfatter/audun.svg`, eller bruk PNG-en fra Claude Design). Bunnen av sidene og bylinen i bloggen henter herfra.
 
-Nøkkelen skal **aldri** inn i repoet. Legg den i `ghost/.env`, som git ignorerer:
+Nøkkelen skal **aldri** inn i repoet eller i en chat. Du kan bruke den på to måter:
+
+**A. Med GitHub Actions (enklest, du trenger ikke noe på egen maskin):**
+1. GitHub → repoet → **Settings → Secrets and variables → Actions → New repository secret**. Navn: `GHOST_ADMIN_API_KEY`, verdi: tokenen.
+2. **Actions → Flytt til Ghost → Run workflow.** Velg gjerne «Tørrkjøring» først for å se at alt ser riktig ut.
+Adressen er `https://kilappen.no`. Vil du teste mot en annen adresse, legg inn variabelen `GHOST_URL` under *Variables* i samme meny.
+
+**B. Fra din egen maskin:** kopier `ghost/.env.eksempel` til `ghost/.env` i din egen klone av repoet og fyll inn. Filen finnes bare hos deg, git tar den aldri med:
 
 ```
 GHOST_URL=https://ny.kilappen.no
