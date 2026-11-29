@@ -1,0 +1,22 @@
+# Workshop: et lite, praktisk kurs med små steg. Se README («Workshops»).
+type: workshop
+tittel: "Styrearbeid i borettslaget eller foreningen"
+kort: "Få hjelp til innkallinger, referater, årsberetning og svar til beboere eller medlemmer, med vedtektene alltid for hånden."
+beskrivelse: "En gratis, praktisk workshop på norsk: bruk Claude i styrearbeidet. Lag et styreprosjekt med vedtekter og husordensregler, og få hjelp til innkallinger, referater, årsberetning og årshjul."
+rekkefølge: 11
+forutsetter: [grunnkurs]
+kopier_tekst: Kopier og lim inn i Claude
+bilde: /media/workshops/styrearbeid.svg
+for_hvem: "sitter i styret i et borettslag, sameie, idrettslag eller en forening"
+resultat: "Et styreprosjekt med vedtektene, maler for innkalling og referat, og et årshjul for styret"
+bruker: [Prosjekter, Filer, Dokumenter]
+krever: "Alle abonnement. Bare Team og Enterprise kan dele prosjektet med resten av styret."
+tid: ca. 30 minutter
+# Stegene som ikke er skrevet ennå, i rekkefølge. Fjern et steg herfra når leksjonen finnes.
+kommer:
+  - "Lag styreprosjektet med vedtekter og husordensregler"
+  - "Skriv innkallingen til styremøtet"
+  - "Fra stikkord til ferdig referat"
+  - "Svar på e-post fra beboere og medlemmer"
+  - "Lag årshjulet for styret"
+  - "Skriv årsberetningen"

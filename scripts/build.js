@@ -43,10 +43,12 @@ const alleKurs = fs.readdirSync(kursDir)
       });
     k.antallKommer = Object.values(k.kommer || {}).reduce((n, v) => n + [].concat(v || []).length, 0);
     k.planlagt = k.leksjoner.length + k.antallKommer;
+    // Workshops (type: workshop i kurs.yml) er praktiske kurs med små steg. De vises i en egen seksjon og på /workshops/.
+    k.erWorkshop = k.type === 'workshop';
     return k;
   })
   .sort((a, b) => (a.rekkefølge ?? 99) - (b.rekkefølge ?? 99) || a.id.localeCompare(b.id));
-for (const k of alleKurs) if (['om', 'media', 'assets', 'fonts', 'blogg'].includes(k.id)) feil.push(`innhold/kurs/${k.id}: kurs-id-en «${k.id}» er reservert`);
+for (const k of alleKurs) if (['om', 'media', 'assets', 'fonts', 'blogg', 'workshops'].includes(k.id)) feil.push(`innhold/kurs/${k.id}: kurs-id-en «${k.id}» er reservert`);
 const kursMap = Object.fromEntries(alleKurs.map((k) => [k.id, k]));
 const finnes = (kursId, lid) => !!kursMap[kursId]?.leksjoner.some((l) => l.id === lid);
 
@@ -136,14 +138,15 @@ function render(leksjon) {
 }
 
 // ---------- Validering ----------
-const påkrevd = ['nummer', 'nivå', 'tittel', 'slug', 'lesetid', 'sist_sjekket', 'kilder'];
+const påkrevd = ['nummer', 'tittel', 'slug', 'lesetid', 'sist_sjekket', 'kilder'];
 function valider(l, r) {
   const kurs = kursMap[l.kursId];
   const hvor = `innhold/kurs/${l.kursId}/leksjoner/${l.fil}`;
   for (const k of påkrevd) if (l.data[k] === undefined || l.data[k] === '') feil.push(`${hvor}: mangler «${k}» i frontmatter`);
+  if (!kurs.erWorkshop && l.data.nivå === undefined) feil.push(`${hvor}: mangler «nivå» i frontmatter`);
   if (l.data.slug && !l.id.endsWith(l.data.slug)) feil.push(`${hvor}: slug «${l.data.slug}» stemmer ikke med filnavnet`);
   if (Number(l.data.nummer) !== Number(l.id.slice(0, 2))) feil.push(`${hvor}: nummer ${l.data.nummer} stemmer ikke med filnavnet`);
-  if (!kurs.nivåer?.[l.data.nivå]) feil.push(`${hvor}: ukjent nivå ${l.data.nivå} (se innhold/kurs/${l.kursId}/kurs.yml)`);
+  if (!kurs.nivåer?.[l.data.nivå] && !(kurs.erWorkshop && l.data.nivå === undefined)) feil.push(`${hvor}: ukjent nivå ${l.data.nivå} (se innhold/kurs/${l.kursId}/kurs.yml)`);
   const hero = l.data.media?.forsidebilde;
   if (!hero) feil.push(`${hvor}: mangler media.forsidebilde`);
   const alle = [...r.env.bilder];
@@ -191,10 +194,11 @@ const kursFarger = ['#FCEFD0', '#DCE7F1', '#E3EEE7'];
 const delingsbilder = [{ fil: 'forside.png', overlinje: 'Gratis, norske nettkurs i KI', tittel: site.overskrift?.replace(/\*/g, '') || site.nettsted, farge: '#FCEFD0' }];
 alleKurs.forEach((k, i) => {
   const farge = kursFarger[i % kursFarger.length];
-  delingsbilder.push({ fil: `${k.id}.png`, overlinje: 'Gratis kurs', tittel: k.tittel, under: `${k.planlagt} korte leksjoner`, farge });
-  for (const l of k.leksjoner) delingsbilder.push({ fil: `${k.id}/${l.id}.png`, overlinje: `${k.tittel} · Leksjon ${l.data.nummer}`, tittel: l.data.tittel, under: l.data.lesetid, farge });
+  delingsbilder.push({ fil: `${k.id}.png`, overlinje: k.erWorkshop ? 'Gratis workshop' : 'Gratis kurs', tittel: k.tittel, under: `${k.planlagt} ${k.erWorkshop ? 'små steg' : 'korte leksjoner'}`, farge });
+  for (const l of k.leksjoner) delingsbilder.push({ fil: `${k.id}/${l.id}.png`, overlinje: `${k.tittel} · ${k.erWorkshop ? 'Steg' : 'Leksjon'} ${l.data.nummer}`, tittel: l.data.tittel, under: l.data.lesetid, farge });
 });
 for (const p of innlegg) delingsbilder.push({ fil: `blogg/${p.id}.png`, overlinje: `Bloggen · ${new Date(p.id.slice(0, 10) + 'T12:00:00Z').toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}`, tittel: String(p.data.tittel || ''), farge: '#DCE7F1' });
+delingsbilder.push({ fil: 'workshops.png', overlinje: 'Workshops', tittel: 'Lær KI ved å gjøre noe ekte', under: 'Små steg, ett prosjekt du får bruk for', farge: '#E3EEE7' });
 delingsbilder.push({ fil: 'blogg.png', overlinje: 'Bloggen', tittel: 'Nytt om KI, forklart enkelt', under: 'Nye funksjoner, lover og regler, sikkerhet og svindel', farge: '#DCE7F1' });
 // Gir adressen til delingsbildet, eller det nærmeste som finnes (leksjon → kurs → forside).
 const delingsbilde = (...kandidater) => {
@@ -217,6 +221,10 @@ for (const kurs of alleKurs) {
     valider(l, r);
     return { ...l, ...r };
   });
+  if (kurs.erWorkshop) {
+    for (const k of ['kort', 'for_hvem', 'resultat', 'bruker', 'krever', 'bilde']) if (!kurs[k]) feil.push(`innhold/kurs/${kurs.id}/kurs.yml: workshopen mangler «${k}»`);
+    if (kurs.bilde && !fs.existsSync(path.join(innhold, kurs.bilde))) feil.push(`innhold/kurs/${kurs.id}/kurs.yml: finner ikke ${kurs.bilde}`);
+  }
   for (const f of [].concat(kurs.forutsetter || [])) if (!kursMap[f]) feil.push(`innhold/kurs/${kurs.id}/kurs.yml: forutsetter ukjent kurs «${f}»`);
   const ls = kurs.leksjoner;
   ls.forEach((l, i) => {
@@ -244,6 +252,7 @@ innlegg.forEach((p, i) => {
 skriv('blogg/index.html', layout.bloggliste({ innlegg, site, siteUrl, bilde: bloggBilde }));
 skriv('blogg/feed.xml', layout.rss({ innlegg: innlegg.slice(0, 30), site, siteUrl }));
 
+skriv('workshops/index.html', layout.workshops({ alleKurs, site, siteUrl, bilde: delingsbilde('workshops.png', 'forside.png') }));
 skriv('index.html', layout.forside({ alleKurs, site, siteUrl, bilde: delingsbilde('forside.png'), innlegg: innlegg.slice(0, 3) }));
 skriv('delingsbilder.json', JSON.stringify(delingsbilder, null, 1));
 const mangler = delingsbilder.filter((b) => !fs.existsSync(path.join(innhold, 'media', 'deling', b.fil)));
@@ -272,7 +281,7 @@ if (siteUrl) {
   const dato = (d) => { const t = d instanceof Date ? d : new Date(d); return Number.isNaN(t.getTime()) ? '' : t.toISOString().slice(0, 10); };
   const nyest = (ls) => ls.map((l) => dato(l.data.sist_sjekket)).filter(Boolean).sort().pop() || '';
   const bloggDato = (p) => dato(p.data.oppdatert || p.data.dato);
-  const urls = [['/', nyest(alleKurs.flatMap((k) => k.leksjoner))], ['/om/', ''],
+  const urls = [['/', nyest(alleKurs.flatMap((k) => k.leksjoner))], ['/om/', ''], ['/workshops/', nyest(alleKurs.filter((k) => k.erWorkshop).flatMap((k) => k.leksjoner))],
     ...(innlegg.length ? [['/blogg/', bloggDato(innlegg[0])], ...innlegg.map((p) => [`/blogg/${p.id}/`, bloggDato(p)])] : [['/blogg/', '']]),
     ...alleKurs.flatMap((k) => [[`/${k.id}/`, nyest(k.leksjoner)], ...k.leksjoner.map((l) => [`/${k.id}/${l.id}/`, dato(l.data.sist_sjekket)])])];
   skriv('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, d]) => `  <url><loc>${siteUrl}${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`);
@@ -281,5 +290,5 @@ if (siteUrl) {
 // ---------- Rapport ----------
 for (const a of advarsler) console.warn(`Advarsel: ${a}`);
 for (const f of feil) console.error(`Feil: ${f}`);
-console.log(`Bygget ${alleKurs.length} kurs med ${alleKurs.map((k) => `${k.leksjoner.length} (${k.id})`).join(' og ')} leksjon(er) og ${innlegg.length} blogginnlegg til dist/ med ${feil.length} feil og ${advarsler.length} advarsler.`);
+console.log(`Bygget ${alleKurs.filter((k) => !k.erWorkshop).length} kurs og ${alleKurs.filter((k) => k.erWorkshop).length} workshops med ${alleKurs.filter((k) => k.leksjoner.length).map((k) => `${k.leksjoner.length} (${k.id})`).join(', ')} leksjon(er) og ${innlegg.length} blogginnlegg til dist/ med ${feil.length} feil og ${advarsler.length} advarsler.`);
 if (feil.length && strict) process.exit(1);

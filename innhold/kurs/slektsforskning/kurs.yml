@@ -1,0 +1,22 @@
+# Workshop: et lite, praktisk kurs med små steg. Se README («Workshops»).
+type: workshop
+tittel: "Slektsforskning: finn røttene dine"
+kort: "Les gammel håndskrift, finn frem i kildene og samle slekta i en oversikt du kan dele med familien."
+beskrivelse: "En gratis, praktisk workshop på norsk: bruk Claude i slektsforskningen. Få hjelp til å lese gammel håndskrift, finn frem i arkivene, og lag et slektstre og en historie du kan dele."
+rekkefølge: 22
+forutsetter: [grunnkurs]
+kopier_tekst: Kopier og lim inn i Claude
+bilde: /media/workshops/slektsforskning.svg
+for_hvem: "er nysgjerrig på hvor familien kommer fra"
+resultat: "Et slektsprosjekt med det du har funnet, et enkelt slektstre og en kort historie om en av forfedrene"
+bruker: [Prosjekter, Bilder, Nettsøk, Artifacts]
+krever: "Alle abonnement."
+tid: ca. 35 minutter
+# Stegene som ikke er skrevet ennå, i rekkefølge. Fjern et steg herfra når leksjonen finnes.
+kommer:
+  - "Lag slektsprosjektet"
+  - "Les gammel håndskrift fra et bilde"
+  - "Finn frem i arkivene"
+  - "Lag et enkelt slektstre"
+  - "Skriv historien om en av forfedrene"
+  - "Sjekk det du har funnet"

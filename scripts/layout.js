@@ -51,7 +51,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(
 <a class="hopp" href="#innhold">Hopp til innholdet</a>
 <header class="topp"><div class="bredde">
 <a class="logo" href="/">${boble}<span>${esc(navn)}</span></a>
-<nav aria-label="Hovedmeny"><a href="/#kurs">Kursene</a><a href="/blogg/">Blogg</a><a href="/om/">Om ${esc(navn)}</a></nav>
+<nav aria-label="Hovedmeny"><a href="/#kurs">Kursene</a><a href="/workshops/">Workshops</a><a href="/blogg/">Blogg</a><a href="/om/">Om ${esc(navn)}</a></nav>
 </div>${etterTopp}</header>
 <main id="innhold">
 ${innhold}
@@ -121,6 +121,42 @@ function kursvei(kurs) {
 ${kort ? `<ul class="kortliste">${kort}</ul>` : ''}${kommerListe || (kort ? '' : '<p class="kommer-tekst">Leksjonene på dette nivået kommer snart.</p>')}</section>`;
   }).join('\n');
 }
+
+// Workshops: én liste med steg i rekkefølge. Ferdige steg er kort, de som kommer står stiplet med nummer.
+function stegliste(kurs) {
+  const klare = kurs.leksjoner.map((l) => `<li><a class="kort" href="/${kurs.id}/${l.id}/" data-kort="${esc(l.id)}">
+<img src="${esc(l.data.media?.forsidebilde)}" alt="" loading="lazy">
+<span class="kort-tekst"><span class="kort-nr">Steg ${esc(l.data.nummer)} · ${esc(l.data.lesetid)}</span>
+<span class="kort-tittel">${esc(l.data.tittel)}</span>
+<span class="kort-status" data-status></span></span></a></li>`).join('\n');
+  const kommer = Object.values(kurs.kommer || {}).flatMap((v) => [].concat(v || []));
+  const start = kurs.leksjoner.length;
+  const kommerListe = kommer.length ? `<ol class="steg-kommer" start="${start + 1}">${kommer.map((k) => `<li><span class="steg-tittel">${esc(k)}</span></li>`).join('')}</ol>
+<p class="kommer-tekst">${start ? 'Resten av stegene kommer snart.' : 'Denne workshopen er under arbeid. Stegene over er planen.'}</p>` : '';
+  return `<section class="niva-gruppe">${klare ? `<ul class="kortliste">${klare}</ul>` : ''}${kommerListe}</section>`;
+}
+
+// Faktaboks øverst på en workshop-side.
+function workshopFakta(kurs) {
+  const rad = (t, v) => (v ? `<div><dt>${t}</dt><dd>${esc([].concat(v).join(', '))}</dd></div>` : '');
+  return `<dl class="ws-fakta">${rad('For deg som', kurs.for_hvem)}${rad('Du ender med', kurs.resultat)}${rad('Du bruker', kurs.bruker)}${rad('Abonnement', kurs.krever)}${rad('Tid', kurs.tid)}</dl>`;
+}
+
+function workshopKort(k) {
+  const klar = k.leksjoner.length > 0;
+  const status = !klar ? 'Kommer' : k.antallKommer ? `${k.leksjoner.length} av ${k.planlagt} steg klare` : 'Klar';
+  return `<li><article class="wskort${klar ? ' wskort-klar' : ''}" data-kurskort="${esc(k.id)}" data-planlagt="${esc(k.planlagt)}" data-ider="${kursIder(k)}" data-enhet="steg">
+<img src="${esc(k.bilde)}" alt="" loading="lazy" width="1200" height="520">
+<div class="wskort-tekst">
+<p class="wskort-status${klar ? ' klar' : ''}">${esc(status)}</p>
+<h3><a href="/${k.id}/">${esc(k.tittel)}</a></h3>
+<p>${esc(k.kort)}</p>
+<p class="wskort-meta">${esc(k.planlagt)} steg${k.tid ? ` · ${esc(k.tid)}` : ''} · ${esc([].concat(k.bruker || []).join(', '))}</p>
+<div class="fremdrift" data-fremdrift hidden><div class="fremdrift-linje"><span></span></div><p data-fremdrift-tekst></p></div>
+${klar ? `<a class="knapp" href="/${k.id}/${k.leksjoner[0].id}/" data-kurs-knapp><span>Start workshopen</span>${pil}</a>` : `<a class="knapp-lenke" href="/${k.id}/">Se planen</a>`}
+</div></article></li>`;
+}
+const workshopListe = (ws) => `<ul class="wsliste">${ws.map(workshopKort).join('\n')}</ul>`;
 
 const innleggDato = (p) => p.data.dato;
 const kilde = (k) => (typeof k === 'string' ? { url: k, tittel: k.replace(/^https?:\/\//, '').replace(/\/$/, '') } : { url: k.url, tittel: k.tittel || k.url });
@@ -221,24 +257,25 @@ ${stikkord(p).map((s) => `<category>${xml(s)}</category>`).join('')}
 
   leksjon({ l, kurs, site, neste, forrige, siteUrl, bilde }) {
     const d = l.data;
+    const enhet = kurs.erWorkshop ? 'steg' : 'leksjon';
     const hero = d.media?.forsidebilde;
     const kilder = [].concat(d.kilder || []);
     const innhold = `<article class="leksjon bredde-smal" data-kurs="${esc(kurs.id)}" data-leksjon="${esc(l.id)}">
-<p class="leksjon-meta"><a class="kurs-lenke" href="/${esc(kurs.id)}/">${esc(kurs.tittel)}</a><span aria-hidden="true">·</span><span class="niva niva-${esc(d.nivå)}">Nivå ${esc(d.nivå)} · ${esc(kurs.nivåer[d.nivå])}</span><span>Leksjon ${esc(d.nummer)} av ${esc(kurs.planlagt)}</span><span aria-hidden="true">·</span><span>${esc(d.lesetid)}</span></p>
+<p class="leksjon-meta"><a class="kurs-lenke" href="/${esc(kurs.id)}/">${esc(kurs.tittel)}</a><span aria-hidden="true">·</span>${kurs.erWorkshop ? `<span class="niva niva-ws">Workshop</span><span>Steg ${esc(d.nummer)} av ${esc(kurs.planlagt)}</span>` : `<span class="niva niva-${esc(d.nivå)}">Nivå ${esc(d.nivå)} · ${esc(kurs.nivåer[d.nivå])}</span><span>Leksjon ${esc(d.nummer)} av ${esc(kurs.planlagt)}</span>`}<span aria-hidden="true">·</span><span>${esc(d.lesetid)}</span></p>
 <h1>${esc(d.tittel)}</h1>
 ${merkelapper(d)}
 ${l.html}
 <section class="fullfor" aria-live="polite">
-<div><p class="fullfor-tittel">Ferdig med leksjon ${esc(d.nummer)}?</p>
-<p>${neste ? `Neste: ${esc(neste.data.tittel)} · ${esc(neste.data.lesetid)}` : 'Neste leksjon i dette kurset kommer snart.'}</p>
-<p class="fullfort-tekst" hidden>Bra jobbet! Denne leksjonen er merket som fullført.</p></div>
-<button type="button" class="knapp knapp-sol" data-fullfor>Merk leksjonen som fullført</button>
+<div><p class="fullfor-tittel">Ferdig med ${enhet} ${esc(d.nummer)}?</p>
+<p>${neste ? `Neste: ${esc(neste.data.tittel)} · ${esc(neste.data.lesetid)}` : kurs.erWorkshop ? (kurs.antallKommer ? 'Neste steg kommer snart.' : 'Dette var siste steg. Godt jobbet!') : 'Neste leksjon i dette kurset kommer snart.'}</p>
+<p class="fullfort-tekst" hidden>Bra jobbet! ${kurs.erWorkshop ? 'Dette steget' : 'Denne leksjonen'} er merket som fullført.</p></div>
+<button type="button" class="knapp knapp-sol" data-fullfor data-enhet="${enhet}">Merk ${kurs.erWorkshop ? 'steget' : 'leksjonen'} som fullført</button>
 </section>
 <nav class="leksjon-nav" aria-label="Leksjoner">
 ${forrige ? `<a class="forrige" href="/${kurs.id}/${forrige.id}/">← ${esc(forrige.data.tittel)}</a>` : `<a class="forrige" href="/${kurs.id}/">← Til ${esc(kurs.tittel)}</a>`}
 ${neste ? `<a class="neste" href="/${kurs.id}/${neste.id}/">${esc(neste.data.tittel)} →</a>` : `<a class="neste" href="/${kurs.id}/">Til kursoversikten →</a>`}
 </nav>
-<p class="alle-leksjoner"><a class="knapp knapp-sekundar" href="/${kurs.id}/#leksjoner">Se alle leksjonene i ${esc(kurs.tittel)}</a></p>
+<p class="alle-leksjoner"><a class="knapp knapp-sekundar" href="/${kurs.id}/#leksjoner">Se alle ${kurs.erWorkshop ? 'stegene' : 'leksjonene'} i ${esc(kurs.tittel)}</a></p>
 <details class="kilder"><summary>Kilder og sist sjekket</summary>
 <p>Sist sjekket ${datoNorsk(d.sist_sjekket)}.</p>
 <ul>${kilder.map((k) => `<li><a href="${esc(k)}" rel="noopener">${esc(k.replace(/^https?:\/\//, ''))}</a></li>`).join('')}</ul>
@@ -253,7 +290,7 @@ ${neste ? `<a class="neste" href="/${kurs.id}/${neste.id}/">${esc(neste.data.tit
       ...(siteUrl && bilde && { image: siteUrl + bilde }),
       ...(minutter && { timeRequired: `PT${minutter}M` }),
       ...(d.sist_sjekket && { dateModified: isoDato(d.sist_sjekket) }),
-      learningResourceType: 'Leksjon', educationalLevel: 'Nybegynner', isAccessibleForFree: true,
+      learningResourceType: kurs.erWorkshop ? 'Øvelse' : 'Leksjon', educationalLevel: 'Nybegynner', isAccessibleForFree: true,
       position: Number(d.nummer),
       isPartOf: { '@type': 'Course', name: kurs.tittel, ...(siteUrl && { url: `${siteUrl}/${kurs.id}/` }) },
       publisher: utgiver(site, siteUrl),
@@ -264,37 +301,45 @@ ${neste ? `<a class="neste" href="/${kurs.id}/${neste.id}/">${esc(neste.data.tit
 
   kursside({ kurs, kursMap, site, siteUrl, bilde }) {
     const forste = kurs.leksjoner[0];
+    const ws = kurs.erWorkshop;
+    const flertall = ws ? 'stegene' : 'leksjonene';
     const forutsetter = [].concat(kurs.forutsetter || []).map((id) => kursMap[id]).filter(Boolean);
     const innhold = `<section class="helt kurs-helt"><div class="bredde">
 <div class="helt-tekst">
-<p class="merke">Gratis · Ingen innlogging · ${esc(kurs.planlagt)} korte leksjoner</p>
+<p class="merke">${ws ? `<a href="/workshops/">Workshop</a> · Gratis · ${esc(kurs.planlagt)} små steg` : `Gratis · Ingen innlogging · ${esc(kurs.planlagt)} korte leksjoner`}</p>
 <h1>${esc(kurs.tittel)}</h1>
 <p class="ingress">${esc(kurs.beskrivelse)}</p>
 ${forutsetter.length ? `<p class="forutsetter">Ny med KI? Ta gjerne ${forutsetter.map((f) => `<a href="/${f.id}/">${esc(f.tittel)}</a>`).join(' og ')} først.</p>` : ''}
 <div class="knapper">
-${forste ? pilTekst('Start med leksjon 1', `href="/${kurs.id}/${forste.id}/" data-fortsett`) : '<p class="kommer-tekst">De første leksjonene kommer snart.</p>'}
-<a class="knapp knapp-sekundar" href="#leksjoner">Se alle leksjonene</a>
+${forste ? pilTekst(`Start med ${ws ? 'steg' : 'leksjon'} 1`, `href="/${kurs.id}/${forste.id}/" data-fortsett`) : `<p class="kommer-tekst">${ws ? 'Denne workshopen kommer snart.' : 'De første leksjonene kommer snart.'}</p>`}
+<a class="knapp knapp-sekundar" href="#leksjoner">Se alle ${flertall}</a>
 </div></div>
-</div></section>
-<section class="kursvei" id="leksjoner"><div class="bredde" data-kurs="${esc(kurs.id)}" data-planlagt="${esc(kurs.planlagt)}" data-ider="${kursIder(kurs)}">
-<div class="kursvei-topp"><div><h2>Alle leksjonene</h2><p data-fremdrift-tekst>${forste ? 'Start med leksjon 1, så husker nettleseren din hvor langt du har kommet.' : 'Leksjonene kommer snart.'}</p></div>
+${ws && kurs.bilde ? `<img class="helt-bilde" src="${esc(kurs.bilde)}" alt="" width="1200" height="520">` : ''}
+</div>${ws ? `<div class="bredde">${workshopFakta(kurs)}</div>` : ''}</section>
+<section class="kursvei" id="leksjoner"><div class="bredde" data-kurs="${esc(kurs.id)}" data-planlagt="${esc(kurs.planlagt)}" data-ider="${kursIder(kurs)}"${ws ? ' data-enhet="steg"' : ''}>
+<div class="kursvei-topp"><div><h2>Alle ${flertall}</h2><p data-fremdrift-tekst>${forste ? `Start med ${ws ? 'steg' : 'leksjon'} 1, så husker nettleseren din hvor langt du har kommet.` : `${ws ? 'Stegene' : 'Leksjonene'} kommer snart.`}</p></div>
 <div class="fremdrift" data-fremdrift hidden><div class="fremdrift-linje"><span></span></div></div></div>
-${kursvei(kurs)}
+${ws ? stegliste(kurs) : kursvei(kurs)}
 </div></section>`;
     const jsonld = [{
       '@context': 'https://schema.org', '@type': 'Course', name: kurs.tittel, description: kurs.beskrivelse, inLanguage: 'nb',
       ...(siteUrl && { url: `${siteUrl}/${kurs.id}/` }),
       ...(siteUrl && bilde && { image: siteUrl + bilde }),
       isAccessibleForFree: true, educationalLevel: 'Nybegynner',
+      ...(kurs.erWorkshop && { learningResourceType: 'Workshop', teaches: kurs.resultat }),
       provider: utgiver(site, siteUrl),
       offers: { '@type': 'Offer', price: 0, priceCurrency: 'NOK', category: 'Free' },
       hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'Online', courseWorkload: `PT${Math.max(1, kurs.leksjoner.reduce((n, l) => n + (parseInt(l.data.lesetid, 10) || 4), 0))}M` },
       hasPart: kurs.leksjoner.map((l) => ({ '@type': 'LearningResource', name: l.data.tittel, ...(siteUrl && { url: `${siteUrl}/${kurs.id}/${l.id}/` }) })),
     }, brødsmuler(siteUrl, [[site.nettsted, '/'], [kurs.tittel, `/${kurs.id}/`]])];
-    return side({ tittel: `${kurs.tittel}: gratis kurs på norsk`, ogTittel: kurs.tittel, jsonld, beskrivelse: kurs.beskrivelse, site, innhold, kanonisk: `/${kurs.id}/`, siteUrl, bilde, kropp: ' class="forside"' });
+    return side({ tittel: `${kurs.tittel}: gratis ${kurs.erWorkshop ? 'workshop' : 'kurs'} på norsk`, ogTittel: kurs.tittel, jsonld, beskrivelse: kurs.beskrivelse, site, innhold, kanonisk: `/${kurs.id}/`, siteUrl, bilde, kropp: ' class="forside"' });
   },
 
-  forside({ alleKurs, site, siteUrl, bilde, innlegg = [] }) {
+  forside({ alleKurs: alle, site, siteUrl, bilde, innlegg = [] }) {
+    const alleKurs = alle.filter((k) => !k.erWorkshop);
+    const workshops = alle.filter((k) => k.erWorkshop);
+    // Klare workshops først, så de planlagte. Forsiden viser seks.
+    const utvalg = [...workshops].sort((a, b) => (b.leksjoner.length > 0) - (a.leksjoner.length > 0)).slice(0, 6);
     const forste = alleKurs[0];
     const kort = alleKurs.map((k, i) => `<li><article class="kurskort kurskort-${i % 3 + 1}" data-kurskort="${esc(k.id)}" data-planlagt="${esc(k.planlagt)}" data-ider="${kursIder(k)}">
 <div class="kurskort-topp">${k.merke ? `<span class="kurskort-merke">${esc(k.merke)}</span>` : ''}<h3><a href="/${k.id}/">${esc(k.tittel)}</a></h3></div>
@@ -309,7 +354,7 @@ ${kursvei(kurs)}
     const senere = [].concat(site.kommende_kurs || []);
     const innhold = `<section class="helt"><div class="bredde">
 <div class="helt-tekst">
-<p class="merke">Gratis · Ingen innlogging · ${esc(alleKurs.length)} kurs</p>
+<p class="merke">Gratis · Ingen innlogging · ${esc(alleKurs.length)} kurs${workshops.length ? ` og ${esc(workshops.length)} workshops` : ''}</p>
 <h1>${uthev(site.overskrift || site.undertittel)}</h1>
 <p class="ingress">${esc(site.beskrivelse)}</p>
 <div class="knapper">
@@ -328,15 +373,40 @@ ${forste ? pilTekst(`Start med ${forste.tittel.toLowerCase().startsWith('grunnku
 <ul class="kursliste">${kort}
 ${senere.length ? `<li><div class="kurskort kurskort-senere"><h3>Flere kurs kommer</h3><p>For eksempel ${esc(senere.join(', '))}.</p></div></li>` : ''}</ul>
 </div></section>
+${workshops.length ? `<section class="workshops-forside" id="workshops"><div class="bredde">
+<div class="kursvei-topp"><div><h2>Workshops: lær ved å gjøre</h2><p>Hver workshop er et lite kurs der du bygger noe du faktisk får bruk for, steg for steg. Ta gjerne grunnkurset først.</p></div><a class="knapp-lenke" href="/workshops/">Alle ${esc(workshops.length)} workshops</a></div>
+${workshopListe(utvalg)}
+</div></section>` : ''}
 ${innlegg.length ? `<section class="blogg-forside"><div class="bredde">
 <div class="kursvei-topp"><div><h2>Nytt fra bloggen</h2><p>Det viktigste som skjer med KI, forklart enkelt.</p></div><a class="knapp-lenke" href="/blogg/">Alle innleggene</a></div>
 <ul class="innleggsliste">${innlegg.map((p) => innleggKort(p, site)).join('\n')}</ul>
 </div></section>` : ''}`;
     const jsonld = [
       { '@context': 'https://schema.org', '@type': 'WebSite', name: site.nettsted, inLanguage: 'nb', ...(siteUrl && { url: `${siteUrl}/` }), description: site.beskrivelse, publisher: utgiver(site, siteUrl) },
-      { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Kursene', itemListElement: alleKurs.map((k, i) => ({ '@type': 'ListItem', position: i + 1, name: k.tittel, ...(siteUrl && { url: `${siteUrl}/${k.id}/` }) })) },
+      { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Kursene', itemListElement: alle.map((k, i) => ({ '@type': 'ListItem', position: i + 1, name: k.tittel, ...(siteUrl && { url: `${siteUrl}/${k.id}/` }) })) },
     ];
     return side({ site, innhold, kanonisk: '/', siteUrl, bilde, jsonld, kropp: ' class="forside"', ogTittel: site.nettsted });
+  },
+
+  workshops({ alleKurs, site, siteUrl, bilde }) {
+    const ws = alleKurs.filter((k) => k.erWorkshop);
+    const klare = ws.filter((k) => k.leksjoner.length);
+    const kommer = ws.filter((k) => !k.leksjoner.length);
+    const innhold = `<section class="helt kurs-helt"><div class="bredde"><div class="helt-tekst">
+<p class="merke">Workshops · Gratis · Ingen innlogging</p>
+<h1>Lær KI ved å <span class="uthev">gjøre noe ekte</span></h1>
+<p class="ingress">En workshop er et lite kurs med 4 til 8 korte steg. Du bygger noe du får bruk for, som et regnskap, en vedlikeholdsplan eller et spill for familien. Hvert steg tar 3 til 5 minutter, og nettleseren husker hvor langt du har kommet.</p>
+<p class="forutsetter">Ny med KI? Ta gjerne <a href="/grunnkurs/">grunnkurset</a> først. Workshopene bruker Claude, og <a href="/claude/">Claude-kurset</a> forklarer funksjonene grundigere.</p>
+</div>
+<img class="helt-bilde" src="/media/workshops/workshops.svg" alt="" width="1200" height="520">
+</div></section>
+<section class="kursvei"><div class="bredde">
+${klare.length ? `<div class="kursvei-topp"><div><h2>Klare nå</h2></div></div>${workshopListe(klare)}` : ''}
+${kommer.length ? `<div class="kursvei-topp ws-kommer-topp"><div><h2>Kommer snart</h2><p>Planen for hver workshop ligger klar. Trykk på en for å se stegene.</p></div></div>${workshopListe(kommer)}` : ''}
+</div></section>`;
+    const jsonld = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Workshops', itemListElement: ws.map((k, i) => ({ '@type': 'ListItem', position: i + 1, name: k.tittel, ...(siteUrl && { url: `${siteUrl}/${k.id}/` }) })) },
+      brødsmuler(siteUrl, [[site.nettsted, '/'], ['Workshops', '/workshops/']])];
+    return side({ tittel: 'Workshops: lær KI ved å gjøre noe ekte', ogTittel: 'Workshops: lær KI ved å gjøre noe ekte', beskrivelse: 'Gratis, praktiske workshops på norsk. Bruk Claude til regnskap, styrearbeid, hus og hjem, bil, båt, hytte, lekser, spill og hobbyer, steg for steg.', jsonld, site, innhold, kanonisk: '/workshops/', siteUrl, bilde, kropp: ' class="forside"' });
   },
 
   om({ alleKurs, site, siteUrl }) {
@@ -345,7 +415,8 @@ ${innlegg.length ? `<section class="blogg-forside"><div class="bredde">
 <h1>Om ${esc(navn)}</h1>
 <p>${esc(site.beskrivelse)}</p>
 <h2>Kursene</h2>
-<ul>${alleKurs.map((k) => `<li><a href="/${k.id}/"><strong>${esc(k.tittel)}</strong></a>: ${esc(k.kort || k.beskrivelse)}</li>`).join('')}</ul>
+<ul>${alleKurs.filter((k) => !k.erWorkshop).map((k) => `<li><a href="/${k.id}/"><strong>${esc(k.tittel)}</strong></a>: ${esc(k.kort || k.beskrivelse)}</li>`).join('')}</ul>
+${alleKurs.some((k) => k.erWorkshop) ? `<p>I tillegg har vi <a href="/workshops/">workshops</a>: små, praktiske kurs der du bygger noe du får bruk for, som et husholdningsregnskap eller en vedlikeholdsplan for huset.</p>` : ''}
 <h2>Hvem er kursene for?</h2>
 <p>Alle som vil komme i gang med KI, også deg som aldri har brukt en KI-assistent før. Du trenger ingen tekniske forkunnskaper. Start med grunnkurset, og ta så kurset for verktøyet du bruker.</p>
 <h2 id="personvern">Personvern</h2>

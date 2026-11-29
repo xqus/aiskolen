@@ -1,0 +1,21 @@
+# Workshop: et lite, praktisk kurs med små steg. Se README («Workshops»).
+type: workshop
+tittel: "Ferien: planlegg turen sammen med Claude"
+kort: "Finn reisemål som passer alle, lag reiseplan og budsjett, og få en pakkeliste du kan dele med reisefølget."
+beskrivelse: "En gratis, praktisk workshop på norsk: planlegg ferien med Claude. Finn reisemål, sammenlign alternativer med nettsøk, lag dag-for-dag-plan, budsjett og pakkeliste dere kan dele."
+rekkefølge: 21
+forutsetter: [grunnkurs]
+kopier_tekst: Kopier og lim inn i Claude
+bilde: /media/workshops/ferieplanlegging.svg
+for_hvem: "skal på ferie, langhelg eller hyttetur og vil planlegge uten stress"
+resultat: "En reiseplan dag for dag, et feriebudsjett og en delt pakkeliste"
+bruker: [Nettsøk, Research, Artifacts, Deling]
+krever: "Alle abonnement. Research krever betalt abonnement."
+tid: ca. 30 minutter
+# Stegene som ikke er skrevet ennå, i rekkefølge. Fjern et steg herfra når leksjonen finnes.
+kommer:
+  - "Finn reisemål som passer alle"
+  - "Sjekk fakta: priser, åpningstider og regler"
+  - "Reiseplan dag for dag"
+  - "Feriebudsjett"
+  - "Pakkeliste dere kan dele"

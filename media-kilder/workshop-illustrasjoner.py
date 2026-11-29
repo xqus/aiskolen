@@ -1,0 +1,295 @@
+# Lager illustrasjonene til workshopene: ett bilde per workshop (kort og toppbilde),
+# toppbildet til /workshops/ og forsidebildene til stegene i de workshopene som er skrevet.
+# Kjør: python3 media-kilder/workshop-illustrasjoner.py   (skriver til innhold/media/workshops/ og innhold/media/<workshop>/)
+# Stilen er den samme som i kursene: flate former, 4 px strek, Boble, papirbakgrunn (se README).
+import os
+ROT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'innhold', 'media')
+INK, FJORD, IS, SOL, SOLL, MOSE, LYNG, ROGN, ROGNL, HVIT, PAPIR, GRA, SAND = '#1B2733', '#1E4E79', '#DCE7F1', '#F2C14E', '#FCEFD0', '#2F8A5F', '#E3EEE7', '#E36B4B', '#F6DDD3', '#FFFDF8', '#F7F3EC', '#C9D1D9', '#EAE3D6'
+F = 'font-family="Inter, Arial, sans-serif"'
+S = f'stroke="{INK}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"'
+
+
+def boble(x, y, s=1.0, farge=SOL, munn='smil'):
+    m = {'smil': f'<path d="M15 23.5q5 4 10 0" fill="none" stroke="{INK}" stroke-width="2.5" stroke-linecap="round"/>',
+         'aapen': f'<ellipse cx="20" cy="24.5" rx="3" ry="2.6" fill="{INK}"/>'}[munn]
+    return (f'<g transform="translate({x} {y}) scale({s})"><path d="M8 6h24a6 6 0 0 1 6 6v12a6 6 0 0 1-6 6H18l-8 6v-6H8a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6z" '
+            f'fill="{farge}" stroke="{INK}" stroke-width="2.5" stroke-linejoin="round"/><circle cx="15" cy="18" r="2.4" fill="{INK}"/><circle cx="25" cy="18" r="2.4" fill="{INK}"/>{m}</g>')
+
+
+def linjer(x, y, bredder, dy=22, farge=GRA, h=10):
+    return ''.join(f'<rect x="{x}" y="{y + i * dy}" width="{w}" height="{h}" rx="{h / 2}" fill="{farge}"/>' for i, w in enumerate(bredder))
+
+
+def kort(x, y, w, h, fyll=HVIT, rx=22, sw=4):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{fyll}" stroke="{INK}" stroke-width="{sw}"/>'
+
+
+def tekst(x, y, t, size=20, vekt=400, farge=INK, anchor='start'):
+    return f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{vekt}" fill="{farge}" text-anchor="{anchor}">{t}</text>'
+
+
+def gnist(x, y, s=1):
+    return f'<path transform="translate({x} {y}) scale({s})" d="M0-20C3-6 6-3 20 0 6 3 3 6 0 20-3 6-6 3-20 0-6-3-3-6 0-20z" fill="{SOL}"/>'
+
+
+def hake(x, y, r=22):
+    return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{MOSE}"/><path d="M{x - 10} {y}l7 7 13-14" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+
+
+def mappe(x, y, w, h, fyll=SOL, navn=None):
+    return (f'<path d="M{x} {y + 20}a14 14 0 0 1 14-14h{w * 0.3}l18 20h{w * 0.7 - 46}a14 14 0 0 1 14 14v{h - 40}a14 14 0 0 1-14 14H{x + 14}a14 14 0 0 1-14-14z" fill="{fyll}" {S}/>'
+            + (tekst(x + w / 2, y + h / 2 + 18, navn, 22, 800, INK, 'middle') if navn else ''))
+
+
+def bilde(navn, tittel, desc, innhold, bg=LYNG):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="t d">\n<title id="t">{tittel}</title><desc id="d">{desc}</desc>\n'
+            f'<rect width="1200" height="520" rx="32" fill="{PAPIR}"/>\n<g {F}><circle cx="1050" cy="100" r="160" fill="{bg}" opacity=".9"/><circle cx="130" cy="520" r="180" fill="{SAND}" opacity=".7"/>'
+            f'<path d="M0 450h1200" stroke="{SAND}" stroke-width="6"/>{innhold}</g></svg>\n')
+
+
+def skriv(rel, svg):
+    fil = os.path.join(ROT, rel)
+    os.makedirs(os.path.dirname(fil), exist_ok=True)
+    open(fil, 'w').write(svg)
+
+
+def boble_med(x, y, s=2.6, farge=SOL, munn='smil'):
+    return boble(x, y, s, farge, munn)
+
+
+# ---------- Motiver ----------
+def regnskap():
+    return (kort(170, 110, 360, 320, HVIT) + tekst(205, 160, 'November', 26, 800)
+            + ''.join(f'{linjer(205, 190 + i * 44, [150], 0, GRA, 12)}' + tekst(495, 202 + i * 44, b, 19, 700, INK, 'end') for i, b in enumerate(['9 000', '1 800', '2 400', '650']))
+            + f'<path d="M205 370h290" {S}/>' + tekst(205, 405, 'Igjen', 20, 800) + f'<rect x="385" y="380" width="120" height="36" rx="10" fill="{LYNG}"/>' + tekst(495, 405, '4 150', 20, 800, '#24573F', 'end')
+            + kort(590, 180, 260, 230, HVIT) + ''.join(f'<rect x="{625 + i * 55}" y="{385 - h}" width="38" height="{h}" rx="6" fill="{c}" {S}/>' for i, (h, c) in enumerate(zip([150, 60, 110, 40], [FJORD, SOL, MOSE, ROGN])))
+            + f'<path d="M615 388h210" {S}/>'
+            + f'<g transform="rotate(-8 950 150)"><path d="M890 70h120v150l-15-10-15 10-15-10-15 10-15-10-15 10-15-10-15 10z" fill="{HVIT}" {S}/>{linjer(905, 95, [80, 60, 85, 50], 24)}</g>'
+            + ''.join(f'<ellipse cx="{960}" cy="{440 - i * 16}" rx="44" ry="14" fill="{SOL}" {S}/>' for i in range(4))
+            + boble(1020, 300, 2.6) + gnist(120, 120) + gnist(560, 90, 0.7))
+
+
+def styre():
+    hus = ''.join(f'<path d="M{x} 430v-{h}l{w / 2} -50 {w / 2} 50v{h}z" fill="{c}" {S}/>' + ''.join(f'<rect x="{x + 18 + (j % 2) * (w / 2 - 6)}" y="{430 - h + 22 + (j // 2) * 46}" width="{w / 2 - 30}" height="26" rx="4" fill="{HVIT}" {S}/>' for j in range(int(h // 46) * 2))
+                for x, w, h, c in [(820, 130, 200, IS), (960, 150, 250, SOLL)])
+    return (kort(160, 90, 420, 340, HVIT, 18) + f'<rect x="300" y="72" width="140" height="40" rx="10" fill="{GRA}" {S}/>'
+            + tekst(370, 160, 'Styremøte', 30, 800, INK, 'middle') + tekst(370, 192, 'Tirsdag kl. 19.00', 18, 400, '#4A5764', 'middle')
+            + ''.join(f'<rect x="200" y="{222 + i * 48}" width="28" height="28" rx="6" fill="{MOSE if i < 2 else HVIT}" {S}/>' + linjer(248, 231 + i * 48, [[260, 220, 280, 200][i]], 0, GRA, 12) for i in range(4))
+            + ''.join(f'<path d="M{206} {236 + i * 48}l6 6 11-12" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>' for i in range(2))
+            + hus + boble(640, 300, 2.6) + gnist(110, 120) + gnist(760, 90, 0.8))
+
+
+def hus():
+    return (f'<path d="M230 430V250l170-130 170 130v180z" fill="{SOLL}" {S}/><path d="M200 270L400 110l200 160" fill="none" stroke="{ROGN}" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>'
+            f'<path d="M200 270L400 110l200 160" fill="none" {S}/>'
+            f'<rect x="270" y="300" width="80" height="70" rx="6" fill="{IS}" {S}/><path d="M310 300v70M270 335h80" {S}/><rect x="410" y="320" width="80" height="110" rx="6" fill="{FJORD}" {S}/><circle cx="475" cy="378" r="5" fill="{SOL}"/>'
+            f'<rect x="490" y="140" width="36" height="70" fill="{ROGN}" {S}/>'
+            + kort(660, 140, 260, 280, HVIT, 18) + tekst(690, 185, 'Vedlikehold', 22, 800)
+            + ''.join(f'<rect x="690" y="{210 + i * 50}" width="26" height="26" rx="6" fill="{MOSE if i < 2 else HVIT}" {S}/>' + tekst(730, 230 + i * 50, t, 17, 400) for i, t in enumerate(['Rens takrenner', 'Sjekk sluk', 'Mal vinduer', 'Bytt filter']))
+            + f'<g transform="rotate(-30 1000 360)"><rect x="990" y="270" width="20" height="160" rx="8" fill="{SOL}" {S}/><rect x="950" y="250" width="100" height="40" rx="10" fill="{GRA}" {S}/></g>'
+            + boble(1000, 120, 2.2) + gnist(120, 130) + gnist(640, 100, 0.7))
+
+
+def hjul(cx, cy, r=78):
+    eiker = ''.join(f'<path d="M{cx} {cy}l{r * c:.1f} {r * s:.1f}" stroke="{INK}" stroke-width="2.5"/>' for c, s in [(1, 0), (0.5, 0.866), (-0.5, 0.866), (-1, 0), (-0.5, -0.866), (0.5, -0.866)])
+    return f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{INK}" stroke-width="12"/>{eiker}<circle cx="{cx}" cy="{cy}" r="10" fill="{INK}"/>'
+
+
+def bil():
+    return (f'<path d="M160 380v-60q0-22 22-26l70-12 60-70q12-14 32-14h200q20 0 32 14l60 70 70 10q24 4 24 28v60z" fill="{FJORD}" {S}/>'
+            f'<path d="M330 284l46-54h90v54zM490 230h90q8 0 14 6l44 48H490z" fill="{IS}" {S}/>'
+            f'<circle cx="270" cy="390" r="48" fill="{INK}"/><circle cx="270" cy="390" r="20" fill="{GRA}"/><circle cx="620" cy="390" r="48" fill="{INK}"/><circle cx="620" cy="390" r="20" fill="{GRA}"/>'
+            f'<rect x="700" y="306" width="28" height="18" rx="5" fill="{SOL}" {S}/><rect x="160" y="316" width="22" height="18" rx="4" fill="{ROGN}" {S}/>'
+            + kort(820, 150, 220, 250, HVIT, 18) + tekst(850, 195, 'Service', 22, 800)
+            + ''.join(tekst(850, 235 + i * 40, d, 16, 600, '#4A5764') + linjer(930, 225 + i * 40, [80], 0, GRA, 12) for i, d in enumerate(['2024', '2025', '2026', '2027']))
+            + hake(1010, 150) + boble(980, 380, 1.8) + gnist(120, 130) + gnist(740, 110, 0.8))
+
+
+def sykkel():
+    return (hjul(300, 360) + hjul(620, 360)
+            + f'<path d="M300 360l110-140h170l40 140M410 220l60 140h150M470 360l110-140" fill="none" stroke="{ROGN}" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>'
+            f'<path d="M380 190h70M580 220l-14-60h40" fill="none" stroke="{INK}" stroke-width="10" stroke-linecap="round"/><circle cx="470" cy="360" r="20" fill="{GRA}" {S}/>'
+            f'<g transform="rotate(25 860 220)"><rect x="845" y="160" width="30" height="180" rx="12" fill="{GRA}" {S}/><path d="M838 160a22 22 0 1 1 44 0h-12v-14h-20v14z" fill="{GRA}" {S}/></g>'
+            + boble(940, 270, 2.6) + gnist(150, 120) + gnist(720, 130, 0.8) + gnist(1100, 420, 0.6))
+
+
+def hytte():
+    return (f'<path d="M60 450l220-260 130 150 120-140 230 250z" fill="{IS}" {S}/><path d="M220 260l60-70 60 70-30-10-30 20-30-20z" fill="#fff" {S}/>'
+            f'<path d="M560 450V320l140-100 140 100v130z" fill="{ROGN}" {S}/><path d="M530 340l170-130 170 130" fill="none" stroke="{INK}" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>'
+            f'<rect x="600" y="350" width="60" height="50" rx="4" fill="{SOL}" {S}/><rect x="720" y="360" width="56" height="90" rx="4" fill="{SOLL}" {S}/><rect x="770" y="220" width="30" height="60" fill="{GRA}" {S}/>'
+            f'<path d="M785 210q-10-20 6-34q-12-18 6-30" fill="none" stroke="{GRA}" stroke-width="6" stroke-linecap="round"/>'
+            + ''.join(f'<path d="M{x} 450l30-90 30 90z" fill="{MOSE}" {S}/><path d="M{x + 30} 450v18" {S}/>' for x in (880, 940))
+            + boble(1030, 300, 2.4) + gnist(470, 130, 0.8) + gnist(1100, 90, 0.7))
+
+
+def baat():
+    bolger = ''.join(f'<path d="M{x} {y}q30-18 60 0t60 0t60 0" fill="none" stroke="{FJORD}" stroke-width="5" stroke-linecap="round"/>' for x, y in [(120, 470), (420, 480), (760, 470)])
+    return (f'<path d="M0 420q300-30 600 0t600 0V520H0z" fill="{IS}"/>'
+            f'<path d="M240 380h460l-60 70H300z" fill="{HVIT}" {S}/><path d="M240 380h460" stroke="{ROGN}" stroke-width="10"/><path d="M240 380h460l-60 70H300z" fill="none" {S}/>'
+            f'<path d="M470 380V90" stroke="{INK}" stroke-width="8" stroke-linecap="round"/><path d="M480 100l170 260H480z" fill="{SOLL}" {S}/><path d="M460 120L320 360h140z" fill="{HVIT}" {S}/>'
+            f'<path d="M470 90l40 14-40 14" fill="{ROGN}" {S}/>'
+            f'<circle cx="860" cy="250" r="70" fill="{ROGN}" {S}/><circle cx="860" cy="250" r="36" fill="{PAPIR}" {S}/>' + ''.join(f'<path d="M{860 + 36 * c:.0f} {250 + 36 * s:.0f}L{860 + 70 * c:.0f} {250 + 70 * s:.0f}" stroke="#fff" stroke-width="14"/>' for c, s in [(0.707, 0.707), (-0.707, 0.707), (0.707, -0.707), (-0.707, -0.707)])
+            + f'<circle cx="860" cy="250" r="70" fill="none" {S}/><circle cx="860" cy="250" r="36" fill="none" {S}/>'
+            + bolger + boble(990, 290, 2.4) + gnist(160, 130) + gnist(700, 90, 0.7))
+
+
+def lekser():
+    return (f'<path d="M190 420V160q90-30 180 0 90-30 180 0v260q-90-30-180 0-90-30-180 0z" fill="{HVIT}" {S}/><path d="M370 160v260" {S}/>'
+            + linjer(220, 200, [120, 100, 130, 90, 110], 32) + tekst(400, 230, '7 × 8 =', 30, 800) + f'<rect x="400" y="250" width="90" height="46" rx="10" fill="{SOLL}" {S}/>' + tekst(445, 284, '?', 30, 800, INK, 'middle')
+            + linjer(400, 320, [120, 90], 30)
+            + f'<g transform="rotate(35 640 260)"><rect x="625" y="130" width="30" height="220" rx="4" fill="{SOL}" {S}/><path d="M625 350l15 40 15-40z" fill="{SAND}" {S}/><rect x="625" y="110" width="30" height="26" rx="6" fill="{ROGN}" {S}/></g>'
+            + kort(760, 120, 220, 150, MOSE, 14) + tekst(870, 185, 'ABC', 44, 800, '#fff', 'middle') + linjer(800, 215, [140], 0, '#fff', 8)
+            + boble(860, 300, 2.6) + gnist(130, 130) + gnist(700, 450, 0.6) + gnist(1100, 90, 0.8))
+
+
+def spill():
+    terning = lambda x, y, r, n: (f'<g transform="rotate({r} {x + 50} {y + 50})">{kort(x, y, 100, 100, HVIT, 18)}'
+                                  + ''.join(f'<circle cx="{x + 50 + dx}" cy="{y + 50 + dy}" r="9" fill="{INK}"/>' for dx, dy in n) + '</g>')
+    return (f'<path d="M230 220q0-50 50-50h300q50 0 50 50l40 160q10 50-40 50-30 0-50-40l-20-40H320l-20 40q-20 40-50 40-50 0-40-50z" fill="{FJORD}" {S}/>'
+            f'<path d="M300 260h70M335 225v70" stroke="#fff" stroke-width="14" stroke-linecap="round"/>'
+            f'<circle cx="510" cy="240" r="16" fill="{SOL}" {S}/><circle cx="555" cy="280" r="16" fill="{ROGN}" {S}/><circle cx="465" cy="280" r="16" fill="{MOSE}" {S}/><circle cx="510" cy="320" r="16" fill="{IS}" {S}/>'
+            + terning(700, 160, -12, [(-25, -25), (25, 25), (0, 0)]) + terning(800, 290, 10, [(-25, -25), (25, -25), (-25, 25), (25, 25)])
+            + f'<path d="M680 410l20-60h40l20 60z" fill="{ROGN}" {S}/><circle cx="720" cy="330" r="22" fill="{ROGN}" {S}/>'
+            + boble(970, 280, 2.6) + gnist(150, 130) + gnist(660, 110, 0.8) + gnist(1100, 440, 0.6))
+
+
+def hage():
+    blomst = lambda x, y, c: (f'<path d="M{x} {y}v120" stroke="{MOSE}" stroke-width="8" stroke-linecap="round"/><path d="M{x} {y + 70}q-40-10-40-40 30 0 40 30" fill="{MOSE}" {S}/>'
+                              + ''.join(f'<circle cx="{x + 22 * cc:.0f}" cy="{y + 22 * ss:.0f}" r="18" fill="{c}" {S}/>' for cc, ss in [(1, 0), (-1, 0), (0, 1), (0, -1)]) + f'<circle cx="{x}" cy="{y}" r="14" fill="{SOL}" {S}/>')
+    return (f'<rect x="170" y="370" width="520" height="80" rx="10" fill="#B7834F" {S}/><path d="M170 400h520" {S}/>'
+            + blomst(260, 230, ROGNL) + blomst(430, 200, IS) + blomst(600, 240, SOLL)
+            + f'<path d="M760 330h150l-20 120H780z" fill="{FJORD}" {S}/><path d="M910 350l70-50" stroke="{INK}" stroke-width="10" stroke-linecap="round"/><path d="M760 345q-50 0-50 40" fill="none" {S}/>'
+            + ''.join(f'<path d="M{990 + i * 14} {300 + i * 10}l20 18" stroke="{FJORD}" stroke-width="4" stroke-linecap="round"/>' for i in range(3))
+            + boble(960, 130, 2.4) + gnist(130, 140) + gnist(720, 120, 0.8))
+
+
+def mat():
+    return (f'<ellipse cx="400" cy="330" rx="210" ry="110" fill="{HVIT}" {S}/><ellipse cx="400" cy="320" rx="150" ry="74" fill="{PAPIR}" {S}/>'
+            f'<ellipse cx="350" cy="310" rx="60" ry="30" fill="{ROGN}" {S}/><circle cx="450" cy="300" r="24" fill="{MOSE}" {S}/><circle cx="470" cy="335" r="18" fill="{MOSE}" {S}/><ellipse cx="410" cy="345" rx="40" ry="16" fill="{SOL}" {S}/>'
+            f'<path d="M160 230v170M150 230v50q10 10 20 0v-50" fill="none" {S}/><path d="M650 230v170" {S}/><path d="M650 230q30 20 0 80" fill="{GRA}" {S}/>'
+            + kort(740, 110, 240, 300, HVIT, 18) + tekst(770, 155, 'Uke 48', 22, 800)
+            + ''.join(tekst(770, 200 + i * 44, d, 17, 700, FJORD) + linjer(830, 190 + i * 44, [110], 0, GRA, 12) for i, d in enumerate(['Man', 'Tir', 'Ons', 'Tor', 'Fre']))
+            + boble(990, 360, 2) + gnist(130, 120) + gnist(700, 450, 0.6))
+
+
+def reise():
+    return (f'<rect x="200" y="200" width="300" height="230" rx="26" fill="{ROGN}" {S}/><path d="M290 200v-40q0-16 16-16h88q16 0 16 16v40" fill="none" {S}/>'
+            f'<path d="M260 200v230M440 200v230" stroke="{INK}" stroke-width="4"/><circle cx="350" cy="300" r="34" fill="{SOL}" {S}/><circle cx="260" cy="440" r="14" fill="{INK}"/><circle cx="440" cy="440" r="14" fill="{INK}"/>'
+            f'<path d="M560 180l130-40 130 40 130-40v260l-130 40-130-40-130 40z" fill="{IS}" {S}/><path d="M690 140v260M820 180v260" {S}/>'
+            f'<path d="M600 330q60-90 140-40t150-70" fill="none" stroke="{FJORD}" stroke-width="5" stroke-dasharray="12 12" stroke-linecap="round"/>'
+            f'<path d="M890 230a34 34 0 1 0-68 0c0 30 34 60 34 60s34-30 34-60z" fill="{ROGN}" {S}/><circle cx="856" cy="228" r="12" fill="#fff" {S}/>'
+            + boble(990, 330, 2.2) + gnist(130, 130) + gnist(560, 110, 0.8))
+
+
+def slekt():
+    p = lambda x, y, c: f'<circle cx="{x}" cy="{y}" r="34" fill="{c}" {S}/><circle cx="{x - 10}" cy="{y - 4}" r="3.5" fill="{INK}"/><circle cx="{x + 10}" cy="{y - 4}" r="3.5" fill="{INK}"/><path d="M{x - 9} {y + 10}q9 6 18 0" fill="none" stroke="{INK}" stroke-width="3" stroke-linecap="round"/>'
+    return (f'<path d="M450 430V290" stroke="#8A5A33" stroke-width="30" stroke-linecap="round"/>'
+            f'<path d="M450 300L300 230M450 300l150-70M300 230l-70-80M300 230l70-80M600 230l-70-80M600 230l70-80" stroke="#8A5A33" stroke-width="12" stroke-linecap="round"/>'
+            + p(450, 300, SOLL) + p(300, 230, IS) + p(600, 230, ROGNL) + p(230, 140, LYNG) + p(370, 140, SOLL) + p(530, 140, IS) + p(670, 140, LYNG)
+            + f'<g transform="rotate(6 880 260)">{kort(770, 150, 220, 260, SOLL, 10)}<path d="M800 200q20-14 40 0t40 0t40 0t40 0M800 250q20-14 40 0t40 0t40 0M800 300q20-14 40 0t40 0t40 0t40 0M800 350q20-14 40 0t40 0" fill="none" stroke="#8A5A33" stroke-width="3" stroke-linecap="round"/></g>'
+            + boble(1010, 360, 2) + gnist(130, 120) + gnist(720, 450, 0.6))
+
+
+def strikk():
+    return (f'<circle cx="360" cy="320" r="120" fill="{ROGN}" {S}/>'
+            + ''.join(f'<path d="{d}" fill="none" stroke="{INK}" stroke-width="3.5" stroke-linecap="round"/>' for d in ['M260 260q100 40 200-20', 'M250 320q110 40 220-10', 'M270 380q90 30 180-10', 'M320 205q-30 110 20 230', 'M400 205q40 110-10 230'])
+            + f'<path d="M480 340q80 40 140-30t140 0" fill="none" stroke="{ROGN}" stroke-width="5" stroke-linecap="round"/>'
+            f'<path d="M560 120l200 300M800 120L600 420" stroke="{INK}" stroke-width="10" stroke-linecap="round"/><circle cx="560" cy="120" r="14" fill="{SOL}" {S}/><circle cx="800" cy="120" r="14" fill="{SOL}" {S}/>'
+            f'<path d="M620 300h120v60q-60 30-120 0z" fill="{IS}" {S}/>' + ''.join(f'<path d="M{636 + i * 20} 310l8 12 8-12" fill="none" stroke="{FJORD}" stroke-width="3"/>' for i in range(5))
+            + boble(960, 300, 2.4) + gnist(140, 130) + gnist(700, 450, 0.6) + gnist(1100, 90, 0.8))
+
+
+def samling():
+    ikoner = [('Regnskap', SOLL), ('Styret', IS), ('Huset', LYNG), ('Bilen', ROGNL), ('Hytta', IS), ('Spill', SOLL)]
+    s = ''
+    for i, (navn, c) in enumerate(ikoner):
+        x, y = 120 + (i % 3) * 230, 90 + (i // 3) * 190
+        s += f'<g transform="rotate({[-4, 3, -2, 4, -3, 2][i]} {x + 100} {y + 80})">{kort(x, y, 200, 160, c, 20)}{tekst(x + 100, y + 140, navn, 22, 800, INK, "middle")}'
+        s += {0: f'<rect x="{x + 60}" y="{y + 30}" width="80" height="70" rx="8" fill="{HVIT}" {S}/>' + ''.join(f'<rect x="{x + 72 + j * 20}" y="{y + 90 - h}" width="14" height="{h}" fill="{FJORD}"/>' for j, h in enumerate([30, 50, 20])),
+              1: f'<rect x="{x + 60}" y="{y + 26}" width="80" height="80" rx="8" fill="{HVIT}" {S}/>' + linjer(x + 74, y + 44, [52, 40, 52], 18),
+              2: f'<path d="M{x + 55} {y + 105}v-45l45-35 45 35v45z" fill="{SOL}" {S}/>',
+              3: f'<path d="M{x + 40} {y + 95}v-20q0-10 10-12l20-4 20-24h40l24 26 18 4q8 2 8 10v20z" fill="{FJORD}" {S}/><circle cx="{x + 70}" cy="{y + 98}" r="12" fill="{INK}"/><circle cx="{x + 135}" cy="{y + 98}" r="12" fill="{INK}"/>',
+              4: f'<path d="M{x + 60} {y + 105}v-40l40-30 40 30v40z" fill="{ROGN}" {S}/><rect x="{x + 88}" y="{y + 75}" width="24" height="30" fill="{SOL}" {S}/>',
+              5: f'<rect x="{x + 65}" y="{y + 30}" width="70" height="70" rx="12" fill="{HVIT}" {S}/>' + ''.join(f'<circle cx="{x + 100 + dx}" cy="{y + 65 + dy}" r="7" fill="{INK}"/>' for dx, dy in [(-18, -18), (18, 18), (0, 0)])}[i]
+        s += '</g>'
+    return s + boble(900, 300, 3) + gnist(1100, 110, 0.9) + gnist(830, 120, 0.7)
+
+
+WORKSHOPS = {
+    'husholdningsregnskap': (regnskap, 'Husholdningsregnskap med Claude', 'Et regnskapsark for november med utgifter og «Igjen: 4 150» markert i grønt, et søylediagram, en kvittering og en stabel med mynter. Boble smiler til høyre.', SOLL),
+    'styrearbeid': (styre, 'Styrearbeid i borettslaget eller foreningen', 'En utklippstavle med sakslisten til et styremøte tirsdag kl. 19, der to saker er krysset av, og to boligblokker ved siden av. Boble står mellom dem.', IS),
+    'hus-og-hjem': (hus, 'Hus og hjem: vedlikehold og oppussing', 'Et hus med rødt tak ved siden av en vedlikeholdsliste med punktene rens takrenner, sjekk sluk, mal vinduer og bytt filter. En hammer og Boble ved siden av.', LYNG),
+    'bilen': (bil, 'Bilen: fra bruktbilkjøp til service', 'En blå bil og et kort med servicelogg for årene 2024 til 2027, med en grønn hake. Boble nederst til høyre.', ROGNL),
+    'sykkelen': (sykkel, 'Sykkelen: vedlikehold og turplanlegging', 'En rød sykkel og en skiftenøkkel som svever ved siden av. Boble smiler til høyre.', IS),
+    'hytta': (hytte, 'Hytta: felles oversikt for hele familien', 'En rød hytte med røyk fra pipa foran et snødekt fjell og to grantrær. Boble står ved siden av.', IS),
+    'baten': (baat, 'Båten: sesongen fra vårpuss til opplag', 'En seilbåt på blå bølger og en rød og hvit livbøye. Boble smiler til høyre.', IS),
+    'leksehjelp': (lekser, 'Leksehjelp: Claude som tålmodig lærer', 'En åpen bok med oppgaven «7 × 8 = ?», en blyant og en grønn tavle med ABC. Boble smiler foran tavla.', SOLL),
+    'lag-et-spill': (spill, 'Spill: lag ditt eget spill med Claude', 'En blå spillkontroll, to terninger og en spillbrikke. Boble smiler til høyre.', LYNG),
+    'hagen': (hage, 'Hagen: hageplan og såkalender', 'En pallekarm med tre blomster og en blå vannkanne som vanner. Boble svever over.', LYNG),
+    'ukemeny': (mat, 'Middag: ukemeny og handleliste', 'En tallerken med fisk, brokkoli og poteter, kniv og gaffel, og et kort med ukemeny for mandag til fredag. Boble nederst til høyre.', SOLL),
+    'ferieplanlegging': (reise, 'Ferien: planlegg turen sammen med Claude', 'En rød koffert og et sammenbrettet kart med en stiplet rute til en kartnål. Boble til høyre.', IS),
+    'slektsforskning': (slekt, 'Slektsforskning: finn røttene dine', 'Et slektstre med sju smilende ansikter i tre generasjoner, og et gammelt brev med håndskrift. Boble nederst til høyre.', SOLL),
+    'strikking': (strikk, 'Strikking og håndarbeid', 'Et rødt garnnøste, to strikkepinner med et lite strikketøy i blått og Boble til høyre.', ROGNL),
+}
+
+for wid, (fn, t, d, bg) in WORKSHOPS.items():
+    skriv(f'workshops/{wid}.svg', bilde(wid, t, d, fn(), bg))
+skriv('workshops/workshops.svg', bilde('workshops', 'Workshops i KI-lappen', 'Seks kort med tegninger: regnskap, styret, huset, bilen, hytta og spill. Boble smiler ved siden av.', samling(), SOLL))
+print('Skrev', len(WORKSHOPS) + 1, 'workshop-bilder')
+
+
+# ---------- Stegene i «Før husholdningsregnskap med Claude» ----------
+def steg_hero(nr, tittel, desc, innhold, bg=SOLL):
+    skriv(f'husholdningsregnskap/{nr}/hero.svg', bilde(nr, tittel, desc, innhold, bg))
+
+
+steg_hero('01-lag-regnskapsprosjektet', 'Lag regnskapsprosjektet', 'En gul mappe merket «Regnskap» med en lapp med instruksjoner: kategorier, kroner, kort svar. Boble sitter på kanten av mappa.',
+          mappe(250, 140, 420, 290, SOL, 'Regnskap')
+          + f'<g transform="rotate(5 830 250)">{kort(720, 120, 240, 270, HVIT, 16)}{tekst(745, 165, "Instruksjoner", 20, 800)}'
+          + ''.join(f'<circle cx="752" cy="{200 + i * 44}" r="7" fill="{FJORD}"/>' + tekst(770, 207 + i * 44, s, 17) for i, s in enumerate(['Norske kroner', 'Faste kategorier', 'Korte svar', 'Spør hvis usikker'])) + '</g>'
+          + boble(560, 92, 1.8) + gnist(150, 130) + gnist(1060, 430, 0.7))
+
+steg_hero('02-hent-tallene-fra-banken', 'Hent tallene fra banken', 'En nettbank på en skjerm med knappen «Eksporter», og en pil til en fil merket «november.csv» der kolonnen med kontonummer er strøket over. Boble ser på.',
+          kort(150, 110, 420, 300, HVIT, 18) + f'<path d="M150 160h420" {S}/>' + tekst(180, 145, 'Nettbanken', 18, 800)
+          + ''.join(linjer(180, 190 + i * 40, [140], 0, GRA, 12) + linjer(420, 190 + i * 40, [100], 0, GRA, 12) for i in range(4))
+          + f'<rect x="380" y="350" width="160" height="42" rx="12" fill="{FJORD}"/>' + tekst(460, 378, 'Eksporter', 18, 700, '#fff', 'middle')
+          + f'<path d="M600 260h90M670 240l22 20-22 20" fill="none" stroke="{INK}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'
+          + kort(720, 130, 260, 280, HVIT, 16) + tekst(745, 170, 'november.csv', 19, 800)
+          + ''.join(f'<path d="M745 {200 + i * 36}h210" stroke="#D5D9E1" stroke-width="2"/>' for i in range(6))
+          + f'<rect x="745" y="190" width="70" height="200" fill="{ROGNL}" opacity=".8"/><path d="M745 200l70 180" stroke="{ROGN}" stroke-width="5" stroke-linecap="round"/>'
+          + linjer(830, 210, [110, 90, 100, 80, 110], 36)
+          + boble(990, 370, 1.8) + gnist(110, 120))
+
+kat = [('Mat', SOL), ('Bolig', IS), ('Transport', LYNG), ('Moro', ROGNL)]
+steg_hero('03-sorter-utgiftene', 'Sorter utgiftene i kategorier', 'Fire kurver merket Mat, Bolig, Transport og Moro, med kvitteringer som faller ned i dem. En kvittering med spørsmålstegn er markert i gult. Boble sorterer.',
+          ''.join(f'<path d="M{150 + i * 200} 300h160l-20 130H{170 + i * 200}z" fill="{c}" {S}/>' + tekst(230 + i * 200, 380, n, 20, 800, INK, 'middle') for i, (n, c) in enumerate(kat))
+          + ''.join(f'<g transform="rotate({r} {x + 30} {y + 40})"><path d="M{x} {y}h60v80l-10-6-10 6-10-6-10 6-10-6-10 6z" fill="{HVIT}" {S}/>{linjer(x + 10, y + 16, [40, 30, 36], 16, GRA, 7)}</g>' for x, y, r in [(200, 160, -10), (400, 120, 8), (600, 170, -5)])
+          + f'<g transform="rotate(12 830 160)"><path d="M800 110h60v80l-10-6-10 6-10-6-10 6-10-6-10 6z" fill="{SOLL}" {S}/>{tekst(830, 165, "?", 34, 800, INK, "middle")}</g>'
+          + boble(990, 250, 2.4) + gnist(120, 130) + gnist(1100, 450, 0.6))
+
+steg_hero('04-lag-manedsoversikten', 'Lag månedsoversikten', 'Et regneark med kategoriene mat, bolig, transport og moro, summer og en rad «Igjen» markert i grønt, og et kakediagram ved siden av. Boble peker på summen.',
+          kort(150, 100, 480, 330, HVIT, 16)
+          + ''.join(f'<rect x="180" y="{130 + i * 44}" width="420" height="44" fill="{[PAPIR, HVIT, HVIT, HVIT, HVIT, LYNG][i]}" stroke="#D5D9E1" stroke-width="2"/>' + tekst(196, 160 + i * 44, a, 18, 800 if i in (0, 5) else 400) + tekst(584, 160 + i * 44, b, 18, 800 if i in (0, 5) else 400, INK, 'end')
+                    for i, (a, b) in enumerate([('Kategori', 'Kr'), ('Bolig', '14 500'), ('Mat', '8 740'), ('Transport', '2 400'), ('Moro', '1 980'), ('Igjen', '4 150')]))
+          + f'<rect x="180" y="130" width="420" height="264" fill="none" stroke="{INK}" stroke-width="3"/>'
+          + f'<circle cx="820" cy="270" r="120" fill="{IS}" {S}/><path d="M820 270V150a120 120 0 0 1 108 170z" fill="{SOL}" {S}/><path d="M820 270l108 50a120 120 0 0 1-60 56z" fill="{MOSE}" {S}/><path d="M820 270l48 106a120 120 0 0 1-50 13z" fill="{ROGN}" {S}/>'
+          + boble(990, 360, 2) + gnist(120, 120) + gnist(700, 90, 0.7))
+
+steg_hero('05-finn-sparetipsene', 'Finn sparetipsene', 'En sparegris med mynter som faller ned i den, og en liste med tre abonnementer der ett er strøket over. Boble smiler ved siden av.',
+          f'<ellipse cx="380" cy="320" rx="170" ry="120" fill="{ROGNL}" {S}/><circle cx="520" cy="300" r="40" fill="{ROGNL}" {S}/><ellipse cx="545" cy="300" rx="18" ry="14" fill="{ROGN}" {S}/>'
+          + f'<path d="M280 210l20-50 40 40z" fill="{ROGNL}" {S}/><circle cx="470" cy="270" r="6" fill="{INK}"/><path d="M290 430v20M460 430v20" stroke="{INK}" stroke-width="16" stroke-linecap="round"/><rect x="340" y="196" width="80" height="12" rx="6" fill="{INK}"/>'
+          + ''.join(f'<ellipse cx="380" cy="{110 - i * 50}" rx="28" ry="10" fill="{SOL}" {S}/>' for i in range(2))
+          + kort(680, 140, 290, 250, HVIT, 16) + tekst(705, 185, 'Abonnementer', 20, 800)
+          + ''.join(tekst(705, 235 + i * 48, a, 18) + tekst(945, 235 + i * 48, b, 18, 700, INK, 'end') for i, (a, b) in enumerate([('Strømming', '139'), ('Treningssenter', '549'), ('Avis', '299')]))
+          + f'<path d="M700 278h250" stroke="{ROGN}" stroke-width="5" stroke-linecap="round"/>'
+          + boble(1000, 330, 1.9) + gnist(130, 130) + gnist(600, 100, 0.7))
+
+steg_hero('06-fast-manedsrutine', 'Fast månedsrutine', 'En kalender med den første dagen i hver måned ringet rundt, en klokke som viser ti minutter, og Boble som holder en kopp kaffe.',
+          kort(170, 100, 420, 330, HVIT, 18) + f'<rect x="170" y="100" width="420" height="70" rx="18" fill="{FJORD}" {S}/>' + tekst(380, 147, 'Desember', 28, 800, '#fff', 'middle')
+          + ''.join(f'<rect x="{200 + (i % 7) * 54}" y="{190 + (i // 7) * 46}" width="40" height="34" rx="6" fill="{PAPIR}"/>' for i in range(35))
+          + f'<circle cx="220" cy="207" r="28" fill="none" stroke="{ROGN}" stroke-width="5"/>' + tekst(220, 214, '1', 20, 800, INK, 'middle')
+          + f'<circle cx="780" cy="260" r="110" fill="{HVIT}" {S}/><path d="M780 260V180" stroke="{INK}" stroke-width="6" stroke-linecap="round"/><path d="M780 260l50 20" stroke="{INK}" stroke-width="6" stroke-linecap="round"/>'
+          + f'<path d="M780 150a110 110 0 0 1 95 55L780 260z" fill="{SOL}" opacity=".6"/><circle cx="780" cy="260" r="8" fill="{INK}"/>' + tekst(780, 410, '10 minutter', 22, 800, INK, 'middle')
+          + boble(960, 330, 2.2) + f'<path d="M1060 400h40v30q0 16-16 16h-8q-16 0-16-16z" fill="{HVIT}" {S}/><path d="M1100 408q14 0 14 10t-14 10" fill="none" {S}/>'
+          + gnist(110, 120) + gnist(660, 450, 0.6))
+print('Skrev 6 steg-bilder til husholdningsregnskap')

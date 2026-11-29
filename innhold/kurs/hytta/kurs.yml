@@ -1,0 +1,21 @@
+# Workshop: et lite, praktisk kurs med små steg. Se README («Workshops»).
+type: workshop
+tittel: "Hytta: felles oversikt for hele familien"
+kort: "Samle alt om hytta på ett sted: åpne- og stengelister, fordeling av hytteuker, dugnad og en hytteside dere kan dele."
+beskrivelse: "En gratis, praktisk workshop på norsk: bruk Claude til å organisere hytta. Lag sjekklister for ankomst og avreise, fordel hytteuker rettferdig, planlegg dugnad og del en felles hytteside."
+rekkefølge: 15
+forutsetter: [grunnkurs]
+kopier_tekst: Kopier og lim inn i Claude
+bilde: /media/workshops/hytta.svg
+for_hvem: "deler hytte med familie eller venner, eller bare vil ha bedre orden på egen hytte"
+resultat: "Et hytteprosjekt, sjekklister for ankomst og avreise, en plan for hytteuker og en hytteside dere kan dele"
+bruker: [Prosjekter, Artifacts, Deling]
+krever: "Alle abonnement. Deling med lenke kan ha færre valg i gratisversjonen."
+tid: ca. 30 minutter
+# Stegene som ikke er skrevet ennå, i rekkefølge. Fjern et steg herfra når leksjonen finnes.
+kommer:
+  - "Lag hytteprosjektet"
+  - "Sjekkliste for ankomst og avreise"
+  - "Fordel hytteukene rettferdig"
+  - "Planlegg dugnad og vedlikehold"
+  - "Lag en hytteside dere kan dele"

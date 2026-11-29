@@ -1,0 +1,14 @@
+# Workshop: et lite, praktisk kurs med små steg. Se README («Workshops»).
+type: workshop
+tittel: "Før husholdningsregnskap med Claude"
+kort: "Lag et eget regnskapsprosjekt, hent tallene fra nettbanken og få en månedsoversikt som viser hvor pengene går."
+beskrivelse: "En gratis, praktisk workshop på norsk: bruk et Claude-prosjekt til å føre husholdningsregnskap. Du henter tall fra nettbanken, sorterer utgiftene og lager en oversikt du kan bruke hver måned."
+rekkefølge: 10
+forutsetter: [grunnkurs]
+kopier_tekst: Kopier og lim inn i Claude
+bilde: /media/workshops/husholdningsregnskap.svg
+for_hvem: "vil ha oversikt over pengene hjemme, uten å bli regnskapsfører"
+resultat: "Et regnskapsprosjekt i Claude, en månedsoversikt med kategorier og en fast rutine på 10 minutter i måneden"
+bruker: [Prosjekter, Filer, Regneark]
+krever: "Alle abonnement. Regneark inne i Claude krever betalt abonnement. Med gratisversjonen får du en Excel-fil i stedet."
+tid: ca. 30 minutter

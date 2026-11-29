@@ -1,0 +1,21 @@
+# Workshop: et lite, praktisk kurs med små steg. Se README («Workshops»).
+type: workshop
+tittel: "Middag: ukemeny og handleliste"
+kort: "Få en ukemeny som passer familien, en handleliste sortert etter butikken, og ideer til restene."
+beskrivelse: "En gratis, praktisk workshop på norsk: bruk Claude til å planlegge middagene. Lag et matprosjekt med allergier og smak, få ukemeny og handleliste, og bruk opp restene."
+rekkefølge: 20
+forutsetter: [grunnkurs]
+kopier_tekst: Kopier og lim inn i Claude
+bilde: /media/workshops/ukemeny.svg
+for_hvem: "er lei av å tenke på hva dere skal ha til middag"
+resultat: "Et matprosjekt som kjenner familien, en ukemeny, en handleliste og en liste over favorittoppskrifter"
+bruker: [Prosjekter, Bilder, Artifacts]
+krever: "Alle abonnement."
+tid: ca. 25 minutter
+# Stegene som ikke er skrevet ennå, i rekkefølge. Fjern et steg herfra når leksjonen finnes.
+kommer:
+  - "Lag matprosjektet: smak, allergier og budsjett"
+  - "Ukemeny på fem minutter"
+  - "Handleliste sortert etter butikken"
+  - "Ta bilde av kjøleskapet og bruk opp restene"
+  - "Samle favorittene i en oppskriftsbok"

@@ -1,0 +1,22 @@
+# Workshop: et lite, praktisk kurs med små steg. Se README («Workshops»).
+type: workshop
+tittel: "Bilen: fra bruktbilkjøp til service"
+kort: "Finn ut hvilken bil du trenger, still de riktige spørsmålene til selgeren og hold oversikt over service og utgifter."
+beskrivelse: "En gratis, praktisk workshop på norsk: bruk Claude når du skal kjøpe bruktbil og eie bil. Sammenlign biler, sjekk annonser, lag sjekkliste for prøvekjøring og før servicelogg."
+rekkefølge: 13
+forutsetter: [grunnkurs]
+kopier_tekst: Kopier og lim inn i Claude
+bilde: /media/workshops/bilen.svg
+for_hvem: "skal kjøpe bil, eller vil ha bedre oversikt over bilen du har"
+resultat: "En sjekkliste for bruktbilkjøp, en kostnadsoversikt og et bilprosjekt med servicelogg"
+bruker: [Nettsøk, Bilder, Prosjekter]
+krever: "Alle abonnement."
+tid: ca. 30 minutter
+# Stegene som ikke er skrevet ennå, i rekkefølge. Fjern et steg herfra når leksjonen finnes.
+kommer:
+  - "Hvilken bil trenger jeg egentlig?"
+  - "Sjekk annonsen og lag spørsmål til selgeren"
+  - "Sjekkliste for visning og prøvekjøring"
+  - "Hva koster bilen i året?"
+  - "Bilprosjekt med servicelogg"
+  - "Varsellampe på dashbordet: hva betyr den?"

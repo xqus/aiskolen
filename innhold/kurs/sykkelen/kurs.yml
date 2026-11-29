@@ -1,0 +1,21 @@
+# Workshop: et lite, praktisk kurs med små steg. Se README («Workshops»).
+type: workshop
+tittel: "Sykkelen: vedlikehold og turplanlegging"
+kort: "Gjør vårsjekken selv, finn ut hvorfor girene hopper, og planlegg en sykkeltur med pakkeliste."
+beskrivelse: "En gratis, praktisk workshop på norsk: bruk Claude til sykkelen. Finn ut hva slags sykkel du har, gjør vårsjekken, feilsøk vanlige problemer og planlegg en tur."
+rekkefølge: 14
+forutsetter: [grunnkurs]
+kopier_tekst: Kopier og lim inn i Claude
+bilde: /media/workshops/sykkelen.svg
+for_hvem: "sykler til jobben, på tur eller med barna, og vil fikse mer selv"
+resultat: "En vårsjekk du kan gjenta hvert år, en vedlikeholdsplan og en ferdig turplan med pakkeliste"
+bruker: [Bilder, Nettsøk, Små verktøy]
+krever: "Alle abonnement."
+tid: ca. 25 minutter
+# Stegene som ikke er skrevet ennå, i rekkefølge. Fjern et steg herfra når leksjonen finnes.
+kommer:
+  - "Ta bilde av sykkelen og finn ut hva du har"
+  - "Vårsjekken steg for steg"
+  - "Feilsøk lyder, gir og bremser"
+  - "Vedlikeholdsplan for sesongen"
+  - "Planlegg en sykkeltur med pakkeliste"

@@ -60,7 +60,8 @@
     var lagret = data.sjekk[id] || [];
     var visFullfort = function () {
       var f = !!data.fullfort[id];
-      knapp.textContent = f ? 'Marker som ikke fullført' : 'Merk leksjonen som fullført';
+      var ord = knapp.getAttribute('data-enhet') === 'steg' ? 'steget' : 'leksjonen';
+      knapp.textContent = f ? 'Marker som ikke fullført' : 'Merk ' + ord + ' som fullført';
       knapp.classList.toggle('knapp-sekundar', f);
       tekst.hidden = !f;
     };
@@ -110,14 +111,15 @@
     if (s.startet) {
       visLinje(document.querySelector('[data-fremdrift]'), s);
       var ftekst = document.querySelector('[data-fremdrift-tekst]');
-      if (ftekst) ftekst.textContent = 'Du har fullført ' + s.ferdige + ' av ' + s.planlagt + ' leksjoner. Fortsett der du slapp.';
+      var enhet = liste.getAttribute('data-enhet') === 'steg' ? 'steg' : 'leksjoner';
+      if (ftekst) ftekst.textContent = 'Du har fullført ' + s.ferdige + ' av ' + s.planlagt + ' ' + enhet + '. Fortsett der du slapp.';
       var nesteKort = s.neste && document.querySelector('[data-kort="' + s.neste + '"]');
       if (nesteKort && !nesteKort.querySelector('[data-status]').textContent) nesteKort.querySelector('[data-status]').textContent = 'Neste for deg →';
       if (nesteKort) nesteKort.classList.add('neste');
       var fortsett = document.querySelector('[data-fortsett]');
       var fEtikett = fortsett && (fortsett.querySelector('span') || fortsett);
       if (fortsett && s.neste) { fortsett.href = '/' + kursId + '/' + s.neste + '/'; fEtikett.textContent = 'Fortsett kurset'; }
-      else if (fortsett) { fEtikett.textContent = 'Se leksjonene'; fortsett.href = '#leksjoner'; }
+      else if (fortsett) { fEtikett.textContent = enhet === 'steg' ? 'Se stegene' : 'Se leksjonene'; fortsett.href = '#leksjoner'; }
     }
   }
 
@@ -127,10 +129,11 @@
     if (!s.startet) return;
     visLinje(k.querySelector('[data-fremdrift]'), s);
     var t = k.querySelector('[data-fremdrift-tekst]');
-    if (t) t.textContent = s.ferdige + ' av ' + s.planlagt + ' leksjoner fullført';
+    var steg = k.getAttribute('data-enhet') === 'steg';
+    if (t) t.textContent = s.ferdige + ' av ' + s.planlagt + (steg ? ' steg' : ' leksjoner') + ' fullført';
     var b = k.querySelector('[data-kurs-knapp]');
     var etikett = b && b.querySelector('span');
-    if (b && s.neste) { b.href = '/' + k.getAttribute('data-kurskort') + '/' + s.neste + '/'; etikett.textContent = 'Fortsett kurset'; }
+    if (b && s.neste) { b.href = '/' + k.getAttribute('data-kurskort') + '/' + s.neste + '/'; etikett.textContent = steg ? 'Fortsett workshopen' : 'Fortsett kurset'; }
   });
 
   // Nullstill alle kursene

@@ -1,0 +1,22 @@
+# Workshop: et lite, praktisk kurs med små steg. Se README («Workshops»).
+type: workshop
+tittel: "Spill: lag ditt eget spill med Claude"
+kort: "Lag en familiequiz, et lite spill i nettleseren og et eventyr der Claude er spillleder. Ingen koding."
+beskrivelse: "En gratis, praktisk workshop på norsk: lag egne spill med Claude. Lag en quiz for familien, et lite spill du kan spille i nettleseren, og få Claude til å lede et eventyr eller forklare reglene i brettspillet."
+rekkefølge: 18
+forutsetter: [grunnkurs]
+kopier_tekst: Kopier og lim inn i Claude
+bilde: /media/workshops/lag-et-spill.svg
+for_hvem: "liker spill, eller vil lage noe morsomt sammen med familien"
+resultat: "En familiequiz, et lite nettleserspill dere kan dele, og en spillkveld med Claude som spillleder"
+bruker: [Artifacts, Små verktøy, Deling]
+krever: "Alle abonnement."
+tid: ca. 35 minutter
+# Stegene som ikke er skrevet ennå, i rekkefølge. Fjern et steg herfra når leksjonen finnes.
+kommer:
+  - "Få hjelp med reglene i brettspillet"
+  - "Lag en quiz for familien"
+  - "Lag et lite spill i nettleseren"
+  - "Gjør spillet bedre, ett ønske om gangen"
+  - "Claude som spillleder i et eventyr"
+  - "Del spillet med venner"

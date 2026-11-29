@@ -1,0 +1,22 @@
+# Workshop: et lite, praktisk kurs med små steg. Se README («Workshops»).
+type: workshop
+tittel: "Båten: sesongen fra vårpuss til opplag"
+kort: "Lag sjekklister for vårpuss og opplag, hold orden på sikkerhetsutstyret og planlegg turer med god margin."
+beskrivelse: "En gratis, praktisk workshop på norsk: bruk Claude til båtlivet. Lag et båtprosjekt med brukerhåndboken, sjekklister for vårpuss og opplag, sikkerhetsutstyr og turplanlegging."
+rekkefølge: 16
+forutsetter: [grunnkurs]
+kopier_tekst: Kopier og lim inn i Claude
+bilde: /media/workshops/baten.svg
+for_hvem: "har motorbåt, seilbåt eller snekke og vil ha bedre kontroll på sesongen"
+resultat: "Et båtprosjekt med brukerhåndbok, sjekklister for vår og høst, en liste over sikkerhetsutstyr og en vedlikeholdslogg"
+bruker: [Prosjekter, Filer, Nettsøk]
+krever: "Alle abonnement."
+tid: ca. 30 minutter
+# Stegene som ikke er skrevet ennå, i rekkefølge. Fjern et steg herfra når leksjonen finnes.
+kommer:
+  - "Lag båtprosjektet med brukerhåndboken"
+  - "Sjekkliste for vårpussen"
+  - "Sikkerhetsutstyr om bord"
+  - "Planlegg en båttur (og sjekk været selv)"
+  - "Vedlikeholdslogg"
+  - "Sjekkliste for opplag"

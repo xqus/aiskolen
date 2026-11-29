@@ -1,0 +1,21 @@
+# Workshop: et lite, praktisk kurs med små steg. Se README («Workshops»).
+type: workshop
+tittel: "Hagen: hageplan og såkalender"
+kort: "Lag en plan for hagen eller balkongen, en såkalender for der du bor, og få hjelp når plantene ser syke ut."
+beskrivelse: "En gratis, praktisk workshop på norsk: bruk Claude i hagen. Lag en hageplan, en såkalender tilpasset klimaet der du bor, og finn ut hva som feiler plantene ved å ta bilde."
+rekkefølge: 19
+forutsetter: [grunnkurs]
+kopier_tekst: Kopier og lim inn i Claude
+bilde: /media/workshops/hagen.svg
+for_hvem: "har hage, kolonihage, pallekarm eller balkong"
+resultat: "En hageplan, en såkalender for året og et hageprosjekt med notater om hva som virket"
+bruker: [Bilder, Nettsøk, Prosjekter, Artifacts]
+krever: "Alle abonnement."
+tid: ca. 25 minutter
+# Stegene som ikke er skrevet ennå, i rekkefølge. Fjern et steg herfra når leksjonen finnes.
+kommer:
+  - "Lag hageprosjektet"
+  - "Tegn en enkel hageplan"
+  - "Såkalender for der du bor"
+  - "Hva feiler planten? Ta bilde"
+  - "Notater for neste sesong"

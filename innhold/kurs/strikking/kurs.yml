@@ -1,0 +1,21 @@
+# Workshop: et lite, praktisk kurs med små steg. Se README («Workshops»).
+type: workshop
+tittel: "Strikking og håndarbeid"
+kort: "Regn om en oppskrift til en annen størrelse eller et annet garn, forstå forkortelsene og hold orden på prosjektene."
+beskrivelse: "En gratis, praktisk workshop på norsk: bruk Claude til strikking og håndarbeid. Regn om masker og garnmengde, forstå engelske oppskrifter og hold orden på prosjektene."
+rekkefølge: 23
+forutsetter: [grunnkurs]
+kopier_tekst: Kopier og lim inn i Claude
+bilde: /media/workshops/strikking.svg
+for_hvem: "strikker, hekler eller syr, og vil bruke mindre tid på regning"
+resultat: "En oppskrift regnet om til din størrelse og ditt garn, en ordliste og et prosjekt med oversikt over garnlageret"
+bruker: [Bilder, Prosjekter, Små verktøy]
+krever: "Alle abonnement."
+tid: ca. 25 minutter
+# Stegene som ikke er skrevet ennå, i rekkefølge. Fjern et steg herfra når leksjonen finnes.
+kommer:
+  - "Forstå oppskriften og forkortelsene"
+  - "Regn om til en annen størrelse"
+  - "Bytt garn: strikkefasthet og garnmengde"
+  - "Lag en maskekalkulator"
+  - "Hold orden på garnlageret"

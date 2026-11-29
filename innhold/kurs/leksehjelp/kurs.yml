@@ -1,0 +1,22 @@
+# Workshop: et lite, praktisk kurs med små steg. Se README («Workshops»).
+type: workshop
+tittel: "Leksehjelp: Claude som tålmodig lærer"
+kort: "For foreldre: få Claude til å forklare i stedet for å gi svaret, lag øvingsoppgaver og gloseprøver, og gi tilbakemelding uten å skrive teksten."
+beskrivelse: "En gratis, praktisk workshop på norsk for foreldre og voksne elever: bruk Claude til leksehjelp som gir læring. Sett regler, få forklaringer på riktig nivå og lag øvingsquiz og gloseprøver."
+rekkefølge: 17
+forutsetter: [grunnkurs]
+kopier_tekst: Kopier og lim inn i Claude
+bilde: /media/workshops/leksehjelp.svg
+for_hvem: "hjelper barna med lekser, eller selv tar utdanning som voksen. Claude krever at du er 18 år, så du sitter ved tastaturet"
+resultat: "Et leksehjelp-prosjekt med faste regler, en øvingsquiz og en gloseprøve du kan bruke igjen"
+bruker: [Prosjekter, Små verktøy, Bilder]
+krever: "Alle abonnement."
+tid: ca. 30 minutter
+# Stegene som ikke er skrevet ennå, i rekkefølge. Fjern et steg herfra når leksjonen finnes.
+kommer:
+  - "Sett reglene: forklar, ikke gjør"
+  - "Forklar på riktig nivå"
+  - "Ta bilde av oppgaven"
+  - "Lag en øvingsquiz"
+  - "Gloseprøve du kan bruke igjen"
+  - "Tilbakemelding på en tekst uten å skrive den"

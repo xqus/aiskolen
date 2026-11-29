@@ -1,0 +1,22 @@
+# Workshop: et lite, praktisk kurs med små steg. Se README («Workshops»).
+type: workshop
+tittel: "Hus og hjem: vedlikehold og oppussing"
+kort: "Lag en vedlikeholdsplan for boligen, sammenlign tilbud fra håndverkere og hold oversikt over hva som er gjort."
+beskrivelse: "En gratis, praktisk workshop på norsk: bruk Claude til å ta vare på boligen. Lag et boligprosjekt, en vedlikeholdsplan gjennom året, og få hjelp til å sammenligne tilbud og planlegge oppussing."
+rekkefølge: 12
+forutsetter: [grunnkurs]
+kopier_tekst: Kopier og lim inn i Claude
+bilde: /media/workshops/hus-og-hjem.svg
+for_hvem: "eier eller leier bolig og vil slippe ubehagelige overraskelser"
+resultat: "Et boligprosjekt med vedlikeholdsplan, budsjett for neste oppussing og en logg over hva som er gjort"
+bruker: [Prosjekter, Bilder, Regneark, Nettsøk]
+krever: "Alle abonnement. Regneark inne i Claude krever betalt abonnement."
+tid: ca. 35 minutter
+# Stegene som ikke er skrevet ennå, i rekkefølge. Fjern et steg herfra når leksjonen finnes.
+kommer:
+  - "Lag boligprosjektet"
+  - "Vedlikeholdsplan gjennom året"
+  - "Ta bilde av problemet: fikse selv eller ringe fagfolk?"
+  - "Sammenlign tilbud fra håndverkere"
+  - "Budsjett for oppussingen"
+  - "Før logg over hva som er gjort"
