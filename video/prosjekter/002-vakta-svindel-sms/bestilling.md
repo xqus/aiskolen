@@ -1,6 +1,6 @@
 # Bestilling til Claude Code: video 002
 
-Start Claude Code i `~/KI-lappen-video`, kjør `cd aiskolen && git pull` først, og lim inn alt i blokken under.
+Start Claude Code i `~/KI-lappen-video`, kjør `cd aiskolen && git pull` først, og lim inn alt i blokken under. Vil du lage flere videoer i samme økt, bruk heller [samlebestillingen](../SAMLEBESTILLING-002-005.md).
 
 ```text
 Vi skal lage video 002: en Short i serien «Vakta!» om svindel-SMS. Hovedkanalen er YouTube Shorts.
