@@ -63,7 +63,10 @@
   "a": "33419d87ef9fb0a7c712",
   "u": "2026-11-29T11:44:56.000Z"
  },
- "posts/04-sma-verktoy": "d3afd70e9dbc13faa661",
+ "posts/04-sma-verktoy": {
+  "a": "bd3ca8245411a848b194",
+  "u": "2026-11-29T11:52:48.000Z"
+ },
  "posts/05-dele-artifacts": "007ab009716cf8b9fac0",
  "posts/06-prosjekter": {
   "a": "ab08a28a30a37f875ce6",
