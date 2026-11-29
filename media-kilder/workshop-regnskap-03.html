@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const tab = (moro) => `<table style="border-collapse:collapse;font-size:13px;margin:4px 0"><tr style="background:#F7F3EC"><td style="padding:3px 10px;border:1px solid #D5D9E1"><b>Kategori</b></td><td style="padding:3px 10px;border:1px solid #D5D9E1;text-align:right"><b>Kr</b></td></tr>
+${[['Bolig','14 500'],['Mat','8 740'],['Transport','2 400'],['Moro', moro ? '1 980' : '1 530']].map(([a,b],i)=>`<tr${moro&&i==3?' style="background:#FCEFD0"':''}><td style="padding:3px 10px;border:1px solid #D5D9E1">${a}</td><td style="padding:3px 10px;border:1px solid #D5D9E1;text-align:right">${b}</td></tr>`).join('')}
+<tr><td style="padding:3px 10px;border:1px solid #D5D9E1;color:#4A5764" colspan="2">… og fire kategorier til</td></tr></table>`;
+window.CFG = {
+  tittel: 'Prosjekt: Regnskap',
+  bildetekst: 'Claude sorterer, og spør om det som er umulig å gjette',
+  pause: 1.4,
+  runder: [
+    { modus: 'lim', bruker: 'Sorter alle utgiftene i kategoriene våre. Vis en tabell med sum per kategori. List opp linjene du er usikker på, og spør meg.',
+      svar: [tab(false), 'Jeg er usikker på tre linjer: <mark>Vipps 450 kr</mark>, <mark>Clas Ohlson 389 kr</mark> og <mark>Apotek 1 214 kr</mark>. Hvor hører de hjemme?'] },
+    { modus: 'skriv', bruker: 'Vipps 450 var en bursdagsgave, legg den under Moro.',
+      svar: ['Gjort! Moro er nå <b>1 980 kr</b>.', tab(true)] }
+  ]
+};
+</script></head><body><script src="chat-motor.js"></script></body></html>

@@ -66,7 +66,7 @@ ${site.blogg_forfatter?.bilde ? `<img src="${esc(site.blogg_forfatter.bilde)}" a
 </section>
 <nav class="bunn-lenker" aria-label="Bunnmeny">
 <p class="bunn-tittel">Utforsk</p>
-<ul><li><a href="/#kurs">Kursene</a></li><li><a href="/blogg/">Bloggen</a></li><li><a href="/om/">Om ${esc(navn)}</a></li><li><a href="/om/#personvern">Personvern</a></li></ul>
+<ul><li><a href="/#kurs">Kursene</a></li><li><a href="/workshops/">Workshops</a></li><li><a href="/blogg/">Bloggen</a></li><li><a href="/om/">Om ${esc(navn)}</a></li><li><a href="/om/#personvern">Personvern</a></li></ul>
 </nav>
 <div class="bunn-personvern">
 <p class="bunn-tittel">Ingen sporing</p>
@@ -131,7 +131,7 @@ function stegliste(kurs) {
 <span class="kort-status" data-status></span></span></a></li>`).join('\n');
   const kommer = Object.values(kurs.kommer || {}).flatMap((v) => [].concat(v || []));
   const start = kurs.leksjoner.length;
-  const kommerListe = kommer.length ? `<ol class="steg-kommer" start="${start + 1}">${kommer.map((k) => `<li><span class="steg-tittel">${esc(k)}</span></li>`).join('')}</ol>
+  const kommerListe = kommer.length ? `<ol class="steg-kommer" start="${start + 1}">${kommer.map((k, i) => `<li><span class="steg-nr">Steg ${start + i + 1}</span><span class="steg-tittel">${esc(k)}</span></li>`).join('')}</ol>
 <p class="kommer-tekst">${start ? 'Resten av stegene kommer snart.' : 'Denne workshopen er under arbeid. Stegene over er planen.'}</p>` : '';
   return `<section class="niva-gruppe">${klare ? `<ul class="kortliste">${klare}</ul>` : ''}${kommerListe}</section>`;
 }
@@ -281,7 +281,7 @@ ${neste ? `<a class="neste" href="/${kurs.id}/${neste.id}/">${esc(neste.data.tit
 <ul>${kilder.map((k) => `<li><a href="${esc(k)}" rel="noopener">${esc(k.replace(/^https?:\/\//, ''))}</a></li>`).join('')}</ul>
 </details>
 </article>`;
-    const beskrivelse = (l.content.match(/\*\*I denne leksjonen lærer du\*\*\s*([^\n]+)/) || [])[1];
+    const beskrivelse = (l.content.match(/\*\*I (?:denne leksjonen|dette steget) lærer du\*\*\s*([^\n]+)/) || [])[1];
     const minutter = parseInt(d.lesetid, 10);
     const jsonld = [{
       '@context': 'https://schema.org', '@type': 'LearningResource', name: d.tittel, inLanguage: 'nb',

@@ -128,7 +128,7 @@ function render(leksjon) {
   // Tabeller kan rulles sidelengs på mobil.
   html = html.replace(/<table>/g, '<div class="tabell"><table>').replace(/<\/table>/g, '</table></div>');
   // «I denne leksjonen lærer du» blir ingress, «Tommelfingerregel:»/«Tips:» blir tipsboks.
-  html = html.replace(/<blockquote>(\s*<p><strong>I denne leksjonen lærer du)/, '<blockquote class="intro">$1');
+  html = html.replace(/<blockquote>(\s*<p><strong>I (?:denne leksjonen|dette steget) lærer du)/, '<blockquote class="intro">$1');
   html = html.replace(/<p>(<strong>(?:Tommelfingerregel|Tips):?<\/strong>[\s\S]*?)<\/p>/g, '<div class="tips"><p>$1</p></div>');
   // «Vanlig feil»-seksjonen får egen boks (fram til neste H2 eller strek).
   html = html.replace(/(<h2 id="vanlig-feil"[\s\S]*?)(?=<h2|<hr|$)/, '<section class="boks boks-feil">$1</section>\n');

@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const rader = [['Bolig','14 500','36,8 %'],['Strøm','1 800','4,6 %'],['Mat','8 740','22,2 %'],['Transport','2 400','6,1 %'],['Barn','3 300','8,4 %'],['Abonnementer','987','2,5 %'],['Moro','1 980','5,0 %'],['Annet','1 593','4,0 %']];
+const ark = (igjen) => `<table><tr><th style="width:30px"></th><th>A</th><th>B</th><th>C</th></tr>
+<tr><th>1</th><td><b>Kategori</b></td><td><b>Kroner</b></td><td><b>Andel</b></td></tr>
+<tr><th>2</th><td>Inntekt</td><td>39 450</td><td></td></tr>
+${rader.map((r, i) => `<tr><th>${i + 3}</th><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')}
+<tr><th>11</th><td><b>Sum utgifter</b></td><td><b>35 300</b></td><td><b>89,5 %</b></td></tr>
+${igjen ? '<tr class="ny"><th>12</th><td><b>Igjen</b></td><td style="background:#E3EEE7"><b>4 150</b></td><td>10,5 %</td></tr>' : ''}</table>
+${igjen ? '<div class="ny" style="margin-top:8px;font-family:monospace;font-size:12px;background:#F7F3EC;border-radius:6px;padding:6px 9px;width:fit-content">B12 = B2 − B11</div>' : ''}`;
+window.CFG = {
+  bildetekst: 'Be om formler, så kan du se hvordan alt er regnet ut',
+  type: 'Regneark', tittel: 'Regnskap november', blokkTid: 0.6,
+  runder: [
+    { modus: 'lim', bruker: 'Lag et regneark med månedsoversikten for november. Inntekt øverst, sum utgifter nederst. Bruk formler for summer og prosenter.',
+      svar: ['Her er oversikten. Summer og prosenter er formler.'],
+      art: [ark(false)] },
+    { modus: 'skriv', bruker: 'Legg til hva som er igjen nederst.',
+      svar: ['Lagt til! «Igjen» trekker utgiftene fra inntekten.'],
+      art: [ark(true)] }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

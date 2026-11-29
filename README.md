@@ -35,6 +35,7 @@ npm run check    # bygger og feiler hvis en leksjon mangler noe
 |---|---|---|
 | `grunnkurs` | `/grunnkurs/` | Grunnkurs i KI. Verktøynøytralt, med Claude som eksempel |
 | `claude` | `/claude/` | Claude-kurset: Artifacts, Prosjekter, Minne, Koblinger, Skills, Claude Code |
+| 14 workshops | `/workshops/` | Praktiske kurs med små steg, se «Workshops» under |
 
 Hvert kurs har egen fremdrift i nettleseren (`localStorage`-nøkkelen `ki-lappen:<kurs-id>:v1`).
 
@@ -50,6 +51,15 @@ Hvert kurs har egen fremdrift i nettleseren (`localStorage`-nøkkelen `ki-lappen
 6. Kjør `npm run check` og commit til `main`. Siden publiseres først når du lager en release.
 
 Flytter du en leksjon, legg den gamle adressen inn under `omdirigeringer` i `innhold/nettsted.yml`.
+
+## Workshops
+
+En workshop er et lite, praktisk kurs der man bygger noe man får bruk for, f.eks. «Før husholdningsregnskap med Claude». Den er et vanlig kurs med `type: workshop` i `kurs.yml`, vises i en egen seksjon på forsiden og på `/workshops/`, og leksjonene kalles «steg».
+
+- `innhold/kurs/<workshop-id>/kurs.yml` har i tillegg: `bilde` (kortbilde, `/media/workshops/<id>.svg`), `for_hvem`, `resultat`, `bruker` (Claude-funksjoner), `krever` (abonnement) og `tid`. Stegene som ikke er skrevet ennå står i `kommer:` som en enkel liste i rekkefølge.
+- Stegene er vanlige leksjoner i `leksjoner/NN-slug.md`, men uten `nivå`. Skriv «I dette steget lærer du …» i ingressen. Fjern steget fra `kommer:` når det er skrevet.
+- Illustrasjonene lages av `python3 media-kilder/workshop-illustrasjoner.py`. GIF-kildene heter `media-kilder/workshop-<navn>-NN.html`.
+- Planlagte workshops (uten steg) vises som «Kommer» med planen synlig.
 
 ## Bloggen
 
