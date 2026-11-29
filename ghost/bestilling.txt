@@ -1,0 +1,3 @@
+# Endres denne filen i en push til main, kjører «Synk til Ghost» selv om ikke noe innhold er endret.
+# Bruk den sammen med «Ghost-mål:» og «Ghost-tving: ja» i commit-meldingen (se .github/workflows/ghost-flytt.yml).
+2026-11-29 Første test av bestilling i commit-meldingen

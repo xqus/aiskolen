@@ -98,6 +98,8 @@ Repoet er kilden for det Claude lager, og Ghost er der du publiserer og retter. 
 **Starte for hånd** (Actions → Synk til Ghost → Run workflow). Feltet «mål» tar en komma-liste:
 `claude` (et helt kurs) · `claude/07-minne` (én leksjon) · `innhold/blogg/2026-11-29-x.md` (én fil) · `blogg` · `om` · `innstillinger` · `ruter` · `kurs` · `alt`. Tomt betyr alt som er endret.
 
+Claude kan bestille det samme i en commit til main, med linjene `Ghost-mål: claude/07-minne` og eventuelt `Ghost-tving: ja` i commit-meldingen. Skal ingen innholdsfil endres, legges en linje i `ghost/bestilling.txt` i samme commit, så flyten starter.
+
 **Sikkerhetskopien** ligger i `ghost/backup/`: én JSON-fil per innlegg (`innlegg/`) og side (`sider/`) med HTML og Lexical, pluss `tagger.json`, `innstillinger.json`, `routes.yaml`, `redirects.yaml` og bilder du har lastet opp i Ghost (`filer/`). Bilder som kommer fra `innhold/media/`, ligger der fra før og kopieres ikke. Medlemmer, e-postadresser og brukerkontoer tas ikke med, siden repoet er offentlig. Merk at utkast i Ghost også havner i den offentlige sikkerhetskopien. Git-historikken gir deg alle tidligere versjoner.
 
 **Fra egen maskin:**

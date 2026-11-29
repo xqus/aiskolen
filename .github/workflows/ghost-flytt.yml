@@ -8,6 +8,10 @@ name: Synk til Ghost
 # - Det Audun har endret direkte i Ghost etter forrige synk, blir ikke overskrevet (se oppsummeringen på kjøringen).
 #
 # Kan også startes for hånd (Actions → Synk til Ghost → Run workflow) med et mål, f.eks. «claude» eller «claude/07-minne».
+# Claude kan bestille det samme i commit-meldingen, med linjer som
+#   Ghost-mål: claude/07-minne,innhold/blogg/2026-11-29-x.md
+#   Ghost-tving: ja
+# For en bestilling uten innholdsendring: legg en linje i ghost/bestilling.txt i samme commit.
 # Trenger hemmeligheten GHOST_ADMIN_API_KEY: en «Staff access token» fra Ghost. Den skal aldri inn i repoet.
 on:
   push:
@@ -18,6 +22,7 @@ on:
       - 'ghost/flytt.mjs'
       - 'ghost/ghost-api.mjs'
       - 'ghost/lag-tema.mjs'
+      - 'ghost/bestilling.txt'
   workflow_dispatch:
     inputs:
       mal:
@@ -89,9 +94,15 @@ jobs:
       - name: Send til Ghost
         env:
           MAL: ${{ inputs.mal }}
+          MELDING: ${{ github.event.head_commit.message }}
         run: |
           set -euo pipefail
           ARGS=(--med-tema)
+          # Bestilling i commit-meldingen (Ghost-mål: … / Ghost-tving: ja)
+          if [ -z "${MAL:-}" ] && [ -n "${MELDING:-}" ]; then
+            MAL=$(printf '%s\n' "$MELDING" | sed -n 's/^Ghost-m\(å\|aa\|a\)l:[[:space:]]*//Ip' | tr '\n' ',' | sed 's/,*$//')
+            printf '%s\n' "$MELDING" | grep -qiE '^Ghost-tving:[[:space:]]*(ja|true|yes)' && ARGS+=(--tving)
+          fi
           [ -n "${MAL:-}" ] && ARGS+=("--mål=$MAL")
           ${{ inputs.tving || false }} && ARGS+=(--tving)
           ${{ inputs.alt_pa_nytt || false }} && ARGS+=(--alt-på-nytt)
