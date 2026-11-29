@@ -1,0 +1,89 @@
+/* KI-lappen video: utseendet som CSS, til HyperFrames-prosjekter og andre HTML-animasjoner.
+ * Bygger på designsystem v1 (https://claude.ai/artifact/HoAVZsBQAHCNhLSRsV8nMN).
+ * Kopier mappen look/ inn i videoprosjektet og legg <link rel="stylesheet" href="look/ki-lappen-video.css"> i index.html.
+ * Klassene her er byggeklosser. Tidsstyringen (når noe kommer inn) gjør HyperFrames eller din egen render(t).
+ */
+@font-face { font-family: Amulya; font-weight: 700; src: url(fonts/Amulya-Bold.woff2) format('woff2'); }
+@font-face { font-family: Synonym; font-weight: 400; src: url(fonts/Synonym-Regular.woff2) format('woff2'); }
+
+:root {
+  /* Farger (samme navn som i designsystemet) */
+  --papir: #F7F3EC; --flate: #FFFDF8; --flate-2: #EFE9DF; --blekk: #1B2733; --demp: #4A5764; --harstrek: #DDD5C8;
+  --fjord: #1E4E79; --fjord-lys: #DCE7F1; --fjord-natt: #14324F;
+  --sol: #F2C14E; --sol-lys: #FBEBC0; --mose: #2F8A5F; --mose-lys: #E3EEE7; --rogn: #E36B4B; --rogn-lys: #F9E0D8;
+  /* Skrift */
+  --visning: Amulya, "Trebuchet MS", system-ui, sans-serif;
+  --tekst: Synonym, system-ui, sans-serif;
+  /* Form */
+  --kant: 0 8px 0 0 var(--blekk);      /* den harde skyggen, dobbel styrke i video */
+  --strek: 4px;                        /* på 1080 px bredde; skaler med formatet */
+  --rad-m: 22px; --rad-l: 34px; --rad-xl: 48px;
+  /* Bevegelse (se stilguide.md) */
+  --inn: cubic-bezier(.2, .9, .3, 1.25);   /* «sprett»: lett overskyting, for figurer og kort */
+  --rolig: cubic-bezier(.25, .1, .25, 1);  /* for tekst og bakgrunn */
+  --takt: 0.5s;                            /* én takt; de fleste ting tar 1 takt inn, 0,5 takt ut */
+}
+
+/* Lerretet. Sett data-format på body: 16x9 (1920×1080), 9x16 (1080×1920), 4x5 (1080×1350), 1x1 (1080×1080). */
+.kl-lerret { position: relative; overflow: hidden; background: var(--papir); color: var(--blekk); font-family: var(--tekst); }
+[data-format="16x9"] .kl-lerret { width: 1920px; height: 1080px; --enhet: 1080px; }
+[data-format="9x16"] .kl-lerret { width: 1080px; height: 1920px; --enhet: 1080px; }
+[data-format="4x5"]  .kl-lerret { width: 1080px; height: 1350px; --enhet: 1080px; }
+[data-format="1x1"]  .kl-lerret { width: 1080px; height: 1080px; --enhet: 1080px; }
+
+/* Trygg sone for Shorts og Reels: ikke legg tekst under knappene og beskrivelsen. */
+[data-format="9x16"] .kl-trygg { position: absolute; top: 220px; bottom: 420px; left: 72px; right: 150px; }
+[data-format="16x9"] .kl-trygg { position: absolute; inset: 72px 96px; }
+[data-format="4x5"] .kl-trygg, [data-format="1x1"] .kl-trygg { position: absolute; inset: 72px; }
+
+/* Typografi */
+.kl-tittel { font-family: var(--visning); font-weight: 700; line-height: 1.02; letter-spacing: -0.01em; font-size: 112px; margin: 0; text-wrap: balance; }
+[data-format="9x16"] .kl-tittel { font-size: 96px; }
+.kl-under { font-size: 44px; line-height: 1.3; color: var(--demp); margin: 0; }
+.kl-tusj { background: linear-gradient(transparent 58%, var(--sol) 58%, var(--sol) 92%, transparent 92%); padding: 0 .08em; } /* markeringstusjen */
+
+/* Kort på papiret, som klistremerker */
+.kl-kort { background: var(--flate); border: var(--strek) solid var(--blekk); border-radius: var(--rad-l); box-shadow: var(--kant); padding: 40px 48px; }
+.kl-kort--sol { background: var(--sol-lys); }
+.kl-kort--fjord { background: var(--fjord-lys); }
+.kl-kort--mose { background: var(--mose-lys); }
+.kl-kort--rogn { background: var(--rogn-lys); }
+
+/* «Kopier og prøv»: prompten som skal leses og kopieres */
+.kl-prompt { font-family: var(--tekst); font-size: 40px; line-height: 1.4; background: var(--flate); border: var(--strek) solid var(--blekk); border-left: 20px solid var(--fjord); border-radius: var(--rad-m); padding: 32px 40px; box-shadow: var(--kant); }
+.kl-prompt::before { content: "Kopier og prøv"; display: block; font-family: var(--visning); font-size: 28px; color: var(--fjord); margin-bottom: 12px; }
+
+/* «Vanlig feil» (Vakta) og «Gjør heller dette» */
+.kl-feil { border-left: 20px solid var(--rogn); background: var(--rogn-lys); }
+.kl-feil::before { content: "! Vanlig feil"; display: block; font-family: var(--visning); color: var(--blekk); font-size: 30px; margin-bottom: 10px; }
+.kl-riktig { border-left: 20px solid var(--mose); background: var(--mose-lys); }
+.kl-riktig::before { content: "✓ Gjør heller dette"; display: block; font-family: var(--visning); font-size: 30px; margin-bottom: 10px; }
+
+/* Undertekst: alltid på i Shorts og Reels. Maks to linjer, ca. 32 tegn per linje. */
+.kl-undertekst { position: absolute; left: 50%; transform: translateX(-50%); max-width: 82%; text-align: center; font-family: var(--visning); font-size: 64px; line-height: 1.15; color: var(--blekk); background: var(--flate); border: var(--strek) solid var(--blekk); border-radius: var(--rad-m); padding: 14px 28px; box-shadow: 0 6px 0 0 var(--blekk); }
+[data-format="9x16"] .kl-undertekst { bottom: 470px; }
+[data-format="16x9"] .kl-undertekst { bottom: 72px; font-size: 52px; }
+.kl-undertekst .na { background: var(--sol); border-radius: 10px; padding: 0 .12em; } /* ordet som sies nå */
+
+/* Nedre tredjedel: navn og tittel */
+.kl-navneskilt { position: absolute; left: 96px; bottom: 120px; display: flex; gap: 20px; align-items: center; background: var(--flate); border: var(--strek) solid var(--blekk); border-radius: var(--rad-m); padding: 18px 28px; box-shadow: var(--kant); }
+.kl-navneskilt b { font-family: var(--visning); font-size: 44px; display: block; }
+.kl-navneskilt span { font-size: 30px; color: var(--demp); }
+
+/* L-skiltet og «Bestått»-stempelet */
+.kl-l { display: inline-grid; place-items: center; width: 1.2em; height: 1.2em; background: var(--fjord); color: var(--papir); font-family: var(--visning); border: var(--strek) solid var(--blekk); border-radius: .22em; }
+.kl-stempel { display: inline-grid; place-items: center; text-align: center; font-family: var(--visning); text-transform: uppercase; letter-spacing: .06em; color: var(--mose); border: 10px solid var(--mose); outline: 4px dashed var(--mose); outline-offset: -26px; border-radius: 50%; width: 360px; height: 360px; font-size: 56px; transform: rotate(-10deg); background: color-mix(in srgb, var(--mose-lys) 70%, transparent); }
+
+/* Veien med stiplet midtstripe (leksjonsstien), til overganger og fremdrift */
+.kl-vei { height: 120px; background: var(--blekk); position: relative; }
+.kl-vei::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 12px; margin-top: -6px; background: repeating-linear-gradient(90deg, var(--sol) 0 80px, transparent 80px 140px); }
+
+/* Fremdriftslinje i toppen av Shorts («Steg 2 av 3») */
+.kl-fremdrift { position: absolute; top: 140px; left: 72px; right: 72px; height: 16px; border-radius: 99px; background: var(--flate-2); border: 3px solid var(--blekk); overflow: hidden; }
+.kl-fremdrift i { display: block; height: 100%; background: var(--fjord); width: var(--andel, 0%); }
+
+/* Figurene: legg SVG-en fra figurer/svg i en .kl-figur. Skaler hele figuren, aldri streken alene. */
+.kl-figur { position: absolute; width: 360px; height: 360px; }
+.kl-figur svg, .kl-figur img { width: 100%; height: 100%; display: block; overflow: visible; }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

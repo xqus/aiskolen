@@ -1,0 +1,56 @@
+# Ferdige bestillinger til Claude Code
+
+Start Claude Code i `~/KI-lappen-video` (se INSTALLER.md) og lim inn.
+
+## Ny Kjøretime (lang YouTube)
+
+```text
+Lag en Kjøretime-video om leksjonen aiskolen/innhold/kurs/[kurs]/leksjoner/[fil].md.
+Følg aiskolen/video (konsept, stilguide, maler/manus-youtube.md).
+Steg 1: manus. Vent på meg. Steg 2: storyboard. Vent på meg. Steg 3: animerte deler i HyperFrames.
+Skjermopptakene tar jeg selv; lag en liste over hva jeg skal ta opp og i hvilken rekkefølge.
+```
+
+## Ny Short / Reel
+
+```text
+Lag en Short i serien «[serie]» om [leksjon eller tema], etter maler/manus-short.md.
+Manus og storyboard først. Lag den i 9:16 med undertekster brent inn og tekst i trygg sone.
+```
+
+## Klipp et opptak av meg
+
+```text
+I prosjekter/[mappe] ligger opptaket [fil].mp4.
+1. Transkriber med Whisper (norsk modell) med tidspunkt for hvert ord.
+2. Foreslå klipp: pauser over 1 s, «eh», og setninger jeg begynner på nytt. Vis listen før du klipper.
+3. Legg på grafikk fra storyboardet på riktige ord, og undertekster etter stilguiden.
+Forhåndsvisning før rendring.
+```
+
+## Ukas KI-post på 60
+
+```text
+Les ukas KI-post-innlegg i aiskolen/innhold/blogg/ (siste 7 dager).
+Velg de tre nyhetene som betyr mest for vanlige folk, og lag manus til «Ukas KI-post på 60» etter maler/manus-short.md.
+Ta med kildene i beskrivelsen.
+```
+
+## Karusell fra en leksjon
+
+```text
+Lag en Instagram-karusell etter maler/instagram-karusell.md om [leksjon]. PNG-er i 1080×1350, bildetekst og alt-tekst.
+```
+
+## Workshop-trailer
+
+```text
+Lag en workshop-trailer på 15 s i 9:16 og 16:9 for workshopen [mappe] etter maler/workshop-trailer.md.
+```
+
+## Lær av filmen
+
+```text
+Vi er ferdige med denne filmen. Se gjennom hva jeg rettet underveis, og foreslå endringer i aiskolen/video
+(stilguide, maler eller CLAUDE.md) så det blir riktig neste gang. Vis endringene før du committer.
+```
