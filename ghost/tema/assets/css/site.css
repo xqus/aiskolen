@@ -303,3 +303,9 @@ h1 { overflow-wrap: break-word; hyphens: auto; }
 .nyhetsbrev-skjema.success [data-members-success], .nyhetsbrev-skjema.error [data-members-error] { display: block; color: #fff; font-weight: 600; }
 .nyhetsbrev-skjema.loading button { opacity: .6; }
 .helt .bredde.kurs-om { display: block; padding-top: 0; }
+.topp-hoyre { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.topp-knapp { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 12px; background: var(--sol); color: var(--blekk); font-weight: 700; font-size: 1rem; text-decoration: none; box-shadow: 0 2px 0 #B8892A; }
+.topp-knapp:hover { background: #F5CD6B; color: var(--blekk); }
+.topp-konto { background: transparent; box-shadow: none; border: 2px solid var(--linje-2); }
+.nyhetsbrev-logginn a, .nyhetsbrev-melding-fast a { color: #fff; }
+.nyhetsbrev-melding-fast { color: #fff; font-weight: 600; margin: 0; }

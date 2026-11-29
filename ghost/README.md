@@ -108,7 +108,8 @@ Skriptet setter disse når du bruker en Staff access token. Ellers gjør du det 
 Temaet laster ingenting fra andre nettsteder og har ingen analyse. Ghost selv kan legge til noe, så sjekk dette i din Ghost:
 
 - **Settings → Analytics:** slå av alt (Ghost 6 har innebygd statistikk via Tinybird, som bare virker hvis den er satt opp).
-- **Medlemmer og nyhetsbrev:** Er medlemmer slått på, legger Ghost inn Portal-skriptet (fra jsDelivr) og søkeskriptet. Vil du ha dem fra din egen server, sett `portal.url` og `sodoSearch.url`/`sodoSearch.styles` i `config.production.json`. Slår du på nyhetsbrevet, oppdater også Om-siden («ingen konto»-punktet).
+- **KI-posten (nyhetsbrevet):** Slå på medlemmer under Settings → Membership (Subscription access: «Anyone can sign up», bare gratis). Temaet viser da «Få KI-posten» i toppen og et påmeldingsskjema nederst på alle sider (kan slås av under Design → Theme settings). Under Settings → Newsletters: navnet «KI-posten», og slå **av** «open tracking» og «click tracking». Når du publiserer et innlegg i KI-posten, velg «Publish and email». For leksjoner velger du «Publish only».
+- **Portal-skriptet:** Er medlemmer slått på, legger Ghost inn Portal-skriptet (fra jsDelivr) og søkeskriptet. Vil du ha dem fra din egen server, sett `portal.url` og `sodoSearch.url`/`sodoSearch.styles` i `config.production.json`. Slår du på nyhetsbrevet, oppdater også Om-siden («ingen konto»-punktet).
 - **E-post-sporing:** Settings → Newsletters → slå av «open tracking» og «click tracking» hvis du sender nyhetsbrev.
 
 SEO tar Ghost seg av: `canonical`, Open Graph og Twitter-kort (delingsbildene lastes opp som OG-bilder), `sitemap.xml`, `robots.txt` og strukturerte data. Adressene er de samme som i dag, og gamle adresser sendes videre med 301.

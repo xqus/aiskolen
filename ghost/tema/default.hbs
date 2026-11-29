@@ -16,7 +16,7 @@
 <a class="hopp" href="#innhold">Hopp til innholdet</a>
 <header class="topp"><div class="bredde">
 <a class="logo" href="{{@site.url}}/">{{> boble}}<span>{{@site.title}}</span></a>
-{{navigation}}
+<div class="topp-hoyre">{{navigation}}{{#if @site.members_enabled}}{{#if @member}}<a class="topp-knapp topp-konto" href="#/portal/account" data-portal="account">Min side</a>{{else}}<a class="topp-knapp" href="#/portal/signup" data-portal="signup">Få KI-posten</a>{{/if}}{{/if}}</div>
 </div>{{{block "etterTopp"}}}</header>
 <main id="innhold">
 {{{body}}}

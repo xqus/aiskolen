@@ -14,8 +14,8 @@ collections:
     permalink: /{primary_tag}/{slug}/
     filter: 'tag:[hash-leksjon,hash-steg]'
     template: workshops
-  /blogg/:
-    permalink: /blogg/{slug}/
+  /ki-posten/:
+    permalink: /ki-posten/{slug}/
     filter: 'tag:-hash-leksjon+tag:-hash-steg'
     template: blogg
 

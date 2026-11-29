@@ -63,10 +63,10 @@
         "default": "audun",
         "description": "Slug til forfatteren som vises i bunnen av sidene."
       },
-      "vis_nyhetsbrev": {
+      "vis_ki_posten": {
         "type": "boolean",
-        "default": false,
-        "description": "Vis påmelding til nyhetsbrevet (krever at medlemmer er slått på i Ghost)."
+        "default": true,
+        "description": "Vis påmelding til KI-posten (krever at medlemmer er slått på i Ghost: Settings → Membership)."
       }
     }
   }

@@ -1,18 +1,18 @@
 <footer class="bunn">
-{{#if @custom.vis_nyhetsbrev}}{{#if @site.members_enabled}}{{> nyhetsbrev}}{{/if}}{{/if}}
+{{#if @custom.vis_ki_posten}}{{#if @site.members_enabled}}{{> nyhetsbrev}}{{/if}}{{/if}}
 <div class="bredde bunn-innhold">
 <section class="bunn-forfatter" aria-label="Hvem står bak">
 {{#get "authors" filter="slug:{{@custom.forfatter}}" limit="1" as |forfattere|}}
 {{#foreach forfattere}}
 {{#if profile_image}}<img src="{{img_url profile_image size="s"}}" alt="" width="88" height="88" loading="lazy">{{/if}}
 <div><p class="bunn-hei">Hei, jeg er {{name}}!</p>
-<p>Jeg lager {{@site.title}} for at alle skal kunne bruke KI trygt og smart, uten fagprat. På bloggen skriver jeg om det viktigste som skjer, hver morgen.</p>
-<p><a href="{{@site.url}}/blogg/">Les bloggen</a> · <a href="{{@site.url}}/blogg/rss/">Følg med RSS</a></p></div>
+<p>Jeg lager {{@site.title}} for at alle skal kunne bruke KI trygt og smart, uten fagprat. I KI-posten skriver jeg om det viktigste som skjer, hver morgen.</p>
+<p><a href="{{@site.url}}/ki-posten/">Les KI-posten</a> · <a href="{{@site.url}}/ki-posten/rss/">Følg med RSS</a></p></div>
 {{/foreach}}
 {{else}}
 <div><p class="bunn-hei">Hei!</p>
 <p>{{@site.title}} er laget for at alle skal kunne bruke KI trygt og smart, uten fagprat.</p>
-<p><a href="{{@site.url}}/blogg/">Les bloggen</a> · <a href="{{@site.url}}/blogg/rss/">Følg med RSS</a></p></div>
+<p><a href="{{@site.url}}/ki-posten/">Les KI-posten</a> · <a href="{{@site.url}}/ki-posten/rss/">Følg med RSS</a></p></div>
 {{/get}}
 </section>
 <nav class="bunn-lenker" aria-label="Bunnmeny">
@@ -21,7 +21,7 @@
 </nav>
 <div class="bunn-personvern">
 <p class="bunn-tittel">Ingen sporing</p>
-<p>{{@site.title}} er gratis. Vi sporer deg ikke og bruker ingen informasjonskapsler. Fremdriften din lagres bare i din egen nettleser.</p>
+<p>{{@site.title}} er gratis. Vi sporer deg ikke, verken på siden eller i e-postene. Fremdriften din lagres bare i din egen nettleser.</p>
 <p>Claude er laget av Anthropic, ChatGPT av OpenAI. {{@site.title}} er uavhengig og ikke laget av noen av dem.</p>
 </div>
 </div>

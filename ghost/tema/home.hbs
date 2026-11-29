@@ -27,7 +27,7 @@
 {{/if}}{{/get}}
 {{#get "posts" filter="tag:-hash-leksjon+tag:-hash-steg" limit="3" include="tags,authors" as |innlegg|}}{{#if innlegg}}
 <section class="blogg-forside"><div class="bredde">
-<div class="kursvei-topp"><div><h2>Nytt fra bloggen</h2><p>Det viktigste som skjer med KI, forklart enkelt.</p></div><a class="knapp-lenke" href="{{@site.url}}/blogg/">Alle innleggene</a></div>
+<div class="kursvei-topp"><div><h2>Nytt fra KI-posten</h2><p>Det viktigste som skjer med KI, forklart enkelt.</p></div><a class="knapp-lenke" href="{{@site.url}}/ki-posten/">Alle innleggene</a></div>
 <ul class="innleggsliste">{{#foreach innlegg}}{{> innleggkort}}{{/foreach}}</ul>
 </div></section>
 {{/if}}{{/get}}

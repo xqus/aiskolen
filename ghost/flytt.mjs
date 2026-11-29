@@ -238,15 +238,20 @@ async function innstillinger() {
     { key: 'timezone', value: 'Europe/Oslo' },
     { key: 'accent_color', value: '#1E4E79' },
     { key: 'navigation', value: JSON.stringify([
-      { label: 'Kursene', url: '/#kurs' }, { label: 'Workshops', url: '/workshops/' }, { label: 'Blogg', url: '/blogg/' }, { label: `Om ${site.nettsted}`, url: '/om/' }]) },
+      { label: 'Kursene', url: '/#kurs' }, { label: 'Workshops', url: '/workshops/' }, { label: 'KI-posten', url: '/ki-posten/' }, { label: `Om ${site.nettsted}`, url: '/om/' }]) },
     { key: 'secondary_navigation', value: JSON.stringify([
-      { label: 'Kursene', url: '/#kurs' }, { label: 'Workshops', url: '/workshops/' }, { label: 'Bloggen', url: '/blogg/' }, { label: `Om ${site.nettsted}`, url: '/om/' }, { label: 'Personvern', url: '/om/#personvern' }]) },
+      { label: 'Kursene', url: '/#kurs' }, { label: 'Workshops', url: '/workshops/' }, { label: 'KI-posten', url: '/ki-posten/' }, { label: `Om ${site.nettsted}`, url: '/om/' }, { label: 'Personvern', url: '/om/#personvern' }]) },
   ];
   const deling = path.join(innhold, 'media', 'deling', 'forside.png');
   if (fs.existsSync(deling)) {
     const u = await bilde('/media/deling/forside.png');
     settings.push({ key: 'og_image', value: u }, { key: 'twitter_image', value: u });
   }
+  // Nyhetsbrevet heter det samme som bloggen: KI-posten
+  if (!tørr) await kreverStab(async () => {
+    const n = (await api.get('/newsletters/', { filter: 'status:active', limit: '1' })).newsletters[0];
+    if (n && n.name !== 'KI-posten') await api.put(`/newsletters/${n.id}/`, { newsletters: [{ name: 'KI-posten', description: 'Det viktigste som skjer med KI, forklart enkelt. Hver morgen.' }] });
+  }, 'Navnet på nyhetsbrevet', 'Gi det navnet «KI-posten» i Ghost: Settings → Newsletters.');
   if (tørr) { fs.writeFileSync(path.join(tørrDir, 'innstillinger.json'), JSON.stringify(settings, null, 1)); return; }
   await kreverStab(() => api.put('/settings/', { settings }), 'Innstillingene (tittel, språk nb, tidssone, menyer)',
     'Sett dem i Ghost: Settings → General (tittel, beskrivelse, språk «nb», tidssone Europe/Oslo) og Settings → Navigation (se ghost/README.md).');
@@ -366,7 +371,8 @@ async function omSiden() {
 <h2 id="personvern">Personvern</h2>
 <ul>
 <li>Du trenger ingen konto eller innlogging for å ta kursene.</li>
-<li>Vi bruker ingen analyseverktøy, ingen sporing og ingen informasjonskapsler for å følge med på deg.</li>
+<li>Melder du deg på KI-posten, lagrer vi bare e-postadressen din (og navnet hvis du oppgir det) for å sende deg nyhetsbrevet. Vi måler ikke om du åpner e-postene eller trykker på lenkene. Du kan melde deg av når du vil, og da slettes du.</li>
+<li>Vi bruker ingen analyseverktøy og ingen sporing. Den eneste informasjonskapselen er den som holder deg innlogget hvis du har logget inn for å endre påmeldingen din.</li>
 <li>Fremdriften din (hvilke leksjoner du har fullført og hva du har krysset av) lagres bare i nettleseren din, i det som heter «localStorage». Hvert kurs har sin egen fremdrift. Den sendes aldri til oss.</li>
 <li>Nettsiden og bildene ligger på servere i EU.</li>
 </ul>
@@ -387,13 +393,15 @@ function lagRuter() {
     'routes:', '  /:', '    template: home', '  /workshops/:', '    template: workshops', '',
     'collections:',
     '  /leksjoner/:', '    permalink: /{primary_tag}/{slug}/', "    filter: 'tag:[hash-leksjon,hash-steg]'", '    template: workshops',
-    '  /blogg/:', '    permalink: /blogg/{slug}/', "    filter: 'tag:-hash-leksjon+tag:-hash-steg'", '    template: blogg', '',
+    '  /ki-posten/:', '    permalink: /ki-posten/{slug}/', "    filter: 'tag:-hash-leksjon+tag:-hash-steg'", '    template: blogg', '',
     'taxonomies:', '  tag: /emne/{slug}/', '  author: /forfatter/{slug}/', ''].join('\n');
 }
 function lagOmdirigeringer() {
-  const r = [['/blogg/feed.xml', '/blogg/rss/'], ['/leksjoner/', '/#kurs'], ...Object.entries(site.omdirigeringer || {})];
+  const r = [['/blogg/feed.xml', '/ki-posten/rss/'], ['/leksjoner/', '/#kurs'], ...Object.entries(site.omdirigeringer || {})];
+  const esc = (fra) => fra.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\/$/, '');
   return ['# Laget av ghost/flytt.mjs. Gamle adresser som sendes videre (301).', '301:',
-    ...r.map(([fra, til]) => `  ^${fra.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\/$/, '')}/?$: ${til}`), ''].join('\n');
+    ...r.map(([fra, til]) => `  ^${esc(fra)}/?$: ${til}`),
+    '  # Bloggen heter nå KI-posten', '  ^/blogg/?$: /ki-posten/', '  ^/blogg/rss/?$: /ki-posten/rss/', '  ^/blogg/(.+)$: /ki-posten/$1', ''].join('\n');
 }
 async function ruter() {
   logg('Ruter (routes.yaml) og omdirigeringer');

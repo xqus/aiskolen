@@ -1,12 +1,12 @@
 <section class="nyhetsbrev bredde" aria-label="Nyhetsbrev">
 <div class="nyhetsbrev-boks">
-<div><h2>Få nytt om KI på e-post</h2><p>Det viktigste fra bloggen, forklart enkelt. Gratis, og du kan melde deg av når du vil.</p></div>
-<form data-members-form="subscribe" class="nyhetsbrev-skjema">
+<div><h2>Få KI-posten på e-post</h2><p>Det viktigste som skjer med KI, forklart enkelt. Gratis, ingen reklame, og du kan melde deg av når du vil.</p>{{#unless @member}}<p class="nyhetsbrev-logginn">Har du meldt deg på før? <a href="#/portal/signin" data-portal="signin">Logg inn</a></p>{{/unless}}</div>
+{{#if @member}}<p class="nyhetsbrev-melding-fast">Du får KI-posten på e-post. <a href="#/portal/account" data-portal="account">Endre innstillinger</a></p>{{else}}<form data-members-form="subscribe" class="nyhetsbrev-skjema">
 <label class="hopp-etikett" for="nyhetsbrev-epost">E-postadresse</label>
 <input id="nyhetsbrev-epost" data-members-email type="email" required placeholder="din@epost.no" autocomplete="email">
 <button type="submit" class="knapp knapp-sol">Meld meg på</button>
 <p class="nyhetsbrev-melding" data-members-success>Sjekk e-posten din for å bekrefte.</p>
 <p class="nyhetsbrev-melding" data-members-error>Noe gikk galt. Prøv igjen.</p>
-</form>
+</form>{{/if}}
 </div>
 </section>
