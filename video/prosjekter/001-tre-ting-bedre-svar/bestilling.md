@@ -10,8 +10,8 @@ Lag prosjektet i prosjekter/2026-11-tre-ting-bedre-svar/. Gjør det i denne rekk
 
 1. Les manus.md og leksjonen den bygger på. Si fra hvis noe i manuset ikke stemmer med leksjonen. Jeg godkjenner manuset.
 
-2. Stemme: jeg har allerede valgt stemmen i Higgsfield. Finn den i oppsettet ditt (navn/ID og innstillinger),
-   og skriv den inn i aiskolen/video/stemme.md hvis den ikke står der. Ikke lag prøver med andre stemmer.
+2. Stemme: bruk stemmen i aiskolen/video/stemme.md: Grady, Eleven v4, stabilitet 0,75, likhet 0,8 («Grady jevnere»).
+   Ikke lag prøver med andre stemmer.
 
 3. Voiceover: si hva hele talen koster først. Lag så én lydfil per rute (7 filer) med uttaleteksten (U:) der den finnes.
    La meg høre alle sammen. STOPP. Lag på nytt bare de rutene jeg ber om.

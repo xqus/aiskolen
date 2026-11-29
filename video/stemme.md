@@ -6,9 +6,9 @@ Audun bestemte 2026-11-29 at voiceover lages med Higgsfield, ikke med egen stemm
 
 | | |
 |---|---|
-| Stemme | *valgt av Audun 2026-11-29 i Higgsfield*: navn/ID skrives inn her ved første video |
-| Modell i Higgsfield | *fylles inn* |
-| Innstillinger | *fylles inn* (fart, stabilitet, stil) |
+| Stemme | **Grady** (oppsettet «Grady jevnere»), valgt av Audun 2026-11-29 |
+| Modell i Higgsfield | **Eleven v4** (ElevenLabs) |
+| Innstillinger | stabilitet **0,75**, likhet **0,8** |
 | Språk | norsk bokmål, østnorsk uttale |
 | Pris per minutt tale | *fylles inn* (sjekk med Higgsfield før hver video) |
 
