@@ -11,7 +11,7 @@ format: 9:16, 1080×1920
 bygger_på: [leksjon eller blogginnlegg]
 ---
 
-| Tid | Tale (Audun) | Bilde | Tekst på skjermen |
+| Tid | Tale (stemmen) | Bilde | Tekst på skjermen |
 |---|---|---|---|
 | 0–2 s | [Kroken: problemet i én setning] | [Hverdagsperson / Vakta / delt bilde] | [Kroken, maks 6 ord] |
 | 2–15 s | [Ideen] | [Boble + ett kort] | [Nøkkelord] |

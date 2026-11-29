@@ -4,7 +4,7 @@ KI-lappen på video skal føles som en god kjøretime: en rolig lærer i passasj
 
 ## Hvem snakker?
 
-- **Kjørelæreren er Audun.** Ekte stemme, og ansiktet der det passer (lange videoer). Rolig, varm, litt leken, aldri belærende. Stemmen er det som gjør kanalen troverdig, så den lages ikke med KI.
+- **Kjørelæreren er fortellerstemmen.** Den lages med en KI-stemme i Higgsfield (besluttet av Audun 2026-11-29), og det er alltid den samme stemmen, så kanalen blir gjenkjennelig. Rolig, varm, litt leken, aldri belærende. Se [stemme.md](stemme.md). Audun kan være med i bildet i lange videoer, men stemmen er den samme.
 - **Boble øver sammen med seeren.** Boble er eleven: nysgjerrig, litt klønete og alltid på seerens side. Boble prøver først, gjør av og til feil, og jubler når det går. Boble snakker ikke med ord. Boble reagerer med mimikk, kroppsspråk og små lyder («hm?», «oi!», et lite pling).
 - **Vakta** (fareskiltet) dukker opp når noe kan gå galt: vanlige feil, svindel, kildekritikk.
 - **Stempelet** kommer til slutt og stempler «Bestått» når sjekklisten er ferdig.
@@ -20,8 +20,8 @@ Alle videoer, lange og korte, følger det samme forløpet som leksjonene på net
 |---|---|---|---|---|
 | Problemet | Et hverdagsproblem, vist eller sagt på første sekund | Hverdagsfolk + Boble | 0–20 s | 0–2 s |
 | Vignett | L-skiltet glir inn, Boble hopper på, «KI-lappen» + pling | Boble | 3 s | (ingen) |
-| Ideen på ett minutt | Én idé, forklart med en enkel animasjon | Audun + Boble | 1–2 min | 10–20 s |
-| Kopier og prøv | Ekte skjermopptak i Claude, prompten som kort | Audun, Boble peker | 2–5 min | 10–20 s |
+| Ideen på ett minutt | Én idé, forklart med en enkel animasjon | Stemmen + Boble | 1–2 min | 10–20 s |
+| Kopier og prøv | Ekte skjermopptak i Claude, prompten som kort | Stemmen, Boble peker | 2–5 min | 10–20 s |
 | Vanlig feil | Vakta bråstopper, viser feilen og hva du gjør i stedet | Vakta | 1 min | 5–10 s |
 | Sjekkliste | Liste som hukes av, Stempelet stempler «Bestått» | Stempel | 30 s | 2–3 s |
 | Neste time | Hvor du lærer mer (kilappen.no, neste video) | Boble vinker | 20 s sluttskjerm | 2 s |

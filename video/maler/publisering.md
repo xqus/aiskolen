@@ -24,7 +24,7 @@ Prompten fra videoen:
 
 Gjelder: [gratis / Pro / Max · mobil / PC]
 
-Om videoen: Animasjonene er laget med hjelp av Claude og HyperFrames. Stemmen og skjermopptakene er ekte.
+Om videoen: Animasjonene er laget med hjelp av Claude og HyperFrames. Fortellerstemmen er laget med KI (Higgsfield). Skjermopptakene er ekte.
 KI-lappen er et uavhengig kurs og er ikke laget av eller tilknyttet Anthropic.
 ```
 
@@ -54,6 +54,7 @@ Slå på «KI-info» hvis bilde eller video er laget eller tydelig endret med KI
 - [ ] Ingen personlige opplysninger i skjermopptak (sideliste, varsler, faner, e-post).
 - [ ] Påstander om Claude sjekket mot support.claude.com, med dato.
 - [ ] Abonnement og mobil/PC-forskjeller nevnt.
+- [ ] Uttale sjekket (Claude, KI, kilappen.no, norske ord).
 - [ ] Lyd: tale tydelig, musikk lav, ferdig mix ca. −14 LUFS.
 - [ ] KI-merking riktig (beskrivelse + plattformens avkrysning).
 - [ ] Lenke til riktig leksjon på kilappen.no virker.

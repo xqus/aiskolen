@@ -13,7 +13,7 @@
 
 ## 30 s (YouTube og nettsiden)
 
-Som 15 s, men med 3 steg fra workshopen (ett kort hver, 4 s) mellom faktaboksen og resultatet, og Audun sin stemme: «I denne workshopen lager du … Det tar … Du trenger bare …»
+Som 15 s, men med 3 steg fra workshopen (ett kort hver, 4 s) mellom faktaboksen og resultatet, og fortellerstemmen: «I denne workshopen lager du … Det tar … Du trenger bare …»
 
 ## Rekvisitter per workshop (forslag)
 

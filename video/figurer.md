@@ -15,7 +15,7 @@ Lag SVG-filene på nytt etter en endring: `node video/figurer/lag-svg.cjs`.
 - Én Boble per bilde.
 - Ingen tekst inne i Boble. Ansiktet er alltid synlig.
 - Boble tar aldri plassen fra innholdet. I skjermopptak står Boble i et hjørne, maks en tredjedel av høyden.
-- Boble snakker ikke med ord. Kjørelæreren (Audun) snakker.
+- Boble snakker ikke med ord. Kjørelæreren (fortellerstemmen) snakker.
 
 **Positurer (armer):** `hvile`, `vinker`, `peker`, `jubler`, `tenker`, `viser`, `holder`, `skuldre` (vet ikke).
 

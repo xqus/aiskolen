@@ -13,6 +13,7 @@ Dette setter opp redigeringsoppsettet fra videoen på din egen datamaskin, med C
 | **HyperFrames-skillene til Claude Code** | lærer Claude Code hvordan HyperFrames brukes (planlegge, animere, undertekster, rendre) | gratis |
 | **Whisper** (whisper.cpp) | gjør tale om til tekst med tidspunkt for hvert ord, lokalt på maskinen | gratis |
 | **NB-Whisper** fra Nasjonalbiblioteket | Whisper-modell trent på norsk, som skriver bokmål mye bedre | gratis |
+| **Higgsfield-koblingen i Claude Code** | lager fortellerstemmen (og musikk og lydeffekter). Allerede satt opp hos Audun | kreditter |
 | *Valgfritt:* **HyperFrames Studio** | egen app der du kan redigere ved å peke og skrive. Gratisplan finnes | gratis / Pro 25 USD i mnd |
 
 Alt kjører på maskinen din. Opptakene sendes ikke noe sted, bortsett fra det du selv ber Claude se på.

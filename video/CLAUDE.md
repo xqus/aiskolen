@@ -6,7 +6,7 @@ Denne fila kopieres til arbeidsmappen for video (`~/KI-lappen-video/CLAUDE.md`).
 
 - KI-lappen lærer vanlige folk i Norge å bruke KI. Seerne er ikke tekniske. Enkel, vennlig bokmål. Skriv «du».
 - Skriv «Claude» der det går, ellers «assistenten» eller «KI-en». Aldri «han» eller «hun» om KI.
-- Kjørelæreren er Audun (ekte stemme). Boble er eleven og snakker ikke med ord.
+- Kjørelæreren er fortellerstemmen, laget med Higgsfield (alltid samme stemme, se `aiskolen/video/stemme.md`). Boble er eleven og snakker ikke med ord.
 
 ## Les først
 
@@ -27,7 +27,7 @@ Innholdet til videoene hentes fra leksjonene i `aiskolen/innhold/kurs/` (kurs) o
 2. **Storyboard før animasjon.** Én rute per setning eller avsnitt, med nummer, tid og hva som vises. Gjerne A/B-forslag på ruter der det er tvil. Vent på «Storyboardet er godkjent».
 3. **Lag filmen med HyperFrames** (bruk `/hyperframes`-skillen) i `prosjekter/ÅÅÅÅ-MM-DD-kort-navn/`. Kopier inn `look/` og figurene du trenger.
 4. **Forhåndsvis i nettleseren.** Rett med tidspunkt («ved 0:12 …»). Rendre først når Audun sier at den er god.
-5. **Lyd:** Audun sin tale tas opp og transkriberes med Whisper (norsk modell, ordtidsstempler). Grafikk settes på ordene. Musikk lavt under talen, ferdig mix ca. −14 LUFS.
+5. **Lyd:** Lag talen med Higgsfield etter `stemme.md`: spør om pris først, ett lydklipp per avsnitt, bruk uttaleteksten. La Audun høre før du bygger videre. Kjør Whisper (norsk modell) på talen for ordtidsstempler, og sett grafikk og undertekster på ordene. Musikk lavt under talen, ferdig mix ca. −14 LUFS.
 6. **Undertekster:** brent inn i Shorts og Reels, SRT-fil til lange YouTube-videoer. Les korrektur på navn: Claude, KI-lappen, Boble.
 7. **Publiseringspakke:** tittel, beskrivelse med kapitler, KI-merking, emneknagger, miniatyrbilde. Se `maler/publisering.md`.
 8. **Lær av hver film:** spør hva Audun rettet, og foreslå en endring i instruks-pakken (i repoet) hvis det er noe som bør gjelde neste gang.

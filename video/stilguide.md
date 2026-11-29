@@ -45,12 +45,12 @@ Video bygger på designsystem v1 (https://claude.ai/artifact/HoAVZsBQAHCNhLSRsV8
 
 ## Lyd
 
-- **Tale:** Audun sin egen stemme, tatt opp i et stille rom med mobil eller USB-mikrofon. Talen er alltid tydeligst.
+- **Tale:** fortellerstemmen fra Higgsfield, alltid den samme (se [stemme.md](stemme.md)). Lag talen avsnitt for avsnitt, ikke hele manuset i ett, så du kan lage ett avsnitt på nytt uten å betale for alt. Talen er alltid tydeligst.
 - **Musikk:** rolig, lys, akustisk (gitar, piano, lett perkusjon). Ca. −20 dB under talen (ca. −28 LUFS for musikken alene), litt høyere i vignetten og sluttskjermen. Bruk musikk med klar lisens: YouTube Audio Library, Instagram sitt bibliotek, eller musikk laget i Higgsfield (sjekk lisensen der).
 - **Lydlogo:** et lite tusj-«pling» (to toner opp) i vignetten og når Stempelet lander. Samme lyd hver gang.
 - **Faste lyder:** pling (aha, tall dukker opp), myk «swoosh» (overganger), «bonk» (Vakta), «dunk» (Stempel), tasteklikk (prompt skrives). Lavt, aldri over talen.
 - **Ferdig mix:** ca. −14 LUFS for YouTube og Instagram. HyperFrames eller ffmpeg (`loudnorm`) kan justere.
-- **KI-stemme:** brukes ikke for Audun. Kan brukes til korte replikker for figurer hvis det blir aktuelt, og skal da merkes (se under).
+- **KI-stemme:** fortellerstemmen er KI-laget og merkes alltid (se under). Den skal aldri etterligne en ekte person, og vi kloner ikke andres stemmer.
 
 ## Undertekster og tekst
 
@@ -73,7 +73,7 @@ Knappene og beskrivelsen i appene dekker deler av bildet. Hold tekst og ansikter
 
 ## Ærlighet og merking av KI
 
-- **Si det når KI er brukt.** Fast linje i beskrivelsen: «Animasjonene er laget med hjelp av Claude og HyperFrames. Stemmen er ekte.» Juster etter hva som faktisk er brukt.
+- **Si det når KI er brukt.** Fast linje i beskrivelsen: «Animasjonene er laget med hjelp av Claude og HyperFrames. Fortellerstemmen er laget med KI (Higgsfield).» Juster etter hva som faktisk er brukt.
 - **YouTube:** kryss av for «endret eller syntetisk innhold» når noe realistisk er laget med KI (for eksempel en KI-stemme som høres ut som en ekte person, eller et realistisk bilde). Tydelig tegnede figurer trenger det normalt ikke. Sjekk YouTube sin hjelpeside når du er i tvil.
 - **Instagram:** slå på «KI-info» når bilde eller video er laget eller tydelig endret med KI.
 - **EUs KI-lov:** fra 2. desember 2026 skal KI-verktøy merke det de lager, og den som deler en deepfake skal si fra. Vi lager ikke deepfakes, og viser aldri ekte personer i KI-lagde bilder eller med klonet stemme.

@@ -20,7 +20,7 @@ Plattformene endrer grensene ofte. Sjekk YouTube og Instagram sine hjelpesider f
 
 | Tid | Del | Innhold |
 |---|---|---|
-| 0:00 | Problemet | Hverdagsfolk med et problem. Audun stiller spørsmålet videoen svarer på. |
+| 0:00 | Problemet | Hverdagsfolk med et problem. Stemmen stiller spørsmålet videoen svarer på. |
 | 0:20 | Vignett | L-skiltet, Boble, «KI-lappen», pling. 3 s. |
 | 0:23 | Hva du lærer | Lappen-kortet: «I dag lærer du …», tid, hva du trenger. |
 | 0:45 | Ideen på ett minutt | Animert forklaring med Boble. |
