@@ -8,7 +8,7 @@ Her ligger alt som skal til for å flytte KI-lappen fra den statiske siden til e
 | `lag-tema.mjs` | Pakker temaet til `ghost/bygg/ki-lappen-tema.zip` (med skrifter og illustrasjoner) |
 | `flytt.mjs` | Flytter kurs, leksjoner, workshops, blogg og Om-siden inn i Ghost via Admin-API-et |
 | `ghost-api.mjs` | Liten Admin-API-klient (ingen ekstra pakker) |
-| `routes.yaml`, `redirects.yaml` | Lages av `flytt.mjs` ut fra `innhold/`. Gir de samme adressene som i dag |
+| `routes.yaml`, `redirects.yaml` | Fast oppsett, lages av `flytt.mjs`. Lastes opp én gang og trenger ikke endres for nye kurs eller leksjoner |
 
 Temaet krever **Ghost 6** og er sjekket med gscan («compatible with Ghost 6.x»).
 
@@ -19,8 +19,8 @@ Ghost har bare innlegg, sider og tagger. Kursene er bygd av dem slik:
 | KI-lappen | I Ghost |
 |---|---|
 | Et kurs, f.eks. Claude-kurset | En **side** med slug `claude` og den interne taggen `#kurs` (workshops: `#workshop`). Utdrag = kort tekst på forsiden, meta description = ingressen, «Featured» = «Start her» |
-| Leksjonene i kurset | **Innlegg** med taggene `Claude-kurset` (første tagg, slug `claude`), `#leksjon` og nivået, f.eks. `#claude-nivå-2` |
-| Nivåene | Interne tagger `#<kurs>-nivå-N`. **Beskrivelsen** på taggen er navnet på nivået («Smartere samtaler») |
+| Leksjonene i kurset | **Innlegg** med taggene `Claude-kurset` (første tagg, slug `claude`), `#leksjon` og nivået, f.eks. `Claude-kurset · nivå 2` (slug `claude-niva-2`) |
+| Nivåene | Tagger med slug `<kurs>-niva-N`. **Beskrivelsen** på taggen er navnet på nivået («Smartere samtaler») |
 | Steg i en workshop | Innlegg med workshop-taggen og `#steg` (ingen nivå) |
 | Rekkefølgen | Leksjonene sorteres etter slug, så slugen starter med nummeret: `06-prosjekter` |
 | Blogginnlegg | Alle andre innlegg. Stikkordene blir vanlige tagger (`/emne/<tagg>/`) |
@@ -36,7 +36,25 @@ Leksjonene lagres som helt vanlig innhold i Ghost (avsnitt, lister, bilder og ko
 - **Kilder** nederst blir en sammenleggbar boks (i blogginnlegg en blå boks).
 - «Leksjon 6 av 15», nummer på kortene og «Fortsett kurset» regnes ut fra rekkefølgen.
 
-Ny leksjon rett i Ghost: lag et innlegg, gi det slug `16-noe`, legg kurs-taggen først og så `#leksjon` og nivå-taggen. Bruk overskriftene «Kopier og prøv», «Vanlig feil» og «Sjekkliste» som i dag.
+## Lage nytt innhold rett i Ghost
+
+Du trenger verken GitHub, skript eller Claude for dette. Temaet finner kurs, nivåer og leksjoner ut fra taggene, og `routes.yaml` er den samme for alltid.
+
+**Ny leksjon i et kurs som finnes:**
+1. Posts → New post. Skriv leksjonen med overskriftene du kjenner: «Ideen på ett minutt», «Kopier og prøv» (med en kodeblokk), «Vanlig feil» og «Sjekkliste» (en punktliste).
+2. Start gjerne med et sitat: «**I denne leksjonen lærer du** …».
+3. I innstillingene til innlegget (tannhjulet):
+   - **Post URL** (slug): nummer først, f.eks. `16-nye-funksjoner`. Nummeret bestemmer rekkefølgen.
+   - **Tags**: kurs-taggen først (f.eks. `Claude-kurset`), så `#leksjon`, så nivået (f.eks. `Claude-kurset · nivå 4`). For workshops: workshop-taggen og `#steg`.
+   - **Feature image** blir bildet øverst og på kortet. **Excerpt** blir teksten som vises i Google.
+4. Publish. Leksjonen dukker opp på kurssiden, i fremdriften og på forsiden med en gang, på `/claude/16-nye-funksjoner/`.
+
+**Nytt kurs:**
+1. Tags → New tag: navnet på kurset (f.eks. «ChatGPT-kurset») med slug `chatgpt`. Lag også én tagg per nivå med slug `chatgpt-niva-1`, `chatgpt-niva-2` … og skriv navnet på nivået i **Description**.
+2. Pages → New page med tittel «ChatGPT-kurset» og **samme slug** (`chatgpt`). Legg på den interne taggen `#kurs` (eller `#workshop` for en workshop). Excerpt = teksten på forsidekortet, Meta description = ingressen på kurssiden, Featured = «Start her». Det du skriver i selve siden (f.eks. «Ta grunnkurset først» eller planen for en workshop), vises under toppen.
+3. Lag leksjonene som over. Kurset kommer på forsiden, sortert etter publiseringsdato.
+
+**Blogginnlegg:** et helt vanlig innlegg uten `#leksjon`/`#steg`. Det havner på `/blogg/` automatisk.
 
 ## Det jeg trenger fra deg
 
@@ -80,7 +98,7 @@ Skriptet setter disse når du bruker en Staff access token. Ellers gjør du det 
 
 - **General:** tittel «KI-lappen», beskrivelse, **Publication language `nb`** (gir norske datoer), tidssone Europe/Oslo.
 - **Navigation:** Kursene `/#kurs`, Workshops `/workshops/`, Blogg `/blogg/`, Om KI-lappen `/om/`. Sekundærmenyen (bunnen): de samme pluss Personvern `/om/#personvern`.
-- **Labs:** last opp `ghost/routes.yaml` (Routes) og `ghost/redirects.yaml` (Redirects).
+- **Labs:** last opp `ghost/routes.yaml` (Routes) og `ghost/redirects.yaml` (Redirects). Det gjøres én gang.
 - **Design → Theme settings:** overskriften på forsiden, kopier-teksten, «kurs som kommer», forfatter-slug og om nyhetsbrevet skal vises.
 
 ## Ingen sporing

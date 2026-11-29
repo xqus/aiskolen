@@ -1,0 +1,21 @@
+{{!-- Kurs-/workshopoppsettet. Konteksten er kurssiden (Ghost-siden med samme slug som kurs-taggen). --}}
+<section class="helt kurs-helt"><div class="bredde">
+<div class="helt-tekst">
+<p class="merke"><a href="{{@site.url}}/workshops/">Workshop</a> · Gratis · Små steg</p>
+<h1>{{title}}</h1>
+{{#if meta_description}}<p class="ingress">{{meta_description}}</p>{{else}}<p class="ingress">{{custom_excerpt}}</p>{{/if}}
+<div class="knapper">
+{{#get "posts" filter="tag:{{slug}}+tag:hash-steg" order="slug asc" limit="1" fields="url" as |forste|}}{{#foreach forste}}<a class="knapp" href="{{url}}" data-fortsett><span>Start med steg 1</span>{{> pil}}</a>{{else}}<p class="kommer-tekst">Denne workshopen kommer snart.</p>{{/foreach}}{{/get}}
+{{#get "posts" filter="tag:{{slug}}+tag:hash-steg" limit="1" fields="slug" as |finnes|}}{{#if finnes}}<a class="knapp knapp-sekundar" href="#leksjoner">Se alle stegene</a>{{/if}}{{/get}}
+</div></div>
+{{#if feature_image}}<img class="helt-bilde" src="{{img_url feature_image size="l"}}" alt="{{feature_image_alt}}" width="1200" height="520">{{/if}}
+</div>
+{{#if html}}<div class="bredde kurs-om gh-content">{{content}}</div>{{/if}}
+</section>
+{{#get "posts" filter="tag:{{slug}}+tag:hash-steg" order="slug asc" limit="100" as |steg|}}{{#if steg}}
+<section class="kursvei" id="leksjoner"><div class="bredde" data-kurs="{{../slug}}" data-enhet="steg">
+<div class="kursvei-topp" data-ider="{{#foreach steg}}{{slug}}{{#unless @last}},{{/unless}}{{/foreach}}"><div><h2>Alle stegene</h2><p data-fremdrift-tekst>{{#if steg}}Start med steg 1, så husker nettleseren din hvor langt du har kommet.{{else}}Stegene kommer snart. Planen står over.{{/if}}</p></div>
+<div class="fremdrift" data-fremdrift hidden><div class="fremdrift-linje"><span></span></div></div></div>
+{{#if steg}}<section class="niva-gruppe"><ul class="kortliste">{{#foreach steg}}{{> leksjonskort enhet="Steg"}}{{/foreach}}</ul></section>{{/if}}
+</div></section>
+{{/if}}{{/get}}

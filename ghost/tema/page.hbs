@@ -1,5 +1,12 @@
 {{!< default}}
+{{!-- Sider. Sider med den interne taggen #kurs eller #workshop blir kurssider automatisk:
+      leksjonene hentes fra innleggene som har kurs-taggen (samme slug som siden). --}}
 {{#post}}
+{{#has tag="#kurs"}}
+{{> kursside}}
+{{else}}{{#has tag="#workshop"}}
+{{> workshopside}}
+{{else}}
 <article class="leksjon bredde-smal side">
 {{#match @page.show_title_and_feature_image}}
 <h1>{{title}}</h1>
@@ -9,4 +16,5 @@
 {{content}}
 </div>
 </article>
+{{/has}}{{/has}}
 {{/post}}

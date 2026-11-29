@@ -1,0 +1,29 @@
+{{!-- Kurs-/workshopoppsettet. Konteksten er kurssiden (Ghost-siden med samme slug som kurs-taggen). --}}
+<section class="helt kurs-helt"><div class="bredde">
+<div class="helt-tekst">
+<p class="merke">Gratis · Ingen innlogging · Korte leksjoner</p>
+<h1>{{title}}</h1>
+{{#if meta_description}}<p class="ingress">{{meta_description}}</p>{{else}}<p class="ingress">{{custom_excerpt}}</p>{{/if}}
+<div class="knapper">
+{{#get "posts" filter="tag:{{slug}}+tag:hash-leksjon" order="slug asc" limit="1" fields="url" as |forste|}}{{#foreach forste}}<a class="knapp" href="{{url}}" data-fortsett><span>Start med leksjon 1</span>{{> pil}}</a>{{/foreach}}{{/get}}
+<a class="knapp knapp-sekundar" href="#leksjoner">Se alle leksjonene</a>
+</div></div>
+{{#if feature_image}}<img class="helt-bilde" src="{{img_url feature_image size="l"}}" alt="{{feature_image_alt}}" width="1200" height="520">{{/if}}
+</div>
+{{#if html}}<div class="bredde kurs-om gh-content">{{content}}</div>{{/if}}
+</section>
+<section class="kursvei" id="leksjoner"><div class="bredde" data-kurs="{{slug}}">
+{{#get "posts" filter="tag:{{slug}}+tag:hash-leksjon" order="slug asc" limit="100" fields="slug" as |alle|}}
+<div class="kursvei-topp" data-ider="{{#foreach alle}}{{slug}}{{#unless @last}},{{/unless}}{{/foreach}}"><div><h2>Alle leksjonene</h2><p data-fremdrift-tekst>{{#if alle}}Start med leksjon 1, så husker nettleseren din hvor langt du har kommet.{{else}}Leksjonene kommer snart.{{/if}}</p></div>
+<div class="fremdrift" data-fremdrift hidden><div class="fremdrift-linje"><span></span></div></div></div>
+{{/get}}
+{{#get "tags" filter="slug:~^'{{slug}}-niva-'" order="slug asc" limit="100" as |nivaer|}}
+{{#foreach nivaer}}
+<section class="niva-gruppe"><h3><span class="niva niva-{{> nivanr}}">Nivå {{> nivanr}}</span> {{description}}</h3>
+{{#get "posts" filter="tag:{{slug}}+tag:hash-leksjon" order="slug asc" limit="100" as |ls|}}
+{{#if ls}}<ul class="kortliste">{{#foreach ls}}{{> leksjonskort enhet="Leksjon"}}{{/foreach}}</ul>{{else}}<p class="kommer-tekst">Leksjonene på dette nivået kommer snart.</p>{{/if}}
+{{/get}}
+</section>
+{{/foreach}}
+{{/get}}
+</div></section>

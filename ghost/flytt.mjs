@@ -378,19 +378,20 @@ ${htmlKort('<p><button type="button" class="knapp knapp-sekundar" data-nullstill
 
 // ---------- routes.yaml og omdirigeringer ----------
 function lagRuter() {
-  const linjer = ['# Laget av ghost/flytt.mjs ut fra innhold/kurs/. Lastes opp automatisk, eller i Ghost: Settings → Labs → Routes.',
-    '# Hvert kurs og hver workshop får sin egen adresse, og leksjonene ligger under: /<kurs>/<NN-slug>/ (samme som i dag).',
-    '# Et innlegg havner i den første samlingen som passer, så kursene står før bloggen.', '',
-    'routes:', '  /:', '    template: home', '  /workshops/:', '    template: workshops', '', 'collections:'];
-  for (const k of alleKurs) {
-    linjer.push(`  /${k.id}/:`, `    permalink: /${k.id}/{slug}/`, `    filter: 'tag:${k.id}+tag:[hash-leksjon,hash-steg]'`, `    template: ${k.erWorkshop ? 'workshop' : 'kurs'}`, '    data: page.' + k.id);
-  }
-  linjer.push('  /blogg/:', '    permalink: /blogg/{slug}/', "    filter: 'tag:-hash-leksjon+tag:-hash-steg'", '    template: blogg', '',
-    'taxonomies:', '  tag: /emne/{slug}/', '  author: /forfatter/{slug}/', '');
-  return linjer.join('\n');
+  // Fast oppsett: nye kurs og leksjoner trenger ingen endring her.
+  // Leksjoner og steg får adressen /<kurs-taggen>/<slug>/. Kurssiden er en vanlig Ghost-side med samme slug.
+  return ['# Laget av ghost/flytt.mjs. Lastes opp automatisk, eller i Ghost: Settings → Labs → Routes.',
+    '# Leksjoner og workshop-steg (#leksjon/#steg) får adressen /<kurs>/<NN-slug>/ ut fra første tagg.',
+    '# Kurssidene er vanlige sider (/<kurs>/) med #kurs eller #workshop, og temaet lister leksjonene selv.',
+    '# Et innlegg havner i den første samlingen som passer, så leksjonene står før bloggen.', '',
+    'routes:', '  /:', '    template: home', '  /workshops/:', '    template: workshops', '',
+    'collections:',
+    '  /leksjoner/:', '    permalink: /{primary_tag}/{slug}/', "    filter: 'tag:[hash-leksjon,hash-steg]'", '    template: workshops',
+    '  /blogg/:', '    permalink: /blogg/{slug}/', "    filter: 'tag:-hash-leksjon+tag:-hash-steg'", '    template: blogg', '',
+    'taxonomies:', '  tag: /emne/{slug}/', '  author: /forfatter/{slug}/', ''].join('\n');
 }
 function lagOmdirigeringer() {
-  const r = [['/blogg/feed.xml', '/blogg/rss/'], ...Object.entries(site.omdirigeringer || {})];
+  const r = [['/blogg/feed.xml', '/blogg/rss/'], ['/leksjoner/', '/#kurs'], ...Object.entries(site.omdirigeringer || {})];
   return ['# Laget av ghost/flytt.mjs. Gamle adresser som sendes videre (301).', '301:',
     ...r.map(([fra, til]) => `  ^${fra.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\/$/, '')}/?$: ${til}`), ''].join('\n');
 }
