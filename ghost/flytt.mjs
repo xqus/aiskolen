@@ -430,6 +430,7 @@ if (bare === 'fil') {
 } else {
   if (bare === 'alt') await innstillinger();
   if (bare === 'alt' || bare === 'kurs') {
+    await ruter(); // først, så kurssidene får riktig oppsett med en gang
     await tagger();
     logg('Kurs og workshops');
     const rekke = kursRekke();
@@ -442,7 +443,6 @@ if (bare === 'fil') {
     logg('Blogginnlegg');
     for (const p of innlegg) await blogginnlegg(p);
   }
-  if (bare === 'alt' || bare === 'kurs') await ruter();
 }
 logg(`Ferdig på ${Math.round((Date.now() - tid) / 1000)} sekunder.`);
 if (manuelt.length) logg(`\nDette må gjøres for hånd (eller kjør på nytt med en Staff access token, se ghost/README.md):\n- ${manuelt.join('\n- ')}`);
