@@ -51,6 +51,11 @@
       if (/^Gjelder:/.test(t) && p.firstElementChild && p.firstElementChild.tagName === 'STRONG') p.classList.add('gjelder');
       else if (/^(Tommelfingerregel|Tips|Husk):?/.test(t) && p.firstElementChild && p.firstElementChild.tagName === 'STRONG') { var d = document.createElement('div'); d.className = 'tips'; pakkInn([p], d); }
     });
+    // «Neste leksjon: …» nederst i teksten trengs ikke lenger: det store «Neste»-kortet under gjør samme jobb
+    if (artikkel.hasAttribute('data-leksjon')) Array.prototype.forEach.call(innhold.querySelectorAll(':scope > p'), function (p) {
+      if (!/^Neste (leksjon|steg):/.test(tekstAv(p)) || p.nextElementSibling && p.nextElementSibling.tagName !== 'H2') return;
+      var f = p.previousElementSibling; p.hidden = true; if (f && f.tagName === 'HR') f.hidden = true;
+    });
     // Tabeller kan rulles sidelengs på mobil
     Array.prototype.forEach.call(innhold.querySelectorAll('table'), function (t) { if (!t.parentNode.classList.contains('tabell')) { var d = document.createElement('div'); d.className = 'tabell'; pakkInn([t], d); } });
     // Kodeblokker blir «Kopier og prøv»-bokser
