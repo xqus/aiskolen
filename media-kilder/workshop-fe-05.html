@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const v = (t, hvem, m, ny) => `<div${ny ? ' class="ny"' : ''} style="display:flex;align-items:center;gap:8px;margin:3px 0;font-size:12.5px"><span style="width:15px;height:15px;border:2px solid #1B2733;border-radius:4px;background:${m ? '#2F8A5F' : '#fff'}"></span>${t}<span style="margin-left:auto;background:#DCE7F1;border-radius:999px;padding:0 8px;font-size:11px;font-weight:700">${hvem}</span></div>`;
+const liste = (snorkel) => [
+  `<b style="color:#1E4E79;font-size:12.5px">Pakkes uka før</b>${v('Pass til alle fire', 'Mamma', true)}${v('Europeisk helsetrygdkort', 'Mamma', true)}${v('Reiseforsikring på mobilen', 'Pappa')}${v('Solkrem og solhatter', 'Pappa')}`,
+  `<b style="color:#1E4E79;font-size:12.5px;display:block;margin-top:6px">Pakkes samme dag</b>${v('Ladere og hodetelefoner', 'Ida')}${v('Badetøy og håndklær', 'Alle')}${snorkel ? v('Snorkel og dykkermaske', 'Ola', false, true) : ''}`
+];
+window.CFG = {
+  bildetekst: 'En pakkeliste der alle vet hva de har ansvar for',
+  type: 'Verktøy', tittel: 'Pakkeliste: Barcelona', blokkTid: 0.6,
+  runder: [
+    { modus: 'lim', bruker: 'Lag en pakkeliste for Barcelona som en avkrysningsliste. Del den i «Pakkes uka før» og «Pakkes samme dag», og skriv hvem som har ansvar: Mamma, Pappa, Ida eller Ola.',
+      svar: ['Her er pakkelista. Pass, helsetrygdkort og forsikring står øverst.'],
+      art: liste(false) },
+    { modus: 'skriv', bruker: 'Ola vil ha med snorkel.',
+      svar: ['Lagt til under «Pakkes samme dag», med Ola som ansvarlig.'],
+      art: liste(true) }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

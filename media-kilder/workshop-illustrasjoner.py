@@ -747,3 +747,65 @@ hh_hero('06-logg-over-hva-som-er-gjort', 'Før logg over hva som er gjort', 'En 
         + ''.join((hake(196, 205 + i * 58, 14) if i == 0 else f'<circle cx="196" cy="{205 + i * 58}" r="8" fill="{GRA}"/>') + tekst(222, 211 + i * 58, d, 16, 800, FJORD) + linjer(330, 201 + i * 58, [[220, 180, 240, 160][i]], 0, GRA, 11) for i, d in enumerate(['Nov 2026', 'Sep 2026', 'Jun 2025', 'Mar 2024']))
         + lite_hus(720, 260, 0.9, ROGN, IS) + boble(950, 300, 2.0) + gnist(1080, 110, 0.8) + gnist(700, 120, 0.6))
 print('Skrev 6 steg-bilder til hus-og-hjem')
+
+
+# ---------- Stegene i «Ferien: planlegg turen sammen med Claude» ----------
+def fe_hero(nr, tittel, desc, innhold, bg=IS):
+    skriv(f'ferieplanlegging/{nr}/hero.svg', bilde(nr, tittel, desc, innhold, bg))
+
+
+def nal(x, y, c=ROGN, s=1.0):
+    return f'<g transform="translate({x} {y}) scale({s})"><path d="M0 0a30 30 0 1 0-60 0c0 26 30 52 30 52s30-26 30-52z" transform="translate(30 0)" fill="{c}" {S}/><circle cx="0" cy="0" r="10" fill="#fff" {S}/></g>'
+
+
+def taleboble(x, y, w, t, c):
+    return f'<path d="M{x} {y}h{w}a14 14 0 0 1 14 14v30a14 14 0 0 1-14 14H{x + 40}l-16 16v-16H{x}a14 14 0 0 1-14-14V{y + 14}a14 14 0 0 1 14-14z" fill="{c}" {S}/>' + tekst(x + w / 2, y + 36, t, 19, 800, INK, 'middle')
+
+
+def sol(x, y, r=40):
+    return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{SOL}" {S}/>' + ''.join(f'<path d="M{x + (r + 12) * math.cos(math.radians(a)):.0f} {y + (r + 12) * math.sin(math.radians(a)):.0f}l{14 * math.cos(math.radians(a)):.0f} {14 * math.sin(math.radians(a)):.0f}" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>' for a in range(0, 360, 45))
+
+
+fe_hero('01-finn-reisemal-som-passer-alle', 'Finn reisemål som passer alle', 'Tre snakkebobler med ønsker: «Bading», «Fotball» og «Gamle byer». Pilene møtes i et kart med tre kartnåler. Boble står i midten og smiler.',
+        taleboble(110, 90, 150, 'Bading', IS) + taleboble(110, 210, 150, 'Fotball', LYNG) + taleboble(110, 330, 170, 'Gamle byer', SOLL)
+        + ''.join(f'<path d="M{300 + (20 if i == 2 else 0)} {125 + i * 120}Q480 {125 + i * 120} 560 260" fill="none" stroke="{FJORD}" stroke-width="4" stroke-dasharray="10 10" stroke-linecap="round"/>' for i in range(3))
+        + f'<path d="M600 160l130-40 130 40 130-40v260l-130 40-130-40-130 40z" fill="{HVIT}" {S}/><path d="M730 120v260M860 160v260" {S}/>'
+        + nal(680, 240, ROGN, 0.8) + nal(800, 300, SOL, 0.8) + nal(930, 220, MOSE, 0.8)
+        + boble(470, 330, 1.8) + gnist(1100, 100, 0.8) + gnist(560, 110, 0.6))
+
+fe_hero('02-sjekk-fakta', 'Sjekk fakta: priser, åpningstider og regler', 'En stor lupe over et kort med åpningstider, en billett og et pass. Tre små kildemerker henger under. Boble smiler ved siden av.',
+        kort(150, 100, 320, 260, HVIT, 18) + tekst(180, 145, 'Åpningstider', 22, 800) + ''.join(tekst(180, 190 + i * 40, d, 17, 700, FJORD) + tekst(440, 190 + i * 40, k, 17, 400, INK, 'end') for i, (d, k) in enumerate([('Man–fre', '10–19'), ('Lørdag', '10–15'), ('Søndag', 'Stengt')]))
+        + f'<g transform="rotate(-8 600 200)"><rect x="520" y="150" width="200" height="90" rx="12" fill="{SOLL}" {S}/><path d="M670 150v90" stroke="{INK}" stroke-width="4" stroke-dasharray="8 8"/>{tekst(590, 205, "Billett", 20, 800, INK, "middle")}</g>'
+        + f'<rect x="760" y="120" width="130" height="180" rx="12" fill="{FJORD}" {S}/><circle cx="825" cy="190" r="30" fill="none" stroke="{SOL}" stroke-width="4"/>' + tekst(825, 265, 'PASS', 18, 800, SOL, 'middle')
+        + ''.join(f'<rect x="{180 + i * 120}" y="390" width="100" height="36" rx="18" fill="{IS}" {S}/>' + tekst(230 + i * 120, 414, f'Kilde {i + 1}', 14, 700, FJORD, 'middle') for i in range(3))
+        + f'<circle cx="560" cy="300" r="90" fill="{HVIT}" fill-opacity=".35" stroke="{INK}" stroke-width="10"/><path d="M625 365l80 80" stroke="{INK}" stroke-width="22" stroke-linecap="round"/>'
+        + boble(940, 330, 2.0) + gnist(1100, 100, 0.8) + gnist(110, 460, 0.6))
+
+dagsplan = [('Dag 1', 'Ankomst og strand', SOLL), ('Dag 2', 'Stadion', LYNG), ('Dag 3', 'Rolig dag', IS), ('Dag 4', 'Gamlebyen', SOLL), ('Dag 5', 'Badeland', LYNG)]
+fe_hero('03-reiseplan-dag-for-dag', 'Reiseplan dag for dag', 'En reiseplan med dag 1 til 5, en sol, en bølge og et stadion som små ikoner. Dag 3 er markert som «Rolig dag». Boble har solbriller.',
+        kort(160, 60, 470, 400, HVIT, 18) + tekst(190, 108, 'Reiseplan: Barcelona', 26, 800)
+        + ''.join(f'<rect x="185" y="{130 + i * 62}" width="420" height="50" rx="12" fill="{c}" stroke="{SOL if n == "Rolig dag" else "#D5D9E1"}" stroke-width="{4 if n == "Rolig dag" else 2}"/>' + tekst(205, 162 + i * 62, d, 17, 800, FJORD) + tekst(290, 162 + i * 62, n, 18) for i, (d, n, c) in enumerate(dagsplan))
+        + sol(780, 150, 44)
+        + f'<path d="M690 330q30-30 60 0t60 0t60 0t60 0" fill="none" stroke="{FJORD}" stroke-width="6" stroke-linecap="round"/><path d="M690 370q30-30 60 0t60 0t60 0t60 0" fill="none" stroke="{FJORD}" stroke-width="6" stroke-linecap="round"/>'
+        + boble(930, 160, 2.2) + f'<rect x="951" y="191" width="24" height="15" rx="6" fill="{INK}"/><rect x="973" y="191" width="24" height="15" rx="6" fill="{INK}"/><path d="M945 195h8M995 195h8" stroke="{INK}" stroke-width="3" stroke-linecap="round"/>'
+        + gnist(1100, 420, 0.7) + gnist(110, 110, 0.7))
+
+fe_hero('04-feriebudsjett', 'Feriebudsjett', 'Et regneark med fly, leilighet, mat og aktiviteter, og en rad «Igjen» i grønt. En lommebok med euro-sedler står ved siden av. Boble smiler.',
+        kort(150, 90, 480, 340, HVIT, 16)
+        + ''.join(f'<rect x="180" y="{120 + i * 46}" width="420" height="46" fill="{[PAPIR, HVIT, HVIT, HVIT, HVIT, LYNG][i]}" stroke="#D5D9E1" stroke-width="2"/>' + tekst(196, 151 + i * 46, a, 18, 800 if i in (0, 5) else 400) + tekst(584, 151 + i * 46, b, 18, 800 if i in (0, 5) else 400, INK, 'end')
+                  for i, (a, b) in enumerate([('Post', 'Kr'), ('Fly', '14 800'), ('Leilighet', '16 900'), ('Mat', '9 500'), ('Aktiviteter', '4 200'), ('Igjen', '4 600')]))
+        + f'<rect x="180" y="120" width="420" height="276" fill="none" stroke="{INK}" stroke-width="3"/>'
+        + f'<rect x="700" y="210" width="200" height="140" rx="20" fill="#8A5A33" {S}/><rect x="720" y="170" width="150" height="60" rx="6" fill="{LYNG}" {S}/><rect x="740" y="150" width="150" height="60" rx="6" fill="{LYNG}" {S}/>' + tekst(815, 190, '€ 50', 22, 800, MOSE, 'middle')
+        + f'<path d="M820 260h80v50h-80a25 25 0 0 1 0-50z" fill="{SOL}" {S}/>'
+        + boble(950, 320, 2.0) + gnist(1100, 110, 0.8) + gnist(670, 450, 0.6))
+
+fe_hero('05-pakkeliste-dere-kan-dele', 'Pakkeliste dere kan dele', 'En åpen koffert med badetøy, solkrem og et pass. Ved siden av en pakkeliste med navn ved hver ting, og en lenke som går til tre mobiler. Boble smiler.',
+        f'<path d="M130 300h340v130H130z" fill="{ROGN}" {S}/><path d="M130 300l40-130h260l40 130" fill="{ROGNL}" {S}/>'
+        + f'<path d="M180 300q20-40 60-40t60 40z" fill="{IS}" {S}/><rect x="320" y="240" width="40" height="70" rx="10" fill="{SOL}" {S}/><rect x="380" y="260" width="50" height="60" rx="6" fill="{FJORD}" {S}/>'
+        + kort(520, 90, 280, 340, HVIT, 18) + tekst(545, 135, 'Pakkeliste', 22, 800)
+        + ''.join(boks(545, 160 + i * 52, MOSE, i < 2) + tekst(580, 179 + i * 52, t, 16) + f'<rect x="{700}" y="{162 + i * 52}" width="80" height="24" rx="12" fill="{c}"/>' + tekst(740, 179 + i * 52, n, 13, 700, INK, 'middle')
+                  for i, (t, n, c) in enumerate([('Pass', 'Mamma', IS), ('Solkrem', 'Pappa', LYNG), ('Ladere', 'Ida', SOLL), ('Badetøy', 'Alle', ROGNL), ('Snorkel', 'Ola', IS)]))
+        + f'<path d="M820 260q40-60 90-80M820 260h100M820 260q40 60 90 80" fill="none" stroke="{FJORD}" stroke-width="4" stroke-dasharray="8 8" stroke-linecap="round"/>'
+        + ''.join(f'<rect x="{920}" y="{y}" width="44" height="74" rx="10" fill="{INK}"/><rect x="926" y="{y + 8}" width="32" height="52" rx="4" fill="{IS}"/>' for y in (130, 222, 314))
+        + boble(1000, 380, 1.6) + gnist(1100, 100, 0.8) + gnist(90, 120, 0.6))
+print('Skrev 5 steg-bilder til ferieplanlegging')

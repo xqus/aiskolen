@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const dag = (d, t, ny) => `<div style="font-size:12.5px;margin-bottom:7px"${ny ? ' class="ny"' : ''}><b style="color:#1E4E79">Dag ${d}</b> · ${t}</div>`;
+const plan = (bytt) => [
+  dag(1, 'Ankomst, innsjekk og kveldsbad'),
+  dag(2, 'Stadionbesøk kl. 11 (bestill på forhånd). Strand etter lunsj'),
+  dag(3, 'Rolig dag: basseng og is'),
+  bytt ? dag(4, 'Badeland. Ta med håndklær', true) : dag(4, 'Gamlebyen og katedralen. Lunsj ved markedet'),
+  bytt ? dag(5, 'Gamlebyen og katedralen. Lunsj ved markedet', true) : dag(5, 'Badeland. Ta med håndklær'),
+  dag('6–7', 'Strand, pakking og hjemreise')
+];
+window.CFG = {
+  bildetekst: 'En plan med én stor ting per dag, og pauser',
+  type: 'Docs', tittel: 'Reiseplan: Barcelona', blokkTid: 0.5,
+  runder: [
+    { modus: 'lim', bruker: 'Lag en reiseplan for uka i Barcelona som et dokument. Én hovedaktivitet per dag, bading etter lunsj og en rolig dag midt i uka. Vi er ikke morgenfugler.',
+      svar: ['Her er planen. Ingenting starter før kl. 10, og onsdag er en rolig dag.'],
+      art: plan(false) },
+    { modus: 'skriv', bruker: 'Det er meldt regn på dag 4. Kan vi bytte dag 4 og 5?',
+      svar: ['Byttet. Gamlebyen passer godt på dag 5, og badelandet har innendørs bassenger.'],
+      art: plan(true) }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const rad = (r, i, ny, fet) => `<tr${ny ? ' class="ny"' : ''}>${r.map((c, j) => `<td style="border:1px solid #D5D9E1;padding:4px 8px;${j ? 'text-align:right;' : ''}${fet ? 'font-weight:700;background:#E3EEE7' : i === 0 ? 'font-weight:700;background:#F7F3EC' : ''}">${c}</td>`).join('')}</tr>`;
+const ark = (bil) => [`<div style="font-size:12px;color:#4A5764;margin-bottom:6px">Kurs: 1 euro = 11,70 kr (eksempel)</div><table style="border-collapse:collapse;width:100%;font-size:12.5px">${[['Post', 'Kr'], ['Fly for fire', '14 800'], ['Leilighet, 1 450 €', '16 965'], ['Mat, 7 dager', '9 500'], ['Transport til og fra flyplass', '1 400'], ['Aktiviteter', '4 200']].map((x, i) => rad(x, i)).join('')}${bil ? rad(['Leiebil, to dager', '1 900'], 1, true) : ''}${rad(['Igjen av 50 000', bil ? '1 235' : '3 135'], 1, bil, true)}</table>`];
+window.CFG = {
+  bildetekst: 'Hele ferien i kroner, og hva dere har igjen',
+  type: 'Regneark', tittel: 'Feriebudsjett: Barcelona', blokkTid: 0.6,
+  runder: [
+    { modus: 'lim', bruker: 'Lag et feriebudsjett for Barcelona som et regneark i kroner. Fly 14 800 kr, leilighet 1 450 euro. Ta med mat, transport og aktiviteter. Bruk dagens kurs. Budsjett 50 000 kr.',
+      svar: ['Her er budsjettet. Kursen står øverst, så du ser hva tallene bygger på.'],
+      art: ark(false) },
+    { modus: 'skriv', bruker: 'Legg til leiebil to dager.',
+      svar: ['Lagt til 1 900 kr. Dere har fortsatt litt igjen, men det begynner å bli stramt.'],
+      art: ark(true) }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

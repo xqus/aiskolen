@@ -131,6 +131,21 @@
     ],
   };
 
+  R['fe-nettsok'] = {
+    skjermer: {
+      a: (ui) => hjem(ui),
+      meny: (ui) => hjem(ui) + plussMeny(ui),
+      pa: (ui) => hjem(ui) + plussMeny(ui, { web: true }),
+      ferdig: (ui) => hjem(ui, { tekst: '<span style="color:#1B2733">Søk på nettet: Må vi bestille stadionbesøket på forhånd?</span>' }),
+    },
+    steg: [
+      { skjerm: 'a', pek: 'pluss', tekst: 'Trykk <b>+</b> nede til venstre i meldingsfeltet' },
+      { skjerm: 'meny', pek: 'websok', tekst: 'Trykk <b>Web search</b>' },
+      { skjerm: 'pa', tekst: 'Haken viser at nettsøk er på', hold: 1.8, utenNummer: true },
+      { skjerm: 'ferdig', tekst: 'Spør som vanlig. Svaret får kilder du kan klikke på', utenNummer: true, hold: 2.6 },
+    ],
+  };
+
   R['10-research'] = {
     skjermer: {
       a: (ui) => hjem(ui),

@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const j = '<span style="color:#2F8A5F;font-weight:800">✓</span>', n = '<span style="color:#B07A00;font-weight:800">?</span>';
+const td = 'style="padding:3px 8px;border:1px solid #D5D9E1;text-align:center"';
+const tab = `<table style="border-collapse:collapse;font-size:12.5px;margin:4px 0"><tr style="background:#F7F3EC"><td ${td}></td><td ${td}><b>Mamma</b><br>bade</td><td ${td}><b>Ida</b><br>fotball</td><td ${td}><b>Pappa</b><br>gamle byer</td><td ${td}><b>Ola</b><br>basseng</td></tr>
+${[['Barcelona', j, j, j, j], ['Nice', j, n, j, j], ['Split', j, n, j, j]].map((r) => `<tr>${r.map((c, i) => `<td ${td}>${i ? c : '<b>' + c + '</b>'}</td>`).join('')}</tr>`).join('')}</table>`;
+window.CFG = {
+  tittel: 'Ferie 2027',
+  bildetekst: 'Tre forslag, og hvem som blir fornøyd hvor',
+  runder: [
+    { modus: 'lim', bruker: 'Vi er to voksne og to barn på 9 og 14 år, en uke i juli. Mamma vil bade, 14-åringen vil se fotball, pappa liker gamle byer, 9-åringen vil ha basseng. Maks fire timer reise fra Oslo. Foreslå tre reisemål i en tabell.',
+      svar: ['Her er tre forslag med direktefly fra Oslo:', tab, 'Barcelona passer best for alle fire, men er ofte dyrest i juli.'] },
+    { modus: 'skriv', bruker: 'Hvilket er rimeligst?',
+      svar: ['Split er som regel rimeligst på overnatting. <mark>Sjekk prisene for deres datoer med nettsøk</mark> før dere bestemmer dere, for flypriser endrer seg raskt.'] }
+  ]
+};
+</script></head><body><script src="chat-motor.js"></script></body></html>
