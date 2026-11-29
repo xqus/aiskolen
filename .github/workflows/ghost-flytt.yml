@@ -20,6 +20,10 @@ on:
         description: Hopp over det som finnes i Ghost fra før (ikke overskriv endringer gjort i Ghost)
         type: boolean
         default: false
+      pause:
+        description: Sekunder pause mellom hvert kall til Ghost (opplastinger venter dobbelt så lenge)
+        type: string
+        default: '1'
       torrkjoring:
         description: Tørrkjøring (send ingenting, bare vis hva som ville blitt sendt)
         type: boolean
@@ -38,6 +42,7 @@ jobs:
     env:
       GHOST_URL: ${{ vars.GHOST_URL || 'https://kilappen.no' }}
       GHOST_ADMIN_API_KEY: ${{ secrets.GHOST_ADMIN_API_KEY }}
+      GHOST_PAUSE: ${{ inputs.pause }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5

@@ -68,7 +68,7 @@ npm run ghost:flytt -- --tørrkjøring      # viser hva som ville blitt sendt (g
 npm run ghost:flytt -- --med-tema         # laster opp temaet og flytter alt
 ```
 
-Første gang tar det noen minutter, fordi alle bildene og GIF-ene lastes opp. Skriptet husker dem i `ghost/.bildekart-<vert>.json`, så neste gang går det fort. Du kan kjøre det så ofte du vil: det som finnes, oppdateres. Endringer du har gjort i Ghost blir da overskrevet. Vil du unngå det, bruk `--bare-nye`.
+Kallene går ett om gangen med en liten pause imellom (`GHOST_PAUSE`, sekunder, standard 0.5. I GitHub-flyten velger du pausen når du starter den, standard 1). Første gang tar det noen minutter, fordi alle bildene og GIF-ene lastes opp. Skriptet husker dem i `ghost/.bildekart-<vert>.json`, så neste gang går det fort. Du kan kjøre det så ofte du vil: det som finnes, oppdateres. Endringer du har gjort i Ghost blir da overskrevet. Vil du unngå det, bruk `--bare-nye`.
 
 Andre valg: `--bare=kurs`, `--bare=blogg`, `--fil=innhold/blogg/2026-11-29-x.md` (ett innlegg eller én leksjon) og `--utkast` (nye blogginnlegg som utkast).
 
