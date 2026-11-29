@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const alt = (t, ok) => `<div style="border:2px solid #1B2733;border-radius:10px;padding:7px 10px;margin:5px 0;font-size:13px;${ok ? 'background:#2F8A5F;color:#fff;font-weight:700' : ''}">${t}</div>`;
+const q = (vansk) => [
+  `<div style="display:flex;font-size:12px;color:#4A5764"><span>Spørsmål ${vansk ? 4 : 3} av 10</span><b style="margin-left:auto;color:#1E4E79">Poeng: ${vansk ? 3 : 2}</b></div>`,
+  vansk ? `<div class="ny"><b style="font-size:14px">Hvorfor kunne vikingskipene seile langt opp i elver?</b>${alt('De hadde motor')}${alt('De stakk lite ned i vannet', true)}${alt('Elvene var dypere før')}${alt('De ble trukket av hester')}</div>`
+        : `<b style="font-size:14px">Hva kalte vikingene reisene sine?</b>${alt('Tokt')}${alt('Viking', true)}${alt('Ferd')}${alt('Langtur')}`,
+  `<div style="font-size:12px;color:#4A5764;margin-top:4px">Riktig! ${vansk ? 'Skipene hadde lite dypgang.' : 'Å «dra i viking» betydde å dra på tokt.'}</div>`
+];
+window.CFG = {
+  bildetekst: 'En quiz om det klassen har lest',
+  type: 'Verktøy', tittel: 'Quiz: Vikingtiden', blokkTid: 0.6,
+  runder: [
+    { modus: 'lim', bruker: 'Lag en quiz med 10 spørsmål om vikingtiden, basert på sidene jeg har lagt ved. Fire svar på hvert, poeng underveis, og forklaring når svaret er feil. 6. trinn.',
+      svar: ['Her er quizen. Trykk på et svar for å starte.'],
+      art: q(false) },
+    { modus: 'skriv', bruker: 'Gjør spørsmålene litt vanskeligere.',
+      svar: ['Nå spør quizen mer om hvorfor, ikke bare hva.'],
+      art: q(true) }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

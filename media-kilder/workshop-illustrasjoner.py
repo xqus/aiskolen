@@ -928,3 +928,60 @@ hy_hero('05-lag-en-hytteside', 'Lag en hytteside dere kan dele', 'En mobil med e
         + ''.join(f'<rect x="680" y="{y}" width="56" height="94" rx="12" fill="{INK}"/><rect x="687" y="{y + 10}" width="42" height="66" rx="5" fill="{IS}"/>' for y in (110, 215, 320))
         + boble(880, 260, 2.4) + gnist(1100, 110, 0.8) + gnist(120, 120, 0.6))
 print('Skrev 5 steg-bilder til hytta')
+
+
+# ---------- Stegene i «Leksehjelp: Claude som tålmodig lærer» ----------
+def lh_hero(nr, tittel, desc, innhold, bg=SOLL):
+    skriv(f'leksehjelp/{nr}/hero.svg', bilde(nr, tittel, desc, innhold, bg))
+
+
+def person(x, y, s=1.0, hud='#C68B59', har=INK, klaer=FJORD):
+    return (f'<g transform="translate({x} {y}) scale({s})"><path d="M-50 160q0-80 50-80t50 80z" fill="{klaer}" {S}/><circle cx="0" cy="40" r="38" fill="{hud}" {S}/>'
+            f'<path d="M-38 34q4-40 38-40t38 40q-20-18-38-16t-38 16z" fill="{har}"/><circle cx="-12" cy="42" r="4" fill="{INK}"/><circle cx="12" cy="42" r="4" fill="{INK}"/><path d="M-10 56q10 7 20 0" fill="none" stroke="{INK}" stroke-width="3" stroke-linecap="round"/></g>')
+
+
+def lyspaere(x, y):
+    return f'<circle cx="{x}" cy="{y}" r="30" fill="{SOL}" {S}/><rect x="{x - 14}" y="{y + 26}" width="28" height="22" rx="4" fill="{GRA}" {S}/>' + ''.join(f'<path d="M{x + 44 * math.cos(math.radians(a)):.0f} {y + 44 * math.sin(math.radians(a)):.0f}l{10 * math.cos(math.radians(a)):.0f} {10 * math.sin(math.radians(a)):.0f}" stroke="{SOL}" stroke-width="5" stroke-linecap="round"/>' for a in (-150, -110, -70, -30))
+
+
+lh_hero('01-sett-reglene', 'Sett reglene: forklar, ikke gjør', 'En gul mappe merket «Leksehjelp» med en lapp med regler: forklar, gi hint, ikke gi svaret. En voksen og et barn sitter sammen foran en skjerm. Boble smiler.',
+        mappe(130, 200, 380, 240, SOL, 'Leksehjelp')
+        + f'<g transform="rotate(-5 320 160)">{kort(200, 60, 240, 190, HVIT, 14)}{tekst(222, 98, "Regler", 20, 800)}'
+        + ''.join((hake(234, 130 + i * 38, 11) if i < 2 else f'<circle cx="234" cy="{130 + i * 38}" r="11" fill="{ROGN}"/><path d="M228 {124 + i * 38}l12 12M240 {124 + i * 38}l-12 12" stroke="#fff" stroke-width="3"/>') + tekst(254, 136 + i * 38, t, 16, 600) for i, t in enumerate(['Forklar', 'Gi hint', 'Ikke gi svaret'])) + '</g>'
+        + kort(600, 150, 260, 180, HVIT, 16) + f'<path d="M700 330v40h60v-40" fill="none" {S}/><path d="M680 370h100" {S}/>' + boble(690, 200, 1.6)
+        + person(600, 290, 0.9, '#8D5B3A', INK, MOSE) + person(880, 270, 1.05, '#F1C9A5', '#8A5A33', ROGN)
+        + gnist(1100, 110, 0.8) + gnist(560, 100, 0.6))
+
+lh_hero('02-forklar-pa-riktig-niva', 'Forklar på riktig nivå', 'En trapp med tre trinn merket «Enkelt», «Litt mer» og «Som i boka», og en pizza delt i åtte biter øverst. Boble går opp trappa.',
+        ''.join(f'<rect x="{180 + i * 200}" y="{360 - i * 90}" width="{600 - i * 200}" height="{90 + i * 90}" fill="{[LYNG, IS, SOLL][i]}" {S}/>' + tekst(280 + i * 200, 410 - i * 90, t, 18, 800, INK, 'middle') for i, t in enumerate(['Enkelt', 'Litt mer', 'Som i boka']))
+        + f'<circle cx="700" cy="110" r="80" fill="{SOL}" {S}/><circle cx="700" cy="110" r="62" fill="{ROGNL}"/>' + ''.join(f'<path d="M700 110l{80 * math.cos(math.radians(a)):.0f} {80 * math.sin(math.radians(a)):.0f}" stroke="{INK}" stroke-width="3"/>' for a in range(0, 360, 45))
+        + ''.join(f'<circle cx="{700 + 40 * math.cos(math.radians(a)):.0f}" cy="{110 + 40 * math.sin(math.radians(a)):.0f}" r="9" fill="{ROGN}"/>' for a in range(22, 360, 90))
+        + boble(420, 200, 1.8) + gnist(1000, 150, 0.9) + gnist(1100, 400, 0.7) + gnist(120, 120, 0.7))
+
+lh_hero('03-ta-bilde-av-oppgaven', 'Ta bilde av oppgaven', 'En mobil tar bilde av en matteoppgave i en lærebok. Ved siden av en snakkeboble med et hint og en lyspære. Boble smiler.',
+        f'<path d="M120 400q140-40 260 0V160q-120-40-260 0z" fill="{HVIT}" {S}/><path d="M380 400q120-40 250 0V160q-130-40-250 0z" fill="{HVIT}" {S}/>'
+        + tekst(150, 210, '4b', 22, 800, FJORD) + tekst(150, 250, '12 km · 3/4', 20, 700) + linjer(150, 275, [180, 150, 190], 26, GRA, 10) + linjer(410, 200, [180, 150, 190, 160, 140], 30, GRA, 10)
+        + f'<rect x="280" y="120" width="150" height="250" rx="22" fill="{INK}" opacity=".92"/><rect x="292" y="138" width="126" height="196" rx="10" fill="{IS}"/>' + tekst(355, 230, '4b', 26, 800, FJORD, 'middle') + tekst(355, 265, '3/4', 22, 700, INK, 'middle')
+        + taleboble(700, 150, 240, 'Hvor mye er 1/4?', SOLL) + lyspaere(860, 330)
+        + boble(980, 320, 2.0) + gnist(1100, 110, 0.8) + gnist(660, 450, 0.6))
+
+lh_hero('04-lag-en-ovingsquiz', 'Lag en øvingsquiz', 'En mobil med et quizspørsmål om vikingtiden og fire svaralternativer, der ett er grønt. En poengtavle viser 7 av 10. Boble jubler.',
+        f'<rect x="200" y="50" width="290" height="420" rx="34" fill="{HVIT}" {S}/>' + tekst(345, 110, 'Vikingtiden', 22, 800, FJORD, 'middle') + linjer(230, 130, [230, 180], 22, GRA, 10)
+        + ''.join(f'<rect x="225" y="{190 + i * 62}" width="240" height="48" rx="14" fill="{MOSE if i == 1 else HVIT}" {S}/>' + (tekst(345, 222 + i * 62, 'Viking', 18, 800, '#fff', 'middle') if i == 1 else linjer(285, 209 + i * 62, [120], 0, GRA, 10)) for i in range(4))
+        + kort(570, 140, 220, 160, IS, 18) + tekst(680, 200, 'Poeng', 20, 800, INK, 'middle') + tekst(680, 265, '7 / 10', 44, 800, FJORD, 'middle')
+        + boble(850, 260, 2.4, SOL, 'aapen') + gnist(860, 140, 0.9) + gnist(1100, 120, 0.8) + gnist(560, 400, 0.7))
+
+lh_hero('05-gloseprove', 'Gloseprøve du kan bruke igjen', 'Et glosekort med «hund» på norsk og «dog» på engelsk, og en bunke kort bak. En grønn hake og et rødt kryss viser riktig og feil. Boble smiler.',
+        ''.join(f'<g transform="rotate({r} 400 260)">{kort(250, 140, 300, 200, c, 18)}</g>' for r, c in [(-8, IS), (-4, SOLL)])
+        + kort(250, 140, 300, 200, HVIT, 18) + tekst(400, 215, 'hund', 34, 800, INK, 'middle') + f'<path d="M290 245h220" stroke="{GRA}" stroke-width="3"/>' + tekst(400, 300, 'dog', 30, 700, FJORD, 'middle')
+        + hake(640, 180, 34) + f'<circle cx="640" cy="320" r="34" fill="{ROGN}"/><path d="M626 306l28 28M654 306l-28 28" stroke="#fff" stroke-width="6" stroke-linecap="round"/>'
+        + tekst(700, 190, 'Riktig', 20, 800) + tekst(700, 328, 'Kommer igjen', 20, 800)
+        + boble(960, 300, 2.2) + gnist(1100, 110, 0.8) + gnist(140, 120, 0.7))
+
+lh_hero('06-tilbakemelding-pa-tekst', 'Tilbakemelding på en tekst uten å skrive den', 'Et ark med en elevtekst og tre lapper ved siden av: en grønn med «Bra!», en gul med «Hva skjedde så?» og en blå med «Sjekk stavingen». En blyant ligger ved siden av. Boble smiler.',
+        kort(170, 60, 380, 400, HVIT, 12) + tekst(200, 108, 'En dag jeg aldri glemmer', 19, 800)
+        + ''.join(f'<path d="M200 {140 + i * 30}q40-8 80 0t80 0t80 0t70 0" fill="none" stroke="{GRA}" stroke-width="3" stroke-linecap="round"/>' for i in range(10))
+        + ''.join(f'<g transform="rotate({r} {x + 110} {y + 30})"><rect x="{x}" y="{y}" width="220" height="62" rx="8" fill="{c}" {S}/>{tekst(x + 110, y + 39, t, 18, 800, INK, "middle")}</g>' for x, y, t, c, r in [(600, 90, 'Bra!', LYNG, -3), (610, 200, 'Hva skjedde så?', SOLL, 2), (600, 310, 'Sjekk stavingen', IS, -2)])
+        + f'<g transform="rotate(-35 900 400)"><rect x="860" y="380" width="160" height="24" rx="4" fill="{SOL}" {S}/><path d="M860 380l-30 12 30 12z" fill="#D9A76A" {S}/></g>'
+        + boble(960, 170, 2.2) + gnist(1100, 330, 0.7) + gnist(120, 120, 0.6))
+print('Skrev 6 steg-bilder til leksehjelp')

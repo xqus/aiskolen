@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const bilde = '<svg width="54" height="40" viewBox="0 0 54 40"><rect x="1.5" y="1.5" width="51" height="37" rx="6" fill="#fff" stroke="#1B2733" stroke-width="2.5"/><text x="8" y="16" font-size="9" font-weight="800" fill="#1E4E79" font-family="Inter">4b</text><path d="M8 22h38M8 28h30M8 34h34" stroke="#B7C3CE" stroke-width="2.5"/></svg>';
+window.CFG = {
+  tittel: 'Prosjekt: Leksehjelp',
+  bildetekst: 'Ett steg om gangen, og barnet svarer selv',
+  runder: [
+    { modus: 'lim', vedlegg: bilde + '<span>oppgave-4b.jpg</span>', bruker: 'Dette er oppgave 4b. Vi står fast. Ikke gi svaret. Hjelp oss med første steg.',
+      svar: ['Oppgaven: Sykkelturen er <b>12 km</b>, og Ida har syklet <b>3/4</b> av den. Hvor langt har hun syklet?', 'Første steg: <mark>Hvor mange km er én fjerdedel av 12?</mark>'] },
+    { modus: 'skriv', bruker: '3 km',
+      svar: ['Riktig! Én fjerdedel er 3 km.', 'Neste steg: Hvor mange km blir <b>tre</b> fjerdedeler?'] }
+  ]
+};
+</script></head><body><script src="chat-motor.js"></script></body></html>

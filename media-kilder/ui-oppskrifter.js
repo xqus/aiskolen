@@ -116,6 +116,7 @@
   R['um-last-opp'] = lastOpp('kjoleskap.jpg', 'Middag');
   R['hh-last-opp'] = lastOpp('flekk-i-taket.jpg', 'Huset');
   R['bi-last-opp'] = lastOpp('varsellampe.jpg', 'Bilen');
+  R['lh-last-opp'] = lastOpp('oppgave-4b.jpg', 'Leksehjelp');
 
   R['09-nettsok'] = {
     skjermer: {
