@@ -166,6 +166,15 @@ hr { border: 0; border-top: 1px solid var(--linje); margin: 32px 0; }
 .bunn-forfatter { display: flex; gap: 20px; align-items: flex-start; padding: 22px 24px; background: var(--hvit); border: 2px solid var(--blekk); border-radius: var(--radius); box-shadow: 0 6px 0 var(--blekk); color: var(--blekk); }
 .bunn-forfatter img { width: 88px; height: 88px; flex: none; border-radius: 50%; }
 .bunn-forfatter > div { min-width: 0; }
+.om-kort { margin: 0 0 40px; font-size: 1.1rem; }
+.om-kort p { margin: .45em 0; }
+.om-kort .bunn-hei { margin-bottom: .2em !important; }
+/* På Om-siden står kortet øverst, så det trengs ikke i bunnen også. */
+.page-om .bunn .bunn-forfatter { display: none; }
+@media (min-width: 821px) { .page-om .bunn-innhold { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.om-kort img { width: 140px; height: 140px; }
+.om-kort .bunn-hei { font-size: 1.8rem; }
+@media (max-width: 600px) { .om-kort { flex-direction: column; } .om-kort img { width: 112px; height: 112px; } }
 .bunn-hei { font: 800 1.35rem/1.2 var(--overskrift); letter-spacing: -0.01em; margin-top: 0 !important; }
 .bunn-tittel { font-weight: 700; color: var(--blekk); text-transform: uppercase; letter-spacing: .06em; font-size: .8rem; }
 .bunn-lenker ul { list-style: none; padding: 0; margin: .3em 0 0; display: grid; gap: 6px; }

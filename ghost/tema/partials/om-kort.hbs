@@ -1,0 +1,11 @@
+{{!-- Øverst på Om-siden (slug «om»): samme kort som i bunnen, men større. Teksten under kommer fra siden i Ghost. --}}
+{{#get "authors" filter="slug:{{@custom.forfatter}}" limit="1" as |forfattere|}}
+{{#foreach forfattere}}
+<section class="bunn-forfatter om-kort" aria-label="Hvem står bak">
+{{#if profile_image}}<img src="{{img_url profile_image size="m"}}" alt="Tegning av {{name}}" width="140" height="140">{{/if}}
+<div><p class="bunn-hei">Hei, jeg er {{name}}!</p>
+<p>Jeg lager {{@site.title}} fordi jeg mener alle skal kunne bruke KI trygt og smart, uten fagprat. Her finner du korte kurs, praktiske workshops og KI-posten, der jeg forklarer det viktigste som skjer, med enkle ord.</p>
+<p><a href="{{@site.url}}/ki-posten/">Les KI-posten</a> · <a href="{{@site.url}}/ki-posten/rss/">Følg med RSS</a></p></div>
+</section>
+{{/foreach}}
+{{/get}}

@@ -12,6 +12,7 @@
 <h1>{{title}}</h1>
 {{#if feature_image}}<img class="media" src="{{img_url feature_image size="l"}}" alt="{{feature_image_alt}}">{{/if}}
 {{/match}}
+{{#match slug "om"}}{{> om-kort}}{{/match}}
 <div class="gh-content">
 {{content}}
 </div>

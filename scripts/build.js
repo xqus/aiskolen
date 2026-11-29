@@ -172,7 +172,8 @@ const bloggPåkrevd = ['tittel', 'dato', 'beskrivelse', 'kilder', 'illustrasjon'
 function validerInnlegg(p) {
   const hvor = `innhold/blogg/${p.fil}`;
   if (!/^\d{4}-\d\d-\d\d-[a-z0-9-]+\.md$/.test(p.fil)) feil.push(`${hvor}: filnavnet skal være ÅÅÅÅ-MM-DD-slug.md (små bokstaver, uten æøå)`);
-  for (const k of bloggPåkrevd) if (p.data[k] === undefined || p.data[k] === '' || (Array.isArray(p.data[k]) && !p.data[k].length)) feil.push(`${hvor}: mangler «${k}» i frontmatter`);
+  // «personlig: true» (f.eks. et velkomstinnlegg) trenger ingen kilder.
+  for (const k of bloggPåkrevd) if (!(k === 'kilder' && p.data.personlig)) if (p.data[k] === undefined || p.data[k] === '' || (Array.isArray(p.data[k]) && !p.data[k].length)) feil.push(`${hvor}: mangler «${k}» i frontmatter`);
   const d = p.data.dato instanceof Date ? p.data.dato.toISOString().slice(0, 10) : String(p.data.dato ?? '');
   if (d && !p.id.startsWith(d)) feil.push(`${hvor}: dato ${d} stemmer ikke med filnavnet`);
   if (String(p.data.beskrivelse || '').length > 200) advarsler.push(`${hvor}: beskrivelsen er over 200 tegn (blir kuttet i Google)`);

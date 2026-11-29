@@ -185,9 +185,9 @@ ${f.navn ? `<p class="byline">${f.bilde ? `<img src="${esc(f.bilde)}" alt="" wid
 <p class="ingress">${esc(d.beskrivelse)}</p>
 ${d.illustrasjon ? `<img class="media innlegg-bilde" src="${esc(d.illustrasjon)}" alt="${esc(d.illustrasjon_alt)}" width="1200" height="520">` : ''}
 ${p.html}
-<section class="boks innlegg-kilder"><h2>Kilder</h2>
+${kilder.length ? `<section class="boks innlegg-kilder"><h2>Kilder</h2>
 <ul>${kilder.map((k) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`).join('')}</ul>
-<p class="dempet">Innlegget er skrevet med hjelp av KI og sjekket mot kildene over.</p></section>
+<p class="dempet">Innlegget er skrevet med hjelp av KI og sjekket mot kildene over.</p></section>` : '<p class="dempet">Innlegget er skrevet med hjelp av KI.</p>'}
 <nav class="leksjon-nav" aria-label="Flere innlegg">
 ${eldre ? `<a class="forrige" href="/blogg/${eldre.id}/">← ${esc(eldre.data.tittel)}</a>` : '<span></span>'}
 ${nyere ? `<a class="neste" href="/blogg/${nyere.id}/">${esc(nyere.data.tittel)} →</a>` : '<a class="neste" href="/blogg/">Alle innleggene →</a>'}
