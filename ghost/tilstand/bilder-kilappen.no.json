@@ -862,5 +862,253 @@
  "/media/designsystem/06-lagre-og-gjenbruk/kopier-og-prov.gif": {
   "hash": "77afe09e4906",
   "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-71.gif"
+ },
+ "/media/deling/designsystem.png": {
+  "hash": "c1fc56e0e10d",
+  "url": "https://kilappen.no/content/images/2026/11/designsystem-2.png"
+ },
+ "/media/deling/nettside-med-inspirasjon.png": {
+  "hash": "d33787eb72e9",
+  "url": "https://kilappen.no/content/images/2026/11/nettside-med-inspirasjon-2.png"
+ },
+ "/media/deling/sosiale-medier-bilder.png": {
+  "hash": "56392bbc267f",
+  "url": "https://kilappen.no/content/images/2026/11/sosiale-medier-bilder-2.png"
+ },
+ "/media/deling/video-og-animasjon.png": {
+  "hash": "1b7a82ac789f",
+  "url": "https://kilappen.no/content/images/2026/11/video-og-animasjon-2.png"
+ },
+ "/media/deling/designsystem/01-hva-er-et-designsystem.png": {
+  "hash": "bbd13ea55e04",
+  "url": "https://kilappen.no/content/images/2026/11/01-hva-er-et-designsystem-2.png"
+ },
+ "/media/deling/designsystem/02-start-fra-nettsiden.png": {
+  "hash": "83f2163dce50",
+  "url": "https://kilappen.no/content/images/2026/11/02-start-fra-nettsiden-2.png"
+ },
+ "/media/deling/designsystem/03-finn-stilen-med-referanser.png": {
+  "hash": "cb71405ed80c",
+  "url": "https://kilappen.no/content/images/2026/11/03-finn-stilen-med-referanser-2.png"
+ },
+ "/media/deling/designsystem/04-velg-fonter.png": {
+  "hash": "fcf0c59b16e6",
+  "url": "https://kilappen.no/content/images/2026/11/04-velg-fonter-2.png"
+ },
+ "/media/deling/designsystem/05-logo-og-maskot.png": {
+  "hash": "9bdc54f6fcee",
+  "url": "https://kilappen.no/content/images/2026/11/05-logo-og-maskot-2.png"
+ },
+ "/media/deling/designsystem/06-lagre-og-gjenbruk.png": {
+  "hash": "95d4b1ac4b0a",
+  "url": "https://kilappen.no/content/images/2026/11/06-lagre-og-gjenbruk-2.png"
+ },
+ "/media/nettside-med-inspirasjon/01-samle-sider-du-liker/hero.svg": {
+  "hash": "7d90a35f26e9",
+  "url": "https://kilappen.no/content/images/2026/11/hero-97.svg"
+ },
+ "/media/nettside-med-inspirasjon/01-samle-sider-du-liker/kopier-og-prov.gif": {
+  "hash": "39d6412ddbae",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-95.gif"
+ },
+ "/media/deling/nettside-med-inspirasjon/01-samle-sider-du-liker.png": {
+  "hash": "5cf08bb8e691",
+  "url": "https://kilappen.no/content/images/2026/11/01-samle-sider-du-liker-2.png"
+ },
+ "/media/nettside-med-inspirasjon/02-forklar-malet/hero.svg": {
+  "hash": "527c6ca49a15",
+  "url": "https://kilappen.no/content/images/2026/11/hero-98.svg"
+ },
+ "/media/nettside-med-inspirasjon/02-forklar-malet/kopier-og-prov.gif": {
+  "hash": "61084a147c83",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-96.gif"
+ },
+ "/media/deling/nettside-med-inspirasjon/02-forklar-malet.png": {
+  "hash": "5de8f550b8b9",
+  "url": "https://kilappen.no/content/images/2026/11/02-forklar-malet-2.png"
+ },
+ "/media/nettside-med-inspirasjon/03-tekst-som-ikke-hores-ki-skrevet-ut/hero.svg": {
+  "hash": "85466157ddbe",
+  "url": "https://kilappen.no/content/images/2026/11/hero-99.svg"
+ },
+ "/media/nettside-med-inspirasjon/03-tekst-som-ikke-hores-ki-skrevet-ut/kopier-og-prov.gif": {
+  "hash": "e72a5372cb7e",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-97.gif"
+ },
+ "/media/deling/nettside-med-inspirasjon/03-tekst-som-ikke-hores-ki-skrevet-ut.png": {
+  "hash": "0e89dfd3fed1",
+  "url": "https://kilappen.no/content/images/2026/11/03-tekst-som-ikke-hores-ki-skrevet-ut-2.png"
+ },
+ "/media/nettside-med-inspirasjon/04-varianter-og-finpuss/hero.svg": {
+  "hash": "88315d82ab1b",
+  "url": "https://kilappen.no/content/images/2026/11/hero-100.svg"
+ },
+ "/media/nettside-med-inspirasjon/04-varianter-og-finpuss/kopier-og-prov.gif": {
+  "hash": "ee48097e5fe8",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-98.gif"
+ },
+ "/media/deling/nettside-med-inspirasjon/04-varianter-og-finpuss.png": {
+  "hash": "571952ba14e1",
+  "url": "https://kilappen.no/content/images/2026/11/04-varianter-og-finpuss-2.png"
+ },
+ "/media/nettside-med-inspirasjon/05-legg-til-ekte-bilder/hero.svg": {
+  "hash": "df60dd0e07a4",
+  "url": "https://kilappen.no/content/images/2026/11/hero-101.svg"
+ },
+ "/media/nettside-med-inspirasjon/05-legg-til-ekte-bilder/kopier-og-prov.gif": {
+  "hash": "700ab04a5e47",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-99.gif"
+ },
+ "/media/deling/nettside-med-inspirasjon/05-legg-til-ekte-bilder.png": {
+  "hash": "4c3f807cdbe0",
+  "url": "https://kilappen.no/content/images/2026/11/05-legg-til-ekte-bilder-2.png"
+ },
+ "/media/nettside-med-inspirasjon/06-sjekk-og-publiser/hero.svg": {
+  "hash": "bd69c6bd1444",
+  "url": "https://kilappen.no/content/images/2026/11/hero-102.svg"
+ },
+ "/media/nettside-med-inspirasjon/06-sjekk-og-publiser/eksport.gif": {
+  "hash": "3d5bef2b93c2",
+  "url": "https://kilappen.no/content/files/2026/11/eksport-4.gif"
+ },
+ "/media/nettside-med-inspirasjon/06-sjekk-og-publiser/kopier-og-prov.gif": {
+  "hash": "c7a15d3fc8e4",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-100.gif"
+ },
+ "/media/deling/nettside-med-inspirasjon/06-sjekk-og-publiser.png": {
+  "hash": "1ac1d90d22ed",
+  "url": "https://kilappen.no/content/images/2026/11/06-sjekk-og-publiser-2.png"
+ },
+ "/media/sosiale-medier-bilder/01-hva-claude-kan-tegne/hero.svg": {
+  "hash": "41df64c8bb4f",
+  "url": "https://kilappen.no/content/images/2026/11/hero-103.svg"
+ },
+ "/media/sosiale-medier-bilder/01-hva-claude-kan-tegne/kopier-og-prov.gif": {
+  "hash": "c30bef3ec695",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-101.gif"
+ },
+ "/media/deling/sosiale-medier-bilder/01-hva-claude-kan-tegne.png": {
+  "hash": "1b0980f18250",
+  "url": "https://kilappen.no/content/images/2026/11/01-hva-claude-kan-tegne-1.png"
+ },
+ "/media/sosiale-medier-bilder/02-referanser-og-budskap/hero.svg": {
+  "hash": "681d7f75ba27",
+  "url": "https://kilappen.no/content/images/2026/11/hero-104.svg"
+ },
+ "/media/sosiale-medier-bilder/02-referanser-og-budskap/kopier-og-prov.gif": {
+  "hash": "90ab30410466",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-102.gif"
+ },
+ "/media/deling/sosiale-medier-bilder/02-referanser-og-budskap.png": {
+  "hash": "d85b088071fa",
+  "url": "https://kilappen.no/content/images/2026/11/02-referanser-og-budskap-1.png"
+ },
+ "/media/sosiale-medier-bilder/03-mange-varianter/hero.svg": {
+  "hash": "b107f98538d8",
+  "url": "https://kilappen.no/content/images/2026/11/hero-105.svg"
+ },
+ "/media/sosiale-medier-bilder/03-mange-varianter/kopier-og-prov.gif": {
+  "hash": "26ff7cbd320d",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-103.gif"
+ },
+ "/media/deling/sosiale-medier-bilder/03-mange-varianter.png": {
+  "hash": "99b3f9e49a83",
+  "url": "https://kilappen.no/content/images/2026/11/03-mange-varianter-1.png"
+ },
+ "/media/sosiale-medier-bilder/04-nar-du-trenger-en-bildemodell/hero.svg": {
+  "hash": "bd23b9353e19",
+  "url": "https://kilappen.no/content/images/2026/11/hero-106.svg"
+ },
+ "/media/sosiale-medier-bilder/04-nar-du-trenger-en-bildemodell/kopier-og-prov.gif": {
+  "hash": "f9cf6d0eea2e",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-104.gif"
+ },
+ "/media/deling/sosiale-medier-bilder/04-nar-du-trenger-en-bildemodell.png": {
+  "hash": "d14e5addda95",
+  "url": "https://kilappen.no/content/images/2026/11/04-nar-du-trenger-en-bildemodell-1.png"
+ },
+ "/media/sosiale-medier-bilder/05-lag-en-skill/hero.svg": {
+  "hash": "96e3e34efe21",
+  "url": "https://kilappen.no/content/images/2026/11/hero-107.svg"
+ },
+ "/media/sosiale-medier-bilder/05-lag-en-skill/kopier-og-prov.gif": {
+  "hash": "ace5f626e39c",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-105.gif"
+ },
+ "/media/deling/sosiale-medier-bilder/05-lag-en-skill.png": {
+  "hash": "83b43a216708",
+  "url": "https://kilappen.no/content/images/2026/11/05-lag-en-skill-1.png"
+ },
+ "/media/video-og-animasjon/01-designsystem-for-video/hero.svg": {
+  "hash": "5b7479736608",
+  "url": "https://kilappen.no/content/images/2026/11/hero-108.svg"
+ },
+ "/media/video-og-animasjon/01-designsystem-for-video/kopier-og-prov.gif": {
+  "hash": "c25d0520bd05",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-106.gif"
+ },
+ "/media/deling/video-og-animasjon/01-designsystem-for-video.png": {
+  "hash": "8c74bf327359",
+  "url": "https://kilappen.no/content/images/2026/11/01-designsystem-for-video.png"
+ },
+ "/media/video-og-animasjon/02-storyboard-forst/hero.svg": {
+  "hash": "93926ef65ab4",
+  "url": "https://kilappen.no/content/images/2026/11/hero-109.svg"
+ },
+ "/media/video-og-animasjon/02-storyboard-forst/kopier-og-prov.gif": {
+  "hash": "3d1aee85d0c9",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-107.gif"
+ },
+ "/media/deling/video-og-animasjon/02-storyboard-forst.png": {
+  "hash": "11a7f9da9349",
+  "url": "https://kilappen.no/content/images/2026/11/02-storyboard-forst.png"
+ },
+ "/media/video-og-animasjon/03-animer-filmen/hero.svg": {
+  "hash": "9ec69421a7f9",
+  "url": "https://kilappen.no/content/images/2026/11/hero-110.svg"
+ },
+ "/media/video-og-animasjon/03-animer-filmen/kopier-og-prov.gif": {
+  "hash": "786bb8f03b8b",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-108.gif"
+ },
+ "/media/deling/video-og-animasjon/03-animer-filmen.png": {
+  "hash": "0e4e7f4bcc80",
+  "url": "https://kilappen.no/content/images/2026/11/03-animer-filmen.png"
+ },
+ "/media/video-og-animasjon/04-tale-musikk-og-lyd/hero.svg": {
+  "hash": "b427e605066a",
+  "url": "https://kilappen.no/content/images/2026/11/hero-111.svg"
+ },
+ "/media/video-og-animasjon/04-tale-musikk-og-lyd/kopier-og-prov.gif": {
+  "hash": "24df33cf16e5",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-109.gif"
+ },
+ "/media/deling/video-og-animasjon/04-tale-musikk-og-lyd.png": {
+  "hash": "61038154314c",
+  "url": "https://kilappen.no/content/images/2026/11/04-tale-musikk-og-lyd.png"
+ },
+ "/media/video-og-animasjon/05-rediger-opptak/hero.svg": {
+  "hash": "376bcf9f7f26",
+  "url": "https://kilappen.no/content/images/2026/11/hero-112.svg"
+ },
+ "/media/video-og-animasjon/05-rediger-opptak/kopier-og-prov.gif": {
+  "hash": "3bba148d2b5e",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-110.gif"
+ },
+ "/media/deling/video-og-animasjon/05-rediger-opptak.png": {
+  "hash": "09f22230af7e",
+  "url": "https://kilappen.no/content/images/2026/11/05-rediger-opptak.png"
+ },
+ "/media/video-og-animasjon/06-gjor-det-til-en-skill/hero.svg": {
+  "hash": "7195365d0d98",
+  "url": "https://kilappen.no/content/images/2026/11/hero-113.svg"
+ },
+ "/media/video-og-animasjon/06-gjor-det-til-en-skill/kopier-og-prov.gif": {
+  "hash": "edeadcf5361b",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-111.gif"
+ },
+ "/media/deling/video-og-animasjon/06-gjor-det-til-en-skill.png": {
+  "hash": "0b593edb4366",
+  "url": "https://kilappen.no/content/images/2026/11/06-gjor-det-til-en-skill.png"
  }
 }
