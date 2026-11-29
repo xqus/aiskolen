@@ -5,3 +5,4 @@
 | Nr | Video | Serie | Status |
 |---|---|---|---|
 | 001 | [Tre ting som gir bedre svar](001-tre-ting-bedre-svar/manus.md) | Ett minutt med Boble (Short) | laget, ikke publisert (2026-11-29) |
+| 002 | [Ser du svindelen?](002-vakta-svindel-sms/manus.md) | Vakta! (Short) | manus klart |
