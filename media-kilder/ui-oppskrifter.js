@@ -273,5 +273,62 @@
     ],
   };
 
+  // ---------- Workshopen «Ditt eget designsystem» ----------
+  R['ds-output-design'] = {
+    skjermer: {
+      hjem: (ui) => hjem(ui, { chips: [['output', 'Output']] }),
+      meny: (ui) => hjem(ui, { chips: [['output', 'Output']] }) + ui.meny(130, 130, [{ id: 'docs', t: 'Docs', ikon: ui.I.art }, { id: 'slides', t: 'Slides', ikon: ui.I.art }, { id: 'design', t: 'Design', ikon: ui.I.art }]),
+      design: (ui) => hjem(ui, { chips: [['output', 'Design', true]] }),
+      pluss: (ui) => hjem(ui, { chips: [['output', 'Design', true]] }) + plussMeny(ui),
+      fil: (ui) => hjem(ui, { chips: [['output', 'Design', true]], tekst: '<span style="display:inline-block;border:2px solid #1B2733;border-radius:8px;padding:2px 8px;color:#1B2733;font-weight:700;font-size:12.5px">🖼 logo.png</span>' }),
+      skriv: (ui) => hjem(ui, { chips: [['output', 'Design', true]], tekst: '<span data-id="felt"></span>' }),
+    },
+    steg: [
+      { skjerm: 'hjem', pek: 'output', tekst: 'Trykk <b>Output</b> i meldingsfeltet' },
+      { skjerm: 'meny', pek: 'design', tekst: 'Velg <b>Design</b>' },
+      { skjerm: 'design', pek: 'pluss', tekst: 'Trykk <b>+</b> for å legge ved logoen' },
+      { skjerm: 'pluss', pek: 'filer', tekst: 'Velg <b>Add files or photos</b> og finn logoen' },
+      { skjerm: 'fil', tekst: 'Logoen er lagt ved', utenNummer: true, hold: 1.6 },
+      { skjerm: 'skriv', skriv: 'felt', verdi: 'Lag et designsystem ut fra nettsiden vår …', tekst: 'Lim inn bestillingen og send' },
+    ],
+  };
+
+  R['ds-higgsfield'] = {
+    skjermer: {
+      a: (ui) => hjem(ui),
+      liste: (ui) => customize(ui, 'Connectors', `<div class="rad"><b>Dine koblinger</b><span class="knapp" data-id="leggtil" style="margin-left:auto">+</span></div><div style="font-size:13px;color:#7A8591;padding:6px 4px">Google Calendar</div>`),
+      sok: (ui) => customize(ui, 'Connectors', `<div class="felt" data-id="sokefelt" style="margin-bottom:12px">Søk i katalogen …</div><div class="grid">${['Gmail', 'Notion', 'Canva'].map((k) => `<div class="kort" style="text-align:center;font-weight:700;font-size:13.5px;padding:16px 6px">${k}</div>`).join('')}</div>`),
+      treff: (ui) => customize(ui, 'Connectors', `<div class="felt f" style="margin-bottom:12px">Higgsfield</div><div class="grid"><div class="kort" data-id="k-hf" style="text-align:center;font-weight:700;font-size:13.5px;padding:16px 6px">Higgsfield</div></div>`),
+      detalj: (ui) => customize(ui, 'Connectors', `<div class="kort"><b style="font-size:17px">Higgsfield</b><div style="font-size:13px;color:#4A5764;margin:6px 0 14px">Bilde-, video- og lydmodeller. Krever konto hos Higgsfield. Bildene koster kreditter.</div><span class="knapp" data-id="connect">Connect</span></div>`),
+      ferdig: (ui) => customize(ui, 'Connectors', `<div class="rad"><b>Higgsfield</b><span style="margin-left:auto;color:#2F8A5F;font-weight:800">✓ Connected</span></div>`),
+    },
+    steg: [
+      { skjerm: 'a', pek: 'customize', tekst: 'Trykk <b>Customize</b> i sidemenyen' },
+      { skjerm: 'liste', pek: 'leggtil', tekst: 'Velg <b>Connectors</b> og trykk <b>+</b>' },
+      { skjerm: 'sok', skriv: 'sokefelt', verdi: 'Higgsfield', tekst: 'Søk etter <b>Higgsfield</b>' },
+      { skjerm: 'treff', pek: 'k-hf', tekst: 'Velg Higgsfield' },
+      { skjerm: 'detalj', pek: 'connect', tekst: 'Trykk <b>Connect</b> og logg inn hos Higgsfield' },
+      { skjerm: 'ferdig', tekst: 'Koblet til! Spør Claude hva et bilde koster før du sier ja', utenNummer: true, hold: 2.8 },
+    ],
+  };
+
+  const dsRad = (knapp) => `<div class="rad"><span style="width:36px;height:36px;border-radius:9px;border:2px solid #1B2733;display:grid;grid-template-columns:1fr 1fr;overflow:hidden"><i style="background:#1E4E79"></i><i style="background:#F2C14E"></i><i style="background:#2F8A5F"></i><i style="background:#DCE7F1"></i></span><div><b>Bakeriet</b><div style="font-size:12px;color:#7A8591">Farger, fonter, logo, 9 komponenter</div></div>${knapp || ''}</div>`;
+  R['ds-innstillinger'] = {
+    skjermer: {
+      a: (ui) => hjem(ui),
+      meg: (ui) => hjem(ui) + ui.meny(14, 236, [{ id: 'settings', t: 'Settings', ikon: ui.I.tilpass }, { t: 'Help' }, { t: 'Log out' }]),
+      gen: (ui) => settings(ui, 'General', `<div class="lbl">Navn</div><div class="felt">Kari</div>`),
+      cap: (ui) => settings(ui, 'Capabilities', `<div class="rad">Artifacts<span class="tg on"></span></div><div class="rad"><b>Design systems</b><span class="knapp lys" data-id="manage" style="margin-left:auto">Manage</span></div><div class="rad">Code execution<span class="tg on"></span></div>`),
+      liste: (ui) => settings(ui, 'Capabilities', `<div style="font-weight:800;margin-bottom:10px">Design systems</div>${dsRad()}<div class="rad" style="color:#7A8591">Korpset (utkast)</div>`),
+    },
+    steg: [
+      { skjerm: 'a', pek: 'me', tekst: 'Trykk navnet ditt nede til venstre' },
+      { skjerm: 'meg', pek: 'settings', tekst: 'Velg <b>Settings</b>' },
+      { skjerm: 'gen', pek: 's-Capabilities', tekst: 'Gå til <b>Capabilities</b>' },
+      { skjerm: 'cap', pek: 'manage', tekst: 'Trykk <b>Manage</b> ved <b>Design systems</b>' },
+      { skjerm: 'liste', tekst: 'Her ligger designsystemene dine. Du kan ha flere', utenNummer: true, hold: 3 },
+    ],
+  };
+
   window.CFG = R[window.OPPSKRIFT];
 })();

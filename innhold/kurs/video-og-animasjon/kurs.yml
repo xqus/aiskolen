@@ -1,0 +1,21 @@
+# Workshop: et lite, praktisk kurs med små steg. Se README («Workshops»).
+type: workshop
+tittel: "Video og animasjon: fra storyboard til ferdig film"
+kort: "Lag en kort film eller animasjon med Claude: planlegg i et storyboard, animer i ditt eget design og legg på tale og musikk."
+beskrivelse: "En gratis, avansert workshop på norsk: lag produktvideoer og animasjoner med Claude. Storyboard først, så animasjon, tale og musikk. Den mest tekniske workshopen."
+rekkefølge: 27
+forutsetter: [grunnkurs, claude, designsystem]
+kopier_tekst: Kopier og lim inn i Claude
+bilde: /media/workshops/video-og-animasjon.svg
+for_hvem: "vil lage en kort film om produktet, foreningen eller en idé, og ikke er redd for å prøve litt teknisk"
+resultat: "Et storyboard, en kort animert film i ditt eget design og en skill som gjør neste film raskere"
+bruker: [Design, Artifacts, Claude Code, Skills, Koblinger]
+krever: "Pro, Max, Team eller Enterprise. Claude Code og en datamaskin trengs for videoredigering. Tale og musikk via Higgsfield koster kreditter."
+tid: ca. 60 minutter
+kommer:
+  - "Lag et designsystem for video"
+  - "Storyboard først"
+  - "Animer filmen"
+  - "Legg på tale, musikk og lyd"
+  - "Rediger opptak med tekst og tidsstempler"
+  - "Gjør det til en skill"

@@ -36,7 +36,7 @@ npm run check    # bygger og feiler hvis en leksjon mangler noe
 |---|---|---|
 | `grunnkurs` | `/grunnkurs/` | Grunnkurs i KI. Verktøynøytralt, med Claude som eksempel |
 | `claude` | `/claude/` | Claude-kurset: Artifacts, Prosjekter, Minne, Koblinger, Skills, Claude Code |
-| 14 workshops | `/workshops/` | Praktiske kurs med små steg, se «Workshops» under |
+| 18 workshops | `/workshops/` | Praktiske kurs med små steg, se «Workshops» under |
 
 Hvert kurs har egen fremdrift i nettleseren (`localStorage`-nøkkelen `ki-lappen:<kurs-id>:v1`).
 

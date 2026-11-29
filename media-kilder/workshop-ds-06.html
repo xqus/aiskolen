@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="ds-felles.js"></script><script>
+const plakat = '<div style="margin:4px auto;width:190px;height:270px;background:#FFF8EC;border:2px solid #1B2733;border-radius:6px;padding:16px 12px;text-align:center"><svg width="44" height="44" viewBox="0 0 40 40"><circle cx="27" cy="12" r="5" fill="#F2C14E" stroke="#1B2733" stroke-width="2.5"/><ellipse cx="18" cy="27" rx="14" ry="8" fill="#EAD7B7" stroke="#1B2733" stroke-width="3"/></svg><div style="font-size:10px;font-weight:800;color:#1E4E79;letter-spacing:.08em">BAKERIET</div><div style="font-family:Georgia,serif;font-weight:800;font-size:30px;line-height:1;color:#C8553D;margin:12px 0">Jule-<br>marked</div><div style="font-weight:800;font-size:13px">Lørdag 12. desember</div><div style="font-size:12px">kl. 10–15</div><div style="margin-top:14px;display:inline-block;background:#1E4E79;color:#fff;border-radius:8px;padding:5px 10px;font-weight:800;font-size:11px">Gløgg og pepperkaker</div></div>';
+window.CFG = {
+  css: DS.css,
+  bildetekst: 'Designsystemet følger med i nye samtaler. Til slutt lager du en skill av arbeidsmåten',
+  type: 'Design', tittel: 'Plakat: julemarked', blokkTid: 0.6,
+  runder: [
+    { modus: 'lim', bruker: 'Lag en plakat i A4 for julemarked lørdag 12. desember kl. 10–15, i designsystemet vårt. Bruk logoen og maskoten …',
+      svar: ['Her er plakaten, med logoen, fargene og fontene fra designsystemet «Bakeriet».'], art: [plakat] },
+    { modus: 'skriv', bruker: 'Lag en skill som heter «husstil» som alltid bruker designsystemet vårt.',
+      svar: ['Skillen «husstil» er laget. Skriv /husstil neste gang, så spør jeg hva du skal lage og viser to varianter.'], art: [plakat] },
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

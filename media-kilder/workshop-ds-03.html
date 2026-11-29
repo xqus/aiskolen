@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="ds-felles.js"></script><script>
+window.CFG = {
+  css: DS.css + '.ref{display:flex;gap:10px;align-items:center;border:2px solid #E3E1DA;border-radius:10px;padding:6px 8px;margin-bottom:6px;font-size:11.5px}.ref .m{width:34px;height:34px;border-radius:8px;border:2px solid #1B2733;flex:none}',
+  bildetekst: 'Claude finner tre stiler som passer, og blander dem til ett forslag',
+  type: 'Design', tittel: 'Stilforslag: Bakeriet', blokkTid: 0.55,
+  runder: [
+    { modus: 'lim', bruker: 'Se på styles.refero.design. Jeg driver et lite bakeri i Ålesund og vil oppleves som varm, lokal, enkel. Foreslå tre designsystemer …',
+      svar: ['Jeg fant tre stiler som passer et lite bakeri, og har laget en blanding.'],
+      art: ['<h1>Tre stiler som passer</h1>',
+        '<div class="ref"><span class="m" style="background:#FCEFD0"></span><span><b>A: Varm kafé.</b> Myke, kremete farger. <i>Vi tar fargene.</i></span></div>',
+        '<div class="ref"><span class="m" style="background:#1B2733"></span><span><b>B: Klassisk avis.</b> Sterk overskriftsfont med seriffer. <i>Vi tar fonten.</i></span></div>',
+        '<div class="ref"><span class="m" style="background:#2F8A5F"></span><span><b>C: Lokal markedsplass.</b> Runde knapper med hard kant. <i>Vi tar knappene.</i></span></div>',
+        '<h2>Blandingen</h2><div style="display:flex;align-items:center;gap:10px">' + DS.farger([['#FCEFD0', 'Krem'], ['#C8553D', 'Kanel'], ['#1E4E79', 'Fjord']]) + '<div><b style="font-family:Georgia,serif;font-size:20px">Ferske boller</b><br><span class="btn" style="background:#C8553D;color:#fff;box-shadow:0 3px 0 #1B2733;margin-top:6px">Bestill</span></div></div>'] }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

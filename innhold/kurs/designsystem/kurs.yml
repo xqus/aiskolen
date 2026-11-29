@@ -1,0 +1,15 @@
+# Workshop: et lite, praktisk kurs med små steg. Se README («Workshops»).
+# Avansert: bygger på YouTube-videoen om design med Claude (notater i prosjektfilene).
+type: workshop
+tittel: "Ditt eget designsystem: et utseende som ikke ser KI-laget ut"
+kort: "Samle farger, fonter og logo i et designsystem i Claude, så alt du lager etterpå får det samme, egne utseendet."
+beskrivelse: "En gratis, avansert workshop på norsk: lag et eget designsystem i Claude Design. Start fra nettsiden din eller fra referanser du liker, velg fonter med æ, ø og å, lag logo og gjør det til noe Claude bruker hver gang."
+rekkefølge: 24
+forutsetter: [grunnkurs, claude]
+kopier_tekst: Kopier og lim inn i Claude
+bilde: /media/workshops/designsystem.svg
+for_hvem: "har en nettside, en forening eller en liten bedrift, og vil at plakater, nettsider og innlegg skal se ut som dine og ikke som alle andres"
+resultat: "Et designsystem i Claude med farger, fonter, logo og regler, som Claude bruker når du ber om noe visuelt"
+bruker: [Design, Designsystemer, Nettsøk, Skills, Koblinger]
+krever: "Pro, Max, Team eller Enterprise. Designsystemer er i beta, og på Enterprise må en administrator slå dem på. Logo med Higgsfield krever egen konto der og koster kreditter."
+tid: ca. 45 minutter

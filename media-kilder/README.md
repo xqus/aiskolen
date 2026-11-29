@@ -81,3 +81,7 @@ Illustrasjonene lages av `grunnkurs/lag-svg.py` (kjør `python3 media-kilder/gru
 node lag-gif.cjs ui-08-last-opp.html ../innhold/media/claude/08-filer-og-bilder/last-opp.gif
 find ../innhold/media -name '*.siste.png' -delete
 ```
+
+## Workshopen «Ditt eget designsystem»
+
+«Kopier og prøv»-GIF-ene lages fra `workshop-ds-NN.html` med `artefakt-motor.js`. Felles byggeklosser (fargeprøver, rader) ligger i `ds-felles.js`, som lastes først. Klikk-GIF-ene er oppskriftene `ds-output-design`, `ds-higgsfield` og `ds-innstillinger` i `ui-oppskrifter.js` (HTML-filer `ui-ds-*.html`). Toppbildene lages av `workshop-illustrasjoner.py`.

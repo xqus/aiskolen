@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="ds-felles.js"></script><script>
+const logo = (i, stor, liten) => {
+  const s = stor ? 120 : 40;
+  const m = [
+    `<circle cx="20" cy="20" r="14" fill="#F2C14E" stroke="#1B2733" stroke-width="3"/>`,
+    `<rect x="6" y="6" width="28" height="28" rx="6" fill="#1E4E79" stroke="#1B2733" stroke-width="3"/>`,
+    `<path d="M6 32 20 6l14 26z" fill="#2F8A5F" stroke="#1B2733" stroke-width="3"/>`,
+    `<ellipse cx="20" cy="24" rx="15" ry="9" fill="#EAD7B7" stroke="#1B2733" stroke-width="3"/>`,
+    `<path d="M6 30q14-30 28 0z" fill="#E36B4B" stroke="#1B2733" stroke-width="3"/>`,
+    `<circle cx="20" cy="20" r="14" fill="#fff" stroke="#1E4E79" stroke-width="5"/>`,
+    `<circle cx="27" cy="12" r="${liten ? 5 : 9}" fill="#F2C14E" stroke="#1B2733" stroke-width="2.5"/><ellipse cx="18" cy="27" rx="14" ry="8" fill="#EAD7B7" stroke="#1B2733" stroke-width="3"/>`,
+    `<path d="M8 28h24M12 20h16M16 12h8" stroke="#1B2733" stroke-width="4" stroke-linecap="round"/>`,
+    `<circle cx="14" cy="20" r="9" fill="#F2C14E" stroke="#1B2733" stroke-width="3"/><circle cx="26" cy="20" r="9" fill="#1E4E79" stroke="#1B2733" stroke-width="3"/>`,
+    `<rect x="8" y="12" width="24" height="18" rx="9" fill="#EAD7B7" stroke="#1B2733" stroke-width="3"/>`,
+    `<path d="M20 6l4 10 10 1-8 7 3 10-9-6-9 6 3-10-8-7 10-1z" fill="#F2C14E" stroke="#1B2733" stroke-width="2.5"/>`,
+    `<path d="M6 26q7-12 14 0t14 0" fill="none" stroke="#1E4E79" stroke-width="4" stroke-linecap="round"/>`][i];
+  return `<svg width="${s}" height="${s}" viewBox="0 0 40 40">${m}</svg>`;
+};
+const rute = (liste) => '<div style="display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin-top:6px">' + liste.map((i) => `<div class="cell" style="padding:3px;text-align:center"><div class="n">${i + 1}</div><div class="lg">${logo(i)}</div></div>`).join('') + '</div>';
+window.CFG = {
+  css: DS.css,
+  bildetekst: 'Mange forslag gir større sjanse for at ett treffer. Velg nummeret du liker',
+  type: 'Design', tittel: 'Logoforslag: Bakeriet', blokkTid: 0.5,
+  runder: [
+    { modus: 'lim', bruker: 'Lag 12 forslag til logo for Bakeriet, i fargene og fontene fra designsystemet mitt. Enkel, fungerer i svart-hvitt …',
+      svar: ['Her er 12 forslag. Nummer 7 kombinerer bollen og morgensolen.'],
+      art: ['<h1>12 logoforslag</h1>', rute([0, 1, 2, 3, 4, 5]), rute([6, 7, 8, 9, 10, 11])] },
+    { modus: 'skriv', bruker: 'Jeg liker nummer 7, men gjør solen mindre.',
+      svar: ['Her er nummer 7 med mindre sol, i farger og i svart-hvitt.'],
+      art: ['<h1>Logo 7, justert</h1>', `<div class="ny" style="display:flex;gap:24px;align-items:center;margin-top:12px"><div class="cell" style="padding:12px">${logo(6, true, true)}</div><div class="cell" style="padding:12px;filter:grayscale(1) contrast(1.4)">${logo(6, true, true)}</div></div>`, '<div style="margin-top:10px;font-family:Georgia,serif;font-size:26px;font-weight:800">Bakeriet</div>'] },
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

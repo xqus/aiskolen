@@ -1,0 +1,20 @@
+# Workshop: et lite, praktisk kurs med små steg. Se README («Workshops»).
+type: workshop
+tittel: "Bilder til sosiale medier: mange varianter, ett godt valg"
+kort: "Lag innlegg, karuseller og plakater i ditt eget design ved å be om mange varianter og velge de beste."
+beskrivelse: "En gratis, avansert workshop på norsk: lag bilder til Facebook, Instagram og nyhetsbrev med Claude. Lær hva Claude kan tegne selv, når du trenger en bildemodell, og hvordan du gjør det hele til en fast oppskrift."
+rekkefølge: 26
+forutsetter: [grunnkurs, claude, designsystem]
+kopier_tekst: Kopier og lim inn i Claude
+bilde: /media/workshops/sosiale-medier-bilder.svg
+for_hvem: "lager innlegg for foreningen, bedriften eller deg selv, og vil bruke mindre tid på hvert bilde"
+resultat: "En serie bilder i ditt eget design, og en skill som lager nye varianter når du trenger dem"
+bruker: [Design, Designsystemer, Artifacts, Skills, Koblinger]
+krever: "Pro, Max, Team eller Enterprise. Fotorealistiske bilder krever en bildemodell, f.eks. via Higgsfield (egen konto, koster kreditter)."
+tid: ca. 40 minutter
+kommer:
+  - "Hva Claude kan tegne, og hva det ikke kan"
+  - "Gi referanser og skriv ned budskapet"
+  - "Be om mange varianter og velg favorittene"
+  - "Når du trenger en bildemodell"
+  - "Gjør det til en skill du kan bruke igjen"

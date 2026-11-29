@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="ds-felles.js"></script><script>
+window.CFG = {
+  css: DS.css,
+  bildetekst: 'Claude lager en oversikt over hva du har, og hva som mangler',
+  type: 'Design', tittel: 'Designsystem: oversikt', blokkTid: 0.5,
+  runder: [
+    { modus: 'lim', bruker: 'Jeg vil lage et designsystem for bakeriet mitt. Det jeg har fra før: en logo og en nettside. Jeg vil oppleves som: varm, lokal, enkel. Lag en enkel oversikt med fem rader …',
+      svar: ['Her er oversikten. To ting mangler helt: fonter og regler.', 'Spørsmål: Har du fargekodene fra den som lagde logoen?'],
+      art: ['<h1>Bakeriet: hva vi har</h1><div class="row h"><span>Del</span><span>Har</span><span>Mangler</span></div>',
+        DS.rad('Farger', 'Blå og gul i logoen', 'Fargekoder'),
+        DS.rad('Fonter', '–', '<span class="tag m">Mangler</span>'),
+        DS.rad('Logo', 'Bolle i sirkel', 'Svart-hvitt-versjon'),
+        DS.rad('Komponenter', 'Knapper på nettsiden', 'Kort og bokser'),
+        DS.rad('Regler', '–', '<span class="tag m">Mangler</span>')] }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

@@ -357,3 +357,100 @@ styre_hero('06-skriv-arsberetningen', 'Skriv årsberetningen', 'En stabel med re
            + f'<rect x="668" y="285" width="200" height="40" rx="10" fill="{SOLL}" stroke="{SOL}" stroke-width="3"/>' + tekst(768, 312, '[SJEKK] Økonomi', 16, 800, INK, 'middle') + linjer(668, 350, [220, 160], 28)
            + boble(980, 360, 2) + gnist(130, 110) + gnist(1080, 110, 0.8))
 print('Skrev 6 steg-bilder til styrearbeid')
+
+
+# ---------- Avanserte workshops fra videoen om design med Claude (nr. 24–27) ----------
+def ds_ark(x, y, s=1.0, aksent=SOL):
+    """Et designsystem-ark: fargeprøver, «Aa», logo og knapper."""
+    g = f'<g transform="translate({x} {y}) scale({s})">' + kort(0, 0, 300, 330, HVIT, 22)
+    g += tekst(24, 44, 'Designsystem', 24, 800)
+    for i, c in enumerate([FJORD, aksent, MOSE, IS]):
+        g += f'<rect x="{24 + i * 64}" y="66" width="52" height="52" rx="12" fill="{c}" {S}/>'
+    g += tekst(24, 182, 'Aa', 52, 800) + tekst(120, 182, 'Aa', 40, 400, FJORD)
+    g += f'<circle cx="250" cy="166" r="26" fill="{SOL}" {S}/><path d="M238 170q12 10 24 0" fill="none" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>'
+    g += f'<rect x="24" y="222" width="120" height="44" rx="12" fill="{FJORD}" {S}/>{tekst(84, 251, "Knapp", 18, 800, HVIT, "middle")}'
+    g += f'<rect x="158" y="222" width="118" height="44" rx="12" fill="{HVIT}" {S}/>{tekst(217, 251, "Knapp", 18, 800, INK, "middle")}'
+    g += linjer(24, 290, [240, 180], 18)
+    return g + '</g>'
+
+
+def plakat(x, y, w, h, fyll=HVIT, topp=FJORD, rot=0, grå=False):
+    t = f'<g transform="rotate({rot} {x + w / 2} {y + h / 2})">' + kort(x, y, w, h, fyll, 16)
+    t += f'<rect x="{x + 16}" y="{y + 16}" width="{w - 32}" height="{h * 0.38}" rx="10" fill="{GRA if grå else topp}"/>'
+    return t + linjer(x + 16, y + h * 0.38 + 34, [w - 50, w - 80, w - 64], 20) + '</g>'
+
+
+def designsystem_motiv():
+    return ds_ark(380, 70, 1.0) + gnist(330, 120, 0.8) + gnist(760, 360, 0.6) + boble(760, 180, 3)
+
+
+def nettside_motiv():
+    s = kort(300, 70, 540, 330, HVIT, 22) + f'<path d="M300 116h540" {S}/>' + ''.join(f'<circle cx="{330 + i * 26}" cy="93" r="8" fill="{c}"/>' for i, c in enumerate([ROGN, SOL, MOSE]))
+    s += f'<rect x="330" y="140" width="260" height="30" rx="8" fill="{INK}"/>' + linjer(330, 190, [240, 200], 20) + f'<rect x="330" y="250" width="140" height="44" rx="12" fill="{FJORD}" {S}/>'
+    s += f'<rect x="620" y="140" width="190" height="150" rx="16" fill="{SOLL}" {S}/><circle cx="715" cy="215" r="40" fill="{SOL}" {S}/>'
+    s += ''.join(f'<rect x="{330 + i * 166}" y="320" width="150" height="56" rx="12" fill="{IS}" {S}/>' for i in range(3))
+    return s + boble(880, 260, 2.6)
+
+
+def sosiale_motiv():
+    s = ''
+    for i, (c, r) in enumerate([(SOLL, -6), (IS, 0), (ROGNL, 6)]):
+        x = 300 + i * 170
+        s += f'<g transform="rotate({r} {x + 90} 240)">' + kort(x, 110, 180, 260, HVIT, 26) + f'<rect x="{x + 16}" y="140" width="148" height="148" rx="14" fill="{c}" {S}/>' + linjer(x + 16, 306, [120, 90], 20) + '</g>'
+    s += f'<g transform="translate(600 120)"><path d="M0 -14c-8-14-30-10-30 6 0 16 30 30 30 30s30-14 30-30c0-16-22-20-30-6z" fill="{ROGN}" {S}/></g>' + hake(470, 110)
+    return s + boble(880, 270, 2.6)
+
+
+def video_motiv():
+    s = kort(300, 90, 440, 280, INK, 22) + f'<path d="M490 190v80l70-40z" fill="{SOL}" {S}/>'
+    s += f'<rect x="300" y="390" width="440" height="20" rx="10" fill="{SAND}" {S}/><rect x="300" y="390" width="180" height="20" rx="10" fill="{FJORD}" {S}/>'
+    s += ''.join(f'<rect x="{770}" y="{100 + i * 92}" width="110" height="74" rx="12" fill="{c}" {S}/>' for i, c in enumerate([IS, SOLL, LYNG]))
+    return s + boble(900, 300, 2.4)
+
+
+AVANSERT = {
+    'designsystem': (designsystem_motiv, 'Ditt eget designsystem', 'Et designsystem-ark med fargeprøver, to «Aa» i ulike fonter, en logo og to knapper. Boble smiler til høyre.', SOLL),
+    'nettside-med-inspirasjon': (nettside_motiv, 'Nettside med inspirasjon', 'En nettleser med en landingsside: overskrift, tekst, en blå knapp, et bilde med en sol og tre kort. Boble til høyre.', IS),
+    'sosiale-medier-bilder': (sosiale_motiv, 'Bilder til sosiale medier', 'Tre innlegg i vifte med ulike farger, et hjerte og en grønn hake på det beste. Boble til høyre.', ROGNL),
+    'video-og-animasjon': (video_motiv, 'Video og animasjon', 'En videoskjerm med en gul avspillingsknapp, en tidslinje og tre storyboard-ruter ved siden av. Boble til høyre.', LYNG),
+}
+for wid, (fn, t, d, bg) in AVANSERT.items():
+    skriv(f'workshops/{wid}.svg', bilde(wid, t, d, fn(), bg))
+
+
+def ds_hero(nr, tittel, desc, innhold, bg=SOLL):
+    skriv(f'designsystem/{nr}/hero.svg', bilde(nr, tittel, desc, innhold, bg))
+
+
+ds_hero('01-hva-er-et-designsystem', 'Hva et designsystem er', 'Et ark merket «Designsystem» med fire fargeprøver, to bokstaver «Aa» i ulike fonter, en logo og to knapper. Ved siden av står tre grå, like plakater, og Boble peker på arket.',
+        plakat(90, 150, 150, 210, HVIT, GRA, -5, True) + plakat(170, 170, 150, 210, HVIT, GRA, 3, True) + plakat(250, 150, 150, 210, HVIT, GRA, -2, True)
+        + tekst(245, 420, 'Ser ut som alle andre', 20, 700, '#7A8591', 'middle') + ds_ark(470, 80, 1.05) + boble(830, 220, 2.8))
+ds_hero('02-start-fra-nettsiden', 'Start fra nettsiden og logoen du har', 'En nettleser med en enkel nettside for et bakeri, og en pil til et designsystem-ark med fargeprøver og fonter hentet fra siden. Boble holder en lupe.',
+        kort(80, 100, 360, 280, HVIT, 22) + f'<path d="M80 144h360" {S}/>' + tekst(110, 130, 'dinnettside.no', 16, 700, '#7A8591')
+        + f'<circle cx="150" cy="210" r="40" fill="{SOL}" {S}/><path d="M130 212q20 14 40 0" fill="none" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>' + tekst(210, 205, 'Bakeriet', 30, 800, FJORD) + linjer(210, 225, [160, 120], 20)
+        + f'<rect x="110" y="290" width="130" height="44" rx="12" fill="{FJORD}" {S}/>' + f'<path d="M460 240h80" {S} fill="none"/><path d="M530 226l16 14-16 14" {S} fill="none"/>'
+        + ds_ark(570, 85, 0.95) + f'<g transform="translate(950 250)"><circle r="40" fill="{HVIT}" {S}/><path d="M28 28l40 40" stroke="{INK}" stroke-width="10" stroke-linecap="round"/></g>' + boble(880, 330, 2.0))
+ds_hero('03-finn-stilen-med-referanser', 'Finn stilen med referanser du liker', 'Tre små stilkort med ulike farger og fonter, og piler fra fargene på det ene og fonten på det andre ned til et nytt, blandet kort. Boble holder en pensel.',
+        ''.join(kort(110 + i * 230, 60, 200, 150, c, 20) + tekst(150 + i * 230, 120, 'Aa', 40 if i != 1 else 48, 800 if i != 1 else 400, INK) + ''.join(f'<rect x="{150 + i * 230 + j * 40}" y="150" width="30" height="30" rx="8" fill="{f}" {S}/>' for j, f in enumerate(p))
+                for i, (c, p) in enumerate([(IS, [FJORD, MOSE, HVIT]), (SOLL, [ROGN, SOL, INK]), (LYNG, [MOSE, SOL, FJORD])]))
+        + f'<path d="M210 220q40 60 140 80M440 220q0 40-40 80M670 220q-40 60-140 80" fill="none" stroke="{INK}" stroke-width="4" stroke-dasharray="10 10" stroke-linecap="round"/>'
+        + kort(320, 300, 280, 120, HVIT, 20) + tekst(350, 370, 'Aa', 48, 400) + ''.join(f'<rect x="{430 + j * 40}" y="340" width="30" height="30" rx="8" fill="{f}" {S}/>' for j, f in enumerate([FJORD, MOSE, HVIT])) + f'<rect x="440" y="385" width="100" height="22" rx="8" fill="{ROGN}" {S}/>'
+        + boble(880, 250, 2.8) + f'<path d="M980 220l60-90" stroke="{INK}" stroke-width="8" stroke-linecap="round"/><path d="M1032 140l22-30 10 8-18 32z" fill="{ROGN}" {S}/>')
+ds_hero('04-velg-fonter', 'Velg fonter som har æ, ø og å', 'Tre fontprøver med «Æ Ø Å» i ulike skrifter. To har grønn hake, og én mangler Ø og har rødt kryss. Boble holder en lupe over prøvene.',
+        ''.join(kort(100 + i * 250, 130, 220, 200, HVIT, 22) + tekst(210 + i * 250, 250, t, 56, w, INK, 'middle') for i, (t, w) in enumerate([('Æ Ø Å', 800), ('Æ ▯ Å', 400), ('Æ Ø Å', 400)]))
+        + hake(300, 140) + f'<circle cx="550" cy="140" r="22" fill="{ROGN}"/><path d="M541 131l18 18M559 131l-18 18" stroke="#fff" stroke-width="5" stroke-linecap="round"/>' + hake(800, 140)
+        + tekst(460, 390, 'Blåbærsyltetøy på Ærøy', 26, 700, FJORD, 'middle') + boble(900, 230, 2.6))
+ds_hero('05-logo-og-maskot', 'Lag logo og maskot', 'Et rutenett med seks små logoskisser for et bakeri, der én med en bolle og en sol er ringet inn i gult. Ved siden av står en liten maskot formet som en bolle som vinker. Boble applauderer.',
+        ''.join(kort(100 + (i % 3) * 150, 80 + (i // 3) * 160, 130, 130, HVIT, 18) + tekst(112 + (i % 3) * 150, 104 + (i // 3) * 160, str(i + 1), 16, 800, '#7A8591') for i in range(6))
+        + f'<circle cx="165" cy="150" r="28" fill="{IS}" {S}/>' + f'<rect x="290" y="125" width="50" height="50" rx="10" fill="{FJORD}" {S}/>' + f'<path d="M440 175l25-50 25 50z" fill="{MOSE}" {S}/>'
+        + f'<ellipse cx="165" cy="320" rx="38" ry="24" fill="{SAND}" {S}/>' + f'<circle cx="315" cy="300" r="20" fill="{SOL}" {S}/><ellipse cx="315" cy="330" rx="38" ry="20" fill="{SAND}" {S}/>' + f'<path d="M440 330q25-60 50 0z" fill="{ROGN}" {S}/>'
+        + f'<rect x="242" y="232" width="146" height="146" rx="22" fill="none" stroke="{SOL}" stroke-width="8"/>'
+        + f'<g transform="translate(640 200)"><ellipse cx="80" cy="110" rx="90" ry="62" fill="{SAND}" {S}/><circle cx="55" cy="100" r="7" fill="{INK}"/><circle cx="105" cy="100" r="7" fill="{INK}"/><path d="M62 125q18 14 36 0" fill="none" stroke="{INK}" stroke-width="4" stroke-linecap="round"/><path d="M165 90l30-40" stroke="{INK}" stroke-width="8" stroke-linecap="round"/><circle cx="150" cy="20" r="28" fill="{SOL}" {S}/></g>'
+        + boble(940, 300, 2.2) + gnist(1000, 230, 0.7))
+ds_hero('06-lagre-og-gjenbruk', 'Lagre designsystemet og bruk det igjen', 'Et designsystem-ark i midten med piler ut til en plakat, en nettside og et innlegg på mobil, som alle har de samme fargene og logoen. Boble holder en nøkkel.',
+        ds_ark(450, 90, 0.9) + f'<path d="M440 230h-90M730 160h90M730 320h90" {S} fill="none" stroke-dasharray="10 10"/>'
+        + plakat(170, 120, 160, 230, HVIT, FJORD, -4) + f'<circle cx="250" cy="175" r="22" fill="{SOL}" {S}/>'
+        + kort(840, 90, 220, 140, HVIT, 16) + f'<rect x="860" y="112" width="120" height="18" rx="6" fill="{FJORD}"/>' + linjer(860, 145, [170, 140], 18) + f'<rect x="860" y="190" width="70" height="26" rx="8" fill="{SOL}" {S}/>'
+        + kort(860, 260, 110, 180, HVIT, 20) + f'<rect x="874" y="280" width="82" height="80" rx="10" fill="{FJORD}" {S}/><circle cx="915" cy="320" r="16" fill="{SOL}" {S}/>' + linjer(874, 378, [80, 60], 18)
+        + boble(1010, 330, 2.0) + f'<g transform="translate(1070 430)"><circle r="16" fill="{SOL}" {S}/><path d="M16 0h40M44 0v14M54 0v10" {S} fill="none"/></g>')
+print('Skrev bildene til de avanserte workshopene')

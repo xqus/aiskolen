@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="ds-felles.js"></script><script>
+const par = (valgt) => ['<h1>Tre fontpar fra Fontshare</h1>',
+  ...[['Georgia,serif', 'Klassisk', 'Overskrift med seriffer, rolig tekst'], ['Bricolage Grotesque,Inter', 'Rund og vennlig', 'Lettlest også på mobil'], ['Courier New,monospace', 'Skrivemaskin', 'Personlig, men tyngre å lese']].map(([f, n, d], i) =>
+    `${valgt === i ? '<div class="ny">' : '<div>'}<div class="cell" style="margin-bottom:8px;${valgt === i ? 'border-color:#2F8A5F;border-width:3px' : ''}"><span class="n">PAR ${i + 1} · ${n}</span>${valgt === i ? ' <span class="tag">Valgt</span>' : ''}<div style="font-family:${f};font-size:22px;font-weight:800">Ferske boller hver lørdag</div><div style="font-size:11px;color:#4A5764">${d}. Blåbærsyltetøy på Ærøy.</div></div></div>`)];
+window.CFG = {
+  css: DS.css,
+  bildetekst: 'Claude viser fontparene med din egen tekst, så du kan sammenligne',
+  type: 'Design', tittel: 'Fontpar', blokkTid: 0.55,
+  runder: [
+    { modus: 'lim', bruker: 'Foreslå tre fontpar fra fontshare.com til designsystemet mitt. Alle må ha æ, ø og å …', svar: ['Her er tre par. Alle har norske bokstaver.'], art: par(-1) },
+    { modus: 'skriv', bruker: 'Jeg tar par 2. Legg det inn i designsystemet.', svar: ['Gjort. Par 2 er nå fontene i designsystemet.'], art: par(1) },
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

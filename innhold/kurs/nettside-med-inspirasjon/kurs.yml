@@ -1,0 +1,21 @@
+# Workshop: et lite, praktisk kurs med små steg. Se README («Workshops»).
+type: workshop
+tittel: "Nettside med inspirasjon: fra referanser til ferdig side"
+kort: "Lag en landingsside som ser ut som din, med god tekst, ved å vise Claude sider du liker og si hva siden skal oppnå."
+beskrivelse: "En gratis, avansert workshop på norsk: lag en nettside eller landingsside med Claude Design. Samle inspirasjon, forklar målet, få bedre tekst, be om varianter og legg til ekte bilder."
+rekkefølge: 25
+forutsetter: [grunnkurs, claude, designsystem]
+kopier_tekst: Kopier og lim inn i Claude
+bilde: /media/workshops/nettside-med-inspirasjon.svg
+for_hvem: "vil ha en ny forside, en kampanjeside eller en enkel nettside for foreningen eller bedriften"
+resultat: "En ferdig landingsside i Claude Design, i ditt eget designsystem, klar til å eksportere eller sende videre"
+bruker: [Design, Designsystemer, Nettsøk, Koblinger]
+krever: "Pro, Max, Team eller Enterprise. Ekte bilder med Higgsfield krever egen konto der og koster kreditter."
+tid: ca. 45 minutter
+kommer:
+  - "Samle sider du liker"
+  - "Forklar målet og hvem siden er for"
+  - "Få tekst som ikke høres KI-skrevet ut"
+  - "Be om varianter og finpuss på lerretet"
+  - "Legg til ekte bilder"
+  - "Sjekk siden og publiser den"
