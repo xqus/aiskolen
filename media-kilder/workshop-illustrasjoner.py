@@ -293,3 +293,67 @@ steg_hero('06-fast-manedsrutine', 'Fast månedsrutine', 'En kalender med den fø
           + boble(960, 330, 2.2) + f'<path d="M1060 400h40v30q0 16-16 16h-8q-16 0-16-16z" fill="{HVIT}" {S}/><path d="M1100 408q14 0 14 10t-14 10" fill="none" {S}/>'
           + gnist(110, 120) + gnist(660, 450, 0.6))
 print('Skrev 6 steg-bilder til husholdningsregnskap')
+
+
+# ---------- Stegene i «Styrearbeid i borettslaget eller foreningen» ----------
+def styre_hero(nr, tittel, desc, innhold, bg=IS):
+    skriv(f'styrearbeid/{nr}/hero.svg', bilde(nr, tittel, desc, innhold, bg))
+
+
+def dok(x, y, w, h, tittel, rader, rot=0, fyll=HVIT):
+    return (f'<g transform="rotate({rot} {x + w / 2} {y + h / 2})">{kort(x, y, w, h, fyll, 16)}{tekst(x + 24, y + 44, tittel, 20, 800)}'
+            + linjer(x + 24, y + 70, rader, 28, GRA, 12) + '</g>')
+
+
+blokker = (''.join(f'<path d="M{x} 450v-{h}h{w}v{h}z" fill="{c}" {S}/>' + ''.join(f'<rect x="{x + 14 + (j % 3) * (w / 3 - 4)}" y="{450 - h + 18 + (j // 3) * 40}" width="{w / 3 - 18}" height="22" rx="4" fill="{HVIT}" {S}/>' for j in range(int((h - 30) // 40) * 3))
+                   for x, w, h, c in [(860, 130, 210, SOLL), (1000, 120, 160, IS)]))
+
+styre_hero('01-lag-styreprosjektet', 'Lag styreprosjektet', 'En blå mappe merket «Styret» med vedtektene og husordensreglene stikkende opp, og to boligblokker ved siden av. Boble sitter på mappa.',
+           dok(300, 90, 220, 260, 'Vedtekter', [150, 120, 160, 100, 140], -8) + dok(470, 110, 220, 250, 'Husorden', [140, 160, 110, 150], 7)
+           + mappe(250, 220, 480, 230, FJORD) + tekst(490, 360, 'Styret', 34, 800, '#fff', 'middle')
+           + blokker + boble(640, 160, 1.8) + gnist(150, 120) + gnist(780, 90, 0.7))
+
+styre_hero('02-skriv-innkallingen', 'Skriv innkallingen til styremøtet', 'En innkalling til styremøte med fire nummererte saker, og en konvolutt og en kalender ved siden av. Boble smiler.',
+           kort(170, 80, 400, 360, HVIT, 18) + tekst(200, 130, 'Innkalling', 28, 800) + tekst(200, 162, 'Tirsdag 8. desember kl. 19', 17, 600, '#4A5764')
+           + ''.join(f'<rect x="200" y="{190 + i * 52}" width="64" height="32" rx="8" fill="{IS}"/>' + tekst(232, 212 + i * 52, f'Sak {i + 1}', 14, 700, FJORD, 'middle') + linjer(280, 201 + i * 52, [[220, 180, 240, 120][i]], 0, GRA, 12) for i in range(4))
+           + f'<rect x="640" y="230" width="230" height="150" rx="12" fill="{SOLL}" {S}/><path d="M640 242l115 80 115-80" fill="none" {S}/>'
+           + kort(680, 80, 150, 120, HVIT, 14) + f'<rect x="680" y="80" width="150" height="36" rx="14" fill="{ROGN}" {S}/>' + tekst(755, 172, '8', 44, 800, INK, 'middle')
+           + boble(940, 300, 2.2) + gnist(120, 120) + gnist(900, 90, 0.8))
+
+styre_hero('03-fra-stikkord-til-referat', 'Fra stikkord til ferdig referat', 'En gul lapp med stikkord og en pil til et ferdig referat med tre vedtak markert med grønne haker. Boble i midten.',
+           f'<g transform="rotate(-6 300 260)"><rect x="180" y="140" width="240" height="240" fill="{SOL}" {S}/>'
+           + ''.join(f'<path d="M205 {195 + i * 40}q40-12 80 0t80 0" fill="none" stroke="{INK}" stroke-width="3" stroke-linecap="round"/>' for i in range(4)) + '</g>'
+           + f'<path d="M470 270h110M560 250l22 20-22 20" fill="none" stroke="{INK}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'
+           + kort(630, 90, 330, 350, HVIT, 18) + tekst(660, 140, 'Referat', 26, 800)
+           + ''.join(hake(678, 190 + i * 70, 16) + tekst(706, 186 + i * 70, 'Vedtak', 16, 800) + linjer(706, 198 + i * 70, [[200, 170, 220][i]], 0, GRA, 10) for i in range(3))
+           + boble(480, 120, 1.8) + gnist(120, 120) + gnist(1060, 430, 0.7))
+
+styre_hero('04-svar-pa-e-post', 'Svar på e-post fra beboere og medlemmer', 'En innboks med tre e-poster fra beboere, og et svarutkast med knappen «Send» som du trykker selv. Boble smiler.',
+           kort(160, 100, 360, 320, HVIT, 18) + tekst(190, 145, 'Innboks', 24, 800)
+           + ''.join(f'<rect x="185" y="{170 + i * 72}" width="310" height="58" rx="12" fill="{[SOLL, PAPIR, PAPIR][i]}" stroke="#D5D9E1" stroke-width="2"/><circle cx="212" cy="{199 + i * 72}" r="14" fill="{[ROGN, FJORD, MOSE][i]}"/>' + linjer(236, 186 + i * 72, [[180, 150, 200][i], [120, 160, 100][i]], 18, GRA, 9) for i in range(3))
+           + kort(590, 130, 330, 290, HVIT, 18) + tekst(620, 175, 'Svar', 22, 800) + linjer(620, 200, [260, 230, 250, 180, 220], 28, GRA, 11)
+           + f'<rect x="780" y="360" width="110" height="40" rx="12" fill="{FJORD}"/>' + tekst(835, 387, 'Send', 17, 700, '#fff', 'middle')
+           + boble(960, 300, 2.2) + gnist(120, 120) + gnist(560, 90, 0.7))
+
+mnd = ['J', 'F', 'M', 'A', 'M', 'J', 'J', 'A', 'S', 'O', 'N', 'D']
+import math
+hjulsvg = ''
+for i, m in enumerate(mnd):
+    a0, a1 = math.radians(i * 30 - 90), math.radians((i + 1) * 30 - 90)
+    x0, y0, x1, y1 = 480 + 190 * math.cos(a0), 270 + 190 * math.sin(a0), 480 + 190 * math.cos(a1), 270 + 190 * math.sin(a1)
+    c = [SOLL, IS, LYNG, ROGNL][i % 4] if i in (2, 3, 4, 9) else HVIT
+    hjulsvg += f'<path d="M480 270L{x0:.0f} {y0:.0f}A190 190 0 0 1 {x1:.0f} {y1:.0f}z" fill="{c}" {S}/>'
+    am = math.radians(i * 30 - 75)
+    hjulsvg += tekst(480 + 150 * math.cos(am), 277 + 150 * math.sin(am), m, 20, 800, INK, 'middle')
+styre_hero('05-lag-arshjulet', 'Lag årshjulet for styret', 'Et årshjul delt i tolv måneder der mars, april, mai og oktober er farget, og Boble som peker på april.',
+           hjulsvg + f'<circle cx="480" cy="270" r="70" fill="{FJORD}" {S}/>' + tekst(480, 280, 'Året', 26, 800, '#fff', 'middle')
+           + kort(760, 150, 230, 200, HVIT, 16) + tekst(785, 192, 'April', 22, 800) + tekst(785, 225, 'Generalforsamling', 16, 600, FJORD) + linjer(785, 245, [160, 120], 26)
+           + boble(960, 360, 2) + gnist(140, 120) + gnist(1080, 110, 0.8))
+
+styre_hero('06-skriv-arsberetningen', 'Skriv årsberetningen', 'En stabel med referater fra året og en ferdig årsberetning med et gult merke der det står «Sjekk». Boble smiler.',
+           ''.join(dok(180 + i * 18, 160 - i * 18, 220, 260, 'Referat', [150, 120, 160, 100], [-6, -2, 3][i]) for i in range(3))
+           + f'<path d="M500 270h100M580 250l22 20-22 20" fill="none" stroke="{INK}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'
+           + kort(640, 80, 300, 370, HVIT, 18) + tekst(668, 130, 'Årsberetning', 24, 800) + linjer(668, 155, [230, 200, 240, 180], 28)
+           + f'<rect x="668" y="285" width="200" height="40" rx="10" fill="{SOLL}" stroke="{SOL}" stroke-width="3"/>' + tekst(768, 312, '[SJEKK] Økonomi', 16, 800, INK, 'middle') + linjer(668, 350, [220, 160], 28)
+           + boble(980, 360, 2) + gnist(130, 110) + gnist(1080, 110, 0.8))
+print('Skrev 6 steg-bilder til styrearbeid')

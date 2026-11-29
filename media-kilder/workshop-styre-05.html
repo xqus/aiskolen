@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const rader = [['Januar','Budsjettet følges opp','Kasserer'],['Mars','Årsberetning og innkalling til generalforsamling','Leder'],['April','Generalforsamling','Alle'],['Mai','Dugnad','Alle'],['Juni','Sjekk lekeplassen','Per'],['September','Innhent brøytetilbud','Per'],['Oktober','Budsjett for neste år','Kasserer'],['November','Planlegg julegrantenning','Lise']];
+const ark = (n) => `<table><tr><td><b>Måned</b></td><td><b>Oppgave</b></td><td><b>Ansvar</b></td></tr>
+${rader.slice(0, n).map((r, i) => `<tr${n > 6 && i >= 6 ? ' class="ny"' : ''}><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')}</table>`;
+window.CFG = {
+  bildetekst: 'Årshjulet viser hva styret skal gjøre hver måned, og hvem som har ansvaret',
+  type: 'Docs', tittel: 'Årshjul for styret', blokkTid: 0.6,
+  runder: [
+    { modus: 'lim', bruker: 'Lag et årshjul for styret ut fra vedtektene og referatene i prosjektet. En tabell med måned, oppgave og hvem som har ansvaret.',
+      svar: ['Her er årshjulet. Generalforsamlingen er i april, slik vedtektene sier.'],
+      art: [ark(6)] },
+    { modus: 'skriv', bruker: 'Legg til budsjett i oktober og julegrantenning i november.',
+      svar: ['Lagt til!'],
+      art: [ark(8)] }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const doc = (eventuelt) => `<div style="font-size:12.5px;line-height:1.55">
+<p><b>Til styrets medlemmer og varamedlem</b></p>
+<p>Tid: tirsdag 8. desember kl. 19.00<br>Sted: styrerommet i oppgang B</p>
+<p><b>Sak 1/26</b> Godkjenning av innkalling og saksliste<br><b>Sak 2/26</b> Søknad om nye vinduer, leilighet 14<br><b>Sak 3/26</b> Brøyteavtale for vinteren<br>${eventuelt ? '<span class="ny"><b>Sak 4/26</b> Dato for dugnad i mai</span><br>' : ''}<b>Sak ${eventuelt ? 5 : 4}/26</b> Eventuelt</p>
+<p>Gi beskjed til styreleder hvis du ikke kan komme.</p></div>`;
+window.CFG = {
+  bildetekst: 'Innkallingen blir et dokument du kan rette i og laste ned',
+  type: 'Docs', tittel: 'Innkalling til styremøte', blokkTid: 0.6,
+  runder: [
+    { modus: 'lim', bruker: 'Lag en innkalling til styremøte tirsdag 8. desember kl. 19 i styrerommet. Saker: søknad om nye vinduer i leilighet 14, brøyteavtale for vinteren. Nummerer sakene.',
+      svar: ['Her er innkallingen. Sakene er nummerert med år, slik vedtektene ber om.'],
+      art: [doc(false)] },
+    { modus: 'skriv', bruker: 'Legg til en sak om dato for dugnaden i mai.',
+      svar: ['Lagt til som sak 4, før Eventuelt.'],
+      art: [doc(true)] }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>
