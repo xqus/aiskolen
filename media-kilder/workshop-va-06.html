@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="ds-felles.js"></script><script src="va-felles.js"></script><script>
+window.CFG = {
+  css: DS.css + VA.css + '.pkt{font-size:12px;margin:4px 0;padding-left:18px;position:relative}.pkt:before{content:"✓";position:absolute;left:0;color:#2F8A5F;font-weight:800}',
+  bildetekst: 'Hele arbeidsmåten lagret som en skill. Neste film starter rett på storyboardet',
+  type: 'Dokument', tittel: 'Skill: ukens-film', blokkTid: 0.5,
+  runder: [
+    { modus: 'lim', bruker: 'Lag en skill som heter «ukens-film», ut fra arbeidsmåten i denne samtalen. Den skal bruke designsystemet vårt for video …',
+      svar: ['Skillen er lagret. Her er oppskriften.'],
+      art: ['<h1>ukens-film</h1>', '<div class="pkt">Bruk designsystemet «Bakeriet: video»</div>', '<div class="pkt">Lag storyboard først, vent på godkjenning</div>', '<div class="pkt">Vis filmen som HTML før den rendres</div>', '<div class="pkt">Spør om pris før Higgsfield brukes</div>', '<div class="pkt">Musikken alltid lavere enn talen</div>', '<div class="pkt">Avslutt med logoen og «Bestill på bakeriet.no»</div>'] },
+    { modus: 'skriv', bruker: '/ukens-film Her er manuset om lussekatter …',
+      svar: ['Jeg starter med storyboardet. Her er seks ruter. Si fra hva du vil endre.'],
+      art: ['<h1>Storyboard: lussekatter</h1>', '<div class="ny sb">' + ['Luciadagen', 'Safran', 'Formes', 'Steking', '20 kr', 'Logo'].map((s, i) => `<div class="sbr"><div class="f" style="background:${['#FCEFD0', '#DCE7F1', '#E3EEE7'][i % 3]}">${i + 1}</div>${s}</div>`).join('') + '</div>'] },
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

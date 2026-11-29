@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="ds-felles.js"></script><script src="va-felles.js"></script><script>
+const spiller = (t, fylt, merker) => `<div class="scr" style="height:170px;font-size:26px">${t}<span style="position:absolute;bottom:8px;right:10px;font-family:Inter;font-size:11px">0:${String(Math.round(fylt * 0.45)).padStart(2, '0')} / 0:45</span></div>` + VA.tl(fylt, merker);
+window.CFG = {
+  css: DS.css + VA.css,
+  bildetekst: 'Se filmen i nettleseren først. Rendre den ferdige filen til slutt',
+  type: 'Design', tittel: 'Film: bestill kake', blokkTid: 0.7,
+  runder: [
+    { modus: 'lim', bruker: 'Animer filmen etter storyboardet vi godkjente … Lag den først som HTML som jeg kan spille av og se i nettleseren …',
+      svar: ['Forhåndsvisningen er klar. Trykk play for å se den. Jeg rendrer ikke før du sier fra.'],
+      art: ['<h1>Forhåndsvisning</h1>', spiller('Kaken er klar på lørdag', 27, [27]), '<div style="font-size:11px;color:#4A5764;margin-top:6px">HTML · 6 scener · ikke rendret ennå</div>'] },
+    { modus: 'skriv', bruker: 'Ved 0:12, la prisene stå lenger.',
+      svar: ['Prisene står nå i 4 sekunder i stedet for 2. Filmen er 47 sekunder.'],
+      art: ['<h1>Forhåndsvisning</h1>', spiller('<span class="ny" style="font-size:24px">Fra 450 kr</span>', 30, [27, 35]), '<div style="font-size:11px;color:#4A5764;margin-top:6px">HTML · 6 scener · ikke rendret ennå</div>'] },
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

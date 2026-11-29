@@ -552,3 +552,63 @@ sm_hero('05-lag-en-skill', 'Gjør det til en skill du kan bruke igjen', 'Et opps
         + ''.join(innlegg(680 + i * 18, 110 + i * 22, 180, 180, c) for i, c in enumerate([IS, LYNG, ROGNL, SOLL]))
         + boble(950, 290, 2.4) + f'<g transform="translate(985 300)"><path d="M-10 0q-20-30 10-40 10-20 30-5 25-10 30 15 20 10 0 30z" fill="{HVIT}" {S}/><rect x="-6" y="-6" width="56" height="14" rx="4" fill="{HVIT}" {S}/></g>')
 print('Skrev bildene til «Bilder til sosiale medier»')
+
+
+# ---------- Stegene i «Video og animasjon» ----------
+def va_hero(nr, tittel, desc, innhold, bg=LYNG):
+    skriv(f'video-og-animasjon/{nr}/hero.svg', bilde(nr, tittel, desc, innhold, bg))
+
+
+def tidslinje(x, y, w, fylt=0.4):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="18" rx="9" fill="{SAND}" {S}/><rect x="{x}" y="{y}" width="{w * fylt}" height="18" rx="9" fill="{FJORD}" {S}/>'
+
+
+def klapper(x, y):
+    return (f'<g transform="translate({x} {y})"><rect x="0" y="24" width="110" height="76" rx="8" fill="{INK}"/><g transform="rotate(-14 0 24)"><rect x="0" y="0" width="110" height="24" rx="4" fill="{HVIT}" {S}/>'
+            + ''.join(f'<path d="M{10 + i * 26} 2l14 20" stroke="{INK}" stroke-width="8"/>' for i in range(4)) + '</g></g>')
+
+
+va_hero('01-designsystem-for-video', 'Lag et designsystem for video', 'Et designsystem-ark for video med en tittelplakat, en undertekst-stripe, en pil som beveger seg og en tidslinje. Boble holder en klapper.',
+        kort(120, 70, 620, 350, HVIT, 22) + tekst(150, 115, 'Designsystem: video', 26, 800)
+        + f'<rect x="150" y="140" width="260" height="150" rx="12" fill="{FJORD}" {S}/>' + tekst(280, 215, 'Tittel', 34, 800, HVIT, 'middle') + f'<rect x="190" y="235" width="180" height="16" rx="8" fill="{SOL}"/>'
+        + f'<rect x="440" y="140" width="270" height="40" rx="10" fill="{INK}"/>' + linjer(458, 155, [200], 20, HVIT, 10)
+        + f'<rect x="440" y="200" width="200" height="40" rx="10" fill="{SOL}" {S}/>' + tekst(456, 227, 'Kari, baker', 18, 800)
+        + f'<path d="M450 270h180" stroke="{INK}" stroke-width="5" stroke-dasharray="4 12" stroke-linecap="round"/><path d="M650 270h40" {S}/><path d="M680 258l14 12-14 12" {S} fill="none"/>'
+        + tidslinje(150, 330, 560, 0.35) + ''.join(f'<rect x="{150 + p * 560 - 3}" y="322" width="6" height="34" rx="3" fill="{ROGN}"/>' for p in [0.2, 0.55, 0.8])
+        + boble(860, 230, 2.6) + klapper(960, 140))
+va_hero('02-storyboard-forst', 'Storyboard først', 'Seks ruter i to rader, som en tegneserie, med en setning under hver. Én rute har en gul kommentarlapp. Boble peker på kommentaren.',
+        ''.join(kort(90 + (i % 3) * 230, 60 + (i // 3) * 190, 200, 120, [IS, SOLL, LYNG, ROGNL, IS, SOLL][i], 14) + tekst(102 + (i % 3) * 230, 84 + (i // 3) * 190, str(i + 1), 16, 800) + linjer(90 + (i % 3) * 230, 196 + (i // 3) * 190, [180, 130], 18, GRA, 8) for i in range(6))
+        + f'<g transform="rotate(6 640 300)"><rect x="560" y="230" width="160" height="90" rx="8" fill="{SOL}" {S}/>{tekst(576, 266, "Vis prisene", 20, 800)}{tekst(576, 296, "her!", 20, 800)}</g>'
+        + boble(870, 220, 2.6))
+va_hero('03-animer-filmen', 'Animer filmen', 'En nettleser som spiller av en film, med en tidslinje og en pil videre til en filmrull merket MP4. Boble holder en fjernkontroll.',
+        kort(80, 70, 520, 340, HVIT, 22) + f'<path d="M80 114h520" {S}/>' + ''.join(f'<circle cx="{110 + i * 26}" cy="92" r="8" fill="{c}"/>' for i, c in enumerate([ROGN, SOL, MOSE]))
+        + f'<rect x="110" y="134" width="460" height="200" rx="12" fill="{FJORD}" {S}/>' + tekst(340, 225, 'Kaken er klar', 34, 800, HVIT, 'middle') + f'<path d="M320 260v40l34-20z" fill="{SOL}" {S}/>'
+        + tidslinje(110, 360, 460, 0.45) + f'<path d="M630 240h90" {S}/><path d="M710 226l16 14-16 14" {S} fill="none"/>'
+        + f'<g transform="translate(820 240)"><circle r="80" fill="{INK}"/>' + ''.join(f'<circle cx="{40 * __import__("math").cos(a)}" cy="{40 * __import__("math").sin(a)}" r="16" fill="{HVIT}"/>' for a in [0, 1.256, 2.513, 3.77, 5.026]) + f'<circle r="10" fill="{SOL}"/></g>' + tekst(820, 360, 'MP4', 28, 800, INK, 'middle')
+        + boble(960, 300, 2.2))
+va_hero('04-tale-musikk-og-lyd', 'Legg på tale, musikk og lyd', 'Tre lydspor under en filmstripe: en mikrofon med bølger, en note og en liten bjelle. Boble har på seg hodetelefoner.',
+        f'<rect x="80" y="70" width="700" height="80" rx="10" fill="{INK}"/>' + ''.join(f'<rect x="{100 + i * 112}" y="84" width="96" height="52" rx="6" fill="{c}"/>' for i, c in enumerate([IS, SOLL, LYNG, ROGNL, IS, SOLL]))
+        + ''.join(f'<rect x="160" y="{180 + j * 80}" width="620" height="56" rx="12" fill="{HVIT}" {S}/>' + ''.join(f'<rect x="{180 + k * 14}" y="{208 + j * 80 - h / 2}" width="8" height="{h}" rx="4" fill="{c}"/>' for k, h in enumerate([abs(((k * (7 + j * 3)) % 13) - 6) * 5 + 6 for k in range(40)])) for j, c in enumerate([FJORD, MOSE, ROGN]))
+        + f'<g transform="translate(110 208)"><rect x="-12" y="-24" width="24" height="36" rx="12" fill="{FJORD}" {S}/><path d="M-20 4q0 20 20 20t20-20M0 24v10" fill="none" {S}/></g>'
+        + f'<g transform="translate(110 288)"><circle cx="-6" cy="14" r="10" fill="{MOSE}" {S}/><path d="M4 14v-38l18 8" fill="none" {S}/></g>'
+        + f'<g transform="translate(110 368)"><path d="M-18 12q0-30 18-30t18 30z" fill="{SOL}" {S}/><path d="M-22 12h44" {S}/><circle cx="0" cy="20" r="5" fill="{INK}"/></g>'
+        + boble(880, 220, 2.6) + f'<path d="M878 250q42-60 104 0" fill="none" stroke="{INK}" stroke-width="10" stroke-linecap="round"/><rect x="866" y="244" width="22" height="40" rx="8" fill="{ROGN}" {S}/><rect x="972" y="244" width="22" height="40" rx="8" fill="{ROGN}" {S}/>')
+va_hero('05-rediger-opptak', 'Rediger opptak med tekst og tidsstempler', 'En filmstripe der to biter er klippet ut med en saks, og under den en tekst der hvert ord har et lite tidspunkt. Boble holder saksen.',
+        ''.join(f'<rect x="{80 + i * 110}" y="{80 if i not in (2, 5) else 60}" width="100" height="80" rx="8" fill="{INK if i not in (2, 5) else ROGNL}" {S}/>' for i in range(7))
+        + ''.join(f'<rect x="{92 + i * 110}" y="96" width="76" height="48" rx="6" fill="{IS}"/>' for i in range(7) if i not in (2, 5))
+        + tekst(350, 108, 'eh …', 22, 800, ROGN, 'middle') + tekst(680, 108, 'pause', 20, 800, ROGN, 'middle')
+        + kort(80, 220, 760, 180, HVIT, 18) + ''.join(tekst(110 + (i % 5) * 148, 270 + (i // 5) * 70, w, 24, 700, ROGN if w in ('eh', '…') else INK) + tekst(110 + (i % 5) * 148, 292 + (i // 5) * 70, t, 14, 400, '#7A8591')
+                                                     for i, (w, t) in enumerate([('Hei,', '0:00.4'), ('jeg', '0:00.9'), ('eh', '0:01.3'), ('heter', '0:02.8'), ('Kari', '0:03.1'), ('og', '0:03.6'), ('jeg', '0:03.8'), ('baker', '0:04.1'), ('…', '0:04.9'), ('kaker', '0:06.7')]))
+        + boble(920, 250, 2.4) + f'<g transform="translate(1040 200) rotate(30)"><circle cx="-14" cy="30" r="14" fill="none" {S}/><circle cx="14" cy="30" r="14" fill="none" {S}/><path d="M-6 18l30-60M6 18l-30-60" {S}/></g>')
+va_hero('06-gjor-det-til-en-skill', 'Gjør det til en skill', 'Et oppskriftskort merket «Ukens film» med fem små ikoner i rekke: palett, storyboard, avspiller, note og saks. En pil går til en stabel med filmer. Boble med kokkelue.',
+        f'<g transform="rotate(-3 380 250)">' + kort(140, 100, 480, 280, SOLL, 18) + tekst(170, 155, 'Ukens film', 34, 800, FJORD)
+        + f'<circle cx="200" cy="250" r="34" fill="{HVIT}" {S}/>' + ''.join(f'<circle cx="{190 + dx}" cy="{240 + dy}" r="7" fill="{c}"/>' for dx, dy, c in [(0, 0, ROGN), (18, -4, SOL), (10, 16, MOSE)])
+        + f'<rect x="260" y="220" width="70" height="60" rx="8" fill="{HVIT}" {S}/><path d="M295 220v60M260 250h70" {S}/>'
+        + f'<rect x="350" y="220" width="70" height="60" rx="8" fill="{FJORD}" {S}/><path d="M378 236v28l22-14z" fill="{SOL}"/>'
+        + f'<circle cx="452" cy="268" r="10" fill="{MOSE}" {S}/><path d="M462 268v-46l18 8" fill="none" {S}/>'
+        + f'<g transform="translate(550 250)"><circle cx="-10" cy="14" r="10" fill="none" {S}/><circle cx="10" cy="14" r="10" fill="none" {S}/><path d="M-4 6l20-36M4 6l-20-36" {S}/></g>'
+        + linjer(170, 320, [380, 300], 22) + '</g>'
+        + f'<path d="M650 250h70" {S}/><path d="M712 236l16 14-16 14" {S} fill="none"/>'
+        + ''.join(kort(760 + i * 16, 140 + i * 20, 160, 110, INK, 12) + f'<path d="M{830 + i * 16} {180 + i * 20}v30l26-15z" fill="{SOL}"/>' for i in range(3))
+        + boble(980, 310, 2.0) + f'<g transform="translate(1010 318)"><path d="M-10 0q-20-30 10-40 10-20 30-5 25-10 30 15 20 10 0 30z" fill="{HVIT}" {S}/><rect x="-6" y="-6" width="56" height="14" rx="4" fill="{HVIT}" {S}/></g>')
+print('Skrev bildene til «Video og animasjon»')

@@ -93,3 +93,7 @@ Som over, men med `workshop-ns-NN.html` og `ns-felles.js` (lager landingssiden t
 ## Workshopen «Bilder til sosiale medier»
 
 `workshop-sm-NN.html` med `sm-felles.js` (små innlegg i Bakeriets design) og `ds-felles.js`.
+
+## Workshopen «Video og animasjon»
+
+`workshop-va-NN.html` med `va-felles.js` (avspiller, tidslinje, lydspor, storyboard) og `ds-felles.js`.

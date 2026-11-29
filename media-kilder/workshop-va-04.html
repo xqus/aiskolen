@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="ds-felles.js"></script><script src="va-felles.js"></script><script>
+const spor = (navn, c) => `<div class="spor"><span style="width:54px;font-weight:800">${navn}</span><span class="w" style="--c:${c}"></span></div>`;
+window.CFG = {
+  css: DS.css + VA.css,
+  bildetekst: 'Tale, musikk og lydeffekter som egne spor. Du godkjenner hvert lag',
+  type: 'Design', tittel: 'Film: lyd', blokkTid: 0.6,
+  runder: [
+    { modus: 'lim', bruker: 'Legg på lyd i filmen: 1. Tale: en norsk talemodell via Higgsfield … 2. Musikk … 3. Lydeffekter … Si hva det koster først.',
+      svar: ['Tale og musikk koster omtrent 6 kreditter. Lydeffektene lager jeg selv. Her er sporene.'],
+      art: ['<h1>Lydspor</h1>', '<div class="scr" style="height:90px;font-size:20px">Kaken er klar</div>' + VA.tl(40), spor('Tale', '#1E4E79'), spor('Musikk', '#2F8A5F'), spor('Pling', '#E36B4B')] },
+    { modus: 'skriv', bruker: '«Bakeriet» uttales feil. Trykket skal ligge på «ri».',
+      svar: ['Rettet uttalen og laget talen på nytt. Hør på den før vi går videre.'],
+      art: ['<h1>Lydspor</h1>', '<div class="scr" style="height:90px;font-size:20px">Kaken er klar</div>' + VA.tl(40), '<div class="ny">' + spor('Tale', '#1E4E79') + '</div>', spor('Musikk', '#2F8A5F'), spor('Pling', '#E36B4B')] },
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

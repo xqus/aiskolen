@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="ds-felles.js"></script><script src="va-felles.js"></script><script>
+const rute = (n, f, s, c) => `<div class="sbr"><div class="f" style="background:${c}">${n}${f}</div>${s}</div>`;
+const sb = (endret) => ['<h1>Storyboard: 45 sekunder</h1>', '<div class="sb">' + [
+  ['1', 'A', '«Bursdag, dåp eller konfirmasjon?»', '#DCE7F1'], ['2', endret ? 'B' : 'A/B', '«Vi baker kaken for deg.»', '#FCEFD0'], ['3', endret ? 'A' : 'A/B', '«Velg mellom sju slag.»', '#E3EEE7'],
+  ['4', endret ? ' · priser' : 'A/B', endret ? '<span class="ny">«Fra 450 kroner.»</span>' : '«Bestill i butikken eller på nett.»', '#F6DDD3'], ['5', 'A/B', '«Bestill innen onsdag.»', '#DCE7F1'], ['6', 'A', '«Bakeriet. Bestill i dag.»', '#FCEFD0']].map(([n, f, s, c]) => rute(n, f, s, c)).join('') + '</div>'];
+window.CFG = {
+  css: DS.css + VA.css,
+  bildetekst: 'Hele filmen på én side. Du velger og retter før noe animeres',
+  type: 'Design', tittel: 'Storyboard', blokkTid: 0.6,
+  runder: [
+    { modus: 'lim', bruker: 'Lag et storyboard for en film på 45 sekunder om hvordan du bestiller kake hos Bakeriet … Lag to forslag per rute, A og B.',
+      svar: ['Her er seks ruter med setningen fra manuset under hver, og to forslag per rute.'], art: sb(false) },
+    { modus: 'skriv', bruker: '2B, 3A, og vis prisene i rute 4.',
+      svar: ['Oppdatert. Rute 4 viser nå prisene.'], art: sb(true) },
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

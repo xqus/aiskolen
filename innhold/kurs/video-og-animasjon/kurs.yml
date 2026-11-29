@@ -12,10 +12,3 @@ resultat: "Et storyboard, en kort animert film i ditt eget design og en skill so
 bruker: [Design, Artifacts, Claude Code, Skills, Koblinger]
 krever: "Pro, Max, Team eller Enterprise. Claude Code og en datamaskin trengs for videoredigering. Tale og musikk via Higgsfield koster kreditter."
 tid: ca. 60 minutter
-kommer:
-  - "Lag et designsystem for video"
-  - "Storyboard først"
-  - "Animer filmen"
-  - "Legg på tale, musikk og lyd"
-  - "Rediger opptak med tekst og tidsstempler"
-  - "Gjør det til en skill"
