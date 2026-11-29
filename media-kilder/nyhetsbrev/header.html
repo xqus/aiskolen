@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family: B; src: url(../../node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-800-normal.woff2); }
+@font-face { font-family: I; font-weight: 600; src: url(../../node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2); }
+html, body { margin: 0; background: transparent; }
+svg { display: block; }
+text { font-family: B; }
+</style></head><body>
+<!-- Header til nyhetsbrevet KI-posten. 1200×600, gjennomsiktig bakgrunn.
+     Lag PNG: node media-kilder/nyhetsbrev/lag-header.cjs -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+<g stroke="#1B2733" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+  <!-- konvolutt med brev -->
+  <g transform="rotate(-6 330 330)">
+    <rect x="140" y="250" width="380" height="250" rx="22" fill="#1E4E79"/>
+    <rect x="178" y="150" width="304" height="250" rx="16" fill="#FFFDF8"/>
+    <rect x="208" y="186" width="120" height="16" rx="8" fill="#F2C14E" stroke="none"/>
+    <rect x="208" y="222" width="240" height="12" rx="6" fill="#C9D1D9" stroke="none"/>
+    <rect x="208" y="250" width="200" height="12" rx="6" fill="#C9D1D9" stroke="none"/>
+    <rect x="208" y="278" width="220" height="12" rx="6" fill="#C9D1D9" stroke="none"/>
+    <path d="M140 272v206a22 22 0 0 0 22 22h336a22 22 0 0 0 22-22V272L330 400z" fill="#DCE7F1"/>
+    <path d="M140 490l150-118M520 490L370 372" fill="none"/>
+  </g>
+  <!-- Boble titter fram -->
+  <g transform="translate(400 70) scale(4.2)" stroke-width="1.6">
+    <path d="M8 6h24a6 6 0 0 1 6 6v12a6 6 0 0 1-6 6H18l-8 6v-6H8a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6z" fill="#F2C14E"/>
+    <circle cx="15" cy="18" r="2.4" fill="#1B2733" stroke="none"/><circle cx="25" cy="18" r="2.4" fill="#1B2733" stroke="none"/>
+    <path d="M15 23.5q5 4 10 0" fill="none" stroke-width="2.5"/>
+  </g>
+  <!-- navnet på et merke -->
+  <rect x="600" y="214" width="520" height="150" rx="34" fill="#1B2733" stroke="none"/>
+  <rect x="594" y="204" width="520" height="150" rx="34" fill="#FFFDF8"/>
+  <text x="854" y="312" font-size="96" fill="#1B2733" stroke="none" text-anchor="middle" letter-spacing="-2">KI-posten</text>
+  <rect x="660" y="322" width="388" height="12" rx="6" fill="#F2C14E" stroke="none"/>
+  <!-- undertittel på en lapp -->
+  <rect x="680" y="384" width="348" height="58" rx="29" fill="#E3EEE7"/>
+  <text x="854" y="423" font-size="27" fill="#1B2733" stroke="none" text-anchor="middle" style="font-family:I;font-weight:600">Nytt om KI, forklart enkelt</text>
+  <!-- gnister -->
+  <path d="M1110 120c4 16 10 22 26 26-16 4-22 10-26 26-4-16-10-22-26-26 16-4 22-10 26-26z" fill="#F2C14E"/>
+  <path d="M600 110c3 11 7 15 18 18-11 3-15 7-18 18-3-11-7-15-18-18 11-3 15-7 18-18z" fill="#E36B4B"/>
+  <path d="M100 160c3 11 7 15 18 18-11 3-15 7-18 18-3-11-7-15-18-18 11-3 15-7 18-18z" fill="#FFFDF8"/>
+  <path d="M1060 500c3 11 7 15 18 18-11 3-15 7-18 18-3-11-7-15-18-18 11-3 15-7 18-18z" fill="#DCE7F1"/>
+</g>
+</svg>
+</body></html>
