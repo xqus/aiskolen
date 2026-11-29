@@ -1,5 +1,5 @@
 {{#if isSecondary}}
 <ul>{{#foreach navigation}}<li><a href="{{url absolute="true"}}">{{label}}</a></li>{{/foreach}}</ul>
 {{else}}
-<nav aria-label="Hovedmeny">{{#foreach navigation}}<a href="{{url absolute="true"}}"{{#if current}} aria-current="page"{{/if}}>{{label}}</a>{{/foreach}}</nav>
+<nav id="hovedmeny" aria-label="Hovedmeny">{{#foreach navigation}}<a href="{{url absolute="true"}}"{{#if current}} aria-current="page"{{/if}}>{{label}}</a>{{/foreach}}</nav>
 {{/if}}

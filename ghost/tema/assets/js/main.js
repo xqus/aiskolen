@@ -1,5 +1,15 @@
 // KI-lappen: fremdrift i localStorage (én nøkkel per kurs), kopier-knapp. Ingen sporing.
 (function () {
+  document.documentElement.classList.add('js');
+  // Mobilmeny: knappen åpner og lukker hovedmenyen
+  var menyKnapp = document.querySelector('[data-meny-knapp]');
+  var topp = document.querySelector('.topp');
+  if (menyKnapp && topp) {
+    var settMeny = function (apen) { topp.classList.toggle('meny-apen', apen); menyKnapp.setAttribute('aria-expanded', String(apen)); };
+    menyKnapp.addEventListener('click', function () { settMeny(!topp.classList.contains('meny-apen')); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && topp.classList.contains('meny-apen')) { settMeny(false); menyKnapp.focus(); } });
+    topp.querySelectorAll('#hovedmeny a').forEach(function (a) { a.addEventListener('click', function () { settMeny(false); }); });
+  }
   var PREFIKS = 'ki-lappen:';
   var nokkel = function (kurs) { return PREFIKS + kurs + ':v1'; };
   function les(kurs) { try { return JSON.parse(localStorage.getItem(nokkel(kurs))) || {}; } catch (e) { return {}; } }

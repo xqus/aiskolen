@@ -261,8 +261,8 @@ h1 { overflow-wrap: break-word; hyphens: auto; }
 .nyhetsbrev-boks { display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; padding: 28px; border-radius: 24px; background: var(--fjord); color: #fff; }
 .nyhetsbrev-boks h2 { margin: 0; color: #fff; font-size: clamp(1.4rem, 3.5vw, 1.75rem); }
 .nyhetsbrev-boks p { margin: 4px 0 0; color: var(--is); }
-.nyhetsbrev-skjema { display: flex; flex-wrap: wrap; gap: 10px; flex: 1 1 340px; max-width: 520px; }
-.nyhetsbrev-skjema input { flex: 1 1 220px; min-height: 56px; padding: 0 18px; border-radius: var(--radius-liten); border: 2px solid transparent; font: inherit; font-size: 1.05rem; }
+.nyhetsbrev-skjema { display: flex; flex-wrap: wrap; gap: 10px; flex: 1 1 280px; max-width: 520px; min-width: 0; }
+.nyhetsbrev-skjema input { flex: 1 1 200px; min-width: 0; width: 100%; min-height: 56px; padding: 0 18px; border-radius: var(--radius-liten); border: 2px solid transparent; font: inherit; font-size: 1.05rem; }
 .hopp-etikett { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 .nyhetsbrev-melding { display: none; flex-basis: 100%; }
 .nyhetsbrev-skjema.success [data-members-success], .nyhetsbrev-skjema.error [data-members-error] { display: block; color: #fff; font-weight: 600; }
@@ -332,3 +332,27 @@ h1 { overflow-wrap: break-word; hyphens: auto; }
 .laas-knapper { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 16px; }
 .laas-tips { font-size: 1rem; color: var(--dempet); margin-bottom: 0 !important; }
 .ws-medlem { margin: 12px 0 0; font-size: 1rem; color: var(--dempet); }
+
+/* Mobilmeny: logo, «Få KI-posten» og en menyknapp på én linje. Lenkene ligger i en meny som åpnes under. */
+.meny-knapp { display: none; }
+@media (max-width: 860px) {
+  .js .topp .bredde { position: relative; flex-wrap: nowrap; min-height: 64px; }
+  .js .topp-hoyre { flex-wrap: nowrap; gap: 6px; }
+  .js .logo { font-size: 1.2rem; gap: 10px; min-width: 0; }
+  .js .logo-boble { width: 34px; height: 34px; }
+  .js .topp-knapp { min-height: 44px; padding: 0 12px; font-size: .95rem; white-space: nowrap; }
+  .js .meny-knapp { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 12px; border: 2px solid var(--linje-2); border-radius: 12px; background: var(--hvit); color: var(--blekk); font: 700 .95rem Inter, system-ui, sans-serif; cursor: pointer; }
+  .js .meny-knapp svg { width: 22px; height: 22px; }
+  .js .meny-kryss { display: none; }
+  .js .meny-apen .meny-strek { display: none; }
+  .js .meny-apen .meny-kryss { display: inline; }
+  .js .topp nav { display: none; position: absolute; z-index: 30; top: 100%; left: 0; right: 0; flex-direction: column; gap: 2px; padding: 8px 16px 16px; background: var(--papir); border-bottom: 1px solid var(--linje); box-shadow: 0 12px 24px rgba(27, 39, 51, .08); }
+  .js .meny-apen nav { display: flex; }
+  .js .topp nav a { padding: 14px 12px; font-size: 1.1rem; }
+}
+@media (max-width: 400px) {
+  .js .meny-tekst, .js .kort-skjul { display: none; }
+  .js .meny-knapp { padding: 0 10px; }
+}
+@media (max-width: 340px) { .js .logo { font-size: 1.05rem; gap: 6px; } .js .topp-knapp, .js .meny-knapp { padding: 0 8px; } }
+@media (max-width: 360px) { .kortbilde-bunke img { width: 104px; height: 70px; } .kortbilde-bunke img:nth-child(2) { width: 116px; height: 78px; } }

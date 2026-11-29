@@ -16,7 +16,7 @@
 <a class="hopp" href="#innhold">Hopp til innholdet</a>
 <header class="topp"><div class="bredde">
 <a class="logo" href="{{@site.url}}/">{{> boble}}<span>{{@site.title}}</span></a>
-<div class="topp-hoyre">{{navigation}}{{#if @site.members_enabled}}{{#if @member}}<a class="topp-knapp topp-konto" href="#/portal/account" data-portal="account">Min side</a>{{else}}<a class="topp-knapp" href="#/portal/signup" data-portal="signup">Få KI-posten</a>{{/if}}{{/if}}</div>
+<div class="topp-hoyre">{{navigation}}{{#if @site.members_enabled}}{{#if @member}}<a class="topp-knapp topp-konto" href="#/portal/account" data-portal="account">Min side</a>{{else}}<a class="topp-knapp" href="#/portal/signup" data-portal="signup"><span class="kort-skjul">Få&nbsp;</span>KI-posten</a>{{/if}}{{/if}}<button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny" data-meny-knapp><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path class="meny-strek" d="M4 7h16M4 12h16M4 17h16"/><path class="meny-kryss" d="M6 6l12 12M18 6L6 18"/></svg><span class="meny-tekst">Meny</span></button></div>
 </div>{{{block "etterTopp"}}}</header>
 <main id="innhold">
 {{{body}}}
