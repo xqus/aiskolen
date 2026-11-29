@@ -1,0 +1,12 @@
+<!doctype html><html><head><script>
+const kortet = (ok) => `<div style="border:2px solid #1B2733;border-radius:12px;padding:10px 14px;background:#fff;width:fit-content;min-width:330px"><b>Ukeoversikt</b><br><span style="color:#4A5764">Hver mandag kl. 07:00</span><br><span style="font-size:12.5px;color:#4A5764">Leser kalenderen · sender ingenting</span><div style="margin-top:8px">${ok ? '<span style="color:#2F8A5F;font-weight:800">✓ Planlagt. Du finner den under Scheduled.</span>' : '<span style="display:inline-block;background:#1E4E79;color:#fff;border-radius:9px;padding:4px 16px;font-weight:700">Schedule</span>'}</div></div>`;
+window.CFG = {
+  bildetekst: 'Claude setter opp oppgaven, og du godkjenner før den planlegges',
+  runder: [
+    { modus: 'lim', bruker: 'Hver mandag kl. 07.00: Se i kalenderen min for denne uka og lag en kort oversikt. Ta med avtaler, bursdager og frister, og pek på dager som ser travle ut. Ikke send noe til noen, bare lag oversikten.',
+      svar: ['Skal tidspunktet være norsk tid? Her er forslaget:', kortet(false)] },
+    { modus: 'skriv', bruker: 'Ja, norsk tid. Planlegg den.',
+      svar: [kortet(true)] }
+  ]
+};
+</script></head><body><script src="chat-motor.js"></script></body></html>

@@ -1,0 +1,15 @@
+<!doctype html><html><head><script>
+const plan = (n) => '<div style="border:2px solid #1B2733;border-radius:10px;padding:6px 9px;background:#fff;font-size:12.5px;line-height:1.6">' + ['Finn alle kvitteringene', 'Les dato, butikk og beløp', 'Sett kategori', 'Lag oversikt per måned'].map((t, i) => `<div>${i < n ? '<b style="color:#2F8A5F">✓</b>' : '○'} ${t}</div>`).join('') + '</div>';
+const rad = (a) => `<tr>${a.map((x) => `<td>${x}</td>`).join('')}</tr>`;
+const ark = '<table><tr><th>Dato</th><th>Butikk</th><th>Beløp</th><th>Kategori</th></tr>' + [['03.01', 'Kiwi', '412', 'Mat'], ['05.01', 'Apotek 1', '189', 'Helse'], ['11.01', 'Circle K', '640', 'Bil'], ['14.01', 'Rema 1000', '388', 'Mat'], ['02.02', 'XXL', '899', 'Fritid']].map(rad).join('') + '</table>' +
+  '<h2>Sum per måned</h2><table><tr><th>Måned</th><th>Mat</th><th>Bil</th><th>Annet</th></tr><tr><td>Januar</td><td>800</td><td>640</td><td>189</td></tr><tr><td>Februar</td><td>0</td><td>0</td><td>899</td></tr></table>';
+window.CFG = {
+  bildetekst: 'Claude legger en plan og jobber seg gjennom stegene',
+  type: 'Regneark', tittel: 'Utgifter 2026', blokkTid: 0.7,
+  runder: [
+    { modus: 'lim', bruker: 'I den tilkoblede mappa ligger kvitteringer fra i år. Lag et regneark med dato, butikk, beløp og kategori for hver kvittering, og en oversikt med sum per måned og kategori. Ikke flytt eller slett noen filer. Vis meg planen før du begynner.',
+      svar: ['Her er planen:', plan(4), 'Ferdig! Jeg fant 5 kvitteringer. Ingen filer er flyttet.'],
+      art: [ark] }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

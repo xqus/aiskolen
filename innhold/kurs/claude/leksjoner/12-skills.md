@@ -13,6 +13,7 @@ kilder:
   - https://support.claude.com/en/articles/12512176-what-are-skills
   - https://support.claude.com/en/articles/12512180-use-skills-in-claude
   - https://support.claude.com/en/articles/12512198-how-to-create-custom-skills
+neste: 13-cowork
 ---
 
 # Skills: lær Claude faste oppskrifter

@@ -302,3 +302,51 @@ h = (kort(60, 30, 280, 250, '#fff', INK, 3, 12) + tekst(80, 64, 'SKILL.md', 18, 
      + f'<circle cx="330" cy="190" r="44" fill="#fff" fill-opacity=".6" stroke="{FJORD}" stroke-width="9"/><path d="M362 222l34 34" stroke="{FJORD}" stroke-width="12" stroke-linecap="round"/>')
 skriv('12-skills', 'vanlig-feil.svg', feil('Bruk skills du stoler på', 'Til venstre en ZIP-fil fra en ukjent nettside som lover «100 smarte skills», med et varseltrekant, merket med rødt kryss. Til høyre en SKILL.md brukeren har laget selv, med en lupe som leser teksten, merket med grønn hake.', v, h))
 print('nivå 3 ferdig')
+
+# ================= Nivå 4: For nysgjerrige =================
+def sjekkpunkt(x, y, t, ferdig):
+    m = hake(x + 14, y + 14, 14) if ferdig else f'<circle cx="{x + 14}" cy="{y + 14}" r="12" fill="#fff" stroke="{INK}" stroke-width="3"/>'
+    return m + tekst(x + 40, y + 21, t, 19, 600, INK if ferdig else '#4A5764')
+
+# ---------- 13 Cowork ----------
+s = (f'<rect x="90" y="400" width="760" height="22" rx="8" fill="{INK}"/><path d="M150 422v70M790 422v70" stroke="{INK}" stroke-width="10" stroke-linecap="round"/>'
+     + kort(130, 90, 360, 290, HVIT, INK, 4, 18) + tekst(160, 135, 'Plan', 24, 800)
+     + sjekkpunkt(160, 160, 'Finn kvitteringene', True) + sjekkpunkt(160, 210, 'Les beløpene', True) + sjekkpunkt(160, 260, 'Lag regnearket', True) + sjekkpunkt(160, 310, 'Sorter bildene', False)
+     + minidok(540, 170, 170, 220, 'Rapport', -5) + mappe(720, 290, 170, 110, '', SOL) + ''.join(f'<rect x="{745 + i * 40}" y="{270 - i * 6}" width="34" height="34" rx="5" fill="{[IS, LYNG, ROGNL][i]}" stroke="{INK}" stroke-width="3"/>' for i in range(3))
+     + boble(930, 230, 2.8) + gnist(90, 100) + gnist(1100, 100, 0.8))
+skriv('13-cowork', 'hero.svg', hero('Cowork i Claude', 'Boble ved et skrivebord med en plan der tre av fire punkter er krysset av. På bordet ligger en ferdig rapport og en mappe med sorterte bilder.', s))
+v = (kort(40, 30, 360, 250, '#fff', INK, 3, 14) + tekst(60, 62, 'Hele harddisken', 18, 800)
+     + ''.join(mappe(60 + (i % 3) * 110, 85 + (i // 3) * 95, 95, 70, '', [SOL, ROGNL, IS][i % 3]) + tekst(108 + (i % 3) * 110, 135 + (i // 3) * 95, t, 14, 700, INK, 'middle') for i, t in enumerate(['Økonomi', 'Helse', 'Bilder', 'Jobb', 'Skatt', 'Diverse'])))
+h = mappe(110, 70, 220, 150, '', SOL) + tekst(220, 165, 'Til Claude', 22, 800, INK, 'middle') + minidok(150, 20, 70, 80, None, -8, (0.6, 0.5)) + minidok(230, 20, 70, 80, None, 6, (0.6, 0.5)) + tekst(220, 270, 'Bare det oppgaven trenger', 16, 600, '#4A5764', 'middle')
+skriv('13-cowork', 'vanlig-feil.svg', feil('Gi Claude en egen arbeidsmappe', 'Til venstre hele harddisken med mappene Økonomi, Helse, Bilder, Jobb, Skatt og Diverse, alle tilgjengelige for Claude, merket med rødt kryss. Til høyre én mappe som heter «Til Claude» med bare to filer, merket med grønn hake.', v, h))
+
+# ---------- 14 Planlagte oppgaver ----------
+s = (f'<circle cx="420" cy="270" r="190" fill="#fff" stroke="{INK}" stroke-width="6"/>' + ''.join(f'<path d="M{420 + 160 * __import__("math").sin(i * 0.5236):.1f} {270 - 160 * __import__("math").cos(i * 0.5236):.1f}L{420 + 175 * __import__("math").sin(i * 0.5236):.1f} {270 - 175 * __import__("math").cos(i * 0.5236):.1f}" stroke="{INK}" stroke-width="6" stroke-linecap="round"/>' for i in range(12))
+     + f'<path d="M420 270V150M420 270l80 50" stroke="{FJORD}" stroke-width="10" stroke-linecap="round"/>' + boble(370, 230, 2.5)
+     + ''.join(f'<g transform="rotate({r} {x + 140} {y + 30})">{kort(x, y, 290, 64, f, INK, 4, 14)}{tekst(x + 18, y + 40, t, 18, 700)}</g>' for x, y, f, t, r in [(680, 90, SOLL, 'Mandag 07.00: ukeplan', -3), (720, 210, IS, 'Hver dag: kalender', 2), (690, 330, LYNG, 'Fredag: handleliste', -2)])
+     + gnist(130, 110) + gnist(1110, 450, 0.8))
+skriv('14-planlagte-oppgaver', 'hero.svg', hero('Planlagte oppgaver i Claude', 'En stor klokke med Boble i midten. Ved siden av ligger tre kort: «Mandag 07.00: ukeplan», «Hver dag: kalender» og «Fredag: handleliste».', s))
+v = (''.join(f'{kort(40, 25 + i * 42, 280, 34, "#fff", INK, 2, 8)}{tekst(52, 48 + i * 42, t, 14, 600)}' for i, t in enumerate(['Nyheter om elbil (fra mars)', 'E-post fra gammel jobb', 'Daglig værmelding', 'Ukeplan', 'Tilbud på tursko', 'Strømpris hver time']))
+     + kort(340, 90, 70, 120, '#fff', INK, 4, 10) + f'<rect x="360" y="78" width="30" height="14" rx="4" fill="{INK}"/><rect x="350" y="185" width="50" height="16" rx="4" fill="{ROGN}"/>')
+h = (kort(60, 40, 300, 50, '#fff', INK, 3, 10) + tekst(76, 72, 'Ukeplan', 17, 700) + f'<rect x="250" y="52" width="96" height="26" rx="13" fill="{LYNG}"/>' + tekst(298, 70, 'Aktiv', 14, 700, MOSE, 'middle')
+     + kort(60, 105, 300, 50, '#fff', INK, 3, 10) + tekst(76, 137, 'Tilbud på tursko', 17, 700) + f'<rect x="250" y="117" width="96" height="26" rx="13" fill="{SOLL}"/>' + tekst(298, 135, 'Pause', 14, 700, INK, 'middle')
+     + kalender(220, 215, 0.6) + tekst(220, 275, 'Rydd 1. hver måned', 15, 600, '#4A5764', 'middle'))
+skriv('14-planlagte-oppgaver', 'vanlig-feil.svg', feil('Rydd i planlagte oppgaver', 'Til venstre en lang liste med gamle planlagte oppgaver, som «E-post fra gammel jobb», og et nesten tomt batteri for bruksgrensen, merket med rødt kryss. Til høyre to oppgaver, én aktiv og én på pause, og en kalender med påminnelsen «Rydd 1. hver måned», merket med grønn hake.', v, h))
+
+# ---------- 15 Claude Code ----------
+s = (mappe(130, 160, 360, 260, 'hytta') + kort(560, 80, 400, 360, HVIT, INK, 4, 18) + f'<path d="M560 130h400" stroke="{INK}" stroke-width="4"/>'
+     + ''.join(f'<circle cx="{590 + i * 24}" cy="105" r="7" fill="{c}"/>' for i, c in enumerate([ROGN, SOL, MOSE]))
+     + f'<rect x="580" y="148" width="360" height="110" rx="10" fill="{MOSE}"/><path d="M700 240l50-50 50 50z" fill="{ROGN}" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/><rect x="715" y="240" width="70" height="2" fill="{INK}"/><rect x="712" y="238" width="76" height="18" fill="{SOLL}" stroke="{INK}" stroke-width="3"/>'
+     + tekst(600, 182, 'Hytta på Fjellstølen', 20, 800, '#fff') + linjer(590, 285, [240, 200, 260, 180], 30, GRA, 12)
+     + f'<path d="M490 280C520 280 530 260 560 260" stroke="{FJORD}" stroke-width="5" stroke-dasharray="2 10" stroke-linecap="round" fill="none"/>'
+     + boble(980, 290, 2.6) + tekst(220, 120, '&lt;/&gt;', 48, 800, FJORD, 'middle') + gnist(100, 120) + gnist(1110, 110, 0.8))
+skriv('15-claude-code', 'hero.svg', hero('Claude Code', 'En gul mappe som heter «hytta» og et vindu med en enkel nettside med overskriften «Hytta på Fjellstølen» og en tegning av en hytte. Boble står ved siden av.', s))
+v = (mappe(40, 40, 170, 110, '', SOL) + tekst(125, 120, 'Skatt 2025', 16, 800, INK, 'middle') + mappe(230, 40, 170, 110, '', ROGNL) + tekst(315, 120, 'Bryllupsbilder', 16, 800, INK, 'middle')
+     + f'<rect x="60" y="190" width="320" height="52" rx="12" fill="{ROGN}" stroke="{INK}" stroke-width="3"/>' + tekst(220, 223, 'Yes, and don&#39;t ask again', 18, 800, '#fff', 'middle')
+     + f'<path d="M0 0l16 12-7 1 4 8-3 1-4-8-5 5z" transform="translate(300 225) scale(1.4)" fill="{INK}" stroke="#fff" stroke-width="1.5"/>')
+h = (mappe(40, 40, 140, 100, '', SOL) + tekst(110, 108, 'hytta', 18, 800, INK, 'middle') + tekst(110, 165, '(tom mappe)', 14, 600, '#4A5764', 'middle')
+     + kort(200, 30, 210, 170, '#fff', INK, 3, 10) + tekst(214, 58, 'Lage index.html?', 15, 800) + f'<rect x="214" y="70" width="182" height="60" rx="6" fill="{LYNG}"/>' + linjer(224, 84, [150, 120], 22, MOSE, 8)
+     + f'<rect x="214" y="146" width="70" height="36" rx="9" fill="{FJORD}"/>' + tekst(249, 170, 'Yes', 16, 800, '#fff', 'middle') + f'<rect x="294" y="146" width="70" height="36" rx="9" fill="#fff" stroke="{INK}" stroke-width="2"/>' + tekst(329, 170, 'No', 16, 800, INK, 'middle')
+     + tekst(220, 260, 'Les endringen først', 17, 700, MOSE, 'middle'))
+skriv('15-claude-code', 'vanlig-feil.svg', feil('Les endringene, og bruk en tom mappe', 'Til venstre mappene «Skatt 2025» og «Bryllupsbilder», og en hånd som trykker «Yes, and don&#39;t ask again», merket med rødt kryss. Til høyre en tom mappe som heter «hytta» og en endring til index.html som vises før den godkjennes med Yes eller No, merket med grønn hake.', v, h))
+print('nivå 4 ferdig')
