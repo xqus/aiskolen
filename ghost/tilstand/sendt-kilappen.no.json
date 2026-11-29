@@ -120,10 +120,13 @@
  "posts/04-lag-manedsoversikten": "a3fc07719f4c17336985",
  "posts/05-finn-sparetipsene": "6bf2bc951d89e44a9bad",
  "posts/06-fast-manedsrutine": "27208627dd285639e2a6",
- "pages/om": "1b72e464357cdf4315e2",
+ "pages/om": {
+  "a": "77e9516f32742870c98a",
+  "u": "2026-11-29T12:26:23.000Z"
+ },
  "posts/2026-11-29-ki-merking-fra-2-desember": "8d3e16de12b50e306c95",
  "tema": {
-  "a": "2c2740701dd7103e7738"
+  "a": "4f1b8c44a4a71f21c04e"
  },
  "innstillinger": {
   "a": "8f2b82795e474ffe47e5"
@@ -133,5 +136,9 @@
  },
  "omdirigeringer": {
   "a": "0960ede3ba643c960461"
+ },
+ "posts/2026-11-28-velkommen-til-ki-posten": {
+  "a": "5fa7863d350fc3b9637f",
+  "u": "2026-11-29T12:26:32.000Z"
  }
 }
