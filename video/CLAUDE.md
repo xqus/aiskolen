@@ -27,13 +27,14 @@ Innholdet til videoene hentes fra leksjonene i `aiskolen/innhold/kurs/` (kurs) o
 2. **Storyboard før animasjon.** Én rute per setning eller avsnitt, med nummer, tid og hva som vises. Gjerne A/B-forslag på ruter der det er tvil. Vent på «Storyboardet er godkjent».
 3. **Lag filmen med HyperFrames** (bruk `/hyperframes`-skillen) i `prosjekter/ÅÅÅÅ-MM-DD-kort-navn/`. Kopier inn `look/` og figurene du trenger.
 4. **Forhåndsvis i nettleseren.** Rett med tidspunkt («ved 0:12 …»). Rendre først når Audun sier at den er god.
-5. **Lyd:** Lag talen med Higgsfield etter `stemme.md`: spør om pris først, ett lydklipp per avsnitt, bruk uttaleteksten. La Audun høre før du bygger videre. Kjør Whisper (norsk modell) på talen for ordtidsstempler, og sett grafikk og undertekster på ordene. Musikk lavt under talen, ferdig mix ca. −14 LUFS.
+5. **Lyd:** Lag talen med Higgsfield etter `stemme.md`: spør om pris først, ett lydklipp per avsnitt, bruk uttaleteksten. La Audun høre før du bygger videre. Lærdom fra video 001: korte setninger kan bli uttalt dansk, så lag dem i samme klipp som nabosetningen og del klippet ved pausen med ffmpeg (`silencedetect`). Ikke bruk `batch_size` over 1 (ett klipp, full pris for alle). Lydklippene bestemmer lengden på rutene, ikke tidene i manuset. Kjør Whisper (norsk modell) på talen for ordtidsstempler, og sett grafikk og undertekster på ordene. Musikk lavt under talen, ferdig mix ca. −14 LUFS.
 6. **Undertekster:** brent inn i Shorts og Reels, SRT-fil til lange YouTube-videoer. Les korrektur på navn: Claude, KI-lappen, Boble.
 7. **Publiseringspakke:** tittel, beskrivelse med kapitler, KI-merking, emneknagger, miniatyrbilde. Se `maler/publisering.md`.
 8. **Lær av hver film:** spør hva Audun rettet, og foreslå en endring i instruks-pakken (i repoet) hvis det er noe som bør gjelde neste gang.
 
 ## Faste regler
 
+- Shorts og Reels: sentrer alt på x = 540, innenfor 150–930 px. Undertekster 56 px, maks to linjer (se stilguide.md).
 - Følg designsystemet: papirbakgrunn, harde kanter, ingen gradienter, glass eller 3D. Én handlingsfarge (fjord).
 - Boble er alltid gul (`sol`), én Boble per bilde, ingen tekst inne i Boble.
 - Rolig tempo. Ingen blinking eller raske kutt. Tekst står lenge nok til å leses.

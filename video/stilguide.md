@@ -19,7 +19,7 @@ Video bygger på designsystem v1 (https://claude.ai/artifact/HoAVZsBQAHCNhLSRsV8
 | Nøkkelord og tall | Amulya Bold | 160–240 px | 140–200 px |
 | Brødtekst på kort | Synonym | 40–48 px | 40–44 px |
 | Prompt («Kopier og prøv») | Synonym | 36–40 px | 36–40 px |
-| Undertekster | Amulya Bold | 52 px | 60–64 px |
+| Undertekster | Amulya Bold | 52 px | 56 px, maks to linjer |
 
 - Overskrifter som setninger: stor forbokstav bare først. «Gode spørsmål gir gode svar».
 - Maks 7 ord på et titteltkort. Maks 3 linjer på et kort.
@@ -67,7 +67,7 @@ Knappene og beskrivelsen i appene dekker deler av bildet. Hold tekst og ansikter
 - topp: 220 px fri
 - bunn: 420 px fri
 - høyre: 150 px fri (knappene)
-- venstre: 72 px fri
+- venstre: 150 px fri (samme som høyre, så innholdet står midt i bildet)
 
 **Sentrer på midten av bildet (x = 540), ikke i sonen.** Sonen er asymmetrisk, så innhold sentrert i den havner 39 px for langt til venstre. Sentrer i stedet innenfor 150–930 px (venstre og høyre 150 px, i video 001 gjaldt det også tittel, kort og undertekster). Undertekster: 56 px, ramme 820 px bred sentrert på 540, maks to linjer (del lange setninger i to blokker).
 

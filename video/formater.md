@@ -37,7 +37,7 @@ Plattformene endrer grensene ofte. Sjekk YouTube og Instagram sine hjelpesider f
 
 ## YouTube Shorts og Instagram Reels
 
-**Oppbygging (45 s):**
+**Oppbygging (45 s):** Tidene er anslag. Grady leser ca. 2,4 ord i sekundet, så lydklippene bestemmer den ferdige lengden (video 001 ble 40,5 s).
 
 | Tid | Del |
 |---|---|
@@ -49,7 +49,7 @@ Plattformene endrer grensene ofte. Sjekk YouTube og Instagram sine hjelpesider f
 
 - Første bilde må gi mening uten lyd.
 - Hele Shorten skal kunne gå i loop: siste bilde kan gli over i første.
-- Tekst i trygg sone (se stilguide.md).
+- Tekst i trygg sone, sentrert på x = 540 (se stilguide.md).
 - Samme fil til Shorts og Reels, men egen tekst og egne emneknagger. Last opp originalen, ikke en fil med vannmerke.
 
 ## Instagram karusell «Lappen»

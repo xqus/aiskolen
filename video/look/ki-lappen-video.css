@@ -61,7 +61,7 @@
 
 /* Undertekst: alltid på i Shorts og Reels. Maks to linjer, ca. 32 tegn per linje. */
 .kl-undertekst { position: absolute; left: 50%; transform: translateX(-50%); max-width: 82%; text-align: center; font-family: var(--visning); font-size: 64px; line-height: 1.15; color: var(--blekk); background: var(--flate); border: var(--strek) solid var(--blekk); border-radius: var(--rad-m); padding: 14px 28px; box-shadow: 0 6px 0 0 var(--blekk); }
-[data-format="9x16"] .kl-undertekst { bottom: 470px; }
+[data-format="9x16"] .kl-undertekst { bottom: 470px; font-size: 56px; width: 820px; max-width: none; box-sizing: border-box; } /* sentrert på x = 540 (video 001) */
 [data-format="16x9"] .kl-undertekst { bottom: 72px; font-size: 52px; }
 .kl-undertekst .na { background: var(--sol); border-radius: 10px; padding: 0 .12em; } /* ordet som sies nå */
 

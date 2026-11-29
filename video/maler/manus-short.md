@@ -11,7 +11,7 @@ format: 9:16, 1080×1920
 bygger_på: [leksjon eller blogginnlegg]
 ---
 
-| Tid | Tale (stemmen) | Bilde | Tekst på skjermen |
+| Tid | Tale (stemmen), med U: uttaletekst under ved behov (se stemme.md) | Bilde | Tekst på skjermen |
 |---|---|---|---|
 | 0–2 s | [Kroken: problemet i én setning] | [Hverdagsperson / Vakta / delt bilde] | [Kroken, maks 6 ord] |
 | 2–15 s | [Ideen] | [Boble + ett kort] | [Nøkkelord] |
@@ -19,6 +19,8 @@ bygger_på: [leksjon eller blogginnlegg]
 | 35–42 s | [Husk / vanlig feil] | [Vakta eller kort] | [«! Husk: …»] |
 | 42–45 s | «Hele leksjonen finner du på kilappen.no.» | [Boble vinker, L-skilt] | kilappen.no |
 ```
+
+**Lærdom fra video 001:** Ikke la en rute bestå av én kort setning alene (for eksempel «Og formen.»). Stemmen kan da uttale den dansk. Skriv heller hele tanker på 8–15 ord, eller lag korte setninger i samme lydklipp som nabosetningen.
 
 **Seriene i korte trekk**
 

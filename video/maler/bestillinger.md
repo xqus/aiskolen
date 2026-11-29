@@ -15,7 +15,8 @@ Skjermopptakene tar jeg selv; lag en liste over hva jeg skal ta opp og i hvilken
 
 ```text
 Lag en Short i serien «[serie]» om [leksjon eller tema], etter maler/manus-short.md.
-Manus og storyboard først. Lag den i 9:16 med undertekster brent inn og tekst i trygg sone.
+Manus og storyboard først. Lag den i 9:16 med undertekster brent inn, sentrert på x = 540 i trygg sone.
+Talen lages med stemmen og uttalelista i stemme.md (les lærdommene der).
 ```
 
 ## Klipp et opptak av meg
