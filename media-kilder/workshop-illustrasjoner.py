@@ -868,3 +868,63 @@ bi_hero('06-varsellampe-pa-dashbordet', 'Varsellampe på dashbordet: hva betyr d
         + kort(800, 220, 260, 80, ROGNL, 14) + f'<circle cx="840" cy="260" r="18" fill="{ROGN}" {S}/>' + tekst(872, 267, 'Stopp trygt', 19, 800)
         + boble(900, 340, 1.9, ROGNL, 'aapen') + gnist(110, 110, 0.7))
 print('Skrev 6 steg-bilder til bilen')
+
+
+# ---------- Stegene i «Hytta: felles oversikt for hele familien» ----------
+def hy_hero(nr, tittel, desc, innhold, bg=IS):
+    skriv(f'hytta/{nr}/hero.svg', bilde(nr, tittel, desc, innhold, bg))
+
+
+def liten_hytte(x, y, s=1.0):
+    return (f'<g transform="translate({x} {y}) scale({s})"><path d="M10 200V90l120-80 120 80v110z" fill="{ROGN}" {S}/><path d="M-14 104L130 0l144 104" fill="none" stroke="{HVIT}" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>'
+            f'<path d="M-14 104L130 0l144 104" fill="none" stroke="{INK}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>'
+            f'<rect x="40" y="120" width="56" height="44" rx="4" fill="{SOL}" {S}/><rect x="150" y="120" width="50" height="80" rx="4" fill="{SOLL}" {S}/></g>')
+
+
+def ved(x, y, n=3):
+    return ''.join(f'<circle cx="{x + (i % n) * 36 + (18 if (i // n) % 2 else 0)}" cy="{y - (i // n) * 32}" r="17" fill="#D9A76A" {S}/><circle cx="{x + (i % n) * 36 + (18 if (i // n) % 2 else 0)}" cy="{y - (i // n) * 32}" r="6" fill="none" stroke="#8A5A33" stroke-width="2.5"/>' for i in range(n * 2 - 1))
+
+
+hy_hero('01-lag-hytteprosjektet', 'Lag hytteprosjektet', 'En rød mappe merket «Hytta» med en lapp med hytteregler og en veibeskrivelse stikkende opp, og en liten rød hytte med snø på taket ved siden av. Boble sitter på mappa.',
+        dok(290, 90, 220, 260, 'Hytteregler', [150, 120, 160, 100, 140], -8)
+        + f'<g transform="rotate(7 580 230)">{kort(470, 110, 220, 250, LYNG, 16)}<path d="M500 320q40-60 80-30t80-100" fill="none" stroke="{FJORD}" stroke-width="5" stroke-dasharray="10 10" stroke-linecap="round"/><circle cx="660" cy="190" r="12" fill="{ROGN}" {S}/></g>'
+        + mappe(250, 220, 480, 230, ROGN) + tekst(490, 360, 'Hytta', 34, 800, '#fff', 'middle')
+        + liten_hytte(800, 250, 0.9) + boble(640, 160, 1.8) + gnist(150, 120) + gnist(1100, 110, 0.8))
+
+hy_hero('02-sjekkliste-for-ankomst-og-avreise', 'Sjekkliste for ankomst og avreise', 'To lapper på en hyttevegg: «Når vi kommer» og «Før vi drar», med avkrysningsbokser. En nøkkel henger på en spiker, og en vedkurv står under. Boble smiler.',
+        f'<rect x="100" y="40" width="760" height="410" fill="#D9A76A"/>' + ''.join(f'<path d="M100 {80 + i * 60}h760" stroke="#B98550" stroke-width="3"/>' for i in range(7))
+        + ''.join(f'<g transform="rotate({r} {x + 130} 220)">{kort(x, 80, 260, 280, HVIT, 10)}<circle cx="{x + 130}" cy="96" r="8" fill="{ROGN}" {S}/>{tekst(x + 22, 140, t, 20, 800)}'
+                  + ''.join(boks(x + 22, 166 + j * 44, MOSE, False) + linjer(x + 58, 172 + j * 44, [[150, 120, 160, 130][j]], 0, GRA, 11) for j in range(4)) + '</g>'
+                  for x, t, r in [(150, 'Når vi kommer', -3), (470, 'Før vi drar', 3)])
+        + f'<circle cx="790" cy="120" r="6" fill="{INK}"/><circle cx="790" cy="150" r="18" fill="none" stroke="{SOL}" stroke-width="8"/><path d="M790 168v50h14M790 200h12" stroke="{SOL}" stroke-width="8" stroke-linecap="round" fill="none"/>'
+        + f'<path d="M720 450l20-80h110l20 80z" fill="#8A5A33" {S}/>' + ved(745, 360, 3)
+        + boble(960, 300, 2.2) + gnist(1100, 110, 0.8))
+
+farger = [SOLL, IS, LYNG]
+kal = ''
+for i in range(24):
+    x, y = 190 + (i % 6) * 72, 150 + (i // 6) * 64
+    kal += f'<rect x="{x}" y="{y}" width="60" height="50" rx="8" fill="{farger[i % 3]}" stroke="#D5D9E1" stroke-width="2"/>' + tekst(x + 30, y + 31, str(i + 10), 15, 700, INK, 'middle')
+    if i in (4, 18, 19):
+        kal += gnist(x + 54, y + 6, 0.5)
+hy_hero('03-fordel-hytteukene-rettferdig', 'Fordel hytteukene rettferdig', 'En kalender med ukene i tre farger, én for hver familie. Påske og fellesferie er markert med stjerner. En vekt i balanse står ved siden av. Boble smiler.',
+        kort(160, 70, 500, 380, HVIT, 18) + tekst(190, 120, 'Hytteuker 2027', 24, 800) + kal
+        + f'<path d="M820 440V200" stroke="{INK}" stroke-width="8" stroke-linecap="round"/><path d="M720 200h200" stroke="{INK}" stroke-width="8" stroke-linecap="round"/>'
+        + f'<path d="M740 200l-30 70h80l-30-70M900 200l-30 70h80l-30-70" fill="none" {S}/><path d="M710 270h80M870 270h80" stroke="{INK}" stroke-width="6" stroke-linecap="round"/><path d="M780 440h80" stroke="{INK}" stroke-width="8" stroke-linecap="round"/>'
+        + boble(990, 330, 2.0) + gnist(1100, 110, 0.8) + gnist(110, 450, 0.6))
+
+hy_hero('04-planlegg-dugnad-og-vedlikehold', 'Planlegg dugnad og vedlikehold', 'En dugnadsliste med oppgaver og navn: male vinduer, kappe ved og rense takrenner. En sag, en malerspann og en stabel ved står ved siden av. Boble smiler.',
+        kort(150, 70, 440, 370, HVIT, 18) + tekst(180, 120, 'Dugnad 15. mai', 24, 800)
+        + ''.join(tekst(180, 175 + i * 60, o, 18) + f'<rect x="430" y="{153 + i * 60}" width="130" height="30" rx="15" fill="{c}"/>' + tekst(495, 174 + i * 60, n, 14, 700, INK, 'middle')
+                  for i, (o, n, c) in enumerate([('Male vinduer', 'Per, Lise', SOLL), ('Kappe ved', 'Kari, Ola', LYNG), ('Rense takrenner', 'Jonas', IS), ('Rydde boden', 'Barna', ROGNL)]))
+        + f'<path d="M640 230l170-40 10 40-170 40z" fill="{GRA}" {S}/><path d="M650 255l160-37" stroke="{INK}" stroke-width="3" stroke-dasharray="4 6"/><rect x="800" y="170" width="60" height="40" rx="10" fill="#8A5A33" {S}/>'
+        + f'<path d="M660 330h80v90q0 16-16 16h-48q-16 0-16-16z" fill="{SOL}" {S}/><path d="M670 330q30-40 60 0" fill="none" {S}/>'
+        + ved(800, 430, 3) + boble(980, 300, 2.0) + gnist(1100, 110, 0.8) + gnist(620, 100, 0.6))
+
+hy_hero('05-lag-en-hytteside', 'Lag en hytteside dere kan dele', 'En mobil med en hytteside: et bilde av hytta, veibeskrivelse, sjekklister og kontaktinfo. En lenke går til tre andre mobiler. Boble smiler.',
+        f'<rect x="200" y="50" width="290" height="420" rx="34" fill="{HVIT}" {S}/><rect x="222" y="80" width="246" height="120" rx="12" fill="{IS}"/>' + liten_hytte(290, 100, 0.42)
+        + ''.join(f'<rect x="222" y="{215 + i * 58}" width="246" height="46" rx="12" fill="{c}" {S}/>' + tekst(345, 245 + i * 58, t, 17, 800, INK, 'middle') for i, (t, c) in enumerate([('Veien dit', SOLL), ('Sjekklister', LYNG), ('Hytteuker', IS), ('Ring hvis', ROGNL)]))
+        + f'<path d="M520 260q60-80 140-90M520 260h150M520 260q60 80 140 90" fill="none" stroke="{FJORD}" stroke-width="4" stroke-dasharray="8 8" stroke-linecap="round"/>'
+        + ''.join(f'<rect x="680" y="{y}" width="56" height="94" rx="12" fill="{INK}"/><rect x="687" y="{y + 10}" width="42" height="66" rx="5" fill="{IS}"/>' for y in (110, 215, 320))
+        + boble(880, 260, 2.4) + gnist(1100, 110, 0.8) + gnist(120, 120, 0.6))
+print('Skrev 5 steg-bilder til hytta')

@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const td = 'style="padding:3px 9px;border:1px solid #D5D9E1"';
+const f = { Kari: '#FCEFD0', Per: '#DCE7F1', Lise: '#E3EEE7' };
+const c = (n) => `<td ${td.replace('"', '"background:' + f[n] + ';')}>${n}</td>`;
+const tab = `<table style="border-collapse:collapse;font-size:12.5px;margin:4px 0"><tr style="background:#F7F3EC"><td ${td}><b>2027</b></td><td ${td}><b>Påske</b></td><td ${td}><b>Uke 8</b></td><td ${td}><b>Uke 9</b></td><td ${td}><b>Uke 28</b></td><td ${td}><b>Uke 29</b></td><td ${td}><b>Uke 30</b></td></tr>
+<tr><td ${td}></td>${c('Per')}${c('Lise')}${c('Kari')}${c('Lise')}${c('Kari')}${c('Per')}</tr></table>`;
+window.CFG = {
+  tittel: 'Prosjekt: Hytta',
+  bildetekst: 'Et forslag som går på omgang, med forklaring',
+  runder: [
+    { modus: 'lim', bruker: 'Lag en fordeling av hytteukene for 2027 for Kari, Per og Lise. Påske, vinterferie og fellesferie går på omgang. I 2026 hadde Kari påske og Per uke 28.',
+      svar: [tab, 'Rekkefølgen flytter seg ett hakk hvert år. Da får alle påske, vinterferie og hver uke i fellesferien én gang i løpet av tre år.'] },
+    { modus: 'skriv', bruker: 'Hvem får påsken i 2028?',
+      svar: ['<mark>Lise</mark>. Så Kari igjen i 2029.'] }
+  ]
+};
+</script></head><body><script src="chat-motor.js"></script></body></html>

@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const p = (t, viktig, ny) => `<div${ny ? ' class="ny"' : ''} style="font-size:12.5px;margin:2px 0">☐ ${viktig ? '<b style="color:#E36B4B">Viktig:</b> ' : ''}${t}</div>`;
+const doc = (ovn) => [
+  `<b style="color:#1E4E79;font-size:13px">Når vi kommer</b>${p('Slå på hovedkranen i kjelleren', true)}${p('Skru opp varmekablene')}${p('Fyr i ovnen og luft ut')}`,
+  `<b style="color:#1E4E79;font-size:13px;display:block;margin-top:8px">Før vi drar</b>${p('Vinter: tapp ned vannet og steng hovedkranen', true)}${ovn ? p('Sjekk at ovnen er kald og spjeldet lukket', true, true) : ''}${p('Tøm kjøleskapet og la døra stå åpen')}${p('Lås vinduer og dører')}${p('Ta med søppel til containeren')}`
+];
+window.CFG = {
+  bildetekst: 'Sjekklister som kan henge på veggen',
+  type: 'Docs', tittel: 'Sjekklister for hytta', blokkTid: 0.6,
+  runder: [
+    { modus: 'lim', bruker: 'Lag to sjekklister for hytta som ett dokument: «Når vi kommer» og «Før vi drar». Sett det som kan gi skade hvis det glemmes, øverst.',
+      svar: ['Her er sjekklistene. Det som kan gi skade, er merket «Viktig».'],
+      art: doc(false) },
+    { modus: 'skriv', bruker: 'Legg til at ovnen skal være kald før vi drar.',
+      svar: ['Lagt til under «Før vi drar», merket som viktig.'],
+      art: doc(true) }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

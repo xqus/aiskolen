@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const r = (o, n, v, ny) => `<div${ny ? ' class="ny"' : ''} style="font-size:12.5px;margin:3px 0;display:flex;gap:8px"><span style="flex:1">${o}</span><b style="min-width:95px">${n}</b><span style="color:#4A5764;min-width:90px">${v}</span></div>`;
+const plan = (rygg) => [
+  `<b style="color:#1E4E79;font-size:13px">Kl. 10–13</b>${r('Male vinduer, sørveggen', rygg ? 'Per, Lise' : 'Lise', 'Pensler, tape', rygg)}${r('Kappe og stable ved', rygg ? 'Kari, Jonas' : 'Per, Kari', 'Motorsag, hansker', rygg)}${r('Rense takrenner', 'Jonas, Ola', 'Stige, bøtte')}${r('Rake og bære ved', 'Barna', 'River')}`,
+  `<div style="font-size:12.5px;margin-top:6px"><b>Kl. 13</b> Lunsj · <b>Kl. 13.30–16</b> Boden og utvasking</div>`,
+  `<div style="font-size:12.5px;margin-top:6px"><b style="color:#1E4E79">Handleliste</b><br>Maling 3 l · Malertape · Søppelsekker · Grillmat</div>`
+];
+window.CFG = {
+  bildetekst: 'Alle vet hva de skal gjøre når de kommer',
+  type: 'Docs', tittel: 'Dugnad på hytta 15. mai', blokkTid: 0.55,
+  runder: [
+    { modus: 'lim', bruker: 'Lag en dugnadsplan for hytta 15. mai. Seks voksne og fire barn, kl. 10–16. Male vinduer, kappe ved, rense takrenner, rydde boden og vaske ut. Fordel oppgavene og lag handleliste.',
+      svar: ['Her er planen. Barna har egne oppgaver.'],
+      art: plan(false) },
+    { modus: 'skriv', bruker: 'Per har vondt i ryggen.',
+      svar: ['Da maler Per vinduer sammen med Lise, og Jonas tar vedkappingen.'],
+      art: plan(true) }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

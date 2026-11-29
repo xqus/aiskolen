@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const k = (t, c, ny) => `<div${ny ? ' class="ny"' : ''} style="background:${c};border:2px solid #1B2733;border-radius:12px;padding:9px;margin:6px 0;font-weight:800;font-size:14px;text-align:center">${t}</div>`;
+const side = (fisk) => [
+  `<div style="text-align:center;font-family:'Bricolage Grotesque',Inter;font-weight:800;font-size:20px;color:#1E4E79">Velkommen til Fjellro</div><div style="text-align:center;font-size:12px;color:#4A5764">Alt du trenger å vite om hytta</div>`,
+  k('Veien dit', '#FCEFD0') + k('Sjekklister', '#E3EEE7'),
+  k('Hytteuker 2027', '#DCE7F1') + k('Ring hvis …', '#F6DDD3') + (fisk ? k('Fiske i vannet', '#E3EEE7', true) : '')
+];
+window.CFG = {
+  bildetekst: 'En hytteside dere kan dele med lenke',
+  type: 'Verktøy', tittel: 'Hytteside: Fjellro', blokkTid: 0.6,
+  runder: [
+    { modus: 'lim', bruker: 'Lag en enkel hytteside jeg kan dele med lenke: veien dit, sjekklistene, hytteukene og hvem man ringer. Store knapper, lett å lese på mobil. Ingen koder eller adresse.',
+      svar: ['Her er hyttesiden. Koder og adresse er ikke med.'],
+      art: side(false) },
+    { modus: 'skriv', bruker: 'Legg til fiskereglene i vannet.',
+      svar: ['Lagt til en egen knapp for fiske. Skriv inn reglene dere har, så legger jeg dem inn.'],
+      art: side(true) }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>
