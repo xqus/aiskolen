@@ -41,6 +41,8 @@ Claude kan lese PDF, Word (DOCX), Excel (XLSX), CSV, tekstfiler og flere, og bil
 
 Husk [leksjonen om trygg bruk](grunnkurs/04-trygg-bruk): dekk over navn, fødselsnummer og kontonummer før du sender bilder av brev og papirer.
 
+![Animasjon: Slik legger du ved en fil: trykk + nede til venstre i meldingsfeltet, velg Add files or photos, velg bildet og trykk Open. Bildet ligger nå i meldingen. Grensesnittet er forenklet.](/media/claude/08-filer-og-bilder/last-opp.gif)
+
 ## Kopier og prøv
 
 Ta et bilde av innholdet i kjøleskapet ditt. Send bildet til Claude sammen med teksten under:

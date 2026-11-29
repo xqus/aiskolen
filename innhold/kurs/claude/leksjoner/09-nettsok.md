@@ -43,6 +43,8 @@ Nettsøk finnes i alle abonnement. På gratisversjonen teller søk og lesing av 
 
 Claude kan bruke omtrentlig posisjon fra internettforbindelsen din for å gi lokale svar.
 
+![Animasjon: Slik slår du på nettsøk: trykk + nede til venstre i meldingsfeltet og trykk Web search, så det kommer en hake. Så spør du som vanlig. Grensesnittet er forenklet.](/media/claude/09-nettsok/sla-pa-nettsok.gif)
+
 ## Kopier og prøv
 
 Åpne Claude, lim inn teksten under, og trykk send. Bytt gjerne ut byen:

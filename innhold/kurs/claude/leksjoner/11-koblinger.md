@@ -50,6 +50,10 @@ Menyene kan stå på engelsk. Sett opp koblinger på nett eller PC. Det går ogs
 
 Vil du koble fra, gå til *Customize → Connectors*, velg koblingen og trykk **Disconnect**.
 
+![Animasjon: Slik kobler du til en app: trykk Customize i sidemenyen, så + for å åpne katalogen. Velg Google Calendar, trykk Connect og logg inn. Grensesnittet er forenklet.](/media/claude/11-koblinger/koble-til.gif)
+
+![Animasjon: Slik slår du på en kobling i en samtale: trykk + i meldingsfeltet, pek på Connectors, og slå på Google Calendar. Grensesnittet er forenklet.](/media/claude/11-koblinger/sla-pa-kobling.gif)
+
 ## Kopier og prøv
 
 Koble til Google Calendar, slå den på i samtalen, lim inn teksten under, og trykk send:

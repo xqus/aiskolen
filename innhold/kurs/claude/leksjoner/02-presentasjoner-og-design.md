@@ -48,6 +48,8 @@ På mobilen kan du bestille, se og redigere. Noen ting, som å legge til nye tek
 - Fem lysbilder om bikuben din til foreldremøtet.
 - Menykort til konfirmasjonen.
 
+![Animasjon: Slik laster du ned: trykk Export oppe til høyre på en plakat, velg Export as PDF, og filen lastes ned. Grensesnittet er forenklet.](/media/claude/02-presentasjoner-og-design/eksporter.gif)
+
 ## Kopier og prøv
 
 Åpne Claude, lim inn teksten under, og trykk send:

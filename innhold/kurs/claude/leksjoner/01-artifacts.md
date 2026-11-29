@@ -58,6 +58,8 @@ Dokumenter (Docs) finnes i alle abonnement, også gratisversjonen. Menyene kan s
 
 På mobilen kan du be om et dokument i samtalen, og åpne og redigere det under **Artifacts**. Finner du ikke Artifacts, sjekk at **Code execution and file creation** er slått på under *Settings → Capabilities*. Den står på som standard.
 
+![Animasjon: Slik finner du det: trykk Output i meldingsfeltet, velg Docs, skriv hva dokumentet skal handle om og send. Dokumentet åpner seg ved siden av samtalen, og senere ligger det under Artifacts i sidemenyen. Grensesnittet er forenklet.](/media/claude/01-artifacts/lag-dokument.gif)
+
 ## Kopier og prøv
 
 Åpne Claude, lim inn teksten under, og trykk send:

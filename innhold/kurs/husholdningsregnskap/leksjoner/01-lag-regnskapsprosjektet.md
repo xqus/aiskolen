@@ -37,6 +37,8 @@ Menyene kan stå på engelsk.
 2. Lim inn instruksjonene under (i **Instructions** eller **Project instructions**). Endre kategoriene så de passer for dere.
 3. Start en samtale inne i prosjektet og sjekk at Claude har forstått.
 
+![Animasjon: Slik lager du prosjektet: trykk Projects i sidemenyen, så New project. Skriv navnet «Regnskap» og trykk Create project. Trykk Instructions, lim inn instruksjonene og trykk Save. Grensesnittet er forenklet.](/media/husholdningsregnskap/01-lag-regnskapsprosjektet/lag-prosjekt.gif)
+
 ## Kopier og prøv
 
 Lim inn dette som instruksjoner for prosjektet:

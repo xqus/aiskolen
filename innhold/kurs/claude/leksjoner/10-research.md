@@ -47,6 +47,8 @@ Research bruker også apper du har koblet til Claude (se leksjonen om koblinger)
 
 Research bruker mer av grensen din enn vanlige samtaler. Starter Research ikke, skriv «Bruk research-verktøyet til å …».
 
+![Animasjon: Slik starter du Research: trykk + nede til venstre i meldingsfeltet og velg Research. En blå markering i meldingsfeltet viser at det er på. Beskriv saken og send. Grensesnittet er forenklet.](/media/claude/10-research/start-research.gif)
+
 ## Kopier og prøv
 
 Slå på Research, lim inn teksten under, og trykk send:

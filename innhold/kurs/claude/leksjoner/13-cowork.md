@@ -52,6 +52,8 @@ Menyene kan stå på engelsk.
 
 Claude spør alltid om lov før filer slettes i en tilkoblet mappe. Ta likevel sikkerhetskopi av det som er viktig.
 
+![Animasjon: Slik starter du Cowork: velg Cowork nede i meldingsfeltet, beskriv resultatet du vil ha, og velg Manually approve, så Claude spør før hver handling. Grensesnittet er forenklet.](/media/claude/13-cowork/start-cowork.gif)
+
 ## Kopier og prøv
 
 Lag en mappe med noen kvitteringer eller PDF-er, og koble den til i PC-appen. Velg Cowork, lim inn teksten under, og trykk send:

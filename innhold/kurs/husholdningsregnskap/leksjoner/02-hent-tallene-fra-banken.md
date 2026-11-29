@@ -39,6 +39,8 @@ Men filen inneholder ofte mer enn du trenger: kontonummer, navn på folk du har 
 
 Ikke legg månedsfilen under **Files** i selve prosjektet. Der hører det faste hjemme. Last den opp i samtalen for måneden, så holder du månedene fra hverandre.
 
+![Animasjon: Slik laster du opp filen: inne i prosjektet «Regnskap» trykker du + nede til venstre i meldingsfeltet, velger Add files or photos, velger CSV-filen og trykker Open. Grensesnittet er forenklet.](/media/husholdningsregnskap/02-hent-tallene-fra-banken/last-opp.gif)
+
 ## Kopier og prøv
 
 Last opp filen i en ny samtale i prosjektet, og lim inn:

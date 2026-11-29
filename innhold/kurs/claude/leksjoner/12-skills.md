@@ -47,6 +47,8 @@ Menyene kan stå på engelsk. Bruk nett eller PC-appen.
 
 Installer bare skills fra folk og steder du stoler på. En skill kan inneholde kode, og en skill fra en ukjent kilde kan få Claude til å gjøre ting du ikke ville.
 
+![Animasjon: Slik laster du opp en skill: gå til Customize og Skills, trykk +, velg Create skill og så Upload a skill. Velg ZIP-filen, og skillen dukker opp i lista, slått på. Grensesnittet er forenklet.](/media/claude/12-skills/last-opp-skill.gif)
+
 ## Kopier og prøv
 
 Åpne Claude, lim inn teksten under, og trykk send. Bytt ut reglene med deres egne:

@@ -67,3 +67,17 @@ Illustrasjonene (hero, vanlig feil) til Claude-kurset lages av `claude-illustras
 ## Grunnkurset, leksjon 5–9 (trygg KI hjemme og på jobb)
 
 Illustrasjonene lages av `grunnkurs/lag-svg.py` (kjør `python3 media-kilder/grunnkurs/lag-svg.py` fra repo-roten). GIF-ene lages fra `grunnkurs-NN-kopier-og-prov.html` med `lag-gif.cjs`. Samtale-animasjonene i grunnkurset setter `plassholder: 'Skriv til KI-assistenten …'` siden kurset er verktøynøytralt.
+
+## Klikk-animasjoner («Slik gjør du det»)
+
+`ui-motor.js` tegner et forenklet Claude-grensesnitt (sidemeny, meldingsfelt, menyer) og viser med en peker og en gul ring hvor du skal trykke. Ingen logo, og brukeren heter Kari.
+
+- `ui-prosjekt.js`: felles oppskrift for «lag et prosjekt» (styres av `window.P = { navn, instruks }`).
+- `ui-oppskrifter.js`: de andre oppskriftene. HTML-filen setter `window.OPPSKRIFT = 'navn'`.
+- Et steg er `{ skjerm, pek: 'data-id', tekst }`, `{ skjerm, skriv: 'data-id', verdi, tekst }` eller `{ skjerm, tekst, hold, utenNummer: true }`.
+- Engelske knappenavn skal stemme med support.claude.com. Sjekk dem når Claude endrer grensesnittet.
+
+```bash
+node lag-gif.cjs ui-08-last-opp.html ../innhold/media/claude/08-filer-og-bilder/last-opp.gif
+find ../innhold/media -name '*.siste.png' -delete
+```

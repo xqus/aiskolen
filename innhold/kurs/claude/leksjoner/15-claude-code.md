@@ -51,6 +51,8 @@ Claude Code deler bruksgrensen med vanlige samtaler.
 4. **Godkjenn endringene.** Claude viser hva som skal skrives. Velg **Yes** for å godta én endring, **No** for å si nei og forklare hvorfor. **Yes, and don't ask again for edits** godtar alle filendringer resten av økten. Bruk den bare i en mappe der ingenting kan gå tapt.
 5. **Åpne resultatet.** Be Claude fortelle hvordan du ser nettsiden, for eksempel ved å åpne en fil i nettleseren.
 
+![Animasjon: Slik starter du: velg Code i PC-appen, trykk New session og velg mappa «hytta». Beskriv nettsiden og send. Claude viser endringen, og du trykker Yes for å godta den. Grensesnittet er forenklet.](/media/claude/15-claude-code/start-okt.gif)
+
 ## Kopier og prøv
 
 Lag en tom mappe som heter «hytta», og velg den i fanen Code. Lim inn teksten under, og trykk send:

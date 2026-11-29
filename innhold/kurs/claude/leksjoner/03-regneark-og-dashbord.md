@@ -48,6 +48,8 @@ To artifact-typer handler om **tall**:
 4. **Angre.** Når Claude er ferdig, vises et kort med det som er endret. Der kan du trykke **Undo**. Under **Version history** finner du eldre versjoner.
 5. **Last ned.** Velg Excel (.xlsx) eller CSV. PDF kommer senere.
 
+![Animasjon: Slik finner du det: trykk Artifacts i sidemenyen, velg Sheets, beskriv regnearket og trykk Create. Et husholdningsbudsjett med inntekt, husleie, mat og strøm dukker opp. Grensesnittet er forenklet.](/media/claude/03-regneark-og-dashbord/lag-regneark.gif)
+
 ## Kopier og prøv
 
 Åpne Claude, lim inn teksten under, og trykk send:

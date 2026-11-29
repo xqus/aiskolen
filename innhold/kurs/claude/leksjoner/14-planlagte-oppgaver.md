@@ -48,6 +48,8 @@ Menyene kan stå på engelsk.
 
 Vil du lage den selv, velg **Scheduled**, så **New task** og **Set up manually**. Der velger du navn, instruksjon, hvor ofte (hver time, daglig, ukentlig, hverdager eller bare manuelt) og hvor mye Claude skal spørre om lov.
 
+![Animasjon: Slik lager du en oppgave selv: trykk Scheduled i sidemenyen, så New task og Set up manually. Skriv navn og hva Claude skal gjøre, velg hvor ofte, og trykk Save. Oppgaven «Ukeoversikt» står nå i lista. Grensesnittet er forenklet.](/media/claude/14-planlagte-oppgaver/ny-oppgave.gif)
+
 ## Kopier og prøv
 
 Koble til kalenderen (se leksjon 11). Lim inn teksten under i en ny samtale, og trykk send:

@@ -51,6 +51,8 @@ Menyene kan stå på engelsk.
 
 Prosjekter har også sitt eget minne (mer om det i neste leksjon). Vil du holde et prosjekt helt adskilt fra resten, slå av **Use account memory** under **Memory** på prosjektsiden.
 
+![Animasjon: Slik lager du et prosjekt: trykk Projects i sidemenyen, så New project. Skriv navnet «Oppussing av bad» og trykk Create project. Trykk Instructions, lim inn instruksjonene og trykk Save. Filer legger du til under Files. Grensesnittet er forenklet.](/media/claude/06-prosjekter/lag-prosjekt.gif)
+
 ## Kopier og prøv
 
 Lag et prosjekt som heter «Oppussing av bad». Lim inn teksten under som instruksjoner for prosjektet:

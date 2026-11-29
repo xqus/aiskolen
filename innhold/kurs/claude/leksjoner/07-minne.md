@@ -47,6 +47,8 @@ Menyene kan stå på engelsk.
 
 Å slette en samtale sletter ikke det Claude har husket fra den. Slett minnet for seg.
 
+![Animasjon: Slik finner du minnet: trykk på navnet ditt nede til venstre, velg Settings og så Your Claude. Trykk Manage ved Your memory, og trykk Delete på et tema du vil at Claude skal glemme. Grensesnittet er forenklet.](/media/claude/07-minne/administrer-minnet.gif)
+
 ## Kopier og prøv
 
 Åpne Claude, lim inn teksten under, og trykk send:
