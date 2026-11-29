@@ -1,0 +1,694 @@
+{
+ "/media/deling/forside.png": {
+  "hash": "5a659f3a83d6",
+  "url": "https://kilappen.no/content/images/2026/11/forside-2.png"
+ },
+ "/media/deling/grunnkurs.png": {
+  "hash": "ccd08b33b07c",
+  "url": "https://kilappen.no/content/images/2026/11/grunnkurs-2.png"
+ },
+ "/media/deling/claude.png": {
+  "hash": "1c8bd0058ab9",
+  "url": "https://kilappen.no/content/images/2026/11/claude-2.png"
+ },
+ "/media/deling/husholdningsregnskap.png": {
+  "hash": "f6044213582c",
+  "url": "https://kilappen.no/content/images/2026/11/husholdningsregnskap-2.png"
+ },
+ "/media/deling/styrearbeid.png": {
+  "hash": "6b6fa1221910",
+  "url": "https://kilappen.no/content/images/2026/11/styrearbeid-2.png"
+ },
+ "/media/deling/hus-og-hjem.png": {
+  "hash": "8f8b37962efa",
+  "url": "https://kilappen.no/content/images/2026/11/hus-og-hjem-2.png"
+ },
+ "/media/deling/bilen.png": {
+  "hash": "3f1bda2df2f3",
+  "url": "https://kilappen.no/content/images/2026/11/bilen-2.png"
+ },
+ "/media/deling/sykkelen.png": {
+  "hash": "4a0e63d642e7",
+  "url": "https://kilappen.no/content/images/2026/11/sykkelen-2.png"
+ },
+ "/media/deling/hytta.png": {
+  "hash": "e6df11b0c7e5",
+  "url": "https://kilappen.no/content/images/2026/11/hytta-2.png"
+ },
+ "/media/deling/baten.png": {
+  "hash": "453222ef4f6c",
+  "url": "https://kilappen.no/content/images/2026/11/baten-2.png"
+ },
+ "/media/deling/leksehjelp.png": {
+  "hash": "db526149ef03",
+  "url": "https://kilappen.no/content/images/2026/11/leksehjelp-2.png"
+ },
+ "/media/deling/lag-et-spill.png": {
+  "hash": "56ac03c63076",
+  "url": "https://kilappen.no/content/images/2026/11/lag-et-spill-2.png"
+ },
+ "/media/deling/hagen.png": {
+  "hash": "501553220c80",
+  "url": "https://kilappen.no/content/images/2026/11/hagen-2.png"
+ },
+ "/media/deling/ukemeny.png": {
+  "hash": "9d11a8a62fc8",
+  "url": "https://kilappen.no/content/images/2026/11/ukemeny-2.png"
+ },
+ "/media/deling/ferieplanlegging.png": {
+  "hash": "cd2cc48f51eb",
+  "url": "https://kilappen.no/content/images/2026/11/ferieplanlegging-2.png"
+ },
+ "/media/deling/slektsforskning.png": {
+  "hash": "f94e91b517a4",
+  "url": "https://kilappen.no/content/images/2026/11/slektsforskning-2.png"
+ },
+ "/media/deling/strikking.png": {
+  "hash": "48da634498e7",
+  "url": "https://kilappen.no/content/images/2026/11/strikking-2.png"
+ },
+ "/media/workshops/husholdningsregnskap.svg": {
+  "hash": "246801630ff4",
+  "url": "https://kilappen.no/content/images/2026/11/husholdningsregnskap-2.svg"
+ },
+ "/media/workshops/styrearbeid.svg": {
+  "hash": "3c3210ca3dfc",
+  "url": "https://kilappen.no/content/images/2026/11/styrearbeid-2.svg"
+ },
+ "/media/workshops/hus-og-hjem.svg": {
+  "hash": "9c766a929812",
+  "url": "https://kilappen.no/content/images/2026/11/hus-og-hjem-2.svg"
+ },
+ "/media/workshops/bilen.svg": {
+  "hash": "8be1709d4d54",
+  "url": "https://kilappen.no/content/images/2026/11/bilen-2.svg"
+ },
+ "/media/workshops/sykkelen.svg": {
+  "hash": "49864f55f566",
+  "url": "https://kilappen.no/content/images/2026/11/sykkelen-2.svg"
+ },
+ "/media/workshops/hytta.svg": {
+  "hash": "aa06f49837b1",
+  "url": "https://kilappen.no/content/images/2026/11/hytta-2.svg"
+ },
+ "/media/workshops/baten.svg": {
+  "hash": "f01962649f30",
+  "url": "https://kilappen.no/content/images/2026/11/baten-2.svg"
+ },
+ "/media/workshops/leksehjelp.svg": {
+  "hash": "18f58c7c288e",
+  "url": "https://kilappen.no/content/images/2026/11/leksehjelp-2.svg"
+ },
+ "/media/workshops/lag-et-spill.svg": {
+  "hash": "4aa54405abaf",
+  "url": "https://kilappen.no/content/images/2026/11/lag-et-spill-2.svg"
+ },
+ "/media/workshops/hagen.svg": {
+  "hash": "beeb38115ed7",
+  "url": "https://kilappen.no/content/images/2026/11/hagen-2.svg"
+ },
+ "/media/workshops/ukemeny.svg": {
+  "hash": "f34b65cd24d2",
+  "url": "https://kilappen.no/content/images/2026/11/ukemeny-2.svg"
+ },
+ "/media/workshops/ferieplanlegging.svg": {
+  "hash": "f5f89f4844ee",
+  "url": "https://kilappen.no/content/images/2026/11/ferieplanlegging-2.svg"
+ },
+ "/media/workshops/slektsforskning.svg": {
+  "hash": "7277ec5908a5",
+  "url": "https://kilappen.no/content/images/2026/11/slektsforskning-2.svg"
+ },
+ "/media/workshops/strikking.svg": {
+  "hash": "4394c280326e",
+  "url": "https://kilappen.no/content/images/2026/11/strikking-2.svg"
+ },
+ "/media/grunnkurs/01-hva-er-ki/hero.svg": {
+  "hash": "7243996479fc",
+  "url": "https://kilappen.no/content/images/2026/11/hero-32.svg"
+ },
+ "/media/grunnkurs/01-hva-er-ki/godt-til-og-pa-vakt.gif": {
+  "hash": "f5db778a744d",
+  "url": "https://kilappen.no/content/files/2026/11/godt-til-og-pa-vakt-1.gif"
+ },
+ "/media/grunnkurs/01-hva-er-ki/enheter.svg": {
+  "hash": "0572de6fa3d4",
+  "url": "https://kilappen.no/content/images/2026/11/enheter-2.svg"
+ },
+ "/media/grunnkurs/01-hva-er-ki/kopier-og-prov.gif": {
+  "hash": "d9d9f1c68956",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-30.gif"
+ },
+ "/media/grunnkurs/01-hva-er-ki/sjekk-fakta.svg": {
+  "hash": "76a261dedd7f",
+  "url": "https://kilappen.no/content/images/2026/11/sjekk-fakta-2.svg"
+ },
+ "/media/deling/grunnkurs/01-hva-er-ki.png": {
+  "hash": "600d34fb6769",
+  "url": "https://kilappen.no/content/images/2026/11/01-hva-er-ki-2.png"
+ },
+ "/media/grunnkurs/02-din-forste-samtale/hero.svg": {
+  "hash": "f6bd936f1278",
+  "url": "https://kilappen.no/content/images/2026/11/hero-33.svg"
+ },
+ "/media/grunnkurs/02-din-forste-samtale/prompt-oppskrift.gif": {
+  "hash": "4410993c4505",
+  "url": "https://kilappen.no/content/files/2026/11/prompt-oppskrift-1.gif"
+ },
+ "/media/grunnkurs/02-din-forste-samtale/kopier-og-prov.gif": {
+  "hash": "dd5073fe41a6",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-31.gif"
+ },
+ "/media/grunnkurs/02-din-forste-samtale/vanlig-feil.svg": {
+  "hash": "536703679dc6",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-23.svg"
+ },
+ "/media/deling/grunnkurs/02-din-forste-samtale.png": {
+  "hash": "46a5db729491",
+  "url": "https://kilappen.no/content/images/2026/11/02-din-forste-samtale-1.png"
+ },
+ "/media/grunnkurs/03-hverdagsbruk/hero.svg": {
+  "hash": "447658ff8317",
+  "url": "https://kilappen.no/content/images/2026/11/hero-34.svg"
+ },
+ "/media/grunnkurs/03-hverdagsbruk/tre-oppgaver.gif": {
+  "hash": "88c1838c75cd",
+  "url": "https://kilappen.no/content/files/2026/11/tre-oppgaver-1.gif"
+ },
+ "/media/grunnkurs/03-hverdagsbruk/kopier-og-prov.gif": {
+  "hash": "a0c2d7c933b8",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-32.gif"
+ },
+ "/media/grunnkurs/03-hverdagsbruk/vanlig-feil.svg": {
+  "hash": "ae7ab847bb98",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-24.svg"
+ },
+ "/media/deling/grunnkurs/03-hverdagsbruk.png": {
+  "hash": "05ea7243532d",
+  "url": "https://kilappen.no/content/images/2026/11/03-hverdagsbruk-1.png"
+ },
+ "/media/grunnkurs/04-trygg-bruk/hero.svg": {
+  "hash": "acf516a7dc17",
+  "url": "https://kilappen.no/content/images/2026/11/hero-35.svg"
+ },
+ "/media/grunnkurs/04-trygg-bruk/innstillinger.gif": {
+  "hash": "cf4d6a38b0e2",
+  "url": "https://kilappen.no/content/files/2026/11/innstillinger-1.gif"
+ },
+ "/media/grunnkurs/04-trygg-bruk/kopier-og-prov.gif": {
+  "hash": "91cda46b23f4",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-33.gif"
+ },
+ "/media/grunnkurs/04-trygg-bruk/vanlig-feil.svg": {
+  "hash": "6edf833f6bf3",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-25.svg"
+ },
+ "/media/deling/grunnkurs/04-trygg-bruk.png": {
+  "hash": "7426548ec5ba",
+  "url": "https://kilappen.no/content/images/2026/11/04-trygg-bruk-1.png"
+ },
+ "/media/grunnkurs/05-hva-skjer-med-dataene/hero.svg": {
+  "hash": "d9c07d2c933e",
+  "url": "https://kilappen.no/content/images/2026/11/hero-36.svg"
+ },
+ "/media/grunnkurs/05-hva-skjer-med-dataene/tre-veier.svg": {
+  "hash": "62236b760270",
+  "url": "https://kilappen.no/content/images/2026/11/tre-veier-1.svg"
+ },
+ "/media/grunnkurs/05-hva-skjer-med-dataene/kopier-og-prov.gif": {
+  "hash": "9fec8735c3e2",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-34.gif"
+ },
+ "/media/grunnkurs/05-hva-skjer-med-dataene/vanlig-feil.svg": {
+  "hash": "25db96c10809",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-26.svg"
+ },
+ "/media/deling/grunnkurs/05-hva-skjer-med-dataene.png": {
+  "hash": "ac6ea3ba8037",
+  "url": "https://kilappen.no/content/images/2026/11/05-hva-skjer-med-dataene-1.png"
+ },
+ "/media/grunnkurs/06-personvern-og-gdpr/hero.svg": {
+  "hash": "7c0fdb478214",
+  "url": "https://kilappen.no/content/images/2026/11/hero-37.svg"
+ },
+ "/media/grunnkurs/06-personvern-og-gdpr/kopier-og-prov.gif": {
+  "hash": "bc2adb890fe0",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-35.gif"
+ },
+ "/media/grunnkurs/06-personvern-og-gdpr/vanlig-feil.svg": {
+  "hash": "cf1ebf8a67bd",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-27.svg"
+ },
+ "/media/deling/grunnkurs/06-personvern-og-gdpr.png": {
+  "hash": "86d9106ac339",
+  "url": "https://kilappen.no/content/images/2026/11/06-personvern-og-gdpr-1.png"
+ },
+ "/media/grunnkurs/07-privat-eller-jobbkonto/hero.svg": {
+  "hash": "fdbf9a5d57fc",
+  "url": "https://kilappen.no/content/images/2026/11/hero-38.svg"
+ },
+ "/media/grunnkurs/07-privat-eller-jobbkonto/kopier-og-prov.gif": {
+  "hash": "d718c16188ab",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-36.gif"
+ },
+ "/media/grunnkurs/07-privat-eller-jobbkonto/vanlig-feil.svg": {
+  "hash": "ee074ae864f3",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-28.svg"
+ },
+ "/media/deling/grunnkurs/07-privat-eller-jobbkonto.png": {
+  "hash": "3018b6d418f1",
+  "url": "https://kilappen.no/content/images/2026/11/07-privat-eller-jobbkonto-1.png"
+ },
+ "/media/grunnkurs/08-ikke-lim-inn-pa-jobb/hero.svg": {
+  "hash": "f62a02b1b182",
+  "url": "https://kilappen.no/content/images/2026/11/hero-39.svg"
+ },
+ "/media/grunnkurs/08-ikke-lim-inn-pa-jobb/trafikklys.svg": {
+  "hash": "2b29cebbf0f0",
+  "url": "https://kilappen.no/content/images/2026/11/trafikklys-1.svg"
+ },
+ "/media/grunnkurs/08-ikke-lim-inn-pa-jobb/kopier-og-prov.gif": {
+  "hash": "29fd281e9586",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-37.gif"
+ },
+ "/media/grunnkurs/08-ikke-lim-inn-pa-jobb/vanlig-feil.svg": {
+  "hash": "dd10ea45b58f",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-29.svg"
+ },
+ "/media/deling/grunnkurs/08-ikke-lim-inn-pa-jobb.png": {
+  "hash": "0e3e3ed725e9",
+  "url": "https://kilappen.no/content/images/2026/11/08-ikke-lim-inn-pa-jobb-1.png"
+ },
+ "/media/grunnkurs/09-ki-svindel/hero.svg": {
+  "hash": "19b03b89a9ad",
+  "url": "https://kilappen.no/content/images/2026/11/hero-40.svg"
+ },
+ "/media/grunnkurs/09-ki-svindel/tre-vaner.svg": {
+  "hash": "9a26b6b7e32c",
+  "url": "https://kilappen.no/content/images/2026/11/tre-vaner-1.svg"
+ },
+ "/media/grunnkurs/09-ki-svindel/kopier-og-prov.gif": {
+  "hash": "d8b57fcb2a3f",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-38.gif"
+ },
+ "/media/grunnkurs/09-ki-svindel/vanlig-feil.svg": {
+  "hash": "70efed13aa3c",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-30.svg"
+ },
+ "/media/deling/grunnkurs/09-ki-svindel.png": {
+  "hash": "cfd9e1fad559",
+  "url": "https://kilappen.no/content/images/2026/11/09-ki-svindel-1.png"
+ },
+ "/media/claude/01-artifacts/hero.svg": {
+  "hash": "f6f42c39fdc0",
+  "url": "https://kilappen.no/content/images/2026/11/hero-41.svg"
+ },
+ "/media/claude/01-artifacts/typer.svg": {
+  "hash": "8b3152202a31",
+  "url": "https://kilappen.no/content/images/2026/11/typer-1.svg"
+ },
+ "/media/claude/01-artifacts/kopier-og-prov.gif": {
+  "hash": "7e9807c98982",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-39.gif"
+ },
+ "/media/claude/01-artifacts/vanlig-feil.svg": {
+  "hash": "74f9a3b86e24",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-31.svg"
+ },
+ "/media/deling/claude/01-artifacts.png": {
+  "hash": "6664fb7a8ea8",
+  "url": "https://kilappen.no/content/images/2026/11/01-artifacts-1.png"
+ },
+ "/media/claude/02-presentasjoner-og-design/hero.svg": {
+  "hash": "08f8902ce3aa",
+  "url": "https://kilappen.no/content/images/2026/11/hero-42.svg"
+ },
+ "/media/claude/02-presentasjoner-og-design/kopier-og-prov.gif": {
+  "hash": "168caf11b89b",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-40.gif"
+ },
+ "/media/claude/02-presentasjoner-og-design/vanlig-feil.svg": {
+  "hash": "d425553f438b",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-32.svg"
+ },
+ "/media/deling/claude/02-presentasjoner-og-design.png": {
+  "hash": "eaedc769434d",
+  "url": "https://kilappen.no/content/images/2026/11/02-presentasjoner-og-design-1.png"
+ },
+ "/media/claude/03-regneark-og-dashbord/hero.svg": {
+  "hash": "7a4b5b3bb4fd",
+  "url": "https://kilappen.no/content/images/2026/11/hero-43.svg"
+ },
+ "/media/claude/03-regneark-og-dashbord/kopier-og-prov.gif": {
+  "hash": "f4a9bbba3c95",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-41.gif"
+ },
+ "/media/claude/03-regneark-og-dashbord/vanlig-feil.svg": {
+  "hash": "2bd706579772",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-33.svg"
+ },
+ "/media/deling/claude/03-regneark-og-dashbord.png": {
+  "hash": "f34b92e6970b",
+  "url": "https://kilappen.no/content/images/2026/11/03-regneark-og-dashbord-1.png"
+ },
+ "/media/claude/04-sma-verktoy/hero.svg": {
+  "hash": "69be7e930ae5",
+  "url": "https://kilappen.no/content/images/2026/11/hero-44.svg"
+ },
+ "/media/claude/04-sma-verktoy/kopier-og-prov.gif": {
+  "hash": "2b701e375b94",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-42.gif"
+ },
+ "/media/claude/04-sma-verktoy/vanlig-feil.svg": {
+  "hash": "3ffbcfbca223",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-34.svg"
+ },
+ "/media/deling/claude/04-sma-verktoy.png": {
+  "hash": "8d201a56c4a8",
+  "url": "https://kilappen.no/content/images/2026/11/04-sma-verktoy-1.png"
+ },
+ "/media/claude/05-dele-artifacts/hero.svg": {
+  "hash": "4a9fa6275377",
+  "url": "https://kilappen.no/content/images/2026/11/hero-45.svg"
+ },
+ "/media/claude/05-dele-artifacts/deling.gif": {
+  "hash": "5b8f42701629",
+  "url": "https://kilappen.no/content/files/2026/11/deling-1.gif"
+ },
+ "/media/claude/05-dele-artifacts/kopier-og-prov.gif": {
+  "hash": "ee69621372f0",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-43.gif"
+ },
+ "/media/claude/05-dele-artifacts/vanlig-feil.svg": {
+  "hash": "ce405ca0ad29",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-35.svg"
+ },
+ "/media/deling/claude/05-dele-artifacts.png": {
+  "hash": "60d00a3ebb29",
+  "url": "https://kilappen.no/content/images/2026/11/05-dele-artifacts-1.png"
+ },
+ "/media/claude/06-prosjekter/hero.svg": {
+  "hash": "1865ff2c1038",
+  "url": "https://kilappen.no/content/images/2026/11/hero-46.svg"
+ },
+ "/media/claude/06-prosjekter/kopier-og-prov.gif": {
+  "hash": "acf7119450bc",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-44.gif"
+ },
+ "/media/claude/06-prosjekter/vanlig-feil.svg": {
+  "hash": "fe288f68e16d",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-36.svg"
+ },
+ "/media/deling/claude/06-prosjekter.png": {
+  "hash": "35b9cf121af2",
+  "url": "https://kilappen.no/content/images/2026/11/06-prosjekter-1.png"
+ },
+ "/media/claude/07-minne/hero.svg": {
+  "hash": "3228e776b65d",
+  "url": "https://kilappen.no/content/images/2026/11/hero-47.svg"
+ },
+ "/media/claude/07-minne/kopier-og-prov.gif": {
+  "hash": "e97320f046c8",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-45.gif"
+ },
+ "/media/claude/07-minne/vanlig-feil.svg": {
+  "hash": "951ef26603ff",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-37.svg"
+ },
+ "/media/deling/claude/07-minne.png": {
+  "hash": "c389a6b23dad",
+  "url": "https://kilappen.no/content/images/2026/11/07-minne-1.png"
+ },
+ "/media/claude/08-filer-og-bilder/hero.svg": {
+  "hash": "5e6501c5df27",
+  "url": "https://kilappen.no/content/images/2026/11/hero-48.svg"
+ },
+ "/media/claude/08-filer-og-bilder/kopier-og-prov.gif": {
+  "hash": "c8d02fdfbc6b",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-46.gif"
+ },
+ "/media/claude/08-filer-og-bilder/vanlig-feil.svg": {
+  "hash": "edc9d466aac9",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-38.svg"
+ },
+ "/media/deling/claude/08-filer-og-bilder.png": {
+  "hash": "4c838f2bfe42",
+  "url": "https://kilappen.no/content/images/2026/11/08-filer-og-bilder-1.png"
+ },
+ "/media/claude/09-nettsok/hero.svg": {
+  "hash": "4d894d39261d",
+  "url": "https://kilappen.no/content/images/2026/11/hero-49.svg"
+ },
+ "/media/claude/09-nettsok/kopier-og-prov.gif": {
+  "hash": "795dfe187a4c",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-47.gif"
+ },
+ "/media/claude/09-nettsok/vanlig-feil.svg": {
+  "hash": "d6f77c1bb50d",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-39.svg"
+ },
+ "/media/deling/claude/09-nettsok.png": {
+  "hash": "0a079369e232",
+  "url": "https://kilappen.no/content/images/2026/11/09-nettsok-1.png"
+ },
+ "/media/claude/10-research/hero.svg": {
+  "hash": "e08dcffcb2fd",
+  "url": "https://kilappen.no/content/images/2026/11/hero-50.svg"
+ },
+ "/media/claude/10-research/kopier-og-prov.gif": {
+  "hash": "5e695905a928",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-48.gif"
+ },
+ "/media/claude/10-research/vanlig-feil.svg": {
+  "hash": "db8aaa9f109c",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-40.svg"
+ },
+ "/media/deling/claude/10-research.png": {
+  "hash": "f60cf2be1e11",
+  "url": "https://kilappen.no/content/images/2026/11/10-research-1.png"
+ },
+ "/media/claude/11-koblinger/hero.svg": {
+  "hash": "e794bc45edc4",
+  "url": "https://kilappen.no/content/images/2026/11/hero-51.svg"
+ },
+ "/media/claude/11-koblinger/kopier-og-prov.gif": {
+  "hash": "622ec618ff94",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-49.gif"
+ },
+ "/media/claude/11-koblinger/vanlig-feil.svg": {
+  "hash": "57c96af1e199",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-41.svg"
+ },
+ "/media/deling/claude/11-koblinger.png": {
+  "hash": "e0fea794e91e",
+  "url": "https://kilappen.no/content/images/2026/11/11-koblinger-1.png"
+ },
+ "/media/claude/12-skills/hero.svg": {
+  "hash": "ff048867a6c2",
+  "url": "https://kilappen.no/content/images/2026/11/hero-52.svg"
+ },
+ "/media/claude/12-skills/kopier-og-prov.gif": {
+  "hash": "4e61c0660338",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-50.gif"
+ },
+ "/media/claude/12-skills/vanlig-feil.svg": {
+  "hash": "ee6c85fde88c",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-42.svg"
+ },
+ "/media/deling/claude/12-skills.png": {
+  "hash": "f744393fd9c1",
+  "url": "https://kilappen.no/content/images/2026/11/12-skills-1.png"
+ },
+ "/media/claude/13-cowork/hero.svg": {
+  "hash": "651f57cc652b",
+  "url": "https://kilappen.no/content/images/2026/11/hero-53.svg"
+ },
+ "/media/claude/13-cowork/kopier-og-prov.gif": {
+  "hash": "73de0ef96617",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-51.gif"
+ },
+ "/media/claude/13-cowork/vanlig-feil.svg": {
+  "hash": "f1b2b89aebb2",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-43.svg"
+ },
+ "/media/deling/claude/13-cowork.png": {
+  "hash": "a464d80b489a",
+  "url": "https://kilappen.no/content/images/2026/11/13-cowork-1.png"
+ },
+ "/media/claude/14-planlagte-oppgaver/hero.svg": {
+  "hash": "fe2e208622e2",
+  "url": "https://kilappen.no/content/images/2026/11/hero-54.svg"
+ },
+ "/media/claude/14-planlagte-oppgaver/kopier-og-prov.gif": {
+  "hash": "c5c6e76d9e7e",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-52.gif"
+ },
+ "/media/claude/14-planlagte-oppgaver/vanlig-feil.svg": {
+  "hash": "1fd6675638af",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-44.svg"
+ },
+ "/media/deling/claude/14-planlagte-oppgaver.png": {
+  "hash": "090a9b0ad517",
+  "url": "https://kilappen.no/content/images/2026/11/14-planlagte-oppgaver-1.png"
+ },
+ "/media/claude/15-claude-code/hero.svg": {
+  "hash": "f185eec14877",
+  "url": "https://kilappen.no/content/images/2026/11/hero-55.svg"
+ },
+ "/media/claude/15-claude-code/kopier-og-prov.gif": {
+  "hash": "43772544e518",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-53.gif"
+ },
+ "/media/claude/15-claude-code/vanlig-feil.svg": {
+  "hash": "1061662422fd",
+  "url": "https://kilappen.no/content/images/2026/11/vanlig-feil-45.svg"
+ },
+ "/media/deling/claude/15-claude-code.png": {
+  "hash": "cf9eeea9c83a",
+  "url": "https://kilappen.no/content/images/2026/11/15-claude-code-1.png"
+ },
+ "/media/husholdningsregnskap/01-lag-regnskapsprosjektet/hero.svg": {
+  "hash": "feaf66d878cc",
+  "url": "https://kilappen.no/content/images/2026/11/hero-56.svg"
+ },
+ "/media/husholdningsregnskap/01-lag-regnskapsprosjektet/kopier-og-prov.gif": {
+  "hash": "636ea01d5e44",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-54.gif"
+ },
+ "/media/deling/husholdningsregnskap/01-lag-regnskapsprosjektet.png": {
+  "hash": "8e7488eab5e9",
+  "url": "https://kilappen.no/content/images/2026/11/01-lag-regnskapsprosjektet-1.png"
+ },
+ "/media/husholdningsregnskap/02-hent-tallene-fra-banken/hero.svg": {
+  "hash": "f1f2d18b76f7",
+  "url": "https://kilappen.no/content/images/2026/11/hero-57.svg"
+ },
+ "/media/husholdningsregnskap/02-hent-tallene-fra-banken/kopier-og-prov.gif": {
+  "hash": "7c65c8fe6a48",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-55.gif"
+ },
+ "/media/deling/husholdningsregnskap/02-hent-tallene-fra-banken.png": {
+  "hash": "fa44a13c7054",
+  "url": "https://kilappen.no/content/images/2026/11/02-hent-tallene-fra-banken-1.png"
+ },
+ "/media/husholdningsregnskap/03-sorter-utgiftene/hero.svg": {
+  "hash": "d6cefd17f405",
+  "url": "https://kilappen.no/content/images/2026/11/hero-58.svg"
+ },
+ "/media/husholdningsregnskap/03-sorter-utgiftene/kopier-og-prov.gif": {
+  "hash": "1f2fbe0ea573",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-56.gif"
+ },
+ "/media/deling/husholdningsregnskap/03-sorter-utgiftene.png": {
+  "hash": "6e038483fea8",
+  "url": "https://kilappen.no/content/images/2026/11/03-sorter-utgiftene-1.png"
+ },
+ "/media/husholdningsregnskap/04-lag-manedsoversikten/hero.svg": {
+  "hash": "a45bfccee3f0",
+  "url": "https://kilappen.no/content/images/2026/11/hero-59.svg"
+ },
+ "/media/husholdningsregnskap/04-lag-manedsoversikten/kopier-og-prov.gif": {
+  "hash": "288322120d32",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-57.gif"
+ },
+ "/media/deling/husholdningsregnskap/04-lag-manedsoversikten.png": {
+  "hash": "1a540e88c622",
+  "url": "https://kilappen.no/content/images/2026/11/04-lag-manedsoversikten-1.png"
+ },
+ "/media/husholdningsregnskap/05-finn-sparetipsene/hero.svg": {
+  "hash": "24729d20183a",
+  "url": "https://kilappen.no/content/images/2026/11/hero-60.svg"
+ },
+ "/media/husholdningsregnskap/05-finn-sparetipsene/kopier-og-prov.gif": {
+  "hash": "8c628c6e6711",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-58.gif"
+ },
+ "/media/deling/husholdningsregnskap/05-finn-sparetipsene.png": {
+  "hash": "8f7ea0931c4f",
+  "url": "https://kilappen.no/content/images/2026/11/05-finn-sparetipsene-1.png"
+ },
+ "/media/husholdningsregnskap/06-fast-manedsrutine/hero.svg": {
+  "hash": "548a229cdca4",
+  "url": "https://kilappen.no/content/images/2026/11/hero-61.svg"
+ },
+ "/media/husholdningsregnskap/06-fast-manedsrutine/kopier-og-prov.gif": {
+  "hash": "4ff4bf8f549f",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-59.gif"
+ },
+ "/media/deling/husholdningsregnskap/06-fast-manedsrutine.png": {
+  "hash": "1d76f52392e2",
+  "url": "https://kilappen.no/content/images/2026/11/06-fast-manedsrutine-1.png"
+ },
+ "/media/deling/blogg/2026-11-29-ki-merking-fra-2-desember.png": {
+  "hash": "8862ecad94f2",
+  "url": "https://kilappen.no/content/images/2026/11/2026-11-29-ki-merking-fra-2-desember-1.png"
+ },
+ "/media/blogg/2026-11-29-ki-merking-fra-2-desember/illustrasjon.svg": {
+  "hash": "0448a6904df1",
+  "url": "https://kilappen.no/content/images/2026/11/illustrasjon-1.svg"
+ },
+ "/media/claude/01-artifacts/lag-dokument.gif": {
+  "hash": "924ba61d6ee6",
+  "url": "https://kilappen.no/content/files/2026/11/lag-dokument.gif"
+ },
+ "/media/claude/02-presentasjoner-og-design/eksporter.gif": {
+  "hash": "b1deb17b52e5",
+  "url": "https://kilappen.no/content/files/2026/11/eksporter.gif"
+ },
+ "/media/claude/03-regneark-og-dashbord/lag-regneark.gif": {
+  "hash": "3ab4c55e3cff",
+  "url": "https://kilappen.no/content/files/2026/11/lag-regneark.gif"
+ },
+ "/media/claude/06-prosjekter/lag-prosjekt.gif": {
+  "hash": "3aa8bfd0dd9d",
+  "url": "https://kilappen.no/content/files/2026/11/lag-prosjekt.gif"
+ },
+ "/media/claude/07-minne/administrer-minnet.gif": {
+  "hash": "f2d0670893f9",
+  "url": "https://kilappen.no/content/files/2026/11/administrer-minnet.gif"
+ },
+ "/media/claude/08-filer-og-bilder/last-opp.gif": {
+  "hash": "c70926fb8724",
+  "url": "https://kilappen.no/content/files/2026/11/last-opp.gif"
+ },
+ "/media/claude/09-nettsok/sla-pa-nettsok.gif": {
+  "hash": "56c0fb6b4118",
+  "url": "https://kilappen.no/content/files/2026/11/sla-pa-nettsok.gif"
+ },
+ "/media/claude/10-research/start-research.gif": {
+  "hash": "b237fc6f4c4c",
+  "url": "https://kilappen.no/content/files/2026/11/start-research.gif"
+ },
+ "/media/claude/11-koblinger/koble-til.gif": {
+  "hash": "e62bc754c3af",
+  "url": "https://kilappen.no/content/files/2026/11/koble-til.gif"
+ },
+ "/media/claude/11-koblinger/sla-pa-kobling.gif": {
+  "hash": "55e97b1477ef",
+  "url": "https://kilappen.no/content/files/2026/11/sla-pa-kobling.gif"
+ },
+ "/media/claude/12-skills/last-opp-skill.gif": {
+  "hash": "27fa3046bdbb",
+  "url": "https://kilappen.no/content/files/2026/11/last-opp-skill.gif"
+ },
+ "/media/claude/13-cowork/start-cowork.gif": {
+  "hash": "81c20dab352b",
+  "url": "https://kilappen.no/content/files/2026/11/start-cowork.gif"
+ },
+ "/media/claude/14-planlagte-oppgaver/ny-oppgave.gif": {
+  "hash": "1801a701a493",
+  "url": "https://kilappen.no/content/files/2026/11/ny-oppgave.gif"
+ },
+ "/media/claude/15-claude-code/start-okt.gif": {
+  "hash": "0907339e7920",
+  "url": "https://kilappen.no/content/files/2026/11/start-okt.gif"
+ },
+ "/media/husholdningsregnskap/01-lag-regnskapsprosjektet/lag-prosjekt.gif": {
+  "hash": "d5acf2d34b06",
+  "url": "https://kilappen.no/content/files/2026/11/lag-prosjekt-1.gif"
+ },
+ "/media/husholdningsregnskap/02-hent-tallene-fra-banken/last-opp.gif": {
+  "hash": "85558e699828",
+  "url": "https://kilappen.no/content/files/2026/11/last-opp-1.gif"
+ }
+}

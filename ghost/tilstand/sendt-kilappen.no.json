@@ -1,0 +1,134 @@
+{
+ "tags/hash-leksjon": "a6b401a46a1f23372be3",
+ "tags/hash-steg": "aa1956692f321f2ec415",
+ "tags/hash-kurs": "5b143d2bb6bf77fe2618",
+ "tags/hash-workshop": "8232607292796cff1233",
+ "tags/hash-under-arbeid": "c627ee66cea7a324e790",
+ "tags/grunnkurs": "ceb158ee55819330cdaf",
+ "tags/grunnkurs-niva-1": "a6adc791f4223247dc1d",
+ "tags/grunnkurs-niva-2": "4eceb050c3b804f143c3",
+ "tags/claude": "8569be818ffa3b9e13d7",
+ "tags/claude-niva-1": "e5f03974210d9d18c2f5",
+ "tags/claude-niva-2": "bc338db475b3739cb4e3",
+ "tags/claude-niva-3": "f376b876fc84cfbeecb4",
+ "tags/claude-niva-4": "5c74a40d03ee4743d5a7",
+ "tags/husholdningsregnskap": "1779a22e5e5a2da55e42",
+ "tags/styrearbeid": "eb3245260fabce97e32d",
+ "tags/hus-og-hjem": "2f179ee468ac14ec7913",
+ "tags/bilen": "46088449fd171097dcd5",
+ "tags/sykkelen": "94fd4ba39b889a2e0026",
+ "tags/hytta": "73edac9e7df3d468c5be",
+ "tags/baten": "29d60a8b04379cc9bd46",
+ "tags/leksehjelp": "38079d44c51e08b5f7e8",
+ "tags/lag-et-spill": "a0c125bec8a735950162",
+ "tags/hagen": "88e1032b7e690fb30355",
+ "tags/ukemeny": "56ddc348adf29953f2f1",
+ "tags/ferieplanlegging": "6b959bbe908fbd23f7ca",
+ "tags/slektsforskning": "1d6633e9ec30f8c56406",
+ "tags/strikking": "0c6d5ddfd3f85af0239b",
+ "pages/grunnkurs": "9299908e053b1e9ae082",
+ "pages/claude": "99b69a9f7e15ae8afc52",
+ "pages/husholdningsregnskap": "c97dc1e308e564ef2b22",
+ "pages/styrearbeid": "ea1bbf93bf6d3e7fdd6e",
+ "pages/hus-og-hjem": "f2983c99a0411be432c4",
+ "pages/bilen": "449bc083e1fffd343a48",
+ "pages/sykkelen": "b91e94db90d19f321c41",
+ "pages/hytta": "ed0a5514c05f7280a928",
+ "pages/baten": "bb723646464cde6bf533",
+ "pages/leksehjelp": "a1d83d2bfc2c8bdbfee3",
+ "pages/lag-et-spill": "d8763217a0b02bfaec0e",
+ "pages/hagen": "ff0816601c1a15046598",
+ "pages/ukemeny": "7be2ce528fb84e1b6f6c",
+ "pages/ferieplanlegging": "2c364d6e50f2a106d93a",
+ "pages/slektsforskning": "ab4612b4034f75482255",
+ "pages/strikking": "81c010e4d2cfa2b070e8",
+ "posts/01-hva-er-ki": "67c5fd2d4b2f21628d14",
+ "posts/02-din-forste-samtale": "ec722cd85924ed3b7542",
+ "posts/03-hverdagsbruk": "105ff0485ea709d30ef9",
+ "posts/04-trygg-bruk": "915629b4d73c653a4e7b",
+ "posts/05-hva-skjer-med-dataene": "385ac80e9866bf1e465c",
+ "posts/06-personvern-og-gdpr": "34003db9b4ac62a0f022",
+ "posts/07-privat-eller-jobbkonto": "fde4faf6d9b539da3fcc",
+ "posts/08-ikke-lim-inn-pa-jobb": "474adff37939ad834386",
+ "posts/09-ki-svindel": "1fbaf58d6083e46b3dbc",
+ "posts/01-artifacts": {
+  "a": "e03b8c772e86f787b4b0",
+  "u": "2026-11-29T11:44:46.000Z"
+ },
+ "posts/02-presentasjoner-og-design": {
+  "a": "63fb5a975f324e5525b2",
+  "u": "2026-11-29T11:44:51.000Z"
+ },
+ "posts/03-regneark-og-dashbord": {
+  "a": "33419d87ef9fb0a7c712",
+  "u": "2026-11-29T11:44:56.000Z"
+ },
+ "posts/04-sma-verktoy": "d3afd70e9dbc13faa661",
+ "posts/05-dele-artifacts": "007ab009716cf8b9fac0",
+ "posts/06-prosjekter": {
+  "a": "ab08a28a30a37f875ce6",
+  "u": "2026-11-29T11:45:01.000Z"
+ },
+ "posts/07-minne": {
+  "a": "3eed0503a63711f723df",
+  "u": "2026-11-29T11:45:06.000Z"
+ },
+ "posts/08-filer-og-bilder": {
+  "a": "fc7e206a304d4d4cc75c",
+  "u": "2026-11-29T11:45:11.000Z"
+ },
+ "posts/09-nettsok": {
+  "a": "9ac179ff1dedcc57d409",
+  "u": "2026-11-29T11:45:15.000Z"
+ },
+ "posts/10-research": {
+  "a": "6154db79d00e6e7ef6eb",
+  "u": "2026-11-29T11:45:20.000Z"
+ },
+ "posts/11-koblinger": {
+  "a": "64b6c63b42e298751e36",
+  "u": "2026-11-29T11:45:27.000Z"
+ },
+ "posts/12-skills": {
+  "a": "c01602af510c67a78388",
+  "u": "2026-11-29T11:45:32.000Z"
+ },
+ "posts/13-cowork": {
+  "a": "0c965dec900f86eac409",
+  "u": "2026-11-29T11:45:37.000Z"
+ },
+ "posts/14-planlagte-oppgaver": {
+  "a": "af8051cfd03ad4b587cd",
+  "u": "2026-11-29T11:45:42.000Z"
+ },
+ "posts/15-claude-code": {
+  "a": "254bc24524d1d7847029",
+  "u": "2026-11-29T11:45:47.000Z"
+ },
+ "posts/01-lag-regnskapsprosjektet": {
+  "a": "5dee3c302c4e0eb2d9cc",
+  "u": "2026-11-29T11:45:52.000Z"
+ },
+ "posts/02-hent-tallene-fra-banken": {
+  "a": "fea8ad101debc28a948a",
+  "u": "2026-11-29T11:45:57.000Z"
+ },
+ "posts/03-sorter-utgiftene": "4d0fda8205e9650fe1ed",
+ "posts/04-lag-manedsoversikten": "a3fc07719f4c17336985",
+ "posts/05-finn-sparetipsene": "6bf2bc951d89e44a9bad",
+ "posts/06-fast-manedsrutine": "27208627dd285639e2a6",
+ "pages/om": "1b72e464357cdf4315e2",
+ "posts/2026-11-29-ki-merking-fra-2-desember": "8d3e16de12b50e306c95",
+ "tema": {
+  "a": "2c2740701dd7103e7738"
+ },
+ "innstillinger": {
+  "a": "8f2b82795e474ffe47e5"
+ },
+ "ruter": {
+  "a": "5abffd2d541305b29650"
+ },
+ "omdirigeringer": {
+  "a": "0960ede3ba643c960461"
+ }
+}
