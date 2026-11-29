@@ -1,0 +1,62 @@
+// Liten klient for Ghost Admin-API. Ingen avhengigheter (Node 20+).
+// Nøkkelen (GHOST_ADMIN_API_KEY) lages i Ghost: Settings → Integrations → Add custom integration.
+// Den skal ALDRI committes. Legg den i miljøvariabler eller i ghost/.env (som er gitignored).
+import crypto from 'node:crypto';
+import fs from 'node:fs';
+import path from 'node:path';
+
+const b64url = (b) => Buffer.from(b).toString('base64').replace(/=+$/, '').replace(/\+/g, '-').replace(/\//g, '_');
+
+function token(key) {
+  const [id, secret] = key.split(':');
+  if (!id || !secret) throw new Error('GHOST_ADMIN_API_KEY skal se slik ut: 24-tegns-id:64-tegns-hemmelighet');
+  const now = Math.floor(Date.now() / 1000);
+  const head = b64url(JSON.stringify({ alg: 'HS256', typ: 'JWT', kid: id }));
+  const body = b64url(JSON.stringify({ iat: now, exp: now + 300, aud: '/admin/' }));
+  const sig = b64url(crypto.createHmac('sha256', Buffer.from(secret, 'hex')).update(`${head}.${body}`).digest());
+  return `${head}.${body}.${sig}`;
+}
+
+export function ghost({ url, key, versjon = 'v6.0' }) {
+  const base = url.replace(/\/$/, '') + '/ghost/api/admin';
+  async function kall(metode, sti, { json, form, query } = {}) {
+    const q = query ? '?' + new URLSearchParams(query) : '';
+    const headers = { Authorization: `Ghost ${token(key)}`, 'Accept-Version': versjon };
+    let body;
+    if (json) { headers['Content-Type'] = 'application/json'; body = JSON.stringify(json); }
+    if (form) body = form;
+    for (let forsok = 1; ; forsok++) {
+      const res = await fetch(base + sti + q, { method: metode, headers, body });
+      if (res.status === 429 && forsok < 5) { await new Promise((r) => setTimeout(r, 2000 * forsok)); continue; }
+      const tekst = await res.text();
+      if (!res.ok) {
+        const e = new Error(`${metode} ${sti} → ${res.status}: ${tekst.slice(0, 500)}`);
+        e.status = res.status;
+        throw e;
+      }
+      return tekst ? JSON.parse(tekst) : {};
+    }
+  }
+  return {
+    kall,
+    get: (sti, query) => kall('GET', sti, { query }),
+    post: (sti, json, query) => kall('POST', sti, { json, query }),
+    put: (sti, json, query) => kall('PUT', sti, { json, query }),
+    async lastOpp(sti, felt, fil, ekstra = {}) {
+      const form = new FormData();
+      const type = { '.svg': 'image/svg+xml', '.png': 'image/png', '.gif': 'image/gif', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.zip': 'application/zip', '.yaml': 'application/x-yaml', '.yml': 'application/x-yaml', '.json': 'application/json' }[path.extname(fil).toLowerCase()] || 'application/octet-stream';
+      form.append(felt, new Blob([fs.readFileSync(fil)], { type }), path.basename(fil));
+      for (const [k, v] of Object.entries(ekstra)) form.append(k, v);
+      return kall('POST', sti, { form });
+    },
+  };
+}
+
+// Leser ghost/.env (KEY=verdi per linje) hvis den finnes. Miljøvariabler vinner.
+export function lesEnv(fil) {
+  if (!fs.existsSync(fil)) return;
+  for (const linje of fs.readFileSync(fil, 'utf8').split('\n')) {
+    const m = linje.match(/^\s*([A-Z_]+)\s*=\s*(.*?)\s*$/);
+    if (m && process.env[m[1]] === undefined) process.env[m[1]] = m[2].replace(/^["']|["']$/g, '');
+  }
+}

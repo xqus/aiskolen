@@ -1,0 +1,14 @@
+{{!< default}}
+{{!-- /blogg/ (samlingen i routes.yaml). Alt som ikke er leksjoner eller workshop-steg. --}}
+<section class="helt kurs-helt"><div class="bredde"><div class="helt-tekst">
+<p class="merke">Bloggen · Nytt hver morgen</p>
+<h1>Nytt om KI, <span class="uthev">forklart enkelt</span></h1>
+<p class="ingress">Nye funksjoner og modeller, lover og regler, sikkerhet og svindel. Vi plukker ut det som betyr noe for deg, og lenker alltid til kildene.</p>
+<div class="knapper"><a class="knapp knapp-sekundar" href="{{@site.url}}/blogg/rss/">Følg med RSS</a>{{#if @site.members_enabled}}{{#if @custom.vis_nyhetsbrev}}<a class="knapp" href="#/portal/signup" data-portal="signup">Få det på e-post</a>{{/if}}{{/if}}</div>
+</div>
+<img class="helt-bilde" src="{{asset "bilder/blogg-hero.svg"}}" alt="" width="1200" height="520">
+</div></section>
+<section class="kursvei"><div class="bredde">
+{{#if posts}}<ul class="innleggsliste">{{#foreach posts}}{{> innleggkort}}{{/foreach}}</ul>{{else}}<p class="kommer-tekst">Det første innlegget kommer snart.</p>{{/if}}
+{{pagination}}
+</div></section>

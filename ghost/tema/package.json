@@ -1,0 +1,73 @@
+{
+  "name": "ki-lappen",
+  "description": "Ghost-tema for KI-lappen: kurs med leksjoner og fremdrift, workshops og blogg. Ingen sporing.",
+  "version": "1.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "ghost": ">=6.0.0"
+  },
+  "author": {
+    "name": "Audun",
+    "email": "post@kilappen.no",
+    "url": "https://kilappen.no"
+  },
+  "keywords": [
+    "ghost-theme"
+  ],
+  "config": {
+    "posts_per_page": 12,
+    "card_assets": true,
+    "image_sizes": {
+      "s": {
+        "width": 400
+      },
+      "m": {
+        "width": 800
+      },
+      "l": {
+        "width": 1200
+      },
+      "xl": {
+        "width": 2000
+      }
+    },
+    "custom": {
+      "overskrift_start": {
+        "type": "text",
+        "default": "Lær å bruke KI,",
+        "description": "Forsiden: første del av den store overskriften."
+      },
+      "overskrift_uthevet": {
+        "type": "text",
+        "default": "ett lite steg",
+        "description": "Forsiden: ordene med gul understrek."
+      },
+      "overskrift_slutt": {
+        "type": "text",
+        "default": "om gangen.",
+        "description": "Forsiden: siste del av overskriften."
+      },
+      "kopier_tekst": {
+        "type": "text",
+        "default": "Kopier og lim inn i Claude",
+        "description": "Teksten over «Kopier»-knappen i leksjonene (grunnkurset har egen tekst)."
+      },
+      "kommende_kurs": {
+        "type": "text",
+        "default": "ChatGPT",
+        "description": "Kurs som kommer, vist som et stiplet kort på forsiden. Tomt = skjult."
+      },
+      "forfatter": {
+        "type": "text",
+        "default": "audun",
+        "description": "Slug til forfatteren som vises i bunnen av sidene."
+      },
+      "vis_nyhetsbrev": {
+        "type": "boolean",
+        "default": false,
+        "description": "Vis påmelding til nyhetsbrevet (krever at medlemmer er slått på i Ghost)."
+      }
+    }
+  }
+}

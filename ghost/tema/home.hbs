@@ -1,0 +1,33 @@
+{{!< default}}
+{{!-- Forsiden. Kursene er Ghost-sider med den interne taggen #kurs, workshopene har #workshop. --}}
+<section class="helt"><div class="bredde">
+<div class="helt-tekst">
+<p class="merke">Gratis · Ingen innlogging · Kurs og workshops på norsk</p>
+<h1>{{@custom.overskrift_start}} <span class="uthev">{{@custom.overskrift_uthevet}}</span> {{@custom.overskrift_slutt}}</h1>
+<p class="ingress">{{@site.description}}</p>
+<div class="knapper">
+{{#get "pages" filter="tag:hash-kurs+featured:true" limit="1" as |forste|}}{{#foreach forste}}<a class="knapp" href="{{url}}"><span>Start med {{title}}</span>{{> pil}}</a>{{/foreach}}{{/get}}
+<a class="knapp knapp-sekundar" href="#kurs">Se alle kursene</a>
+</div></div>
+<img class="helt-bilde" src="{{asset "bilder/helt.svg"}}" alt="" width="520" height="440">
+</div></section>
+{{> fordeler}}
+<section class="kursvei" id="kurs"><div class="bredde">
+<div class="kursvei-topp"><div><h2>Velg et kurs</h2><p>Start med grunnkurset. Det gjelder uansett hvilken KI-assistent du bruker. Hvert kurs husker sin egen fremdrift.</p></div></div>
+<ul class="kursliste">
+{{#get "pages" filter="tag:hash-kurs" order="published_at asc" limit="100" as |kurs|}}{{#foreach kurs}}{{> kurskort farge=@number}}{{/foreach}}{{/get}}
+{{#if @custom.kommende_kurs}}<li><div class="kurskort kurskort-senere"><h3>Flere kurs kommer</h3><p>For eksempel {{@custom.kommende_kurs}}.</p></div></li>{{/if}}
+</ul>
+</div></section>
+{{#get "pages" filter="tag:hash-workshop" order="published_at asc" limit="6" as |ws|}}{{#if ws}}
+<section class="workshops-forside" id="workshops"><div class="bredde">
+<div class="kursvei-topp"><div><h2>Workshops: lær ved å gjøre</h2><p>Hver workshop er et lite kurs der du bygger noe du faktisk får bruk for, steg for steg. Ta gjerne grunnkurset først.</p></div><a class="knapp-lenke" href="{{@site.url}}/workshops/">Alle workshops</a></div>
+<ul class="wsliste">{{#foreach ws}}{{> wskort}}{{/foreach}}</ul>
+</div></section>
+{{/if}}{{/get}}
+{{#get "posts" filter="tag:-hash-leksjon+tag:-hash-steg" limit="3" include="tags,authors" as |innlegg|}}{{#if innlegg}}
+<section class="blogg-forside"><div class="bredde">
+<div class="kursvei-topp"><div><h2>Nytt fra bloggen</h2><p>Det viktigste som skjer med KI, forklart enkelt.</p></div><a class="knapp-lenke" href="{{@site.url}}/blogg/">Alle innleggene</a></div>
+<ul class="innleggsliste">{{#foreach innlegg}}{{> innleggkort}}{{/foreach}}</ul>
+</div></section>
+{{/if}}{{/get}}

@@ -1,0 +1,99 @@
+# Laget av ghost/flytt.mjs ut fra innhold/kurs/. Lastes opp automatisk, eller i Ghost: Settings → Labs → Routes.
+# Hvert kurs og hver workshop får sin egen adresse, og leksjonene ligger under: /<kurs>/<NN-slug>/ (samme som i dag).
+# Et innlegg havner i den første samlingen som passer, så kursene står før bloggen.
+
+routes:
+  /:
+    template: home
+  /workshops/:
+    template: workshops
+
+collections:
+  /grunnkurs/:
+    permalink: /grunnkurs/{slug}/
+    filter: 'tag:grunnkurs+tag:[hash-leksjon,hash-steg]'
+    template: kurs
+    data: page.grunnkurs
+  /claude/:
+    permalink: /claude/{slug}/
+    filter: 'tag:claude+tag:[hash-leksjon,hash-steg]'
+    template: kurs
+    data: page.claude
+  /husholdningsregnskap/:
+    permalink: /husholdningsregnskap/{slug}/
+    filter: 'tag:husholdningsregnskap+tag:[hash-leksjon,hash-steg]'
+    template: workshop
+    data: page.husholdningsregnskap
+  /styrearbeid/:
+    permalink: /styrearbeid/{slug}/
+    filter: 'tag:styrearbeid+tag:[hash-leksjon,hash-steg]'
+    template: workshop
+    data: page.styrearbeid
+  /hus-og-hjem/:
+    permalink: /hus-og-hjem/{slug}/
+    filter: 'tag:hus-og-hjem+tag:[hash-leksjon,hash-steg]'
+    template: workshop
+    data: page.hus-og-hjem
+  /bilen/:
+    permalink: /bilen/{slug}/
+    filter: 'tag:bilen+tag:[hash-leksjon,hash-steg]'
+    template: workshop
+    data: page.bilen
+  /sykkelen/:
+    permalink: /sykkelen/{slug}/
+    filter: 'tag:sykkelen+tag:[hash-leksjon,hash-steg]'
+    template: workshop
+    data: page.sykkelen
+  /hytta/:
+    permalink: /hytta/{slug}/
+    filter: 'tag:hytta+tag:[hash-leksjon,hash-steg]'
+    template: workshop
+    data: page.hytta
+  /baten/:
+    permalink: /baten/{slug}/
+    filter: 'tag:baten+tag:[hash-leksjon,hash-steg]'
+    template: workshop
+    data: page.baten
+  /leksehjelp/:
+    permalink: /leksehjelp/{slug}/
+    filter: 'tag:leksehjelp+tag:[hash-leksjon,hash-steg]'
+    template: workshop
+    data: page.leksehjelp
+  /lag-et-spill/:
+    permalink: /lag-et-spill/{slug}/
+    filter: 'tag:lag-et-spill+tag:[hash-leksjon,hash-steg]'
+    template: workshop
+    data: page.lag-et-spill
+  /hagen/:
+    permalink: /hagen/{slug}/
+    filter: 'tag:hagen+tag:[hash-leksjon,hash-steg]'
+    template: workshop
+    data: page.hagen
+  /ukemeny/:
+    permalink: /ukemeny/{slug}/
+    filter: 'tag:ukemeny+tag:[hash-leksjon,hash-steg]'
+    template: workshop
+    data: page.ukemeny
+  /ferieplanlegging/:
+    permalink: /ferieplanlegging/{slug}/
+    filter: 'tag:ferieplanlegging+tag:[hash-leksjon,hash-steg]'
+    template: workshop
+    data: page.ferieplanlegging
+  /slektsforskning/:
+    permalink: /slektsforskning/{slug}/
+    filter: 'tag:slektsforskning+tag:[hash-leksjon,hash-steg]'
+    template: workshop
+    data: page.slektsforskning
+  /strikking/:
+    permalink: /strikking/{slug}/
+    filter: 'tag:strikking+tag:[hash-leksjon,hash-steg]'
+    template: workshop
+    data: page.strikking
+  /blogg/:
+    permalink: /blogg/{slug}/
+    filter: 'tag:-hash-leksjon+tag:-hash-steg'
+    template: blogg
+
+taxonomies:
+  tag: /emne/{slug}/
+  author: /forfatter/{slug}/

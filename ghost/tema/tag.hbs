@@ -1,0 +1,12 @@
+{{!< default}}
+{{#tag}}
+<section class="helt kurs-helt"><div class="bredde"><div class="helt-tekst">
+<p class="merke"><a href="{{@site.url}}/blogg/">Bloggen</a> · Emne</p>
+<h1>{{name}}</h1>
+{{#if description}}<p class="ingress">{{description}}</p>{{/if}}
+</div></div></section>
+{{/tag}}
+<section class="kursvei"><div class="bredde">
+<ul class="innleggsliste">{{#foreach posts}}{{> innleggkort}}{{/foreach}}</ul>
+{{pagination}}
+</div></section>

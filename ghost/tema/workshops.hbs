@@ -1,0 +1,13 @@
+{{!< default}}
+<section class="helt kurs-helt"><div class="bredde"><div class="helt-tekst">
+<p class="merke">Workshops · Gratis · Ingen innlogging</p>
+<h1>Lær KI ved å <span class="uthev">gjøre noe ekte</span></h1>
+<p class="ingress">En workshop er et lite kurs med 4 til 8 korte steg. Du bygger noe du får bruk for, som et regnskap, en vedlikeholdsplan eller et spill for familien. Hvert steg tar 3 til 5 minutter, og nettleseren husker hvor langt du har kommet.</p>
+<p class="forutsetter">Ny med KI? Ta gjerne <a href="{{@site.url}}/grunnkurs/">grunnkurset</a> først. Workshopene bruker Claude, og <a href="{{@site.url}}/claude/">Claude-kurset</a> forklarer funksjonene grundigere.</p>
+</div>
+<img class="helt-bilde" src="{{asset "bilder/workshops.svg"}}" alt="" width="1200" height="520">
+</div></section>
+<section class="kursvei"><div class="bredde">
+<div class="kursvei-topp"><div><h2>Alle workshopene</h2><p>De som er klare står først. Trykk på en som kommer for å se planen.</p></div></div>
+{{#get "pages" filter="tag:hash-workshop" order="published_at asc" limit="100" as |ws|}}<ul class="wsliste">{{#foreach ws}}{{> wskort}}{{/foreach}}</ul>{{/get}}
+</div></section>

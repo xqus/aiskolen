@@ -1,0 +1,6 @@
+<li><article class="innleggkort">
+{{#if feature_image}}<img src="{{img_url feature_image size="m"}}" alt="" loading="lazy" width="1200" height="520">{{/if}}
+<p class="innlegg-meta">{{primary_author.name}} · <time datetime="{{date format="YYYY-MM-DD"}}">{{date format="D. MMMM YYYY"}}</time>{{#if tags}} · {{tags separator=", " autolink="false" visibility="public"}}{{/if}}</p>
+<h3><a href="{{url}}">{{title}}</a></h3>
+<p>{{excerpt}}</p>
+</article></li>

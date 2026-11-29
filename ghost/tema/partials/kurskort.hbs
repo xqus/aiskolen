@@ -1,0 +1,13 @@
+{{!-- Kurskort på forsiden. Konteksten er kurssiden (en Ghost-side med samme slug som kurs-taggen). --}}
+<li><article class="kurskort kurskort-{{farge}}" data-kurskort="{{slug}}">
+<div class="kurskort-topp">{{#if featured}}<span class="kurskort-merke">Start her</span>{{/if}}<h3><a href="{{url}}">{{title}}</a></h3></div>
+<p>{{custom_excerpt}}</p>
+{{#get "posts" filter="tag:{{slug}}+tag:hash-leksjon" order="slug asc" limit="100" fields="slug,url" as |leksjoner|}}
+<p class="kurskort-tall" data-ider="{{#foreach leksjoner}}{{slug}}{{#unless @last}},{{/unless}}{{/foreach}}">{{#if leksjoner}}{{leksjoner.length}} korte leksjoner{{else}}Leksjonene er på vei{{/if}}</p>
+<div class="fremdrift" data-fremdrift hidden><div class="fremdrift-linje"><span></span></div><p data-fremdrift-tekst></p></div>
+<div class="kurskort-knapper">
+<a class="knapp{{#unless ../featured}} knapp-sekundar{{/unless}}" href="{{#if leksjoner}}{{#foreach leksjoner limit="1"}}{{url}}{{/foreach}}{{else}}{{../url}}{{/if}}" data-kurs-knapp><span>{{#if leksjoner}}Start kurset{{else}}Se hva som kommer{{/if}}</span>{{> pil}}</a>
+<a class="knapp-lenke" href="{{../url}}#leksjoner">Se alle leksjonene</a>
+</div>
+{{/get}}
+</article></li>

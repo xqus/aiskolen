@@ -1,0 +1,5 @@
+{{#match pages ">" 1}}<nav class="leksjon-nav sidetall" aria-label="Flere sider">
+{{#if prev}}<a class="forrige" href="{{page_url prev}}">← Nyere innlegg</a>{{else}}<span></span>{{/if}}
+<span class="dempet">Side {{page}} av {{pages}}</span>
+{{#if next}}<a class="neste" href="{{page_url next}}">Eldre innlegg →</a>{{else}}<span></span>{{/if}}
+</nav>{{/match}}

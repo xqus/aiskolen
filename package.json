@@ -10,7 +10,10 @@
     "build": "node scripts/build.js",
     "check": "node scripts/build.js --check",
     "serve": "node scripts/serve.js",
-    "dev": "node scripts/build.js && node scripts/serve.js"
+    "dev": "node scripts/build.js && node scripts/serve.js",
+    "ghost:tema": "node ghost/lag-tema.mjs",
+    "ghost:sjekk": "node ghost/lag-tema.mjs && npx -y gscan@6 --zip ghost/bygg/ki-lappen-tema.zip",
+    "ghost:flytt": "node ghost/flytt.mjs"
   },
   "dependencies": {
     "@fontsource/bricolage-grotesque": "5.3.0",

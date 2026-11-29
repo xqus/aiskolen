@@ -17,6 +17,7 @@ Gratis, norske nettkurs i KI for nybegynnere: et verktøynøytralt grunnkurs og 
 | `scripts/` | Nettsidegeneratoren (Node, ingen rammeverk) |
 | `src/assets/` | CSS og JavaScript (fremdrift, kopier-knapp) |
 | `statichost.yml` | Byggeoppsett for statichost.eu |
+| `ghost/` | Ghost-temaet og skriptet som flytter innholdet til Ghost. Se `ghost/README.md` |
 | `.github/workflows/` | `sjekk.yml` (sjekk på PR og main), `publiser.yml` (publisering ved release), `blogg-release.yml` (release når en blogg-PR merges) |
 
 ## Lokalt

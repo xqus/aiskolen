@@ -1,0 +1,443 @@
+// Flytter innholdet i innhold/ (kurs, leksjoner, workshops, blogg, Om-siden) inn i Ghost via Admin-API-et.
+// Kan kjøres så mange ganger du vil: det som finnes fra før, oppdateres (finnes ut fra slug).
+//
+// Bruk:
+//   npm run ghost:flytt                                   alt (innstillinger, bilder, kurs, blogg, ruter, omdirigeringer)
+//   npm run ghost:flytt -- --tørrkjøring                  ingenting sendes; skriver det som ville blitt sendt til ghost/bygg/tørrkjøring/
+//   npm run ghost:flytt -- --bare=blogg                   bare blogginnleggene (eller --bare=kurs)
+//   npm run ghost:flytt -- --fil=innhold/blogg/2026-11-29-x.md   ett innlegg eller én leksjon
+//   npm run ghost:flytt -- --bare-nye                     hopp over det som finnes i Ghost fra før (ikke overskriv endringer gjort i Ghost)
+//   npm run ghost:flytt -- --utkast                       nye blogginnlegg lagres som utkast i stedet for å publiseres
+//   npm run ghost:flytt -- --med-tema                     last også opp og aktiver temaet (ghost/bygg/ki-lappen-tema.zip)
+//
+// Trenger GHOST_URL og GHOST_ADMIN_API_KEY (miljøvariabler eller ghost/.env). Valgfritt: GHOST_FORFATTER (slug, standard «audun»).
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+import matter from 'gray-matter';
+import MarkdownIt from 'markdown-it';
+import { ghost, lesEnv } from './ghost-api.mjs';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const innhold = path.join(root, 'innhold');
+const arg = Object.fromEntries(process.argv.slice(2).map((a) => { const [k, ...v] = a.replace(/^--/, '').split('='); return [k, v.length ? v.join('=') : true]; }));
+const tørr = !!(arg['tørrkjøring'] || arg['torrkjoring'] || arg['dry-run']);
+const bareNye = !!arg['bare-nye'];
+const utkast = !!arg.utkast;
+const bare = arg.bare || (arg.fil ? 'fil' : 'alt');
+const enFil = arg.fil ? path.resolve(root, arg.fil) : null;
+
+lesEnv(path.join(root, 'ghost', '.env'));
+const GHOST_URL = (process.env.GHOST_URL || '').replace(/\/$/, '');
+const KEY = process.env.GHOST_ADMIN_API_KEY || '';
+if (!tørr && (!GHOST_URL || !KEY)) {
+  console.error('Mangler GHOST_URL eller GHOST_ADMIN_API_KEY. Legg dem i ghost/.env (se ghost/README.md) eller kjør med --tørrkjøring.');
+  process.exit(1);
+}
+const api = tørr ? null : ghost({ url: GHOST_URL, key: KEY });
+const tørrDir = path.join(root, 'ghost', 'bygg', 'tørrkjøring');
+if (tørr) { fs.rmSync(tørrDir, { recursive: true, force: true }); fs.mkdirSync(tørrDir, { recursive: true }); }
+const logg = (...a) => console.log(...a);
+
+// ---------- Les innholdet (samme filer som scripts/build.js bruker) ----------
+const lesYml = (fil) => matter('---\n' + fs.readFileSync(fil, 'utf8') + '\n---\n').data;
+const site = lesYml(path.join(innhold, 'nettsted.yml'));
+const kursDir = path.join(innhold, 'kurs');
+const alleKurs = fs.readdirSync(kursDir)
+  .filter((d) => /^[a-z0-9-]+$/.test(d) && fs.existsSync(path.join(kursDir, d, 'kurs.yml')))
+  .map((id) => {
+    const k = { ...lesYml(path.join(kursDir, id, 'kurs.yml')), id };
+    const dir = path.join(kursDir, id, 'leksjoner');
+    k.leksjoner = (fs.existsSync(dir) ? fs.readdirSync(dir) : []).filter((f) => /^\d\d-[a-z0-9-]+\.md$/.test(f)).sort().map((fil) => {
+      const { data, content } = matter(fs.readFileSync(path.join(dir, fil), 'utf8'));
+      return { id: fil.replace(/\.md$/, ''), fil: path.join(dir, fil), kursId: id, data, content };
+    });
+    k.erWorkshop = k.type === 'workshop';
+    k.kommerListe = Object.values(k.kommer || {}).flatMap((v) => [].concat(v || []));
+    return k;
+  })
+  .sort((a, b) => (a.rekkefølge ?? 99) - (b.rekkefølge ?? 99) || a.id.localeCompare(b.id));
+const kursMap = Object.fromEntries(alleKurs.map((k) => [k.id, k]));
+const bloggDir = path.join(innhold, 'blogg');
+const innlegg = (fs.existsSync(bloggDir) ? fs.readdirSync(bloggDir) : []).filter((f) => f.endsWith('.md') && !f.startsWith('_')).sort().map((fil) => {
+  const { data, content } = matter(fs.readFileSync(path.join(bloggDir, fil), 'utf8'));
+  return { id: fil.replace(/\.md$/, ''), fil: path.join(bloggDir, fil), data, content };
+});
+
+// ---------- Hjelpere ----------
+const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const kutt = (s, n) => { s = String(s ?? '').replace(/\s+/g, ' ').trim(); return s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : s; };
+const isoDato = (d) => { const t = d instanceof Date ? d : new Date(d); return Number.isNaN(t.getTime()) ? '' : t.toISOString().slice(0, 10); };
+const datoNorsk = (d) => new Date(isoDato(d) + 'T12:00:00Z').toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const htmlKort = (html) => `<!--kg-card-begin: html-->\n${html}\n<!--kg-card-end: html-->`;
+const abonnementNavn = { alle: 'Alle abonnement', gratis: 'Gratis', betalt: 'Betalte abonnement', pro: 'Pro', max: 'Max', ultra: 'Ultra', team: 'Team', enterprise: 'Enterprise' };
+const plattformNavn = { nett: 'Nett', pc: 'PC- og Mac-app', mobil: 'Mobil' };
+const nivåSlug = (kursId, nr) => `${kursId}-niva-${nr}`;
+
+// Størrelse på bilder (gir bredde/høyde i Ghost, så siden ikke hopper mens den laster)
+function bildestørrelse(fil) {
+  try {
+    const b = fs.readFileSync(fil);
+    if (b.slice(0, 3).toString() === 'GIF') return { w: b.readUInt16LE(6), h: b.readUInt16LE(8) };
+    if (b.readUInt32BE(0) === 0x89504e47) return { w: b.readUInt32BE(16), h: b.readUInt32BE(20) };
+    if (fil.endsWith('.svg')) {
+      const t = b.toString('utf8', 0, 2000);
+      const vb = t.match(/viewBox="\s*[\d.-]+[\s,]+[\d.-]+[\s,]+([\d.]+)[\s,]+([\d.]+)/);
+      if (vb) return { w: Math.round(+vb[1]), h: Math.round(+vb[2]) };
+    }
+  } catch { /* ukjent */ }
+  return null;
+}
+
+// ---------- Bilder: lastes opp én gang, adressen huskes i ghost/.bildekart-<vert>.json ----------
+const kartFil = path.join(root, 'ghost', `.bildekart-${(GHOST_URL || 'torr').replace(/^https?:\/\//, '').replace(/[^a-z0-9.-]/gi, '_')}.json`);
+const bildekart = fs.existsSync(kartFil) ? JSON.parse(fs.readFileSync(kartFil, 'utf8')) : {};
+async function bilde(src) {
+  if (!src || !String(src).startsWith('/media/')) return src;
+  const fil = path.join(innhold, src);
+  if (!fs.existsSync(fil)) { logg(`  ! finner ikke ${src}`); return src; }
+  const hash = crypto.createHash('sha1').update(fs.readFileSync(fil)).digest('hex').slice(0, 12);
+  const n = bildekart[src];
+  if (n && n.hash === hash) return n.url;
+  if (tørr) return `${GHOST_URL || 'https://ghost.example'}/content/images${src}`;
+  const r = await api.lastOpp('/images/upload/', 'file', fil, { purpose: 'image', ref: src });
+  bildekart[src] = { hash, url: r.images[0].url };
+  fs.writeFileSync(kartFil, JSON.stringify(bildekart, null, 1));
+  logg(`  ↑ ${src}`);
+  return r.images[0].url;
+}
+
+// ---------- Markdown → HTML som Ghost gjør om til vanlige kort i editoren ----------
+const md = new MarkdownIt({ html: true, linkify: false, typographer: false });
+md.renderer.rules.image = (tokens, idx, _o, env) => {
+  const t = tokens[idx];
+  const src = t.attrGet('src');
+  env.bilder.push(src);
+  return `<img src="@@BILDE:${esc(src)}@@" alt="${esc(t.content)}">`;
+};
+const linkOpen = md.renderer.rules.link_open || ((tokens, idx, opt, _env, self) => self.renderToken(tokens, idx, opt));
+md.renderer.rules.link_open = (tokens, idx, opt, env, self) => {
+  const t = tokens[idx];
+  const href = t.attrGet('href') || '';
+  // «NN-slug» lenker innen samme kurs, «kurs-id/NN-slug» til et annet kurs (som i build.js)
+  const m = href.match(/^(?:\.\/|\/)?(?:([a-z0-9-]+)\/)?(\d\d-[a-z0-9-]+)\/?(#[\w-]*)?$/);
+  if (m) t.attrSet('href', `/${m[1] || env.kursId}/${m[2]}/${m[3] || ''}`);
+  return linkOpen(tokens, idx, opt, env, self);
+};
+
+async function tilHtml(markdown, { kursId = 'grunnkurs', fjernBilde } = {}) {
+  const env = { bilder: [], kursId };
+  let html = md.render(markdown.replace(/<!--[\s\S]*?-->/g, ''), env);
+  html = html.replace(/^\s*<h1[^>]*>[\s\S]*?<\/h1>\s*/, '');
+  // Forsidebildet vises av temaet øverst, så det tas ut av teksten
+  if (fjernBilde) html = html.replace(new RegExp(`<p><img src="@@BILDE:${fjernBilde.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}@@"[^>]*></p>\\s*`), '');
+  // Sjekklister: «- [ ] tekst» blir vanlige punkter under «Sjekkliste». Temaet lager avkrysningsboksene.
+  html = html.replace(/<li>\[(?: |x)\]\s*/g, '<li>');
+  // Bilder som står alene, blir bildekort
+  html = html.replace(/<p>(<img [^>]+>)<\/p>/g, '<figure class="kg-card kg-image-card">$1</figure>');
+  // Last opp bildene og sett inn adressene
+  for (const src of [...new Set(env.bilder)]) {
+    const url = await bilde(src);
+    const str = bildestørrelse(path.join(innhold, src));
+    const ekstra = str ? ` width="${str.w}" height="${str.h}"` : '';
+    html = html.split(`src="@@BILDE:${esc(src)}@@"`).join(`src="${esc(url)}"${ekstra}`);
+  }
+  // Video (mp4/webm) blir et HTML-kort
+  html = html.replace(/<figure class="kg-card kg-image-card"><img src="([^"]+\.(?:mp4|webm))"[^>]*alt="([^"]*)"[^>]*><\/figure>/g,
+    (_m, src, alt) => htmlKort(`<video class="media" src="${src}" autoplay loop muted playsinline aria-label="${alt}"></video>`));
+  return html;
+}
+
+function merkelapper(d) {
+  const deler = [];
+  const g = [].concat(d.gjelder || []);
+  const p = [].concat(d.plattform || []);
+  if (g.length && !(g.length === 1 && g[0] === 'alle')) deler.push(g.map((x) => abonnementNavn[x] || x).join(', '));
+  if (p.length && p.length < 3) deler.push(p.map((x) => plattformNavn[x] || x).join(' og '));
+  return deler.length ? `<p><strong>Gjelder:</strong> ${esc(deler.join(' · '))}</p>\n` : '';
+}
+
+// ---------- Ghost: finn eller lag ----------
+async function finn(type, slug) {
+  try {
+    const r = await api.get(`/${type}/slug/${encodeURIComponent(slug)}/`, type === 'tags' ? undefined : { formats: 'lexical' });
+    return r[type][0];
+  } catch (e) { if (e.status === 404) return null; throw e; }
+}
+async function lagre(type, data, { erstattInnhold = true } = {}) {
+  if (tørr) {
+    const dir = path.join(tørrDir, type); fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, `${data.slug}.json`), JSON.stringify(data, null, 1));
+    if (data.html) fs.writeFileSync(path.join(dir, `${data.slug}.html`), data.html);
+    logg(`  · ${type}/${data.slug}`);
+    return data;
+  }
+  const finnes = await finn(type, data.slug);
+  const q = type === 'tags' ? undefined : { source: 'html' };
+  if (finnes) {
+    if (bareNye) { logg(`  = ${type}/${data.slug} (finnes, hoppet over)`); return finnes; }
+    const ny = { ...data, updated_at: finnes.updated_at };
+    if (!erstattInnhold) delete ny.html;
+    if (type !== 'tags' && finnes.status === 'published' && ny.status === 'draft') ny.status = 'published';
+    const r = await api.put(`/${type}/${finnes.id}/`, { [type]: [ny] }, q);
+    logg(`  ✎ ${type}/${data.slug}`);
+    return r[type][0];
+  }
+  const r = await api.post(`/${type}/`, { [type]: [data] }, q);
+  logg(`  + ${type}/${data.slug}`);
+  return r[type][0];
+}
+
+// Noen ting (innstillinger, ruter, omdirigeringer) kan bare endres med en «Staff access token», ikke med en vanlig integrasjonsnøkkel.
+const manuelt = [];
+async function kreverStab(fn, hva, gjørSelv) {
+  try { return await fn(); } catch (e) {
+    if (e.status !== 403) throw e;
+    logg(`  ! ${hva}: nøkkelen har ikke lov. ${gjørSelv}`);
+    manuelt.push(`${hva}: ${gjørSelv}`);
+  }
+}
+
+// ---------- Forfatter ----------
+let forfatter = null;
+async function hentForfatter() {
+  if (tørr) return { slug: process.env.GHOST_FORFATTER || 'audun' };
+  const ønsket = process.env.GHOST_FORFATTER || 'audun';
+  const r = await api.get('/users/', { limit: 'all', include: 'roles' });
+  forfatter = r.users.find((u) => u.slug === ønsket) || r.users.find((u) => u.roles?.some((x) => x.name === 'Owner')) || r.users[0];
+  logg(`Forfatter: ${forfatter.name} (${forfatter.slug})`);
+  // Profilbilde og bio fra innhold/nettsted.yml, bare hvis de mangler i Ghost (krever Staff access token)
+  const b = site.blogg_forfatter || {};
+  if ((!forfatter.profile_image && b.bilde) || (!forfatter.bio && b.om)) {
+    const endring = { ...(!forfatter.bio && b.om && { bio: b.om }) };
+    const ok = await kreverStab(async () => {
+      if (!forfatter.profile_image && b.bilde) endring.profile_image = await bilde(b.bilde);
+      const r = await api.put(`/users/${forfatter.id}/`, { users: [endring] });
+      forfatter = r.users[0];
+      return true;
+    }, `Profilbilde og bio for ${forfatter.name}`, `Legg dem inn i Ghost: Settings → Staff → ${forfatter.name} (avataren ligger i innhold${b.bilde}).`);
+    if (ok) logg('  ✓ profilbilde og bio lagt inn');
+  }
+  return forfatter;
+}
+
+// ---------- Innstillinger, navigasjon ----------
+async function innstillinger() {
+  logg('Innstillinger og menyer');
+  const settings = [
+    { key: 'title', value: site.nettsted },
+    { key: 'description', value: site.beskrivelse },
+    { key: 'meta_description', value: site.beskrivelse },
+    { key: 'locale', value: 'nb' },
+    { key: 'timezone', value: 'Europe/Oslo' },
+    { key: 'accent_color', value: '#1E4E79' },
+    { key: 'navigation', value: JSON.stringify([
+      { label: 'Kursene', url: '/#kurs' }, { label: 'Workshops', url: '/workshops/' }, { label: 'Blogg', url: '/blogg/' }, { label: `Om ${site.nettsted}`, url: '/om/' }]) },
+    { key: 'secondary_navigation', value: JSON.stringify([
+      { label: 'Kursene', url: '/#kurs' }, { label: 'Workshops', url: '/workshops/' }, { label: 'Bloggen', url: '/blogg/' }, { label: `Om ${site.nettsted}`, url: '/om/' }, { label: 'Personvern', url: '/om/#personvern' }]) },
+  ];
+  const deling = path.join(innhold, 'media', 'deling', 'forside.png');
+  if (fs.existsSync(deling)) {
+    const u = await bilde('/media/deling/forside.png');
+    settings.push({ key: 'og_image', value: u }, { key: 'twitter_image', value: u });
+  }
+  if (tørr) { fs.writeFileSync(path.join(tørrDir, 'innstillinger.json'), JSON.stringify(settings, null, 1)); return; }
+  await kreverStab(() => api.put('/settings/', { settings }), 'Innstillingene (tittel, språk nb, tidssone, menyer)',
+    'Sett dem i Ghost: Settings → General (tittel, beskrivelse, språk «nb», tidssone Europe/Oslo) og Settings → Navigation (se ghost/README.md).');
+}
+
+// ---------- Tagger ----------
+async function tag(data) { return lagre('tags', data); }
+async function tagger() {
+  logg('Tagger');
+  for (const [name, slug, description] of [
+    ['#leksjon', 'hash-leksjon', 'Leksjon i et kurs. Gir leksjonsoppsettet med fremdrift, kopier-knapper og sjekkliste.'],
+    ['#steg', 'hash-steg', 'Steg i en workshop. Som en leksjon, men uten nivå.'],
+    ['#kurs', 'hash-kurs', 'Kursside. Vises på forsiden under «Velg et kurs».'],
+    ['#workshop', 'hash-workshop', 'Workshopside. Vises på forsiden og på /workshops/.'],
+    ['#under-arbeid', 'hash-under-arbeid', 'Workshop der noen steg er klare og resten kommer.'],
+  ]) await tag({ name, slug, description });
+  for (const k of alleKurs) {
+    const og = fs.existsSync(path.join(innhold, 'media', 'deling', `${k.id}.png`)) ? await bilde(`/media/deling/${k.id}.png`) : null;
+    await tag({ name: k.tittel, slug: k.id, description: kutt(k.kort || k.beskrivelse, 500), meta_description: kutt(k.beskrivelse, 500), ...(og && { og_image: og }) });
+    for (const [nr, navn] of Object.entries(k.nivåer || {})) await tag({ name: `${k.tittel} · nivå ${nr}`, slug: nivåSlug(k.id, nr), description: navn });
+  }
+}
+
+// ---------- Kurssider og workshopsider ----------
+// Rekkefølgen på forsiden styres av published_at: kursene etter «rekkefølge», workshops med steg først.
+const basis = Date.UTC(2026, 0, 1, 8, 0, 0);
+function kursRekke() {
+  const kurs = alleKurs.filter((k) => !k.erWorkshop);
+  const ws = alleKurs.filter((k) => k.erWorkshop).sort((a, b) => (b.leksjoner.length > 0) - (a.leksjoner.length > 0) || (a.rekkefølge ?? 99) - (b.rekkefølge ?? 99));
+  return [...kurs, ...ws];
+}
+async function kursside(k, i) {
+  const deler = [];
+  const forut = [].concat(k.forutsetter || []).map((id) => kursMap[id]).filter(Boolean);
+  if (forut.length) deler.push(`<p>Ny med KI? Ta gjerne ${forut.map((f) => `<a href="/${f.id}/">${esc(f.tittel)}</a>`).join(' og ')} først.</p>`);
+  if (k.erWorkshop) {
+    const rad = (t, v) => (v ? `<div><dt>${t}</dt><dd>${esc([].concat(v).join(', '))}</dd></div>` : '');
+    deler.push(htmlKort(`<dl class="ws-fakta">${rad('For deg som', k.for_hvem)}${rad('Du ender med', k.resultat)}${rad('Du bruker', k.bruker)}${rad('Abonnement', k.krever)}${rad('Tid', k.tid)}</dl>`));
+    if (k.kommerListe.length) {
+      const start = k.leksjoner.length;
+      deler.push(`<h2>${start ? 'Stegene som kommer' : 'Planen'}</h2>`);
+      deler.push(htmlKort(`<ol class="steg-kommer" start="${start + 1}">${k.kommerListe.map((t, j) => `<li><span class="steg-nr">Steg ${start + j + 1}</span><span class="steg-tittel">${esc(t)}</span></li>`).join('')}</ol>`));
+      deler.push(`<p>${start ? 'Resten av stegene kommer snart.' : 'Denne workshopen er under arbeid. Stegene over er planen.'}</p>`);
+    }
+  } else if (k.kommerListe.length) {
+    deler.push('<h2>Kommer snart</h2>');
+    deler.push(`<ul>${Object.entries(k.kommer || {}).flatMap(([nr, v]) => [].concat(v || []).map((t) => `<li>${esc(t)}${k.nivåer?.[nr] ? ` (nivå ${nr})` : ''}</li>`)).join('')}</ul>`);
+  }
+  const og = fs.existsSync(path.join(innhold, 'media', 'deling', `${k.id}.png`)) ? await bilde(`/media/deling/${k.id}.png`) : null;
+  const tags = [{ slug: k.erWorkshop ? 'hash-workshop' : 'hash-kurs' }];
+  if (k.erWorkshop && k.leksjoner.length && k.kommerListe.length) tags.push({ slug: 'hash-under-arbeid' });
+  return lagre('pages', {
+    title: k.tittel, slug: k.id, status: 'published',
+    custom_excerpt: kutt(k.kort, 300), meta_description: kutt(k.beskrivelse, 500),
+    featured: !!k.merke,
+    ...(k.bilde && { feature_image: await bilde(k.bilde), feature_image_alt: '' }),
+    ...(og && { og_image: og, twitter_image: og }),
+    tags, authors: [{ slug: forfatter.slug }],
+    published_at: new Date(basis + i * 60_000).toISOString(),
+    html: deler.join('\n') || '<p></p>',
+  });
+}
+
+// ---------- Leksjoner og steg ----------
+async function leksjon(k, l, i) {
+  const d = l.data;
+  const hero = d.media?.forsidebilde;
+  const ingress = (l.content.match(/\*\*I (?:denne leksjonen|dette steget) lærer du\*\*\s*([^\n]+)/) || [])[1];
+  const beskrivelse = ingress ? `Du lærer ${ingress.trim()}` : '';
+  let html = merkelapper(d) + await tilHtml(l.content, { kursId: k.id, fjernBilde: hero });
+  const kilder = [].concat(d.kilder || []);
+  html += `\n<h2>Kilder</h2>\n<p>Sist sjekket ${esc(datoNorsk(d.sist_sjekket))}.</p>\n<ul>${kilder.map((u) => `<li><a href="${esc(u)}">${esc(String(u).replace(/^https?:\/\//, ''))}</a></li>`).join('')}</ul>`;
+  const heroAlt = (l.content.match(new RegExp(`!\\[([^\\]]*)\\]\\(${hero?.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\)`)) || [])[1] || '';
+  const og = fs.existsSync(path.join(innhold, 'media', 'deling', k.id, `${l.id}.png`)) ? await bilde(`/media/deling/${k.id}/${l.id}.png`) : null;
+  const tags = [{ slug: k.id }, { slug: k.erWorkshop ? 'hash-steg' : 'hash-leksjon' }];
+  if (!k.erWorkshop && d.nivå !== undefined) tags.push({ slug: nivåSlug(k.id, d.nivå) });
+  // Leksjonene sorteres etter slug (01-, 02-, …). published_at følger samme rekkefølge, så «forrige/neste» blir riktig.
+  const pub = new Date(Date.UTC(2026, 0, 2 + i, 8, 0, 0) + Number(d.nummer || 0) * 60_000).toISOString();
+  return lagre('posts', {
+    title: d.tittel, slug: l.id, status: 'published',
+    custom_excerpt: kutt(beskrivelse, 300), meta_description: kutt(beskrivelse, 500),
+    ...(hero && { feature_image: await bilde(hero), feature_image_alt: kutt(heroAlt, 191) }),
+    ...(og && { og_image: og, twitter_image: og }),
+    tags, authors: [{ slug: forfatter.slug }], published_at: pub, html,
+  });
+}
+
+// ---------- Blogginnlegg ----------
+const kildeObj = (k) => (typeof k === 'string' ? { url: k, tittel: k.replace(/^https?:\/\//, '').replace(/\/$/, '') } : { url: k.url, tittel: k.tittel || k.url });
+async function blogginnlegg(p) {
+  const d = p.data;
+  let html = await tilHtml(p.content);
+  const kilder = [].concat(d.kilder || []).map(kildeObj);
+  html += `\n<h2>Kilder</h2>\n<ul>${kilder.map((k) => `<li><a href="${esc(k.url)}">${esc(k.tittel)}</a></li>`).join('')}</ul>\n<p>Innlegget er skrevet med hjelp av KI og sjekket mot kildene over.</p>`;
+  const og = fs.existsSync(path.join(innhold, 'media', 'deling', 'blogg', `${p.id}.png`)) ? await bilde(`/media/deling/blogg/${p.id}.png`) : null;
+  const stikkord = [].concat(d.stikkord || []);
+  for (const s of stikkord) if (!tørr && !(await api.get('/tags/', { filter: `name:'${s.replace(/'/g, "\\'")}'` })).tags.length) await api.post('/tags/', { tags: [{ name: s }] });
+  return lagre('posts', {
+    title: d.tittel, slug: p.id, status: utkast ? 'draft' : 'published',
+    custom_excerpt: kutt(d.beskrivelse, 300), meta_description: kutt(d.beskrivelse, 500),
+    ...(d.illustrasjon && { feature_image: await bilde(String(d.illustrasjon)), feature_image_alt: kutt(d.illustrasjon_alt, 191) }),
+    ...(og && { og_image: og, twitter_image: og }),
+    tags: stikkord.map((name) => ({ name })), authors: [{ slug: forfatter.slug }],
+    published_at: new Date(`${isoDato(d.dato)}T05:00:00Z`).toISOString(), html,
+  });
+}
+
+// ---------- Om-siden ----------
+async function omSiden() {
+  const navn = site.nettsted;
+  const html = `<p>${esc(site.beskrivelse)}</p>
+<h2>Kursene</h2>
+<ul>${alleKurs.filter((k) => !k.erWorkshop).map((k) => `<li><a href="/${k.id}/"><strong>${esc(k.tittel)}</strong></a>: ${esc(k.kort || k.beskrivelse)}</li>`).join('')}</ul>
+<p>I tillegg har vi <a href="/workshops/">workshops</a>: små, praktiske kurs der du bygger noe du får bruk for, som et husholdningsregnskap eller en vedlikeholdsplan for huset.</p>
+<h2>Hvem er kursene for?</h2>
+<p>Alle som vil komme i gang med KI, også deg som aldri har brukt en KI-assistent før. Du trenger ingen tekniske forkunnskaper. Start med grunnkurset, og ta så kurset for verktøyet du bruker.</p>
+<h2 id="personvern">Personvern</h2>
+<ul>
+<li>Du trenger ingen konto eller innlogging for å ta kursene.</li>
+<li>Vi bruker ingen analyseverktøy, ingen sporing og ingen informasjonskapsler for å følge med på deg.</li>
+<li>Fremdriften din (hvilke leksjoner du har fullført og hva du har krysset av) lagres bare i nettleseren din, i det som heter «localStorage». Hvert kurs har sin egen fremdrift. Den sendes aldri til oss.</li>
+<li>Nettsiden og bildene ligger på servere i EU.</li>
+</ul>
+${htmlKort('<p><button type="button" class="knapp knapp-sekundar" data-nullstill>Slett fremdriften min i alle kursene</button></p>')}
+<h2>Om verktøyene</h2>
+<p>Claude er en KI-assistent laget av selskapet Anthropic. ChatGPT er laget av OpenAI. ${esc(navn)} er uavhengig og er ikke laget av eller tilknyttet noen av dem. Funksjoner og abonnement endrer seg, så hver leksjon viser når den sist ble sjekket mot hjelpesidene.</p>`;
+  return lagre('pages', { title: `Om ${navn}`, slug: 'om', status: 'published', meta_description: site.beskrivelse, authors: [{ slug: forfatter.slug }], html });
+}
+
+// ---------- routes.yaml og omdirigeringer ----------
+function lagRuter() {
+  const linjer = ['# Laget av ghost/flytt.mjs ut fra innhold/kurs/. Lastes opp automatisk, eller i Ghost: Settings → Labs → Routes.',
+    '# Hvert kurs og hver workshop får sin egen adresse, og leksjonene ligger under: /<kurs>/<NN-slug>/ (samme som i dag).',
+    '# Et innlegg havner i den første samlingen som passer, så kursene står før bloggen.', '',
+    'routes:', '  /:', '    template: home', '  /workshops/:', '    template: workshops', '', 'collections:'];
+  for (const k of alleKurs) {
+    linjer.push(`  /${k.id}/:`, `    permalink: /${k.id}/{slug}/`, `    filter: 'tag:${k.id}+tag:[hash-leksjon,hash-steg]'`, `    template: ${k.erWorkshop ? 'workshop' : 'kurs'}`, '    data: page.' + k.id);
+  }
+  linjer.push('  /blogg/:', '    permalink: /blogg/{slug}/', "    filter: 'tag:-hash-leksjon+tag:-hash-steg'", '    template: blogg', '',
+    'taxonomies:', '  tag: /emne/{slug}/', '  author: /forfatter/{slug}/', '');
+  return linjer.join('\n');
+}
+function lagOmdirigeringer() {
+  const r = [['/blogg/feed.xml', '/blogg/rss/'], ...Object.entries(site.omdirigeringer || {})];
+  return ['# Laget av ghost/flytt.mjs. Gamle adresser som sendes videre (301).', '301:',
+    ...r.map(([fra, til]) => `  ^${fra.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\/$/, '')}/?$: ${til}`), ''].join('\n');
+}
+async function ruter() {
+  logg('Ruter (routes.yaml) og omdirigeringer');
+  const rFil = path.join(root, 'ghost', 'routes.yaml');
+  const oFil = path.join(root, 'ghost', 'redirects.yaml');
+  fs.writeFileSync(rFil, lagRuter());
+  fs.writeFileSync(oFil, lagOmdirigeringer());
+  if (tørr) return;
+  await kreverStab(() => api.lastOpp('/settings/routes/yaml/', 'routes', rFil), 'routes.yaml', 'Last opp ghost/routes.yaml i Ghost: Settings → Labs → Routes → Upload routes file.');
+  await kreverStab(() => api.lastOpp('/redirects/upload/', 'redirects', oFil), 'Omdirigeringene', 'Last opp ghost/redirects.yaml i Ghost: Settings → Labs → Redirects → Upload redirects file.');
+}
+
+// ---------- Kjør ----------
+const tid = Date.now();
+logg(tørr ? 'Tørrkjøring: ingenting sendes til Ghost.' : `Ghost: ${GHOST_URL}`);
+forfatter = await hentForfatter();
+
+if (arg['med-tema'] && !tørr) {
+  const zip = path.join(root, 'ghost', 'bygg', 'ki-lappen-tema.zip');
+  if (!fs.existsSync(zip)) { console.error('Finner ikke temaet. Kjør npm run ghost:tema først.'); process.exit(1); }
+  logg('Tema');
+  const r = await api.lastOpp('/themes/upload/', 'file', zip);
+  const navn = r.themes[0].name;
+  await api.put(`/themes/${navn}/activate/`);
+  const feil = r.themes[0].errors || r.themes[0].gscan?.errors || [];
+  logg(`  ✓ ${navn} er lastet opp og aktivert${feil.length ? ` (${feil.length} feil fra gscan)` : ''}`);
+}
+
+if (bare === 'fil') {
+  const p = innlegg.find((x) => x.fil === enFil);
+  const k = alleKurs.find((x) => x.leksjoner.some((l) => l.fil === enFil));
+  if (p) await blogginnlegg(p);
+  else if (k) { const rekke = kursRekke(); await leksjon(k, k.leksjoner.find((l) => l.fil === enFil), rekke.indexOf(k)); }
+  else { console.error(`Fant ikke ${arg.fil} blant leksjonene eller blogginnleggene.`); process.exit(1); }
+} else {
+  if (bare === 'alt') await innstillinger();
+  if (bare === 'alt' || bare === 'kurs') {
+    await tagger();
+    logg('Kurs og workshops');
+    const rekke = kursRekke();
+    for (const [i, k] of rekke.entries()) await kursside(k, i);
+    logg('Leksjoner og steg');
+    for (const [i, k] of rekke.entries()) for (const l of k.leksjoner) await leksjon(k, l, i);
+    await omSiden();
+  }
+  if (bare === 'alt' || bare === 'blogg') {
+    logg('Blogginnlegg');
+    for (const p of innlegg) await blogginnlegg(p);
+  }
+  if (bare === 'alt' || bare === 'kurs') await ruter();
+}
+logg(`Ferdig på ${Math.round((Date.now() - tid) / 1000)} sekunder.`);
+if (manuelt.length) logg(`\nDette må gjøres for hånd (eller kjør på nytt med en Staff access token, se ghost/README.md):\n- ${manuelt.join('\n- ')}`);
