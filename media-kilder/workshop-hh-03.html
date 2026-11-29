@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const bilde = '<svg width="54" height="40" viewBox="0 0 54 40"><rect x="1.5" y="1.5" width="51" height="37" rx="6" fill="#DCE7F1" stroke="#1B2733" stroke-width="2.5"/><rect x="8" y="8" width="38" height="24" rx="2" fill="#fff" stroke="#1B2733" stroke-width="2"/><path d="M12 12q10 10 22 2v8q-12 8-22-2z" fill="#C9A27A"/></svg>';
+window.CFG = {
+  tittel: 'Prosjekt: Huset',
+  bildetekst: 'Claude hjelper deg å vurdere, men ringer ikke rørleggeren for deg',
+  runder: [
+    { modus: 'lim', vedlegg: bilde + '<span>flekk-i-taket.jpg</span>', bruker: 'Denne flekken har kommet i taket på stua de siste ukene. Over stua er badet. Hva kan det være? Når bør jeg ringe fagfolk?',
+      svar: ['Flekken ser ut som <b>fukt fra over</b>. Siden badet ligger rett over, er en lekkasje derfra mest sannsynlig. Jeg kan ikke være sikker ut fra et bilde.', 'Sjekk selv i dag:<br>1. Er flekken våt eller større enn i går?<br>2. Lekker det rundt dusj, sluk eller toalett?<br>3. Går vannmåleren når ingen bruker vann?', '<mark>Ring rørlegger snart.</mark> Fukt i bjelkelaget kan gi råte og mugg. Meld også fra til forsikringen.'] }
+  ]
+};
+</script></head><body><script src="chat-motor.js"></script></body></html>

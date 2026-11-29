@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const t = (navn, liste, ny) => `<div style="font-size:12.5px;margin-bottom:7px"><b style="color:#1E4E79">${navn}</b>${liste.map(([o, h], i) => `<div${ny && i === liste.length - 1 ? ' class="ny"' : ''} style="display:flex;gap:6px"><span>• ${o}</span><span style="margin-left:auto;color:#4A5764">${h}</span></div>`).join('')}</div>`;
+const plan = (pipe) => [
+  t('Vår', [['Rens takrenner og nedløp', 'Selv'], ['Se over taket med kikkert', 'Selv']]),
+  t('Sommer', [['Beis sørveggen', 'Selv'], ['Sjekk fuktsikringen i kjelleren', 'Fagfolk']]),
+  t('Høst', [['Rens sluk på bad og vaskerom', 'Selv'], ['Tøm og steng utekranen', 'Selv'], ...(pipe ? [['Feiing og tilsyn av pipa', 'Feieren']] : [])], pipe),
+  t('Vinter', [['Bytt filter i varmepumpen', 'Selv'], ['Test røykvarslerne', 'Selv']])
+];
+window.CFG = {
+  bildetekst: 'En vedlikeholdsplan for akkurat ditt hus',
+  type: 'Docs', tittel: 'Vedlikeholdsplan for huset', blokkTid: 0.55,
+  runder: [
+    { modus: 'lim', bruker: 'Lag en vedlikeholdsplan for huset vårt som et dokument. Del den opp i vår, sommer, høst og vinter, og si om vi kan gjøre det selv.',
+      svar: ['Her er planen. Jeg har tatt med takrennene og fuktsikringen fra tilstandsrapporten.'],
+      art: plan(false) },
+    { modus: 'skriv', bruker: 'Legg til feiing av pipa.',
+      svar: ['Lagt til under høst. Feiing gjøres av kommunens feiervesen.'],
+      art: plan(true) }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

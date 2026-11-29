@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const pdf = (n) => `<svg width="30" height="36" viewBox="0 0 40 46"><path d="M3 3h24l10 10v30H3z" fill="#fff" stroke="#1B2733" stroke-width="2.5" stroke-linejoin="round"/><rect x="8" y="22" width="24" height="14" rx="3" fill="#E36B4B"/><text x="20" y="33" font-size="8" font-weight="700" fill="#fff" text-anchor="middle" font-family="Inter">PDF</text></svg><span style="font-size:12px">${n}</span>`;
+const td = 'style="padding:3px 7px;border:1px solid #D5D9E1"';
+const tab = `<table style="border-collapse:collapse;font-size:12px;margin:4px 0"><tr style="background:#F7F3EC"><td ${td}></td><td ${td}><b>Bad og Rør</b></td><td ${td}><b>Flis og Fuge</b></td><td ${td}><b>Våtromspro</b></td></tr>
+<tr><td ${td}>Pris</td><td ${td}>214 000</td><td ${td}>168 000</td><td ${td}>199 000</td></tr>
+<tr><td ${td}>Type</td><td ${td}>Fastpris</td><td ${td}>Overslag</td><td ${td}>Fastpris</td></tr>
+<tr><td ${td}>Rivning og bortkjøring</td><td ${td}>Med</td><td ${td} style="padding:3px 7px;border:1px solid #D5D9E1;background:#FCEFD0"><b>Står ikke</b></td><td ${td}>Med</td></tr>
+<tr><td ${td}>Oppstart</td><td ${td}>Februar</td><td ${td}>Januar</td><td ${td}>Mars</td></tr></table>`;
+window.CFG = {
+  tittel: 'Prosjekt: Huset',
+  bildetekst: 'Tre tilbud i én tabell, med det som mangler markert',
+  runder: [
+    { modus: 'lim', vedlegg: pdf('bad-og-ror.pdf') + pdf('flis-og-fuge.pdf') + pdf('vatromspro.pdf'), bruker: 'Her er tre tilbud på badet. Lag en tabell som sammenligner pris, hva som er med og hva som mangler. Foreslå spørsmål jeg bør stille.',
+      svar: [tab, 'Flis og Fuge er billigst, men det er et <mark>prisoverslag</mark>, og rivning er ikke nevnt. Spør dem: «Er rivning og bortkjøring med i prisen?»'] }
+  ]
+};
+</script></head><body><script src="chat-motor.js"></script></body></html>

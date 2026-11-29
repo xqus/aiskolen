@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const kv = '<svg width="30" height="38" viewBox="0 0 30 38"><path d="M2 2h26v34l-4-3-4 3-4-3-4 3-4-3-4 3-4-3z" fill="#fff" stroke="#1B2733" stroke-width="2.5" stroke-linejoin="round"/><path d="M7 10h16M7 16h12M7 22h14" stroke="#B7C3CE" stroke-width="2.5"/></svg><span>kvittering-feier.jpg</span>';
+const td = 'style="padding:4px 8px;border:1px solid #D5D9E1"';
+const logg = (ny) => [`<table style="border-collapse:collapse;width:100%;font-size:12px"><tr style="background:#F7F3EC"><td ${td}><b>Dato</b></td><td ${td}><b>Hva</b></td><td ${td}><b>Hvem</b></td><td ${td}><b>Kr</b></td></tr>
+${ny ? `<tr class="ny"><td ${td}>Nov 2026</td><td ${td}>Feiing og tilsyn av pipa</td><td ${td}>Feiervesenet</td><td ${td}>620</td></tr>` : ''}
+<tr><td ${td}>Sep 2026</td><td ${td}>Service på varmepumpen</td><td ${td}>Varme og Kjøl AS</td><td ${td}>1 900</td></tr>
+<tr><td ${td}>Jun 2025</td><td ${td}>Beiset sørveggen, hvit dekkbeis</td><td ${td}>Selv</td><td ${td}>3 800</td></tr>
+<tr><td ${td}>Mar 2024</td><td ${td}>Nye takrenner</td><td ${td}>Tak og Renne AS</td><td ${td}>28 000</td></tr></table>`];
+window.CFG = {
+  bildetekst: 'Alt som er gjort med huset, samlet på ett sted',
+  type: 'Docs', tittel: 'Vedlikeholdslogg for huset', blokkTid: 0.6,
+  runder: [
+    { modus: 'lim', bruker: 'Lag en vedlikeholdslogg for huset som et dokument, med dato, hva, hvem og kostnad. Takrenner mars 2024, beising juni 2025, service på varmepumpen september 2026.',
+      svar: ['Her er loggen, med det nyeste øverst.'],
+      art: logg(false) },
+    { modus: 'skriv', bruker: 'Legg til: feiing og tilsyn av pipa i november, feiervesenet, 620 kr.',
+      svar: ['Lagt til: feiing og tilsyn av pipa i november, 620 kr.'],
+      art: logg(true) }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

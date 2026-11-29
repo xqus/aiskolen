@@ -430,7 +430,7 @@ ds_hero('02-start-fra-nettsiden', 'Start fra nettsiden og logoen du har', 'En ne
         + f'<circle cx="150" cy="210" r="40" fill="{SOL}" {S}/><path d="M130 212q20 14 40 0" fill="none" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>' + tekst(210, 205, 'Bakeriet', 30, 800, FJORD) + linjer(210, 225, [160, 120], 20)
         + f'<rect x="110" y="290" width="130" height="44" rx="12" fill="{FJORD}" {S}/>' + f'<path d="M460 240h80" {S} fill="none"/><path d="M530 226l16 14-16 14" {S} fill="none"/>'
         + ds_ark(570, 85, 0.95) + f'<g transform="translate(950 250)"><circle r="40" fill="{HVIT}" {S}/><path d="M28 28l40 40" stroke="{INK}" stroke-width="10" stroke-linecap="round"/></g>' + boble(880, 330, 2.0))
-ds_hero('03-finn-stilen-med-referanser', 'Finn stilen med referanser du liker', 'Tre små stilkort med ulike farger og fonter, og piler fra fargene på det ene og fonten på det andre ned til et nytt, blandet kort. Boble holder en pensel.',
+ds_hero('03-finn-stilen-med-referanser', 'Finn stilen med referanser du liker', 'Tre små stilkort med ulike farger og fonter, og piler fra fargene på det ene og fonten på det andre ned til et nytt, blandet kort. Boble smiler, og en pensel står ved siden av.',
         ''.join(kort(110 + i * 230, 60, 200, 150, c, 20) + tekst(150 + i * 230, 120, 'Aa', 40 if i != 1 else 48, 800 if i != 1 else 400, INK) + ''.join(f'<rect x="{150 + i * 230 + j * 40}" y="150" width="30" height="30" rx="8" fill="{f}" {S}/>' for j, f in enumerate(p))
                 for i, (c, p) in enumerate([(IS, [FJORD, MOSE, HVIT]), (SOLL, [ROGN, SOL, INK]), (LYNG, [MOSE, SOL, FJORD])]))
         + f'<path d="M210 220q40 60 140 80M440 220q0 40-40 80M670 220q-40 60-140 80" fill="none" stroke="{INK}" stroke-width="4" stroke-dasharray="10 10" stroke-linecap="round"/>'
@@ -683,3 +683,67 @@ um_hero('05-samle-favorittene', 'Samle favorittene i en oppskriftsbok', 'En åpe
         + mappe(810, 240, 250, 180, SOL, 'Middag')
         + boble(900, 90, 2.0) + gnist(120, 100) + gnist(1100, 470, 0.6))
 print('Skrev 5 steg-bilder til ukemeny')
+
+
+# ---------- Stegene i «Hus og hjem: vedlikehold og oppussing» ----------
+def hh_hero(nr, tittel, desc, innhold, bg=LYNG):
+    skriv(f'hus-og-hjem/{nr}/hero.svg', bilde(nr, tittel, desc, innhold, bg))
+
+
+def lite_hus(x, y, s=1.0, tak=ROGN, vegg=SOLL):
+    return (f'<g transform="translate({x} {y}) scale({s})"><path d="M0 70L90 0l90 70" fill="none" {S}/><path d="M15 60v110h150V60L90 4z" fill="{vegg}" {S}/>'
+            f'<path d="M-6 74L90 -2l96 76" fill="none" stroke="{tak}" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>'
+            f'<rect x="70" y="110" width="40" height="60" fill="{FJORD}" {S}/><rect x="30" y="90" width="30" height="30" fill="{IS}" {S}/><rect x="120" y="90" width="30" height="30" fill="{IS}" {S}/></g>')
+
+
+hh_hero('01-lag-boligprosjektet', 'Lag boligprosjektet', 'En grønn mappe merket «Huset» med tilstandsrapporten og en plantegning stikkende opp, og et lite hus med rødt tak ved siden av. Boble sitter på mappa.',
+        dok(290, 90, 220, 260, 'Tilstand', [150, 120, 160, 100, 140], -8)
+        + f'<g transform="rotate(7 580 230)">{kort(470, 110, 220, 250, IS, 16)}<path d="M500 150h160v170H500zM500 230h90v90M590 150v60" fill="none" stroke="{FJORD}" stroke-width="4"/></g>'
+        + mappe(250, 220, 480, 230, MOSE) + tekst(490, 360, 'Huset', 34, 800, '#fff', 'middle')
+        + lite_hus(820, 270, 1.0) + boble(640, 160, 1.8) + gnist(150, 120) + gnist(1080, 110, 0.8))
+
+tider = [('Vår', SOLL, ['Rens takrenner', 'Sjekk taket']), ('Sommer', LYNG, ['Beis veggen', 'Vask vinduer']), ('Høst', SOL, ['Sjekk sluk', 'Feie pipa']), ('Vinter', IS, ['Bytt filter', 'Sjekk fukt'])]
+hh_hero('02-vedlikeholdsplan-gjennom-aret', 'Vedlikeholdsplan gjennom året', 'Fire kort for vår, sommer, høst og vinter med små oppgaver: rens takrenner, beis veggen, sjekk sluk og bytt filter. Høsten er markert i gult. Boble smiler, og en pensel står ved siden av.',
+        ''.join(f'<g transform="rotate({[-3, 2, -2, 3][i]} {170 + i * 190} 260)">{kort(90 + i * 190, 140, 170, 230, HVIT if i != 2 else SOLL, 18)}<rect x="{90 + i * 190}" y="140" width="170" height="50" rx="18" fill="{c}" {S}/>'
+                + tekst(175 + i * 190, 174, n, 20, 800, INK, 'middle') + ''.join(hake(115 + i * 190, 225 + j * 60, 12) + tekst(135 + i * 190, 231 + j * 60, o, 15, 600) for j, o in enumerate(ops)) + '</g>'
+                for i, (n, c, ops) in enumerate(tider))
+        + boble(900, 300, 2.4) + f'<g transform="rotate(-30 1040 280)"><rect x="1020" y="200" width="40" height="60" rx="6" fill="{ROGN}" {S}/><rect x="1032" y="260" width="16" height="90" rx="6" fill="#8A5A33" {S}/></g>'
+        + gnist(1100, 100, 0.8) + gnist(840, 120, 0.6))
+
+hh_hero('03-fikse-selv-eller-ringe-fagfolk', 'Ta bilde av problemet: fikse selv eller ringe fagfolk?', 'En mobil tar bilde av en brun flekk i taket. Ved siden av står to skilt: «Fikse selv» med en skrutrekker og «Ring fagfolk» med en telefon. Boble ser bekymret ut.',
+        f'<path d="M90 70h460" {S}/><path d="M200 70q60 50 140 20t130 10q-20 40-110 40t-160-70z" fill="#C9A27A" stroke="#8A5A33" stroke-width="3"/>'
+        + f'<rect x="260" y="190" width="150" height="250" rx="22" fill="{INK}"/><rect x="272" y="206" width="126" height="196" rx="10" fill="{IS}"/><path d="M290 250q40 40 90 10v40q-50 30-90-10z" fill="#C9A27A"/><circle cx="335" cy="420" r="8" fill="{HVIT}"/>'
+        + f'<path d="M680 450V170M900 450V170" stroke="#8A5A33" stroke-width="10" stroke-linecap="round"/>'
+        + kort(600, 140, 170, 80, LYNG, 14) + tekst(685, 188, 'Fikse selv', 18, 800, INK, 'middle')
+        + kort(810, 140, 180, 80, ROGNL, 14) + tekst(900, 188, 'Ring fagfolk', 18, 800, INK, 'middle')
+        + f'<path d="M640 260l60 60" stroke="{INK}" stroke-width="10" stroke-linecap="round"/><path d="M630 250l20 20" stroke="{SOL}" stroke-width="16" stroke-linecap="round"/>'
+        + f'<path d="M870 260q-10 30 20 60t60 20l14-20-26-18-14 12q-20-10-30-30l12-14-18-26z" fill="{FJORD}" {S}/>'
+        + boble(1010, 330, 2.0, ROGNL, 'aapen') + gnist(120, 150, 0.8))
+
+def tilbud(x, y, firma, pris, rot, merke=False):
+    return (f'<g transform="rotate({rot} {x + 100} {y + 140})">{kort(x, y, 200, 280, HVIT, 16)}{tekst(x + 20, y + 40, firma, 17, 800)}'
+            + linjer(x + 20, y + 62, [150, 120, 140], 26, GRA, 10)
+            + (f'<rect x="{x + 14}" y="{y + 140}" width="172" height="34" rx="8" fill="{SOLL}" stroke="{SOL}" stroke-width="3"/>' + tekst(x + 26, y + 163, 'Rivning ?', 15, 800) if merke else linjer(x + 20, y + 150, [130], 0, GRA, 10))
+            + f'<path d="M{x + 20} {y + 210}h160" stroke="{INK}" stroke-width="3"/>' + tekst(x + 180, y + 248, pris, 22, 800, FJORD, 'end') + '</g>')
+
+
+hh_hero('04-sammenlign-tilbud', 'Sammenlign tilbud fra håndverkere', 'Tre tilbud ved siden av hverandre med ulike priser. Det ene har et gult merke med spørsmålstegn ved «Rivning». En vekt vipper mellom to av dem. Boble smiler.',
+        tilbud(110, 110, 'Bad og Rør', '214 000', -4) + tilbud(340, 90, 'Flis og Fuge', '168 000', 2, True) + tilbud(570, 110, 'Våtromspro', '199 000', 5)
+        + f'<path d="M880 440V200" stroke="{INK}" stroke-width="8" stroke-linecap="round"/><path d="M800 190l160 30" stroke="{INK}" stroke-width="8" stroke-linecap="round"/>'
+        + f'<path d="M780 190l-20 60h80l-20-60M940 220l-20 60h80l-20-60" fill="none" {S}/><path d="M760 250h80M920 280h80" stroke="{INK}" stroke-width="6" stroke-linecap="round"/><path d="M840 440h80" stroke="{INK}" stroke-width="8" stroke-linecap="round"/>'
+        + boble(1020, 330, 1.9) + gnist(1100, 110, 0.8) + gnist(90, 460, 0.6))
+
+hh_hero('05-budsjett-for-oppussingen', 'Budsjett for oppussingen', 'Et regneark med postene håndverker, materialer, leie av container og buffer, der bufferen er markert i gult. En malerull og en sparebøsse står ved siden av. Boble smiler.',
+        kort(150, 90, 480, 340, HVIT, 16)
+        + ''.join(f'<rect x="180" y="{120 + i * 46}" width="420" height="46" fill="{[PAPIR, HVIT, HVIT, HVIT, SOLL, LYNG][i]}" stroke="#D5D9E1" stroke-width="2"/>' + tekst(196, 151 + i * 46, a, 18, 800 if i in (0, 4, 5) else 400) + tekst(584, 151 + i * 46, b, 18, 800 if i in (0, 4, 5) else 400, INK, 'end')
+                  for i, (a, b) in enumerate([('Post', 'Kr'), ('Håndverker', '185 000'), ('Flis og innredning', '45 000'), ('Container', '6 500'), ('Buffer 15 %', '35 500'), ('Sum', '272 000')]))
+        + f'<rect x="180" y="120" width="420" height="276" fill="none" stroke="{INK}" stroke-width="3"/>'
+        + f'<rect x="700" y="150" width="170" height="70" rx="20" fill="{IS}" {S}/><path d="M870 185h30v70h-115v40" fill="none" {S}/><rect x="770" y="295" width="30" height="120" rx="8" fill="#8A5A33" {S}/>'
+        + boble(930, 320, 2.0) + gnist(120, 120) + gnist(1080, 110, 0.8))
+
+hh_hero('06-logg-over-hva-som-er-gjort', 'Før logg over hva som er gjort', 'En loggbok med datoer, arbeid og firma, der den nyeste linjen er markert med en grønn hake. Kvitteringer stikker ut av boka, og et lite hus står ved siden av. Boble smiler.',
+        ''.join(f'<g transform="rotate({r} {x + 30} {y + 40})"><path d="M{x} {y}h60v80l-10-6-10 6-10-6-10 6-10-6-10 6z" fill="{HVIT}" {S}/>{linjer(x + 10, y + 16, [40, 30, 36], 16, GRA, 7)}</g>' for x, y, r in [(170, 70, -14), (540, 70, 12)])
+        + kort(150, 120, 480, 320, SOLL, 18) + tekst(180, 168, 'Vedlikeholdslogg', 24, 800)
+        + ''.join((hake(196, 205 + i * 58, 14) if i == 0 else f'<circle cx="196" cy="{205 + i * 58}" r="8" fill="{GRA}"/>') + tekst(222, 211 + i * 58, d, 16, 800, FJORD) + linjer(330, 201 + i * 58, [[220, 180, 240, 160][i]], 0, GRA, 11) for i, d in enumerate(['Nov 2026', 'Sep 2026', 'Jun 2025', 'Mar 2024']))
+        + lite_hus(720, 260, 0.9, ROGN, IS) + boble(950, 300, 2.0) + gnist(1080, 110, 0.8) + gnist(700, 120, 0.6))
+print('Skrev 6 steg-bilder til hus-og-hjem')

@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const rad = (r, i, ny, fet) => `<tr${ny ? ' class="ny"' : ''}>${r.map((c, j) => `<td style="border:1px solid #D5D9E1;padding:4px 8px;${j ? 'text-align:right;' : ''}${fet ? 'font-weight:700;background:#E3EEE7' : i === 0 ? 'font-weight:700;background:#F7F3EC' : ''}">${c}</td>`).join('')}</tr>`;
+const ark = (wc) => {
+  const r = [['Post', 'Planlagt', 'Faktisk'], ['Håndverker (tilbud)', '185 000', ''], ['Flis og innredning', '45 000', ''], ['Container', '6 500', ''], ['Maling og lister', '3 000', '']];
+  return [`<table style="border-collapse:collapse;width:100%;font-size:12.5px">${r.map((x, i) => rad(x, i)).join('')}${wc ? rad(['Leie av mobiltoalett', '5 500', ''], 1, true) : ''}${rad(['Buffer 15 %', wc ? '36 750' : '35 925', ''], 1, wc)}${rad(['Sum', wc ? '281 750' : '275 425', ''], 1, wc, true)}</table>`];
+};
+window.CFG = {
+  bildetekst: 'Et budsjett med buffer, der summene regnes ut',
+  type: 'Regneark', tittel: 'Budsjett: bad i 1. etasje', blokkTid: 0.6,
+  runder: [
+    { modus: 'lim', bruker: 'Lag et budsjett for oppussing av badet som et regneark. Tilbudet er på 185 000, og vi kjøper flis og innredning for 45 000. Legg til 15 prosent buffer.',
+      svar: ['Her er budsjettet. Jeg har lagt til container og maling, som folk ofte glemmer.'],
+      art: ark(false) },
+    { modus: 'skriv', bruker: 'Vi har bare ett bad. Legg til leie av mobiltoalett.',
+      svar: ['Lagt til 5 500 kr. Bufferen og summen er oppdatert.'],
+      art: ark(true) }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>
