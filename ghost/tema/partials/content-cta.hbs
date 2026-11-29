@@ -1,0 +1,15 @@
+{{!-- Vises i stedet for innholdet når et innlegg krever medlemskap (workshop-stegene). --}}
+<aside class="laas" aria-labelledby="laas-tittel">
+<img src="{{asset "bilder/favicon.svg"}}" alt="" width="72" height="72">
+<h2 id="laas-tittel">Stegene i workshopene er for medlemmer</h2>
+<p>Medlemskap er gratis. Du trenger bare en e-postadresse, så får du en lenke for å logge inn. Ingen passord, og du kan melde deg ut når du vil.</p>
+{{#if @member}}
+<p>Du er logget inn, men medlemskapet ditt gir ikke tilgang til dette steget. Ta kontakt, så ordner vi det.</p>
+{{else}}
+<div class="laas-knapper">
+<a class="knapp" href="#/portal/signup" data-portal="signup"><span>Bli gratis medlem</span>{{> pil}}</a>
+<a class="knapp knapp-sekundar" href="#/portal/signin" data-portal="signin">Jeg er allerede medlem</a>
+</div>
+{{/if}}
+<p class="laas-tips">Kursene er fortsatt åpne for alle, uten innlogging.</p>
+</aside>

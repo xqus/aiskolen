@@ -5,7 +5,7 @@
 <h1>{{title}}</h1>
 {{#if meta_description}}<p class="ingress">{{meta_description}}</p>{{else}}<p class="ingress">{{custom_excerpt}}</p>{{/if}}
 <div class="knapper">
-{{#get "posts" filter="tag:{{slug}}+tag:hash-leksjon" order="slug asc" limit="1" fields="url" as |forste|}}{{#foreach forste}}<a class="knapp" href="{{url}}" data-fortsett><span>Start med leksjon 1</span>{{> pil}}</a>{{/foreach}}{{/get}}
+{{#get "posts" filter="tag:{{slug}}+tag:hash-leksjon" order="slug asc" limit="1" include="tags" as |forste|}}{{#foreach forste}}<a class="knapp" href="{{url}}" data-fortsett><span>Start med leksjon 1</span>{{> pil}}</a>{{/foreach}}{{/get}}
 <a class="knapp knapp-sekundar" href="#leksjoner">Se alle leksjonene</a>
 </div></div>
 {{#if feature_image}}<img class="helt-bilde" src="{{img_url feature_image size="l"}}" alt="{{feature_image_alt}}" width="1200" height="520">{{/if}}

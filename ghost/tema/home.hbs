@@ -2,7 +2,7 @@
 {{!-- Forsiden. Kursene er Ghost-sider med den interne taggen #kurs, workshopene har #workshop. --}}
 <section class="helt"><div class="bredde">
 <div class="helt-tekst">
-<p class="merke">Gratis · Ingen innlogging · Kurs og workshops på norsk</p>
+<p class="merke">Gratis · Kurs uten innlogging · Workshops på norsk</p>
 <h1>{{@custom.overskrift_start}} <span class="uthev">{{@custom.overskrift_uthevet}}</span> {{@custom.overskrift_slutt}}</h1>
 <p class="ingress">{{@site.description}}</p>
 <div class="knapper">
@@ -15,13 +15,18 @@
 <section class="kursvei" id="kurs"><div class="bredde">
 <div class="kursvei-topp"><div><h2>Velg et kurs</h2><p>Start med grunnkurset. Det gjelder uansett hvilken KI-assistent du bruker. Hvert kurs husker sin egen fremdrift.</p></div></div>
 <ul class="kursliste">
-{{#get "pages" filter="tag:hash-kurs" order="published_at asc" limit="100" as |kurs|}}{{#foreach kurs}}{{> kurskort farge=@number}}{{/foreach}}{{/get}}
-{{#if @custom.kommende_kurs}}<li><div class="kurskort kurskort-senere"><h3>Flere kurs kommer</h3><p>For eksempel {{@custom.kommende_kurs}}.</p></div></li>{{/if}}
+{{#get "pages" filter="tag:hash-kurs" order="published_at asc" limit="100" as |kurs|}}{{#foreach kurs}}{{> kurskort}}{{/foreach}}{{/get}}
+{{#if @custom.kommende_kurs}}<li class="kort-kommer"><div class="kurskort kurskort-senere">
+<div class="kortbilde"><span class="kort-merke">Kommer</span><img class="kortbilde-boble" src="{{asset "bilder/favicon.svg"}}" alt="" width="88" height="88"></div>
+<div class="kort-tekst"><p class="kort-meta">Flere kurs på vei</p><h3>Flere kurs kommer</h3>
+<p class="kort-ingress">For eksempel {{@custom.kommende_kurs}}.{{#if @site.members_enabled}} Meld deg på KI-posten, så får du beskjed når de er klare.{{/if}}</p>
+{{#if @site.members_enabled}}<a class="knapp knapp-sekundar kort-knapp" href="#/portal/signup" data-portal="signup">Få KI-posten</a>{{/if}}</div>
+</div></li>{{/if}}
 </ul>
 </div></section>
 {{#get "pages" filter="tag:hash-workshop" order="published_at asc" limit="6" as |ws|}}{{#if ws}}
 <section class="workshops-forside" id="workshops"><div class="bredde">
-<div class="kursvei-topp"><div><h2>Workshops: lær ved å gjøre</h2><p>Hver workshop er et lite kurs der du bygger noe du faktisk får bruk for, steg for steg. Ta gjerne grunnkurset først.</p></div><a class="knapp-lenke" href="{{@site.url}}/workshops/">Alle workshops</a></div>
+<div class="kursvei-topp"><div><h2>Workshops: lær ved å gjøre</h2><p>Hver workshop er et lite kurs der du bygger noe du faktisk får bruk for, steg for steg. Workshopene krever et gratis medlemskap. Ta gjerne grunnkurset først.</p></div><a class="knapp-lenke" href="{{@site.url}}/workshops/">Alle workshops</a></div>
 <ul class="wsliste">{{#foreach ws}}{{> wskort}}{{/foreach}}</ul>
 </div></section>
 {{/if}}{{/get}}

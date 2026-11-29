@@ -180,26 +180,10 @@ hr { border: 0; border-top: 1px solid var(--linje); margin: 32px 0; }
 
 /* Kurs (forside og kursside) */
 .kursliste { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
-.kurskort { display: flex; flex-direction: column; gap: 12px; height: 100%; padding: 24px; border-radius: var(--radius); background: var(--papir); border: 2px solid var(--linje); }
-.kurskort-1 { border-color: var(--blekk); box-shadow: 0 6px 0 var(--blekk); background: var(--sol-lys); }
-.kurskort-2 { background: var(--is); }
-.kurskort-3 { background: var(--lyng); }
-.kurskort-senere { border-style: dashed; border-color: #C9BEA9; color: var(--dempet); }
-.kurskort h3 { margin: 0; font: 800 1.6rem var(--overskrift); letter-spacing: -0.02em; }
-.kurskort h3 a { color: var(--blekk); text-decoration: none; }
-.kurskort h3 a:hover { text-decoration: underline; }
-.kurskort p { margin: 0; }
-.kurskort .knapp { align-self: flex-start; margin-top: auto; }
-.kurskort-merke { display: inline-block; margin-bottom: 8px; padding: 3px 12px; border-radius: 999px; background: var(--sol); font-weight: 700; font-size: .875rem; }
-.kurskort-tall { font-size: 1rem; color: var(--dempet); }
-.kurskort .fremdrift { flex: none; min-width: 0; }
-.kurskort .fremdrift p { font-size: .95rem; margin-top: 6px; color: var(--mose-mork); font-weight: 600; }
 .kurs-helt .bredde { padding-bottom: 40px; }
 .forutsetter { margin: -12px 0 24px; color: var(--dempet); }
 .kurs-lenke { font-weight: 600; }
 .niva-4 { background: var(--lyng); color: var(--mose-mork); }
-.kurskort-knapper { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; }
-.kurskort-knapper .knapp { margin-top: 0; }
 .knapp-lenke { font-weight: 600; min-height: 44px; display: inline-flex; align-items: center; }
 .alle-leksjoner { margin: 32px 0 0; }
 #leksjoner { scroll-margin-top: 16px; }
@@ -233,21 +217,6 @@ hr { border: 0; border-top: 1px solid var(--linje); margin: 32px 0; }
 .workshops-forside .kursvei-topp, .ws-kommer-topp { display: flex; justify-content: space-between; align-items: end; gap: 12px; flex-wrap: wrap; }
 .ws-kommer-topp { margin-top: 48px; }
 .wsliste { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
-.wskort { height: 100%; display: flex; flex-direction: column; border-radius: var(--radius); background: var(--hvit); border: 2px solid var(--linje); overflow: hidden; }
-.wskort:hover { border-color: var(--blekk); }
-.wskort-klar { border-color: var(--blekk); box-shadow: 0 6px 0 var(--blekk); }
-.wskort img { width: 100%; height: auto; aspect-ratio: 1200 / 520; object-fit: cover; display: block; border-bottom: 2px solid var(--linje); background: var(--papir); }
-.wskort-tekst { padding: 18px 22px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
-.wskort h3 { margin: 0; font: 800 1.35rem/1.2 var(--overskrift); letter-spacing: -0.01em; }
-.wskort h3 a { color: var(--blekk); text-decoration: none; }
-.wskort h3 a:hover { text-decoration: underline; }
-.wskort p { margin: 0; }
-.wskort-status { align-self: flex-start; padding: 2px 12px; border-radius: 999px; font-weight: 700; font-size: .85rem; background: var(--papir); border: 1px dashed #C9BEA9; color: var(--dempet); }
-.wskort-status.klar { background: var(--lyng); border: 0; color: var(--mose-mork); }
-.wskort-meta { font-size: .95rem; color: var(--dempet); }
-.wskort .knapp, .wskort .knapp-lenke { margin-top: auto; align-self: flex-start; }
-.wskort .fremdrift { flex: none; min-width: 0; }
-.wskort .fremdrift p { font-size: .95rem; margin-top: 6px; color: var(--mose-mork); font-weight: 600; }
 .niva-ws { background: var(--lyng); color: var(--mose-mork); }
 .merke a { color: inherit; }
 .ws-fakta { margin: 0; padding: 20px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px 28px; background: var(--hvit); border: 2px solid var(--blekk); border-radius: var(--radius); }
@@ -281,10 +250,6 @@ h1 { overflow-wrap: break-word; hyphens: auto; }
 .kurs-om > p, .kurs-om > ul, .kurs-om > ol, .kurs-om > h2 { max-width: 760px; }
 .kurs-om h2 { margin-top: 1.2em; }
 .kurs-om .steg-kommer { max-width: 760px; }
-.wskort .ws-delvis { display: none; }
-.wskort[data-under-arbeid] .ws-delvis { display: inline; }
-.wskort[data-under-arbeid] .ws-klar { display: none; }
-.wskort .wskort-status:has(.ws-klar) { background: var(--lyng); border: 0; color: var(--mose-mork); }
 .topp nav a[aria-current="page"] { background: var(--papir-2); }
 .bunn-lenker ul li a { font-weight: 600; }
 .forfatter-bilde { max-width: 280px; border-radius: 50%; }
@@ -309,3 +274,61 @@ h1 { overflow-wrap: break-word; hyphens: auto; }
 .topp-konto { background: transparent; box-shadow: none; border: 2px solid var(--linje-2); }
 .nyhetsbrev-logginn a, .nyhetsbrev-melding-fast a { color: #fff; }
 .nyhetsbrev-melding-fast { color: #fff; font-weight: 600; margin: 0; }
+
+/* Kurskort og workshopkort (Claude Design, 2026-11-29).
+   Fargen følger plassen i listen: sol, fjord, mose, rogn, og så på nytt. Knappen er alltid fjordblå. */
+.kursliste, .wsliste { align-items: stretch; }
+.kursliste > li, .wsliste > li { --k-lys: var(--sol-lys); --k-tekst: var(--sol-tekst); --k-sterk: var(--sol); }
+.kursliste > li:nth-child(4n+2), .wsliste > li:nth-child(4n+4) { --k-lys: var(--is); --k-tekst: var(--fjord-mork); --k-sterk: var(--fjord); }
+.kursliste > li:nth-child(4n+3), .wsliste > li:nth-child(4n+1) { --k-lys: var(--lyng); --k-tekst: var(--mose-mork); --k-sterk: var(--mose); }
+.kursliste > li:nth-child(4n+4), .wsliste > li:nth-child(4n+2) { --k-lys: var(--rogn-lys); --k-tekst: var(--rogn-tekst); --k-sterk: var(--rogn); }
+.wsliste > li:nth-child(4n+3) { --k-lys: var(--sol-lys); --k-tekst: var(--sol-tekst); --k-sterk: var(--sol); }
+.kursliste > li.kort-kommer { --k-lys: var(--papir); --k-tekst: var(--dempet); --k-sterk: #C9BEA9; }
+.kurskort { display: flex; flex-direction: column; height: 100%; background: var(--hvit); border: 2px solid var(--linje); border-radius: 20px; overflow: hidden; transition: border-color .15s, box-shadow .15s; }
+.kurskort:hover { border-color: var(--blekk); }
+.kurskort:has(.kort-merke-start) { border-color: var(--blekk); box-shadow: 0 6px 0 var(--blekk); }
+.kortbilde { position: relative; height: 168px; flex: none; background: var(--k-lys); border-bottom: 2px solid var(--linje); display: flex; align-items: flex-end; justify-content: center; overflow: hidden; }
+.kurskort:has(.kort-merke-start) .kortbilde { border-bottom-color: var(--blekk); }
+.kortbilde-bunke { display: flex; align-items: flex-end; justify-content: center; padding: 0 16px; }
+.kortbilde-bunke img { width: 124px; height: 82px; object-fit: cover; border-radius: 12px; border: 2px solid var(--blekk); background: var(--hvit); transform: rotate(-6deg) translateY(-14px); margin-right: -18px; }
+.kortbilde-bunke img:nth-child(2) { width: 136px; height: 90px; transform: translateY(-30px); position: relative; z-index: 1; margin-right: -18px; }
+.kortbilde-bunke img:nth-child(3) { transform: rotate(6deg) translateY(-14px); margin-right: 0; }
+.kortbilde-bunke img:only-child { width: 180px; height: 118px; transform: translateY(-24px); margin: 0; }
+.kortbilde-bunke:empty { width: 88px; height: 88px; align-self: center; background: url("../bilder/favicon.svg") center / contain no-repeat; }
+.kortbilde-heldekkende > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.kortbilde-boble { width: 88px; height: 88px; align-self: center; }
+.kort-merke { position: absolute; z-index: 2; top: 14px; left: 14px; padding: 4px 12px; border-radius: 999px; background: var(--hvit); color: var(--k-tekst); font-weight: 700; font-size: .85rem; border: 2px solid var(--k-sterk); }
+.kort-merke-start { background: var(--sol); color: var(--blekk); border-color: var(--blekk); }
+.kort-tekst { flex: 1; display: flex; flex-direction: column; gap: 12px; padding: 20px 22px 22px; }
+.kort-meta { margin: 0; font-size: .82rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--k-tekst); }
+.kurskort h3 { margin: 0; font: 800 1.6rem/1.1 var(--overskrift); letter-spacing: -0.02em; }
+.kurskort h3 a { color: var(--blekk); text-decoration: none; }
+.kurskort h3 a:hover { text-decoration: underline; }
+.kurskort p { margin: 0; }
+.kort-ingress { font-size: 1rem; line-height: 1.5; color: var(--blekk-2); }
+.kort-nivaer { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.kort-nivaer li { padding: 3px 10px; border-radius: 999px; background: var(--k-lys); color: var(--k-tekst); font-size: .8rem; font-weight: 600; }
+.kort-fremdrift { margin-top: auto; display: flex; flex-direction: column; gap: 6px; }
+.kort-fremdrift .fremdrift-linje span { background: var(--k-sterk); }
+.kort-fremdrift p { font-size: .9rem; color: var(--dempet); }
+.kort-fremdrift:has([style*="width"]) p { color: var(--mose-mork); font-weight: 600; }
+.kort-knapp { width: 100%; justify-content: center; min-height: 52px; padding: 0 16px; box-sizing: border-box; }
+.kort-ingress + .kort-knapp, .kort-nivaer + .kort-knapp { margin-top: auto; }
+.kort-lenke { text-align: center; font-weight: 600; min-height: 44px; display: flex; align-items: center; justify-content: center; }
+.kort-medlem { font-size: .85rem; color: var(--dempet); text-align: center; }
+.kurskort-senere { background: var(--papir); border-style: dashed; border-color: #C9BEA9; }
+.kurskort-senere:hover { border-color: #C9BEA9; }
+.kurskort-senere .kortbilde { background: var(--rogn-lys); border-bottom: 2px dashed #C9BEA9; align-items: center; }
+.kurskort-senere .kort-merke { color: var(--rogn-tekst); border: 1px dashed #C9BEA9; }
+.kurskort-senere .kort-meta { color: var(--rogn-tekst); }
+.kurskort-senere h3 { color: var(--blekk-2); }
+.wskort .ws-delvis, .wskort .ws-klar { display: none; }
+
+/* Låst workshop-steg (krever gratis medlemskap) */
+.laas { margin: 32px 0; padding: 32px 28px; border-radius: 20px; background: var(--is); border: 2px solid var(--fjord); text-align: center; }
+.laas img { width: 72px; height: 72px; }
+.laas h2 { margin: 12px 0 8px; font: 800 1.6rem/1.15 var(--overskrift); }
+.laas p { margin: 0 auto 16px; max-width: 520px; }
+.laas-knapper { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 16px; }
+.laas-tips { font-size: 1rem; color: var(--dempet); margin-bottom: 0 !important; }
+.ws-medlem { margin: 12px 0 0; font-size: 1rem; color: var(--dempet); }

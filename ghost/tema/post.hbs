@@ -7,15 +7,18 @@
 <p class="leksjon-meta"><a class="kurs-lenke" href="{{@site.url}}/{{primary_tag.slug}}/">{{primary_tag.name}}</a><span aria-hidden="true">·</span>{{#has tag="#steg"}}<span class="niva niva-ws">Workshop</span>{{else}}{{#foreach tags}}{{#match slug "~" "-niva-"}}<span class="niva niva-{{> nivanr}}">Nivå {{> nivanr}} · {{description}}</span>{{/match}}{{/foreach}}{{/has}}{{#get "posts" filter="tag:{{primary_tag.slug}}+tag:[hash-leksjon,hash-steg]" order="slug asc" limit="100" fields="slug" as |kursets|}}<span data-nr-tekst hidden data-ider="{{#foreach kursets}}{{slug}}{{#unless @last}},{{/unless}}{{/foreach}}"></span>{{/get}}<span aria-hidden="true">·</span><span>{{reading_time minute="1 minutt" minutes="% minutter"}}</span></p>
 <h1>{{title}}</h1>
 {{#if feature_image}}<img class="media" src="{{img_url feature_image size="l"}}" alt="{{feature_image_alt}}" width="1200" height="600">{{/if}}
+{{#unless access}}{{#if custom_excerpt}}<p class="ingress">{{custom_excerpt}}</p>{{/if}}{{/unless}}
 <div class="gh-content leksjon-innhold">
 {{content}}
 </div>
+{{#if access}}
 <section class="fullfor" aria-live="polite">
 <div><p class="fullfor-tittel">Ferdig med {{#has tag="#steg"}}steget{{else}}leksjonen{{/has}}?</p>
 <p>{{#next_post in="primary_tag"}}Neste: {{title}} · {{reading_time minute="1 minutt" minutes="% minutter"}}{{else}}{{#has tag="#steg"}}Dette var siste steg så langt. Godt jobbet!{{else}}Neste leksjon i dette kurset kommer snart.{{/has}}{{/next_post}}</p>
 <p class="fullfort-tekst" hidden>Bra jobbet! {{#has tag="#steg"}}Dette steget{{else}}Denne leksjonen{{/has}} er merket som fullført.</p></div>
 <button type="button" class="knapp knapp-sol" data-fullfor data-enhet="{{#has tag="#steg"}}steg{{else}}leksjon{{/has}}">Merk {{#has tag="#steg"}}steget{{else}}leksjonen{{/has}} som fullført</button>
 </section>
+{{/if}}
 <nav class="leksjon-nav" aria-label="Leksjoner">
 {{#prev_post in="primary_tag"}}<a class="forrige" href="{{url}}">← {{title}}</a>{{else}}<a class="forrige" href="{{@site.url}}/{{primary_tag.slug}}/">← Til {{primary_tag.name}}</a>{{/prev_post}}
 {{#next_post in="primary_tag"}}<a class="neste" href="{{url}}">{{title}} →</a>{{else}}<a class="neste" href="{{@site.url}}/{{primary_tag.slug}}/">Til kursoversikten →</a>{{/next_post}}
@@ -33,8 +36,8 @@
 {{content}}
 </div>
 <nav class="leksjon-nav" aria-label="Flere innlegg">
-{{#get "posts" filter="tag:-hash-leksjon+tag:-hash-steg+published_at:<'{{published_at}}'" order="published_at desc" limit="1" fields="title,url" as |eldre|}}{{#foreach eldre}}<a class="forrige" href="{{url}}">← {{title}}</a>{{else}}<span></span>{{/foreach}}{{/get}}
-{{#get "posts" filter="tag:-hash-leksjon+tag:-hash-steg+published_at:>'{{published_at}}'" order="published_at asc" limit="1" fields="title,url" as |nyere|}}{{#foreach nyere}}<a class="neste" href="{{url}}">{{title}} →</a>{{else}}<a class="neste" href="{{@site.url}}/ki-posten/">Alle innleggene →</a>{{/foreach}}{{/get}}
+{{#get "posts" filter="tag:-hash-leksjon+tag:-hash-steg+published_at:<'{{published_at}}'" order="published_at desc" limit="1" include="tags" as |eldre|}}{{#foreach eldre}}<a class="forrige" href="{{url}}">← {{title}}</a>{{else}}<span></span>{{/foreach}}{{/get}}
+{{#get "posts" filter="tag:-hash-leksjon+tag:-hash-steg+published_at:>'{{published_at}}'" order="published_at asc" limit="1" include="tags" as |nyere|}}{{#foreach nyere}}<a class="neste" href="{{url}}">{{title}} →</a>{{else}}<a class="neste" href="{{@site.url}}/ki-posten/">Alle innleggene →</a>{{/foreach}}{{/get}}
 </nav>
 <p class="alle-leksjoner"><a class="knapp knapp-sekundar" href="{{@site.url}}/#kurs">Lær mer i kursene våre</a></p>
 </article>

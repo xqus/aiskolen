@@ -1,13 +1,21 @@
-{{!-- Kurskort på forsiden. Konteksten er kurssiden (en Ghost-side med samme slug som kurs-taggen). --}}
-<li><article class="kurskort kurskort-{{farge}}" data-kurskort="{{slug}}">
-<div class="kurskort-topp">{{#if featured}}<span class="kurskort-merke">Start her</span>{{/if}}<h3><a href="{{url}}">{{title}}</a></h3></div>
-<p>{{custom_excerpt}}</p>
-{{#get "posts" filter="tag:{{slug}}+tag:hash-leksjon" order="slug asc" limit="100" fields="slug,url" as |leksjoner|}}
-<p class="kurskort-tall" data-ider="{{#foreach leksjoner}}{{slug}}{{#unless @last}},{{/unless}}{{/foreach}}">{{#if leksjoner}}{{leksjoner.length}} korte leksjoner{{else}}Leksjonene er på vei{{/if}}</p>
-<div class="fremdrift" data-fremdrift hidden><div class="fremdrift-linje"><span></span></div><p data-fremdrift-tekst></p></div>
-<div class="kurskort-knapper">
-<a class="knapp{{#unless ../featured}} knapp-sekundar{{/unless}}" href="{{#if leksjoner}}{{#foreach leksjoner limit="1"}}{{url}}{{/foreach}}{{else}}{{../url}}{{/if}}" data-kurs-knapp><span>{{#if leksjoner}}Start kurset{{else}}Se hva som kommer{{/if}}</span>{{> pil}}</a>
-<a class="knapp-lenke" href="{{../url}}#leksjoner">Se alle leksjonene</a>
+{{!-- Kurskort på forsiden. Konteksten er kurssiden (en Ghost-side med samme slug som kurs-taggen).
+     Fargen kommer fra plassen i listen (sol, fjord, mose, rogn, og så på nytt), så nye kurs får alltid en farge. --}}
+<li><article class="kurskort" data-kurskort="{{slug}}">
+{{#get "posts" filter="tag:{{slug}}+tag:hash-leksjon" order="slug asc" limit="100" include="tags" as |leksjoner|}}
+<div class="kortbilde">
+{{#if ../featured}}<span class="kort-merke kort-merke-start">Start her</span>{{/if}}
+<div class="kortbilde-bunke">{{#foreach leksjoner limit="3"}}{{#if feature_image}}<img src="{{img_url feature_image size="s"}}" alt="" loading="lazy" width="400" height="260">{{/if}}{{/foreach}}</div>
+</div>
+<div class="kort-tekst">
+<p class="kort-meta">Kurs · {{#if leksjoner}}{{leksjoner.length}} korte leksjoner{{else}}Leksjonene er på vei{{/if}}</p>
+<h3><a href="{{../url}}">{{../title}}</a></h3>
+<p class="kort-ingress">{{../custom_excerpt}}</p>
+{{/get}}
+{{#get "tags" filter="slug:~^'{{slug}}-niva-'" order="slug asc" limit="10" as |nivaer|}}{{#if nivaer}}<ul class="kort-nivaer">{{#foreach nivaer}}<li>{{> nivanr}} {{description}}</li>{{/foreach}}</ul>{{/if}}{{/get}}
+{{#get "posts" filter="tag:{{slug}}+tag:hash-leksjon" order="slug asc" limit="100" include="tags" as |leksjoner|}}
+<div class="kort-fremdrift" data-ider="{{#foreach leksjoner}}{{slug}}{{#unless @last}},{{/unless}}{{/foreach}}"><div class="fremdrift-linje" data-fremdrift><span></span></div><p data-fremdrift-tekst>{{#if leksjoner}}Ikke startet ennå{{else}}Kommer snart{{/if}}</p></div>
+<a class="knapp kort-knapp" href="{{#if leksjoner}}{{#foreach leksjoner limit="1"}}{{url}}{{/foreach}}{{else}}{{../url}}{{/if}}" data-kurs-knapp><span>{{#if leksjoner}}Start kurset{{else}}Se hva som kommer{{/if}}</span>{{> pil}}</a>
+<a class="kort-lenke" href="{{../url}}#leksjoner">Se alle leksjonene</a>
 </div>
 {{/get}}
 </article></li>

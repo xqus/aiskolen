@@ -1,12 +1,22 @@
-{{!-- Workshopkort. Konteksten er workshop-siden (Ghost-side med samme slug som taggen). --}}
-<li><article class="wskort" data-kurskort="{{slug}}" data-enhet="steg"{{#has tag="#under-arbeid"}} data-under-arbeid{{/has}}>
-{{#if feature_image}}<img src="{{img_url feature_image size="m"}}" alt="" loading="lazy" width="1200" height="520">{{/if}}
-<div class="wskort-tekst">
-{{#get "posts" filter="tag:{{slug}}+tag:hash-steg" order="slug asc" limit="100" fields="slug,url" as |steg|}}
-<p class="wskort-status{{#if steg}} klar{{/if}}" data-ider="{{#foreach steg}}{{slug}}{{#unless @last}},{{/unless}}{{/foreach}}">{{#if steg}}<span class="ws-klar">Klar</span><span class="ws-delvis">{{steg.length}} steg klare</span>{{else}}Kommer{{/if}}</p>
+{{!-- Workshopkort. Konteksten er workshop-siden (Ghost-side med samme slug som taggen). Fargen kommer fra plassen i listen. --}}
+<li><article class="kurskort wskort" data-kurskort="{{slug}}" data-enhet="steg"{{#has tag="#under-arbeid"}} data-under-arbeid{{/has}}>
+{{#get "posts" filter="tag:{{slug}}+tag:hash-steg" order="slug asc" limit="100" include="tags" as |steg|}}
+<div class="kortbilde{{#if ../feature_image}} kortbilde-heldekkende{{/if}}">
+<span class="kort-merke">{{#if steg}}Workshop{{else}}Kommer{{/if}}</span>
+{{#if ../feature_image}}<img src="{{img_url ../feature_image size="m"}}" alt="" loading="lazy" width="800" height="347">{{/if}}
+</div>
+<div class="kort-tekst">
+<p class="kort-meta">Workshop · {{#if steg}}{{steg.length}} steg{{#has tag="#under-arbeid"}} så langt{{/has}}{{else}}Stegene er på vei{{/if}}</p>
 <h3><a href="{{../url}}">{{../title}}</a></h3>
-<p>{{../custom_excerpt}}</p>
-<div class="fremdrift" data-fremdrift hidden><div class="fremdrift-linje"><span></span></div><p data-fremdrift-tekst></p></div>
-{{#if steg}}<a class="knapp" href="{{#foreach steg limit="1"}}{{url}}{{/foreach}}" data-kurs-knapp><span>Start workshopen</span>{{> pil}}</a>{{else}}<a class="knapp-lenke" href="{{../url}}">Se planen</a>{{/if}}
+<p class="kort-ingress">{{../custom_excerpt}}</p>
+{{#if steg}}
+<div class="kort-fremdrift" data-ider="{{#foreach steg}}{{slug}}{{#unless @last}},{{/unless}}{{/foreach}}"><div class="fremdrift-linje" data-fremdrift><span></span></div><p data-fremdrift-tekst>Ikke startet ennå</p></div>
+<a class="knapp kort-knapp" href="{{#foreach steg limit="1"}}{{url}}{{/foreach}}" data-kurs-knapp><span>Start workshopen</span>{{> pil}}</a>
+<a class="kort-lenke" href="{{../url}}#leksjoner">Se alle stegene</a>
+{{#unless @member}}<p class="kort-medlem">Stegene krever gratis medlemskap</p>{{/unless}}
+{{else}}
+<a class="knapp knapp-sekundar kort-knapp" href="{{../url}}">Se planen</a>
+{{/if}}
+</div>
 {{/get}}
-</div></article></li>
+</article></li>

@@ -336,6 +336,8 @@ async function leksjon(k, l, i) {
     ...(hero && { feature_image: await bilde(hero), feature_image_alt: kutt(heroAlt, 191) }),
     ...(og && { og_image: og, twitter_image: og }),
     tags, authors: [{ slug: forfatter.slug }], published_at: pub, html,
+    // Workshop-stegene krever gratis medlemskap. Kursleksjonene er åpne for alle.
+    visibility: k.erWorkshop ? 'members' : 'public',
   });
 }
 
@@ -371,8 +373,9 @@ async function omSiden() {
 <h2 id="personvern">Personvern</h2>
 <ul>
 <li>Du trenger ingen konto eller innlogging for å ta kursene.</li>
+<li>Workshopene krever et gratis medlemskap. Da lagrer vi e-postadressen din (og navnet hvis du oppgir det), slik at du kan logge inn med en lenke på e-post. Du kan slette medlemskapet ditt når du vil under «Min side».</li>
 <li>Melder du deg på KI-posten, lagrer vi bare e-postadressen din (og navnet hvis du oppgir det) for å sende deg nyhetsbrevet. Vi måler ikke om du åpner e-postene eller trykker på lenkene. Du kan melde deg av når du vil, og da slettes du.</li>
-<li>Vi bruker ingen analyseverktøy og ingen sporing. Den eneste informasjonskapselen er den som holder deg innlogget hvis du har logget inn for å endre påmeldingen din.</li>
+<li>Vi bruker ingen analyseverktøy og ingen sporing. Den eneste informasjonskapselen er den som holder deg innlogget når du er medlem.</li>
 <li>Fremdriften din (hvilke leksjoner du har fullført og hva du har krysset av) lagres bare i nettleseren din, i det som heter «localStorage». Hvert kurs har sin egen fremdrift. Den sendes aldri til oss.</li>
 <li>Nettsiden og bildene ligger på servere i EU.</li>
 </ul>
