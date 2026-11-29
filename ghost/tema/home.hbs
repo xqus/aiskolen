@@ -1,48 +1,186 @@
 {{!< default}}
-{{!-- Forsiden. Kursene er Ghost-sider med den interne taggen #kurs, workshopene har #workshop. --}}
+{{!-- Forsiden forteller veien til «lappen»: Boble følger deg nedover veien, og sjekklista på lappen fylles ut mens du ruller.
+     Alt innhold hentes fra Ghost: kursene er sider med den interne taggen #kurs (det fremhevede er grunnkurset),
+     workshopene har #workshop, og KI-posten er innleggene uten #leksjon/#steg. Animasjonen styres i assets/js/main.js. --}}
+<div class="fs" data-fs-side>
 <section class="helt helt-a"><div class="bredde">
 <div class="helt-tekst">
-<img class="helt-boble" src="{{asset "bilder/boble-hei.svg"}}" alt="" width="108" height="108">
-<p class="merke"><span class="l-skilt">L</span>Gratis · Kurs uten innlogging · Workshops på norsk</p>
-<h1>{{@custom.overskrift_start}} <span class="uthev">{{@custom.overskrift_uthevet}}</span> {{@custom.overskrift_slutt}}</h1>
-<p class="ingress">{{@site.description}}</p>
+<p class="merke"><span class="l-skilt">L</span>Gratis · På norsk · Kurs uten innlogging</p>
+<h1>{{@custom.tittel_start}} <span class="uthev">{{@custom.tittel_uthevet}}</span> {{@custom.tittel_slutt}}</h1>
+<p class="ingress">{{@custom.forside_ingress}}</p>
 <div class="knapper">
-{{#get "pages" filter="tag:hash-kurs+featured:true" limit="1" as |forste|}}{{#foreach forste}}<a class="knapp" href="{{url}}"><span>Start med {{title}}</span>{{> pil}}</a>{{/foreach}}{{/get}}
-<a class="knapp knapp-sekundar" href="#kurs">Se alle kursene</a>
+{{#get "pages" filter="tag:hash-kurs+featured:true" limit="1" as |forste|}}{{#foreach forste}}{{> kursknapp tekst="Start grunnkurset"}}{{/foreach}}{{/get}}
+<a class="knapp knapp-sekundar" href="#veien">Se hele veien</a>
 </div></div>
-{{!-- KI-posten-spalten: de tre nyeste innleggene (bare det nyeste på mobil). Uten innlegg vises illustrasjonen. --}}
+{{!-- KI-posten-spalten: de tre nyeste innleggene (bare det nyeste på mobil). --}}
 {{#get "posts" filter="tag:-hash-leksjon+tag:-hash-steg" limit="3" include="tags" as |innlegg|}}{{#if innlegg}}
 <aside class="posten" aria-labelledby="posten-tittel">
 <div class="posten-topp"><b id="posten-tittel">KI-posten</b><span>Nytt hver morgen</span></div>
 <ol>{{#foreach innlegg}}<li><a href="{{url}}">{{#if @first}}<span class="posten-meta"><span class="posten-ny">Nyest</span><time datetime="{{date format="YYYY-MM-DD"}}">{{date format="D. MMMM"}}</time>{{#primary_tag}} · {{name}}{{/primary_tag}}</span>{{else}}<span class="posten-meta"><time datetime="{{date format="YYYY-MM-DD"}}">{{date format="D. MMMM"}}</time>{{#primary_tag}} · {{name}}{{/primary_tag}}</span>{{/if}}<b>{{title}}</b></a></li>{{/foreach}}</ol>
 <div class="posten-knapper">{{#if @site.members_enabled}}{{#if @custom.vis_ki_posten}}{{#unless @member}}<a class="knapp" href="#/portal/signup" data-portal="signup">Få den på e-post</a>{{/unless}}{{/if}}{{/if}}<a class="posten-alle" href="{{@site.url}}/ki-posten/">Alle innleggene</a></div>
 </aside>
+{{/if}}{{/get}}
+</div></section>
+
+<div class="bredde fs-reise" id="veien">
+<div class="fs-etapper">
+<div class="fs-vei" aria-hidden="true"><div class="fs-vei__kjort" data-fs-kjort></div></div>
+<div class="fs-folge" aria-hidden="true"><div class="fs-folge__boble" data-fs-boble>{{> boble-folge}}</div></div>
+
+<div class="fs-start"><span></span><div>
+<p class="seksjon-etikett">Start her</p>
+<p class="fs-start__tekst">Rull nedover. Boble går veien sammen med deg. <span class="fs-pil" aria-hidden="true">↓</span></p>
+</div></div>
+
+{{!-- Stopp 1–3: grunnkurset (kurset som er merket «fremhevet» i Ghost) --}}
+{{#get "pages" filter="tag:hash-kurs+featured:true" limit="1" as |grunn|}}{{#foreach grunn}}
+<section class="fs-stopp fs-stopp--nr" data-fs-stopp data-fs-punkt-nr data-pose="tenker">
+<span class="fs-node" data-fs-node><span class="fs-node__nr"></span><span class="fs-node__hake" aria-hidden="true">✓</span></span>
+<div>
+<p class="seksjon-etikett fs-inn">{{title}}{{#get "posts" filter="tag:{{slug}}+tag:hash-leksjon" order="slug asc" limit="1" as |forste|}}{{#foreach forste}} · Leksjon 1 · {{reading_time minute="1 min" minutes="% min"}}{{/foreach}}{{/get}}</p>
+<h2 class="fs-inn">Først: hva er egentlig KI?</h2>
+<p class="fs-stopp__tekst fs-inn fs-inn-2">Du starter helt rolig. Hva er en KI-assistent, hva er den god til, og når bør du være på vakt?</p>
+<div class="fs-scene fs-to">
+<div class="fs-kort fs-kort--mose fs-inn fs-inn-2">
+<h3>God til</h3>
+<ul class="fs-punkter"><li class="fs-sprett"><i aria-hidden="true">✓</i>Skrive utkast og forklare vanskelige ting</li><li class="fs-sprett"><i aria-hidden="true">✓</i>Oppsummere lange tekster</li><li class="fs-sprett"><i aria-hidden="true">✓</i>Gi deg ideer når du står fast</li></ul>
+</div>
+<div class="fs-kort fs-kort--rogn fs-inn fs-inn-3">
+<h3>Vær på vakt</h3>
+<ul class="fs-punkter fs-punkter--vakt"><li class="fs-sprett"><i aria-hidden="true">!</i>Den kan ta feil og likevel høres sikker ut</li><li class="fs-sprett"><i aria-hidden="true">!</i>Den vet ikke alt som har skjedd i det siste</li><li class="fs-sprett"><i aria-hidden="true">!</i>Viktige ting må du sjekke selv</li></ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="fs-stopp fs-stopp--nr" data-fs-stopp data-fs-punkt-nr data-pose="peker">
+<span class="fs-node" data-fs-node><span class="fs-node__nr"></span><span class="fs-node__hake" aria-hidden="true">✓</span></span>
+<div>
+<p class="seksjon-etikett fs-inn">{{title}} · Kopier og prøv</p>
+<h2 class="fs-inn">Så tar du din første samtale</h2>
+<p class="fs-stopp__tekst fs-inn fs-inn-2">Hver leksjon har en ferdig tekst du kan kopiere og prøve selv. Du lærer mest av å gjøre det.</p>
+<div class="fs-scene fs-inn fs-inn-3">
+{{!-- Samme «Kopier og prøv»-boks som i leksjonene. Knappen virker, og teksten skrives inn når Boble kommer hit. --}}
+<div class="kopier-boks"><div class="kopier-topp"><span>{{@custom.kopier_tekst}}</span><button type="button" class="kopier-knapp"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg><span>Kopier</span></button></div>
+<pre><code class="fs-skriv" data-fs-skriv>Jeg skal lage middag til fire i kveld. Jeg har kylling, ris og paprika. Gi meg tre forslag som tar under 30 minutter.</code></pre></div>
+<div class="fs-svar">
+<svg viewBox="0 0 44 44" width="44" height="44" aria-hidden="true"><rect x="2" y="2" width="40" height="40" rx="12" fill="#FFFDF8" stroke="#1B2733" stroke-width="2"/><path d="M13 23h18M13 29h11M13 17h14" stroke="#1E4E79" stroke-width="3" stroke-linecap="round"/></svg>
+<div><strong>Claude svarer med tre middager du rekker</strong><div class="fs-svar__linjer" aria-hidden="true"><i style="width: 92%"></i><i style="width: 78%"></i><i style="width: 56%"></i></div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="fs-stopp fs-stopp--nr" data-fs-stopp data-fs-punkt-nr data-pose="peker">
+<span class="fs-node" data-fs-node><span class="fs-node__nr"></span><span class="fs-node__hake" aria-hidden="true">✓</span></span>
+<div>
+<p class="seksjon-etikett fs-inn">{{title}} · Trygg KI hjemme og på jobb</p>
+<h2 class="fs-inn">Så lærer du å kjøre trygt</h2>
+<p class="fs-stopp__tekst fs-inn fs-inn-2">Kildekritikk, personvern og svindel. Dette er trafikkreglene, og de er lettere enn du tror.</p>
+<div class="fs-scene fs-regler">
+<div class="fs-regel fs-regel--trygt fs-inn fs-inn-2"><span aria-hidden="true">i</span><div><h3>Trygt å vite</h3><p>Hva skjer egentlig med det du skriver til en KI-assistent?</p></div></div>
+<div class="fs-regel fs-regel--feil fs-inn fs-inn-3"><span aria-hidden="true">!</span><div><h3>Vanlig feil</h3><p>Å lime inn ting fra jobben som ikke skulle vært delt.</p></div></div>
+<div class="fs-regel fs-inn fs-inn-4"><span aria-hidden="true">?</span><div><h3>Sjekk før du stoler på det</h3><p>Falske stemmer og KI-svindel: slik kjenner du dem igjen.</p></div></div>
+</div>
+<div class="knapper fs-etter fs-inn fs-inn-4">{{> kursknapp tekst="Start grunnkurset" sekundar=true antall=true}}</div>
+</div>
+</section>
+{{/foreach}}{{/get}}
+
+{{!-- Rasteplassen: KI-posten med det nyeste innlegget og påmelding --}}
+<section class="fs-stopp" id="rasteplass" data-fs-stopp data-fs-punkt-nr data-pose="les">
+<span class="fs-node fs-node--rast" data-fs-node><span class="fs-node__nr" aria-hidden="true">R</span><span class="fs-node__hake" aria-hidden="true">✓</span></span>
+<div>
+<div class="fs-rast fs-inn">
+<div>
+<p class="seksjon-etikett">Rasteplass · KI-posten</p>
+<h2>Ta en pause med dagens KI-post</h2>
+</div>
+<svg class="fs-rast__kopp" viewBox="0 0 150 170" width="120" height="136" aria-hidden="true">
+<g class="fs-damp" fill="none" stroke="#1B2733" stroke-width="4" stroke-linecap="round"><path d="M50 52q-8-10 0-20t0-20"/><path d="M72 56q-8-10 0-20t0-20"/><path d="M94 52q-8-10 0-20t0-20"/></g>
+<path d="M24 70h96v40a36 36 0 0 1-36 36H60a36 36 0 0 1-36-36z" fill="#FFFDF8" stroke="#1B2733" stroke-width="4" stroke-linejoin="round"/>
+<path d="M120 82h6a14 14 0 0 1 0 28h-6" fill="none" stroke="#1B2733" stroke-width="4"/>
+<path d="M12 156h120" stroke="#1B2733" stroke-width="4" stroke-linecap="round"/>
+<path d="M36 84h72" stroke="#1E4E79" stroke-width="4" stroke-linecap="round"/>
+</svg>
+<div class="fs-rast__resten">
+<p class="fs-rast__tekst">Mens du øver, følger vi med for deg. Hver morgen forklarer KI-posten det viktigste som skjer med KI. Enkelt og med kilder.</p>
+{{#get "posts" filter="tag:-hash-leksjon+tag:-hash-steg" limit="1" include="tags" as |nyeste|}}{{#foreach nyeste}}
+<a class="fs-rast__sak" href="{{url}}"><span class="posten-meta"><span class="posten-ny">Nyest</span><time datetime="{{date format="YYYY-MM-DD"}}">{{date format="D. MMMM"}}</time>{{#primary_tag}} · {{name}}{{/primary_tag}}</span><b>{{title}}</b></a>
+{{/foreach}}{{/get}}
+{{#if @site.members_enabled}}{{#if @custom.vis_ki_posten}}{{#if @member}}
+<p class="nyhetsbrev-melding-fast">Du får KI-posten på e-post. <a href="#/portal/account" data-portal="account">Endre innstillinger</a></p>
 {{else}}
-<img class="helt-bilde" src="{{asset "bilder/helt.svg"}}" alt="" width="520" height="440">
-{{/if}}{{/get}}
-</div></section>
-{{> fordeler}}
-<section class="kursvei" id="kurs"><div class="bredde">
-<div class="kursvei-topp"><div><p class="seksjon-etikett">Kurs · åpne for alle</p><h2>Velg et kurs</h2><p>Start med grunnkurset. Det gjelder uansett hvilken KI-assistent du bruker. Hvert kurs husker sin egen fremdrift.</p></div></div>
-<ul class="kursliste">
-{{#get "pages" filter="tag:hash-kurs" order="published_at asc" limit="100" as |kurs|}}{{#foreach kurs}}{{> kurskort}}{{/foreach}}{{/get}}
-{{#if @custom.kommende_kurs}}<li class="kort-kommer"><div class="kurskort kurskort-senere">
-<div class="kortbilde"><span class="kort-merke">Kommer</span><img class="kortbilde-boble" src="{{asset "bilder/boble-titter.svg"}}" alt="" width="88" height="88"></div>
-<div class="kort-tekst"><p class="kort-meta">Flere kurs på vei</p><h3>Flere kurs kommer</h3>
-<p class="kort-ingress">For eksempel {{@custom.kommende_kurs}}.{{#if @site.members_enabled}} Meld deg på KI-posten, så får du beskjed når de er klare.{{/if}}</p>
-{{#if @site.members_enabled}}<a class="knapp knapp-sekundar kort-knapp" href="#/portal/signup" data-portal="signup">Få KI-posten</a>{{/if}}</div>
-</div></li>{{/if}}
+{{> pamelding id="rasteplass-epost" etikett="Få KI-posten i innboksen"}}
+{{/if}}{{/if}}{{/if}}
+<p class="fs-rast__fot">Gratis. Meld deg av når du vil. <a href="{{@site.url}}/ki-posten/">Les alle innleggene</a></p>
+</div>
+</div>
+</div>
+</section>
+
+{{!-- Ett stopp for hvert av de andre kursene. Emnene er leksjonene i kurset (main.js korter dem ned til ordene foran kolon). --}}
+{{#get "pages" filter="tag:hash-kurs+featured:false" order="published_at asc" limit="10" as |flere|}}{{#foreach flere}}
+<section class="fs-stopp fs-stopp--nr" data-fs-stopp data-fs-punkt-nr data-pose="peker">
+<span class="fs-node" data-fs-node><span class="fs-node__nr"></span><span class="fs-node__hake" aria-hidden="true">✓</span></span>
+<div>
+{{#get "posts" filter="tag:{{slug}}+tag:hash-leksjon" order="slug asc" limit="100" include="tags" as |leksjoner|}}
+<p class="seksjon-etikett fs-inn">{{../title}}{{#if leksjoner}} · {{leksjoner.length}} leksjoner{{/if}}</p>
+{{#match ../slug "claude"}}
+<h2 class="fs-inn">Så blir du ordentlig kjent med Claude</h2>
+<p class="fs-stopp__tekst fs-inn fs-inn-2">Nå kan du mer enn å prate. Du lager ting du kan ta vare på, samler alt om et tema på ett sted og lar Claude søke på nettet for deg.</p>
+{{else}}
+<h2 class="fs-inn">Så tar du {{../title}}</h2>
+<p class="fs-stopp__tekst fs-inn fs-inn-2">{{../custom_excerpt}}</p>
+{{/match}}
+{{#if leksjoner}}<ul class="fs-scene fs-chips">{{#foreach leksjoner}}<li class="fs-sprett" style="--i: {{@index}}"><a href="{{url}}" data-fs-emne>{{title}}</a></li>{{/foreach}}</ul>{{/if}}
+{{/get}}
+<div class="knapper fs-etter fs-inn fs-inn-3">{{> kursknapp sekundar=true}}</div>
+</div>
+</section>
+{{/foreach}}{{/get}}
+
+<section class="fs-stopp fs-stopp--maal" data-fs-stopp data-fs-maal data-pose="jubler">
+<span class="fs-node fs-node--maal" data-fs-node><span class="fs-node__nr">L</span><span class="fs-node__hake" aria-hidden="true">✓</span></span>
+<div>
+<p class="seksjon-etikett fs-inn">Mål</p>
+<h2 class="fs-inn">Bestått! Nå er du klar til å kjøre alene</h2>
+<p class="fs-stopp__tekst fs-inn fs-inn-2">Du kan grunnlaget, du kjører trygt, og du kjenner Claude. Da er det på tide å bruke det til noe ordentlig. <span class="fs-pil" aria-hidden="true">↓</span></p>
+</div>
+</section>
+</div>
+
+{{!-- Lappen: førerkortet fra workshopene, med sjekklista som fylles ut mens du ruller (ett punkt per stopp). --}}
+<div class="fs-lappenkol">
+<aside class="fs-lappen" aria-label="Lappen din">
+<div class="ws-fakta fs-lappen__kort">
+<div class="lappen-hode"><b><span class="l-skilt" aria-hidden="true">L</span>KI-lappen</b><span data-fs-status>Øvelseskjøring</span></div>
+<dl class="lappen-felt"><div><dt>Fører</dt><dd>Deg</dd></div><div><dt>Lærer</dt><dd>Boble</dd></div></dl>
+</div>
+<div class="fs-lappen__liste">
+<p class="seksjon-etikett">Dette kan du etter hvert</p>
+<ul class="sjekkliste">
+<li class="sjekk"><input type="checkbox" disabled data-fs-punkt id="fs-punkt-1"><label for="fs-punkt-1">Vet hva KI kan, og hva den ikke kan</label></li>
+<li class="sjekk"><input type="checkbox" disabled data-fs-punkt id="fs-punkt-2"><label for="fs-punkt-2">Skriver prompter som gir gode svar</label></li>
+<li class="sjekk"><input type="checkbox" disabled data-fs-punkt id="fs-punkt-3"><label for="fs-punkt-3">Sjekker fakta og passer på personvernet</label></li>
+<li class="sjekk"><input type="checkbox" disabled data-fs-punkt id="fs-punkt-4"><label for="fs-punkt-4">Følger med på det som skjer</label></li>
+{{#get "pages" filter="tag:hash-kurs+featured:false" order="published_at asc" limit="10" as |flere|}}{{#foreach flere}}
+<li class="sjekk"><input type="checkbox" disabled data-fs-punkt id="fs-punkt-{{slug}}"><label for="fs-punkt-{{slug}}">{{#match slug "claude"}}Bruker Claude til mer enn prat{{else}}Har tatt {{title}}{{/match}}</label></li>
+{{/foreach}}{{/get}}
 </ul>
-</div></section>
-{{#get "pages" filter="tag:hash-workshop" order="published_at asc" limit="6" as |ws|}}{{#if ws}}
+<div class="fs-lappen__fremdrift"><div class="fremdrift-linje"><span data-fs-linje></span></div><span data-fs-antall></span></div>
+</div>
+<div class="fs-lappen__mini"><span class="l-skilt" aria-hidden="true">L</span><div class="fremdrift-linje"><span data-fs-linje></span></div><span data-fs-antall></span></div>
+<span class="stempel fs-stempel" aria-hidden="true">Bestått<br>✓</span>
+</aside>
+</div>
+</div>
+
+{{!-- Når lappen er bestått, kommer workshopene (samme kort som på /workshops/). --}}
+{{#get "pages" filter="tag:hash-workshop" order="published_at asc" limit="3" as |ws|}}{{#if ws}}
 <section class="workshops-forside" id="workshops"><div class="bredde">
-<div class="kursvei-topp"><div><p class="seksjon-etikett">Workshops · gratis medlemskap</p><h2>Lær ved å gjøre</h2><p>Hver workshop er et lite kurs der du bygger noe du faktisk får bruk for, steg for steg. Ta gjerne grunnkurset først.</p>{{#unless @member}}<p class="ws-medlemsmerke"><span class="l-skilt">L</span>Stegene krever et gratis medlemskap</p>{{/unless}}</div><a class="knapp-lenke" href="{{@site.url}}/workshops/">Alle workshops</a></div>
-<ul class="wsliste">{{#foreach ws}}{{> wskort}}{{/foreach}}</ul>
+<div class="kursvei-topp fs-inn" data-fs-inn><div><p class="seksjon-etikett">Workshops · gratis medlemskap</p><h2>Nå skal lappen brukes</h2><p>Hver workshop er et lite kurs der du bygger noe du faktisk får bruk for, steg for steg.</p>{{#unless @member}}<p class="ws-medlemsmerke"><span class="l-skilt">L</span>Stegene krever et gratis medlemskap</p>{{/unless}}</div><a class="knapp-lenke" href="{{@site.url}}/workshops/">Se alle workshops</a></div>
+<ul class="wsliste fs-inn fs-inn-2" data-fs-inn>{{#foreach ws}}{{> wskort}}{{/foreach}}</ul>
 </div></section>
 {{/if}}{{/get}}
-{{#get "posts" filter="tag:-hash-leksjon+tag:-hash-steg" limit="3" include="tags,authors" as |innlegg|}}{{#if innlegg}}
-<section class="blogg-forside"><div class="bredde">
-<div class="kursvei-topp"><div><p class="seksjon-etikett">KI-posten · nytt hver morgen</p><h2>Nytt fra KI-posten</h2><p>Det viktigste som skjer med KI, forklart enkelt.</p></div><a class="knapp-lenke" href="{{@site.url}}/ki-posten/">Alle innleggene</a></div>
-<ul class="innleggsliste">{{#foreach innlegg}}{{> innleggkort}}{{/foreach}}</ul>
-</div></section>
-{{/if}}{{/get}}
+</div>

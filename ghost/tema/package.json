@@ -33,20 +33,25 @@
       }
     },
     "custom": {
-      "overskrift_start": {
+      "tittel_start": {
         "type": "text",
-        "default": "Lær å bruke KI,",
+        "default": "Ta",
         "description": "Forsiden: første del av den store overskriften."
       },
-      "overskrift_uthevet": {
+      "tittel_uthevet": {
         "type": "text",
-        "default": "ett lite steg",
+        "default": "lappen",
         "description": "Forsiden: ordene med gul understrek."
       },
-      "overskrift_slutt": {
+      "tittel_slutt": {
         "type": "text",
-        "default": "om gangen.",
+        "default": "på KI",
         "description": "Forsiden: siste del av overskriften."
+      },
+      "forside_ingress": {
+        "type": "text",
+        "default": "Små leksjoner på fem minutter, både for deg som aldri har brukt KI før, og for deg som vil bruke KI til mer enn prat. Du øver i ditt eget tempo, og Boble passer på deg hele veien.",
+        "description": "Forsiden: teksten under den store overskriften."
       },
       "kopier_tekst": {
         "type": "text",
@@ -56,7 +61,7 @@
       "kommende_kurs": {
         "type": "text",
         "default": "ChatGPT",
-        "description": "Kurs som kommer, vist som et stiplet kort på forsiden. Tomt = skjult."
+        "description": "Kurs som kommer, vist som et stiplet kort på /kurs/. Tomt = skjult."
       },
       "forfatter": {
         "type": "text",

@@ -1,4 +1,4 @@
-{{!-- Kurskort på forsiden. Konteksten er kurssiden (en Ghost-side med samme slug som kurs-taggen).
+{{!-- Kurskort på /kurs/. Konteksten er kurssiden (en Ghost-side med samme slug som kurs-taggen).
      Fargen kommer fra plassen i listen (sol, fjord, mose, rogn, og så på nytt), så nye kurs får alltid en farge. --}}
 <li><article class="kurskort" data-kurskort="{{slug}}">
 {{#get "posts" filter="tag:{{slug}}+tag:hash-leksjon" order="slug asc" limit="100" include="tags" as |leksjoner|}}

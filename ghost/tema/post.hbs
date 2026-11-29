@@ -37,10 +37,10 @@
 {{content}}
 </div>
 <nav class="bla" aria-label="Flere innlegg">
-{{#get "posts" filter="tag:-hash-leksjon+tag:-hash-steg+published_at:<'{{published_at}}'" order="published_at desc" limit="1" include="tags" as |eldre|}}{{#foreach eldre}}<a class="bla-kort bla-forrige" href="{{url}}"><span class="bla-merke">← Eldre innlegg</span><span class="bla-tittel">{{title}}</span></a>{{else}}<a class="bla-kort bla-forrige" href="{{@site.url}}/#kurs"><span class="bla-merke">Lær mer</span><span class="bla-tittel">Se kursene våre</span></a>{{/foreach}}{{/get}}
+{{#get "posts" filter="tag:-hash-leksjon+tag:-hash-steg+published_at:<'{{published_at}}'" order="published_at desc" limit="1" include="tags" as |eldre|}}{{#foreach eldre}}<a class="bla-kort bla-forrige" href="{{url}}"><span class="bla-merke">← Eldre innlegg</span><span class="bla-tittel">{{title}}</span></a>{{else}}<a class="bla-kort bla-forrige" href="{{@site.url}}/kurs/"><span class="bla-merke">Lær mer</span><span class="bla-tittel">Se kursene våre</span></a>{{/foreach}}{{/get}}
 {{#get "posts" filter="tag:-hash-leksjon+tag:-hash-steg+published_at:>'{{published_at}}'" order="published_at asc" limit="1" include="tags" as |nyere|}}{{#foreach nyere}}<a class="bla-kort bla-neste" href="{{url}}"><span class="bla-merke">Nyere innlegg</span><span class="bla-tittel">{{title}}</span></a>{{else}}<a class="bla-kort bla-neste" href="{{@site.url}}/ki-posten/"><span class="bla-merke">KI-posten</span><span class="bla-tittel">Alle innleggene</span></a>{{/foreach}}{{/get}}
 </nav>
-<p class="bla-alle"><a href="{{@site.url}}/#kurs">Lær mer i kursene våre</a></p>
+<p class="bla-alle"><a href="{{@site.url}}/kurs/">Lær mer i kursene våre</a></p>
 </article>
 {{/has}}
 {{/post}}

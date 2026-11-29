@@ -18,7 +18,7 @@ Ghost har bare innlegg, sider og tagger. Kursene er bygd av dem slik:
 
 | KI-lappen | I Ghost |
 |---|---|
-| Et kurs, f.eks. Claude-kurset | En **side** med slug `claude` og den interne taggen `#kurs` (workshops: `#workshop`). Utdrag = kort tekst på forsiden, meta description = ingressen, «Featured» = «Start her» |
+| Et kurs, f.eks. Claude-kurset | En **side** med slug `claude` og den interne taggen `#kurs` (workshops: `#workshop`). Utdrag = kort tekst på kurskortet (`/kurs/`), meta description = ingressen, «Featured» = «Start her» |
 | Leksjonene i kurset | **Innlegg** med taggene `Claude-kurset` (første tagg, slug `claude`), `#leksjon` og nivået, f.eks. `Claude-kurset · nivå 2` (slug `claude-niva-2`) |
 | Nivåene | Tagger med slug `<kurs>-niva-N`. **Beskrivelsen** på taggen er navnet på nivået («Smartere samtaler») |
 | Steg i en workshop | Innlegg med workshop-taggen og `#steg` (ingen nivå) |
@@ -52,7 +52,7 @@ Du trenger verken GitHub, skript eller Claude for dette. Temaet finner kurs, niv
 **Nytt kurs:**
 1. Tags → New tag: navnet på kurset (f.eks. «ChatGPT-kurset») med slug `chatgpt`. Lag også én tagg per nivå med slug `chatgpt-niva-1`, `chatgpt-niva-2` … og skriv navnet på nivået i **Description**.
 2. Pages → New page med tittel «ChatGPT-kurset» og **samme slug** (`chatgpt`). Legg på den interne taggen `#kurs` (eller `#workshop` for en workshop). Excerpt = teksten på forsidekortet, Meta description = ingressen på kurssiden, Featured = «Start her». Det du skriver i selve siden (f.eks. «Ta grunnkurset først» eller planen for en workshop), vises under toppen.
-3. Lag leksjonene som over. Kurset kommer på forsiden, sortert etter publiseringsdato.
+3. Lag leksjonene som over. Kurset kommer på `/kurs/` og som et eget stopp på veien på forsiden, sortert etter publiseringsdato.
 
 **Blogginnlegg:** et helt vanlig innlegg uten `#leksjon`/`#steg`. Det havner på `/blogg/` automatisk.
 
@@ -122,9 +122,9 @@ Temaet alene kan også lastes opp for hånd: Settings → Design & branding → 
 Skriptet setter disse når du bruker en Staff access token. Ellers gjør du det selv:
 
 - **General:** tittel «KI-lappen», beskrivelse, **Publication language `nb`** (gir norske datoer), tidssone Europe/Oslo.
-- **Navigation:** Kursene `/#kurs`, Workshops `/workshops/`, Blogg `/blogg/`, Om KI-lappen `/om/`. Sekundærmenyen (bunnen): de samme pluss Personvern `/om/#personvern`.
+- **Navigation:** Kursene `/kurs/`, Workshops `/workshops/`, Blogg `/blogg/`, Om KI-lappen `/om/`. Sekundærmenyen (bunnen): de samme pluss Personvern `/om/#personvern`.
 - **Labs:** last opp `ghost/routes.yaml` (Routes) og `ghost/redirects.yaml` (Redirects). Det gjøres én gang.
-- **Design → Theme settings:** overskriften på forsiden, kopier-teksten, «kurs som kommer», forfatter-slug og om nyhetsbrevet skal vises.
+- **Design → Theme settings:** overskriften og ingressen på forsiden, kopier-teksten, «kurs som kommer», forfatter-slug og om nyhetsbrevet skal vises.
 
 ## Ingen sporing
 

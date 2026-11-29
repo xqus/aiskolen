@@ -123,7 +123,8 @@
   // Kopier-knapper
   document.querySelectorAll('.kopier-knapp').forEach(function (k) {
     k.addEventListener('click', function () {
-      var tekst = k.parentNode.parentNode.querySelector('code').innerText;
+      var kode = k.parentNode.parentNode.querySelector('code');
+      var tekst = kode.getAttribute('data-tekst') || kode.innerText;
       var etikett = k.querySelector('span') || k;
       var ferdig = function () { etikett.textContent = 'Kopiert!'; setTimeout(function () { etikett.textContent = 'Kopier'; }, 2000); };
       if (navigator.clipboard) navigator.clipboard.writeText(tekst).then(ferdig, function () { etikett.textContent = 'Merk og kopier selv'; });
@@ -252,6 +253,73 @@
     var etikett = b && b.querySelector('span');
     if (b && s.neste) { b.href = '/' + k.getAttribute('data-kurskort') + '/' + s.neste + '/'; etikett.textContent = steg ? 'Fortsett workshopen' : 'Fortsett kurset'; }
   });
+
+  // Forsiden: veien til lappen. Boble står fast i vinduet mens veien ruller forbi. Hvert stopp Boble har nådd,
+  // haker av ett punkt på lappen, og på det siste stoppet (målet) kommer «Bestått»-stempelet.
+  var fs = document.querySelector('[data-fs-side]');
+  var fsBoble = fs && fs.querySelector('[data-fs-boble]');
+  var fsBb = fs && fs.querySelector('[data-fs-bb]');
+  if (fsBoble && fsBb) {
+    var rolig = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    var alle = function (v) { return Array.prototype.slice.call(fs.querySelectorAll(v)); };
+    var stopp = alle('[data-fs-stopp]'), innfly = alle('[data-fs-inn]'), punkter = alle('[data-fs-punkt]');
+    var kjort = fs.querySelector('[data-fs-kjort]'), statusEl = fs.querySelector('[data-fs-status]');
+    var sistRull = 0, garT = 0, raf = 0;
+    if (!rolig) fs.classList.add('fs-anim');
+    // Emnene i kursstoppene er leksjonstitler. Vis bare ordene foran kolon («Artifacts: når Claude …» blir «Artifacts»).
+    alle('[data-fs-emne]').forEach(function (a) { var t = tekstAv(a); var i = t.indexOf(':'); if (i > 0) { a.title = t; a.textContent = t.slice(0, i); } });
+    // «Kopier og prøv»-teksten skrives inn når Boble kommer fram. Hele teksten ligger i data-tekst, så Kopier alltid virker.
+    var skriv = fs.querySelector('[data-fs-skriv]'), skrivInt = 0;
+    var skrivEier = skriv && skriv.closest('[data-fs-stopp]');
+    if (skriv && rolig) { skrivEier.classList.add('er-skrevet'); skriv = null; }
+    if (skriv) {
+      var heleTeksten = skriv.textContent;
+      skriv.setAttribute('data-tekst', heleTeksten);
+      skriv.parentNode.style.minHeight = skriv.parentNode.offsetHeight + 'px';
+      skriv.textContent = '';
+    }
+    var skrivInn = function () {
+      var el = skriv, i = 0; skriv = null;
+      skrivInt = setInterval(function () {
+        i += 2; el.textContent = heleTeksten.slice(0, i);
+        if (i >= heleTeksten.length) { clearInterval(skrivInt); skrivEier.classList.add('er-skrevet'); }
+      }, 28);
+    };
+    var oppdater = function () {
+      raf = 0;
+      var vh = window.innerHeight || 800;
+      var br = fsBoble.getBoundingClientRect();
+      var fot = br.top + br.height * 0.85;
+      var ferdige = 0, pose = 'hei', maal = false;
+      stopp.forEach(function (s) {
+        var nr = s.querySelector('[data-fs-node]').getBoundingClientRect();
+        var nadd = nr.top + nr.height / 2 <= fot;
+        s.classList.toggle('er-nadd', nadd);
+        if (s.getBoundingClientRect().top < vh * 0.86) s.classList.add('er-synlig');
+        if (!nadd) return;
+        pose = s.getAttribute('data-pose') || pose;
+        if (s.hasAttribute('data-fs-punkt-nr')) ferdige++;
+        if (s.hasAttribute('data-fs-maal')) maal = true;
+      });
+      innfly.forEach(function (el) { if (el.getBoundingClientRect().top < vh * 0.9) el.classList.add('er-synlig'); });
+      punkter.forEach(function (p, i) { p.checked = i < ferdige; });
+      var tekst = ferdige + ' av ' + punkter.length;
+      alle('[data-fs-antall]').forEach(function (el) { if (el.textContent !== tekst) el.textContent = tekst; });
+      alle('[data-fs-linje]').forEach(function (el) { el.style.width = (punkter.length ? Math.round(100 * ferdige / punkter.length) : 0) + '%'; });
+      fs.classList.toggle('er-bestatt', maal);
+      var st = maal ? 'Bestått' : 'Øvelseskjøring';
+      if (statusEl && statusEl.textContent !== st) statusEl.textContent = st;
+      if (kjort) { var vr = kjort.parentNode.getBoundingClientRect(); kjort.style.height = Math.max(0, Math.min(vr.height, fot - vr.top)) + 'px'; }
+      if (fsBb.getAttribute('data-pose') !== pose) fsBb.setAttribute('data-pose', pose);
+      fsBb.classList.toggle('er-gar', !rolig && Date.now() - sistRull < 200);
+      if (skriv && skrivEier.classList.contains('er-nadd')) skrivInn();
+    };
+    var tikk = function () { if (!raf) raf = requestAnimationFrame(oppdater); };
+    window.addEventListener('scroll', function () { sistRull = Date.now(); tikk(); clearTimeout(garT); garT = setTimeout(tikk, 220); }, { passive: true });
+    window.addEventListener('resize', tikk);
+    window.addEventListener('load', tikk);
+    oppdater();
+  }
 
   // Nullstill alle kursene
   var nullstill = document.querySelector('[data-nullstill]');

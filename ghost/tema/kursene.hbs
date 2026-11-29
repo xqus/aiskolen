@@ -1,0 +1,22 @@
+{{!< default}}
+{{!-- /kurs/: oversikten over alle kursene (routes.yaml peker hit). Kursene er Ghost-sider med den interne taggen #kurs. --}}
+<section class="helt kurs-helt"><div class="bredde"><div class="helt-tekst">
+<p class="merke"><span class="l-skilt">L</span>Kurs · Gratis · Uten innlogging</p>
+<h1>Velg et <span class="uthev">kurs</span></h1>
+<p class="ingress">Hvert kurs består av korte leksjoner på 3 til 5 minutter, med en tekst du kan kopiere og prøve selv. Kursene er åpne for alle, og nettleseren husker hvor langt du har kommet.</p>
+<p class="forutsetter">Ny med KI? Start med grunnkurset. Det gjelder uansett hvilken KI-assistent du bruker. Vil du heller bygge noe med en gang, kan du se på <a href="{{@site.url}}/workshops/">workshopene</a>.</p>
+</div>
+<img class="helt-bilde" src="{{asset "bilder/helt.svg"}}" alt="" width="520" height="440">
+</div></section>
+<section class="kursvei" id="kurs"><div class="bredde">
+<div class="kursvei-topp"><div><h2>Alle kursene</h2><p>Hvert kurs husker sin egen fremdrift.</p></div></div>
+<ul class="kursliste">
+{{#get "pages" filter="tag:hash-kurs" order="published_at asc" limit="100" as |kurs|}}{{#foreach kurs}}{{> kurskort}}{{/foreach}}{{/get}}
+{{#if @custom.kommende_kurs}}<li class="kort-kommer"><div class="kurskort kurskort-senere">
+<div class="kortbilde"><span class="kort-merke">Kommer</span><img class="kortbilde-boble" src="{{asset "bilder/boble-titter.svg"}}" alt="" width="88" height="88"></div>
+<div class="kort-tekst"><p class="kort-meta">Flere kurs på vei</p><h3>Flere kurs kommer</h3>
+<p class="kort-ingress">For eksempel {{@custom.kommende_kurs}}.{{#if @site.members_enabled}} Meld deg på KI-posten, så får du beskjed når de er klare.{{/if}}</p>
+{{#if @site.members_enabled}}<a class="knapp knapp-sekundar kort-knapp" href="#/portal/signup" data-portal="signup">Få KI-posten</a>{{/if}}</div>
+</div></li>{{/if}}
+</ul>
+</div></section>

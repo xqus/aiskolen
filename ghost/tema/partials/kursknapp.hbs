@@ -1,0 +1,10 @@
+{{!-- Knapp som starter et kurs fra forsiden. Konteksten er kurssiden. Bruker samme fremdrift som kurskortene
+     (data-kurskort): har du begynt, peker knappen til neste leksjon og teksten blir «Fortsett kurset».
+     Parametre: tekst="…" (uten tekst står det «Se <kursets navn>», og knappen går til kurssiden),
+     sekundar=true (hvit knapp), antall=true (vis antall leksjoner ved siden av). --}}
+{{#get "posts" filter="tag:{{slug}}+tag:hash-leksjon" order="slug asc" limit="100" include="tags" as |leksjoner|}}
+<span class="fs-kursknapp" data-kurskort="{{../slug}}" data-ider="{{#foreach leksjoner}}{{slug}}{{#unless @last}},{{/unless}}{{/foreach}}">
+<a class="knapp{{#if ../sekundar}} knapp-sekundar{{/if}}" href="{{#if ../tekst}}{{#if leksjoner}}{{#foreach leksjoner limit="1"}}{{url}}{{/foreach}}{{else}}{{../url}}{{/if}}{{else}}{{../url}}{{/if}}" data-kurs-knapp><span>{{#if ../tekst}}{{../tekst}}{{else}}Se {{../title}}{{/if}}</span>{{> pil}}</a>
+{{#if ../antall}}{{#if leksjoner}}<span class="fs-liten" data-fremdrift-tekst>{{leksjoner.length}} korte leksjoner, helt gratis</span>{{/if}}{{/if}}
+</span>
+{{/get}}

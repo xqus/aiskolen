@@ -72,11 +72,6 @@ h3 { font-size: 1.25rem; }
 .ingress { font-size: 1.3rem; color: var(--blekk-2); margin: 0 0 28px; max-width: 30em; }
 .knapper { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 
-.fordeler { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; padding: 0 0 56px; margin: 0; list-style: none; }
-.fordel { display: flex; gap: 16px; align-items: flex-start; padding: 22px; border-radius: var(--radius); background: var(--hvit); border: 1px solid var(--linje); }
-.fordel svg { width: 44px; height: 44px; flex: none; }
-.fordel strong { display: block; }
-.fordel span { display: block; margin-top: 4px; font-size: 1rem; color: var(--dempet); }
 
 .kursvei { background: var(--hvit); border-top: 1px solid var(--linje); border-bottom: 1px solid var(--linje); padding: 48px 0 56px; }
 .kursvei-topp { display: flex; flex-wrap: wrap; gap: 16px 32px; justify-content: space-between; align-items: end; margin-bottom: 28px; }
@@ -439,10 +434,7 @@ h1, h2, h3 { text-wrap: balance; letter-spacing: -0.01em; }
 .helt-a .bredde { align-items: center; }
 .helt-a .helt-tekst { flex: 1 1 460px; position: relative; }
 .helt-a h1 { font-size: clamp(2.5rem, 6.6vw, 4.2rem); line-height: 1.02; }
-.helt-a .helt-boble { position: absolute; right: 4px; top: -52px; width: 100px; height: auto; transform: rotate(6deg); }
-@media (max-width: 1000px) { .helt-a .helt-boble { display: none; } }
 .helt-a .helt-tekst h1, .helt-a .ingress { padding-right: 0; }
-@media (min-width: 1001px) { .helt-a .merke { margin-right: 120px; } }
 .posten { flex: 0 1 380px; min-width: 0; align-self: stretch; display: flex; flex-direction: column; gap: 12px; padding: 22px 24px 24px; background: var(--sol); color: var(--pa-sol); border: var(--linje-ui) solid var(--blekk); border-radius: var(--rad-xl); box-shadow: 0 6px 0 0 var(--blekk); transform: rotate(.6deg); }
 .posten-topp { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 8px; border-bottom: 4px double var(--pa-sol); }
 .posten-topp b { font-size: 1.7rem; line-height: 1.1; }
@@ -465,9 +457,6 @@ h1, h2, h3 { text-wrap: balance; letter-spacing: -0.01em; }
   .posten li + li, .posten-alle { display: none; }
 }
 
-/* Fordelene: små skilt */
-.fordel { border: var(--linje-ui) solid var(--blekk); box-shadow: var(--kant); background: var(--flate); }
-.fordel strong { font-size: 1.1rem; }
 
 /* Seksjonsoverskrifter med etikett, så kurs, workshops og KI-posten skiller seg tydelig */
 .seksjon-etikett { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 10px; font: 700 .8rem var(--overskrift); letter-spacing: .08em; text-transform: uppercase; color: var(--blekk); }
@@ -639,3 +628,172 @@ code { background: var(--flate-2); }
 .fullfor .stempel { position: absolute; right: 18px; top: -34px; background: var(--mose-lys); }
 .fullfor:has(.fullfort-tekst:not([hidden])) > div { padding-right: 92px; }
 @media (max-width: 480px) { .bla-neste { text-align: left; align-items: flex-start; } }
+
+/* ---------- Forsiden: veien til lappen (home.hbs, animasjonen ligger i main.js) ----------
+   Boble (.fs-folge) står fast i vinduet mens veien ruller forbi. Hvert stopp (.fs-stopp) får .er-nadd når Boble er framme,
+   og da hakes neste punkt av på lappen. Innflygingen (.fs-anim) slås bare på av skriptet, så siden er komplett uten JavaScript. */
+.fs { overflow-x: clip; }
+.fs-reise { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 40px; align-items: start; margin-bottom: 96px; scroll-margin-top: 16px; }
+.fs-etapper { position: relative; counter-reset: fs-stopp; }
+.fs-vei { position: absolute; left: 38px; top: 0; bottom: -40px; width: 56px; border-radius: 28px; background: var(--flate-2); border: var(--linje-ui) solid var(--blekk); overflow: hidden; }
+.fs-vei::after, .fs-vei__kjort::after { content: ""; position: absolute; left: 50%; top: 16px; bottom: 16px; width: 6px; margin-left: -3px; border-radius: 3px; background: repeating-linear-gradient(var(--blekk) 0 14px, transparent 14px 28px); opacity: .3; }
+.fs-vei__kjort { position: absolute; left: 0; right: 0; top: 0; height: 0; background: var(--mose-lys); z-index: 1; }
+.fs-vei__kjort::after { bottom: 0; background: var(--mose); opacity: 1; border-radius: 3px 3px 0 0; }
+.fs-folge { position: sticky; top: 170px; height: 0; z-index: 4; pointer-events: none; }
+.fs-folge__boble { position: absolute; left: 6px; top: 0; width: 120px; height: 120px; }
+.fs-start, .fs-stopp { display: grid; grid-template-columns: 132px minmax(0, 1fr); }
+.fs-start { min-height: 170px; align-items: start; }
+.fs-start > div { padding-top: 18px; }
+.fs-start .seksjon-etikett { margin-bottom: 6px; }
+.fs-start__tekst { margin: 0; font: 700 1.5rem/1.25 var(--overskrift); }
+.fs-stopp { position: relative; padding-bottom: 128px; scroll-margin-top: 24px; }
+.fs-stopp--maal { padding-bottom: 0; }
+.fs-stopp--nr { counter-increment: fs-stopp; }
+.fs-stopp--nr .fs-node__nr::before { content: counter(fs-stopp); }
+.fs-node { position: relative; z-index: 2; justify-self: center; width: 56px; height: 56px; border-radius: 50%; border: var(--linje-ui) solid var(--blekk); background: var(--flate); display: grid; place-items: center; font: 700 1.375rem/1 var(--overskrift); box-shadow: 0 0 0 6px var(--papir); transition: background .25s, color .25s; }
+.fs-node__hake { display: none; }
+.er-nadd > .fs-node { background: var(--mose); color: #fff; }
+.er-nadd > .fs-node .fs-node__nr { display: none; }
+.er-nadd > .fs-node .fs-node__hake { display: block; }
+.fs-node--rast { border-radius: var(--rad-m); background: var(--sol); }
+.fs-node--maal { background: var(--fjord); color: var(--pa-fjord); }
+.fs-stopp .seksjon-etikett { margin: 0; }
+.fs-stopp h2 { margin: 10px 0 12px; font-size: clamp(1.75rem, 3.2vw, 2.4rem); line-height: 1.1; letter-spacing: -.01em; }
+.fs-stopp h3 { margin: 0; font: 700 1.3rem/1.2 var(--overskrift); }
+.fs-stopp__tekst { margin: 0; color: var(--demp); max-width: 36em; }
+.fs-scene { margin-top: 28px; }
+.fs-etter { margin-top: 24px; }
+.fs-kursknapp { display: contents; }
+.fs-liten { font-size: 1rem; color: var(--demp); }
+.fs-to { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.fs-kort { padding: 22px; background: var(--flate); border: var(--linje-ui) solid var(--blekk); border-radius: var(--rad-l); box-shadow: var(--kant); }
+.fs-kort--mose { background: var(--mose-lys); }
+.fs-kort--rogn { background: var(--rogn-lys); }
+.fs-punkter { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px; font-size: 1.0625rem; line-height: 1.4; }
+.fs-punkter li { display: grid; grid-template-columns: 26px 1fr; gap: 8px; align-items: start; }
+.fs-punkter i { font: 700 .875rem/1 var(--overskrift); width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; color: #fff; background: var(--mose); }
+.fs-punkter--vakt i { background: var(--rogn); color: var(--blekk); }
+.fs-stopp .kopier-boks { margin: 0; }
+.fs-skriv::after { content: ""; display: inline-block; width: 2px; height: 1.1em; background: var(--blekk); vertical-align: -3px; margin-left: 2px; animation: fs-blink 1s steps(2) infinite; }
+.fs-svar { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 14px; align-items: start; margin-top: 16px; padding: 16px 20px; background: var(--fjord-lys); border-radius: var(--rad-m); line-height: 1.4; }
+.fs-svar__linjer { display: grid; gap: 8px; margin-top: 8px; }
+.fs-svar__linjer i { display: block; height: 9px; border-radius: 5px; background: #fff; }
+.fs-regler { display: grid; gap: 14px; }
+.fs-regel { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 16px; align-items: center; padding: 16px 20px; border-radius: var(--rad-l); background: var(--sol-lys); }
+.fs-regel > span { width: 44px; height: 44px; border-radius: 50%; border: var(--linje-ui) solid var(--blekk); background: var(--sol); display: grid; place-items: center; font: 700 1.375rem/1 var(--overskrift); }
+.fs-regel p { margin: 2px 0 0; font-size: 1.0625rem; line-height: 1.45; }
+.fs-regel--trygt { background: var(--fjord-lys); }
+.fs-regel--trygt > span { background: var(--fjord); color: var(--pa-fjord); }
+.fs-regel--feil { background: var(--rogn-lys); }
+.fs-regel--feil > span { background: var(--rogn); }
+.fs-rast { display: grid; grid-template-columns: minmax(0, 1fr) 120px; gap: 16px 24px; align-items: end; padding: 32px; background: var(--sol); color: var(--pa-sol); border: var(--linje-ui) solid var(--blekk); border-radius: var(--rad-xl); box-shadow: var(--kant); }
+.fs-rast h2 { margin: 8px 0 0; }
+.fs-rast__resten { grid-column: 1 / -1; }
+.fs-rast__tekst { margin: 0; }
+.fs-rast__sak { display: grid; gap: 4px; margin: 20px 0; padding: 14px 18px; background: var(--flate); border: var(--linje-ui) solid var(--blekk); border-radius: var(--rad-m); color: var(--blekk); text-decoration: none; }
+.fs-rast__sak:hover { color: var(--blekk); }
+.fs-rast__sak:hover b { text-decoration: underline; text-underline-offset: 3px; }
+.fs-rast__sak b { font: 700 1.25rem/1.25 var(--overskrift); }
+.fs-rast .nyhetsbrev-skjema { max-width: none; }
+.pamelding-etikett { flex-basis: 100%; font: 700 .8rem var(--overskrift); letter-spacing: .08em; text-transform: uppercase; }
+.fs-rast__fot { margin: 10px 0 0; font-size: .95rem; }
+.fs-rast__fot a, .fs-rast .nyhetsbrev-melding-fast a { color: var(--pa-sol); }
+.fs-damp path { animation: fs-damp 2.6s ease-in-out infinite; }
+.fs-damp path:nth-child(2) { animation-delay: -.9s; }
+.fs-damp path:nth-child(3) { animation-delay: -1.7s; }
+.fs-chips { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin-bottom: 0; }
+.fs-chips a { display: block; padding: 8px 16px; border-radius: 999px; border: var(--linje-ui) solid var(--blekk); background: var(--flate); color: var(--blekk); font: 700 1.0625rem/1.3 var(--overskrift); text-decoration: none; }
+.fs-chips a:hover { box-shadow: 0 3px 0 0 var(--blekk); transform: translateY(-2px); }
+.fs-chips li:nth-child(4n+1) a { background: var(--sol-lys); }
+.fs-chips li:nth-child(4n+2) a { background: var(--fjord-lys); }
+.fs-chips li:nth-child(4n+3) a { background: var(--mose-lys); }
+.fs-chips li:nth-child(4n+4) a { background: var(--rogn-lys); }
+
+/* Lappen: førerkortet (.ws-fakta) med sjekklista (.sjekkliste), som følger med nedover */
+.fs-lappenkol { position: sticky; top: 96px; z-index: 5; }
+.fs-lappen { position: relative; background: var(--flate); border: var(--linje-ui) solid var(--blekk); border-radius: var(--rad-l); box-shadow: var(--kant); }
+.fs-lappen__kort { border: 0; box-shadow: none; border-radius: 20px 20px 0 0; }
+.fs-lappen .lappen-felt > div { grid-template-columns: 64px minmax(0, 1fr); padding: 8px 20px; }
+.fs-lappen .lappen-hode { padding: 14px 20px 12px; }
+.fs-lappen .lappen-hode b { font-size: 1.15rem; white-space: nowrap; }
+.fs-lappen__liste { padding: 18px 18px 20px; }
+.fs-lappen__liste .seksjon-etikett { margin: 0 0 10px; }
+.fs-lappen .sjekkliste { margin: 0; padding: 0; background: none; gap: 6px; }
+.fs-lappen .sjekk { min-height: 0; padding: 6px 8px; gap: 10px; align-items: start; font-size: 1rem; line-height: 1.35; color: var(--demp); transition: color .3s, border-color .3s; }
+.fs-lappen .sjekk input { width: 22px; height: 22px; opacity: 1; cursor: default; transition: transform .3s cubic-bezier(.3, 1.6, .5, 1); }
+.fs-lappen .sjekk input:checked { transform: scale(1.12); }
+.fs-lappen .sjekk label { cursor: default; }
+.fs-lappen .sjekk:has(input:checked) { color: var(--blekk); border-color: transparent; }
+.fs-lappen__fremdrift, .fs-lappen__mini { display: flex; align-items: center; gap: 12px; font-size: .95rem; color: var(--demp); }
+.fs-lappen__fremdrift { margin-top: 14px; }
+.fs-lappen .fremdrift-linje { flex: 1; height: 10px; }
+.fs-lappen__mini { display: none; }
+.fs-stempel { display: grid; position: absolute; right: -18px; bottom: -34px; background: var(--flate); opacity: 0; transform: rotate(-12deg) scale(2.4); transition: opacity .15s, transform .35s cubic-bezier(.2, 1.4, .4, 1); pointer-events: none; }
+.er-bestatt .fs-stempel { opacity: 1; transform: rotate(-12deg) scale(1); }
+.fs .workshops-forside { border-top: var(--linje-ui) solid var(--blekk); }
+
+/* Innflyging: bare når skriptet har slått den på (.fs-anim). Ikke ved «redusert bevegelse». */
+.fs-anim .fs-inn { opacity: 0; transform: translateY(26px); transition: opacity .5s ease, transform .6s cubic-bezier(.2, .8, .2, 1); }
+.fs-anim .er-synlig .fs-inn, .fs-anim .fs-inn.er-synlig { opacity: 1; transform: none; }
+.fs-anim .fs-inn-2 { transition-delay: .12s; }
+.fs-anim .fs-inn-3 { transition-delay: .24s; }
+.fs-anim .fs-inn-4 { transition-delay: .36s; }
+.fs-anim .fs-sprett { opacity: 0; transform: scale(.6); }
+.fs-anim .er-nadd .fs-sprett { opacity: 1; transform: none; transition: opacity .25s, transform .45s cubic-bezier(.3, 1.6, .5, 1); transition-delay: calc(var(--i, 0) * .05s); }
+.fs-anim .er-nadd .fs-punkter .fs-sprett:nth-child(2) { transition-delay: .08s; }
+.fs-anim .er-nadd .fs-punkter .fs-sprett:nth-child(3) { transition-delay: .16s; }
+.fs-anim .er-nadd > .fs-node { animation: fs-pop .5s cubic-bezier(.3, 1.6, .5, 1); }
+.fs-anim .fs-svar { opacity: 0; transform: translateY(12px); transition: opacity .4s, transform .4s; }
+.fs-anim .er-skrevet .fs-svar { opacity: 1; transform: none; }
+.fs-pil { display: inline-block; animation: fs-ned 1.4s ease-in-out infinite; }
+
+/* Boble på veien: positurene ligger oppå hverandre, og data-pose velger hvilken som vises */
+.bb { display: block; width: 100%; height: 100%; overflow: visible; animation: bb-sveve 3.2s ease-in-out infinite; }
+.bb * { transform-box: view-box; }
+.bb .p { opacity: 0; transition: opacity .16s; }
+.bb[data-pose="hei"] .p-hei, .bb[data-pose="peker"] .p-peker, .bb[data-pose="tenker"] .p-tenker, .bb[data-pose="les"] .p-les, .bb[data-pose="jubler"] .p-jubler, .bb[data-pose="lappen"] .p-lappen { opacity: 1; }
+.bb-kropp { transform-origin: 100px 80px; transition: transform .25s; }
+.bb[data-pose="tenker"] .bb-kropp { transform: rotate(-8deg); }
+.bb-oye { transform-box: fill-box; transform-origin: center; animation: bb-blunk 4.4s infinite; }
+.bb-vink { transform-origin: 158px 82px; animation: bb-vink 1.1s ease-in-out infinite alternate; }
+.bb-gnist { transform-box: fill-box; transform-origin: center; animation: bb-gnist 1.2s ease-in-out infinite alternate; }
+.bb.er-gar { animation: bb-hump .3s ease-in-out infinite alternate; }
+.bb.er-gar .bb-ben-v { animation: bb-steg .3s ease-in-out infinite alternate; }
+.bb.er-gar .bb-ben-h { animation: bb-steg .3s ease-in-out infinite alternate-reverse; }
+@keyframes bb-sveve { 50% { transform: translateY(-4px); } }
+@keyframes bb-hump { to { transform: translateY(-5px) rotate(2deg); } }
+@keyframes bb-steg { to { transform: translateY(-9px); } }
+@keyframes bb-blunk { 0%, 93%, 100% { transform: scaleY(1); } 96% { transform: scaleY(.1); } }
+@keyframes bb-vink { from { transform: rotate(-10deg); } to { transform: rotate(14deg); } }
+@keyframes bb-gnist { from { transform: scale(.6) rotate(-10deg); } to { transform: scale(1.15) rotate(10deg); } }
+@keyframes fs-pop { 0% { transform: scale(.5); } 100% { transform: scale(1); } }
+@keyframes fs-blink { 50% { opacity: 0; } }
+@keyframes fs-ned { 50% { transform: translateY(6px); } }
+@keyframes fs-damp { 0% { opacity: 0; transform: translateY(6px); } 40% { opacity: 1; } 100% { opacity: 0; transform: translateY(-10px); } }
+
+/* Smal skjerm: veien blir smalere, og lappen blir en liten linje som ligger fast nederst */
+@media (max-width: 960px) {
+  .fs-reise { grid-template-columns: minmax(0, 1fr); gap: 0; margin-bottom: 64px; }
+  .fs-etapper { margin-bottom: 110px; }
+  .fs-vei { left: 3px; width: 36px; }
+  .fs-folge { top: 96px; }
+  .fs-folge__boble { left: -9px; width: 60px; height: 60px; }
+  .fs-start, .fs-stopp { grid-template-columns: 52px minmax(0, 1fr); }
+  .fs-start { min-height: 120px; }
+  .fs-start__tekst { font-size: 1.3rem; }
+  .fs-stopp { padding-bottom: 88px; }
+  .fs-stopp--maal { padding-bottom: 56px; }
+  .fs-node { justify-self: start; width: 42px; height: 42px; font-size: 1.0625rem; box-shadow: 0 0 0 4px var(--papir); }
+  .fs-to { grid-template-columns: minmax(0, 1fr); }
+  .fs-kort { padding: 18px; }
+  .fs-rast { grid-template-columns: minmax(0, 1fr); padding: 22px; border-radius: var(--rad-l); }
+  .fs-rast__kopp { display: none; }
+  .fs-lappenkol { top: auto; bottom: 12px; margin-top: -90px; }
+  .fs-lappen__kort, .fs-lappen__liste { display: none; }
+  .fs-lappen__mini { display: flex; padding: 12px 16px; font-family: var(--overskrift); color: var(--blekk); }
+  .fs-lappen__mini .l-skilt { margin: 0; }
+  .fs-stempel { right: 8px; bottom: auto; top: -70px; width: 84px; height: 84px; font-size: .8rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bb, .bb *, .fs-pil, .fs-damp path, .fs-skriv::after { animation: none !important; }
+}

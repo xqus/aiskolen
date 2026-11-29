@@ -1,11 +1,14 @@
 # Laget av ghost/flytt.mjs. Lastes opp automatisk, eller i Ghost: Settings → Labs → Routes.
 # Leksjoner og workshop-steg (#leksjon/#steg) får adressen /<kurs>/<NN-slug>/ ut fra første tagg.
 # Kurssidene er vanlige sider (/<kurs>/) med #kurs eller #workshop, og temaet lister leksjonene selv.
+# /kurs/ og /workshops/ er oversiktene over alle kursene og alle workshopene.
 # Et innlegg havner i den første samlingen som passer, så leksjonene står før bloggen.
 
 routes:
   /:
     template: home
+  /kurs/:
+    template: kursene
   /workshops/:
     template: workshops
 

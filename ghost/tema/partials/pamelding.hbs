@@ -1,0 +1,9 @@
+{{!-- Påmeldingsskjemaet til KI-posten (Ghost-medlemskap). Brukes i bunnen av alle sider og på rasteplassen på forsiden.
+     Parametre: id="…" (unik id til e-postfeltet), etikett="…" (synlig ledetekst; uten den er ledeteksten skjult). --}}
+<form data-members-form="subscribe" class="nyhetsbrev-skjema">
+<label class="{{#if etikett}}pamelding-etikett{{else}}hopp-etikett{{/if}}" for="{{id}}">{{#if etikett}}{{etikett}}{{else}}E-postadresse{{/if}}</label>
+<input id="{{id}}" data-members-email type="email" required placeholder="din@epost.no" autocomplete="email">
+<button type="submit" class="knapp knapp-sol">Meld meg på</button>
+<p class="nyhetsbrev-melding" data-members-success>Sjekk e-posten din for å bekrefte.</p>
+<p class="nyhetsbrev-melding" data-members-error>Noe gikk galt. Prøv igjen.</p>
+</form>

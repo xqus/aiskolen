@@ -302,9 +302,9 @@ async function innstillinger() {
     { key: 'timezone', value: 'Europe/Oslo' },
     { key: 'accent_color', value: '#1E4E79' },
     { key: 'navigation', value: JSON.stringify([
-      { label: 'Kursene', url: '/#kurs' }, { label: 'Workshops', url: '/workshops/' }, { label: 'KI-posten', url: '/ki-posten/' }, { label: `Om ${site.nettsted}`, url: '/om/' }]) },
+      { label: 'Kursene', url: '/kurs/' }, { label: 'Workshops', url: '/workshops/' }, { label: 'KI-posten', url: '/ki-posten/' }, { label: `Om ${site.nettsted}`, url: '/om/' }]) },
     { key: 'secondary_navigation', value: JSON.stringify([
-      { label: 'Kursene', url: '/#kurs' }, { label: 'Workshops', url: '/workshops/' }, { label: 'KI-posten', url: '/ki-posten/' }, { label: `Om ${site.nettsted}`, url: '/om/' }, { label: 'Personvern', url: '/om/#personvern' }]) },
+      { label: 'Kursene', url: '/kurs/' }, { label: 'Workshops', url: '/workshops/' }, { label: 'KI-posten', url: '/ki-posten/' }, { label: `Om ${site.nettsted}`, url: '/om/' }, { label: 'Personvern', url: '/om/#personvern' }]) },
   ];
   const deling = path.join(innhold, 'media', 'deling', 'forside.png');
   if (fs.existsSync(deling)) {
@@ -470,15 +470,16 @@ function lagRuter() {
   return ['# Laget av ghost/flytt.mjs. Lastes opp automatisk, eller i Ghost: Settings → Labs → Routes.',
     '# Leksjoner og workshop-steg (#leksjon/#steg) får adressen /<kurs>/<NN-slug>/ ut fra første tagg.',
     '# Kurssidene er vanlige sider (/<kurs>/) med #kurs eller #workshop, og temaet lister leksjonene selv.',
+    '# /kurs/ og /workshops/ er oversiktene over alle kursene og alle workshopene.',
     '# Et innlegg havner i den første samlingen som passer, så leksjonene står før bloggen.', '',
-    'routes:', '  /:', '    template: home', '  /workshops/:', '    template: workshops', '',
+    'routes:', '  /:', '    template: home', '  /kurs/:', '    template: kursene', '  /workshops/:', '    template: workshops', '',
     'collections:',
     '  /leksjoner/:', '    permalink: /{primary_tag}/{slug}/', "    filter: 'tag:[hash-leksjon,hash-steg]'", '    template: workshops',
     '  /ki-posten/:', '    permalink: /ki-posten/{slug}/', "    filter: 'tag:-hash-leksjon+tag:-hash-steg'", '    template: blogg', '',
     'taxonomies:', '  tag: /emne/{slug}/', '  author: /forfatter/{slug}/', ''].join('\n');
 }
 function lagOmdirigeringer() {
-  const r = [['/blogg/feed.xml', '/ki-posten/rss/'], ['/leksjoner/', '/#kurs'], ...Object.entries(site.omdirigeringer || {})];
+  const r = [['/blogg/feed.xml', '/ki-posten/rss/'], ['/leksjoner/', '/kurs/'], ['/workshop/', '/workshops/'], ...Object.entries(site.omdirigeringer || {})];
   const esc = (fra) => fra.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\/$/, '');
   return ['# Laget av ghost/flytt.mjs. Gamle adresser som sendes videre (301).', '301:',
     ...r.map(([fra, til]) => `  ^${esc(fra)}/?$: ${til}`),

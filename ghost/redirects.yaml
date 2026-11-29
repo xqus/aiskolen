@@ -1,7 +1,8 @@
 # Laget av ghost/flytt.mjs. Gamle adresser som sendes videre (301).
 301:
   ^/blogg/feed\.xml/?$: /ki-posten/rss/
-  ^/leksjoner/?$: /#kurs
+  ^/leksjoner/?$: /kurs/
+  ^/workshop/?$: /workshops/
   ^/01-hva-er-claude/?$: /grunnkurs/01-hva-er-ki/
   ^/02-din-forste-samtale/?$: /grunnkurs/02-din-forste-samtale/
   ^/03-hverdagsbruk/?$: /grunnkurs/03-hverdagsbruk/
