@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const td = 'style="padding:4px 7px;border:1px solid #D5D9E1"';
+const logg = (ny) => [`<table style="border-collapse:collapse;width:100%;font-size:12px"><tr style="background:#F7F3EC"><td ${td}><b>Dato</b></td><td ${td}><b>Km</b></td><td ${td}><b>Hva</b></td><td ${td}><b>Kr</b></td></tr>
+${ny ? `<tr class="ny"><td ${td}>Des 2026</td><td ${td}>78 900</td><td ${td}>Vinterdekk på, selv</td><td ${td}>0</td></tr>` : ''}
+<tr><td ${td}>Nov 2026</td><td ${td}>78 000</td><td ${td}>Kjøpt bilen. Bruktbiltest på verksted</td><td ${td}>2 400</td></tr></table>`,
+  `<div style="font-size:12.5px;margin-top:10px"><b style="color:#1E4E79">Kommer</b><br>• April 2027: sommerdekk på<br>• <b>Mai 2027: EU-kontroll</b></div>`];
+window.CFG = {
+  bildetekst: 'Servicelogg og hva som kommer, på ett sted',
+  type: 'Docs', tittel: 'Servicelogg for bilen', blokkTid: 0.6,
+  runder: [
+    { modus: 'lim', bruker: 'Lag en servicelogg som et dokument med dato, km-stand, hva og pris. Første linje: november 2026, 78 000 km, kjøpt bilen, bruktbiltest, 2 400 kr. Under: hva som kommer.',
+      svar: ['Her er loggen. Jeg har lagt EU-kontrollen fra instruksjonene inn under «Kommer».'],
+      art: logg(false) },
+    { modus: 'skriv', bruker: 'Vinterdekkene kom på i dag, 78 900 km.',
+      svar: ['Lagt inn øverst i loggen.'],
+      art: logg(true) }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

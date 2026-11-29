@@ -115,6 +115,7 @@
   R['regnskap-last-opp'] = lastOpp('transaksjoner-oktober.csv', 'Regnskap');
   R['um-last-opp'] = lastOpp('kjoleskap.jpg', 'Middag');
   R['hh-last-opp'] = lastOpp('flekk-i-taket.jpg', 'Huset');
+  R['bi-last-opp'] = lastOpp('varsellampe.jpg', 'Bilen');
 
   R['09-nettsok'] = {
     skjermer: {

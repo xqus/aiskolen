@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const bilde = '<svg width="54" height="40" viewBox="0 0 54 40"><rect x="1.5" y="1.5" width="51" height="37" rx="6" fill="#DCE7F1" stroke="#1B2733" stroke-width="2.5"/><path d="M10 28v-6l6-1 5-6h12l5 6 6 1v6z" fill="#1E4E79" stroke="#1B2733" stroke-width="1.5"/><circle cx="17" cy="29" r="3" fill="#1B2733"/><circle cx="37" cy="29" r="3" fill="#1B2733"/></svg>';
+window.CFG = {
+  tittel: 'Ny samtale',
+  bildetekst: 'Claude ser hva annonsen ikke sier',
+  runder: [
+    { modus: 'lim', vedlegg: bilde + '<span>annonse.png</span>', bruker: 'Her er en annonse for en bruktbil jeg vurderer. Hva mangler? Ser noe rart ut? Lag spørsmål jeg kan sende selgeren.',
+      svar: ['<b>Mangler:</b> servicehistorikk og antall eiere.', '<b>Ser rart ut:</b> <mark>Prisen er lav for 212 000 km</mark> på denne modellen. Det kan ha en grunn.', '<b>Spørsmål til selgeren:</b><br>1. Finnes det servicehefte, og når var siste service?<br>2. Er registerreimen byttet?<br>3. Hvor mange eiere har bilen hatt?<br>4. Har bilen lån eller andre heftelser?<br>5. Hvorfor selger du?'] }
+  ]
+};
+</script></head><body><script src="chat-motor.js"></script></body></html>

@@ -809,3 +809,62 @@ fe_hero('05-pakkeliste-dere-kan-dele', 'Pakkeliste dere kan dele', 'En åpen kof
         + ''.join(f'<rect x="{920}" y="{y}" width="44" height="74" rx="10" fill="{INK}"/><rect x="926" y="{y + 8}" width="32" height="52" rx="4" fill="{IS}"/>' for y in (130, 222, 314))
         + boble(1000, 380, 1.6) + gnist(1100, 100, 0.8) + gnist(90, 120, 0.6))
 print('Skrev 5 steg-bilder til ferieplanlegging')
+
+
+# ---------- Stegene i «Bilen: fra bruktbilkjøp til service» ----------
+def bi_hero(nr, tittel, desc, innhold, bg=ROGNL):
+    skriv(f'bilen/{nr}/hero.svg', bilde(nr, tittel, desc, innhold, bg))
+
+
+def liten_bil(x, y, s=1.0, c=FJORD):
+    return (f'<g transform="translate({x} {y}) scale({s})"><path d="M0 120v-40q0-14 14-17l46-8 40-46q8-9 21-9h130q13 0 21 9l40 46 46 7q16 3 16 18v40z" fill="{c}" {S}/>'
+            f'<path d="M110 59l30-35h58v35zM214 24h58q5 0 9 4l29 31H214z" fill="{IS}" {S}/>'
+            f'<circle cx="75" cy="126" r="30" fill="{INK}"/><circle cx="75" cy="126" r="12" fill="{GRA}"/><circle cx="300" cy="126" r="30" fill="{INK}"/><circle cx="300" cy="126" r="12" fill="{GRA}"/></g>')
+
+
+bi_hero('01-hvilken-bil-trenger-jeg', 'Hvilken bil trenger jeg egentlig?', 'Tre biler i ulike størrelser med et spørsmålstegn over seg, og en lapp med ønsker: 5 seter, tilhengerfeste og under 200 000 kr. Boble tenker.',
+        liten_bil(90, 280, 0.6, SOL) + liten_bil(330, 260, 0.75, MOSE) + liten_bil(90, 120, 0.9, FJORD).replace('translate(90 120)', 'translate(600 240)')
+        + tekst(150, 250, '?', 44, 800, FJORD, 'middle') + tekst(470, 230, '?', 52, 800, FJORD, 'middle') + tekst(770, 210, '?', 60, 800, FJORD, 'middle')
+        + f'<g transform="rotate(4 960 160)">{kort(860, 60, 220, 190, SOLL, 14)}{tekst(880, 100, "Må ha", 20, 800)}'
+        + ''.join(hake(892, 130 + i * 38, 11) + tekst(912, 136 + i * 38, t, 15, 600) for i, t in enumerate(['5 seter', 'Hengerfeste', 'Under 200 000'])) + '</g>'
+        + boble(1000, 330, 1.9, IS) + gnist(110, 110) + gnist(560, 100, 0.7))
+
+bi_hero('02-sjekk-annonsen', 'Sjekk annonsen og lag spørsmål til selgeren', 'En bilannonse på en mobil med pris og kilometerstand, der to linjer er markert i gult. Ved siden av en liste med spørsmål til selgeren. Boble smiler.',
+        f'<rect x="170" y="60" width="270" height="400" rx="34" fill="{HVIT}" {S}/><rect x="190" y="90" width="230" height="130" rx="12" fill="{IS}"/>' + liten_bil(205, 120, 0.55)
+        + tekst(195, 255, '149 000 kr', 24, 800) + f'<rect x="188" y="272" width="234" height="34" rx="8" fill="{SOLL}" stroke="{SOL}" stroke-width="3"/>' + tekst(198, 295, '212 000 km', 17, 700)
+        + f'<rect x="188" y="314" width="234" height="34" rx="8" fill="{SOLL}" stroke="{SOL}" stroke-width="3"/>' + tekst(198, 337, 'Service: ?', 17, 700) + linjer(195, 370, [180, 140, 200], 24)
+        + f'<path d="M470 260h80M532 242l20 18-20 18" fill="none" stroke="{INK}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'
+        + kort(590, 90, 330, 330, HVIT, 18) + tekst(615, 135, 'Spørsmål til selgeren', 20, 800)
+        + ''.join(tekst(615, 180 + i * 50, f'{i + 1}.', 17, 800, FJORD) + linjer(645, 170 + i * 50, [[230, 200, 240, 180, 210][i]], 0, GRA, 12) for i in range(5))
+        + boble(960, 330, 2.0) + gnist(110, 120) + gnist(1100, 110, 0.8))
+
+bi_hero('03-sjekkliste-for-visning', 'Sjekkliste for visning og prøvekjøring', 'En mobil med en avkrysningsliste for visning: dekk, rust, lys og bremser. To punkter er krysset av. En bil og en lommelykt står ved siden av. Boble smiler.',
+        f'<rect x="170" y="60" width="270" height="400" rx="34" fill="{HVIT}" {S}/><rect x="255" y="76" width="100" height="10" rx="5" fill="{GRA}"/>' + tekst(195, 130, 'Visning', 24, 800)
+        + ''.join(boks(195, 160 + i * 56, MOSE, i < 2) + tekst(232, 179 + i * 56, t, 18) for i, t in enumerate(['Dekk', 'Rust', 'Lys', 'Bremser', 'Papirer']))
+        + liten_bil(500, 270, 0.9, ROGN)
+        + f'<g transform="rotate(-20 620 170)"><rect x="560" y="150" width="110" height="40" rx="10" fill="{INK}"/><path d="M670 145l40-20v90l-40-20z" fill="{GRA}" {S}/></g><path d="M720 120l90-40v130z" fill="{SOL}" opacity=".5"/>'
+        + boble(960, 160, 2.0) + gnist(1100, 420, 0.8) + gnist(110, 110, 0.6))
+
+bi_hero('04-hva-koster-bilen-i-aret', 'Hva koster bilen i året?', 'Et regneark med forsikring, strøm, bompenger, service, dekk og verditap, og en sum per måned markert i grønt. Et bildekk og en bensinpumpe står ved siden av. Boble smiler.',
+        kort(150, 70, 480, 380, HVIT, 16)
+        + ''.join(f'<rect x="180" y="{95 + i * 44}" width="420" height="44" fill="{[PAPIR, HVIT, HVIT, HVIT, HVIT, HVIT, HVIT, LYNG][i]}" stroke="#D5D9E1" stroke-width="2"/>' + tekst(196, 124 + i * 44, a, 17, 800 if i in (0, 7) else 400) + tekst(584, 124 + i * 44, b, 17, 800 if i in (0, 7) else 400, INK, 'end')
+                  for i, (a, b) in enumerate([('Post', 'Kr/år'), ('Forsikring', '9 800'), ('Strøm', '4 500'), ('Bompenger', '7 200'), ('Service', '3 000'), ('Dekk', '2 500'), ('Verditap', '18 000'), ('Per måned', '3 750')]))
+        + f'<rect x="180" y="95" width="420" height="352" fill="none" stroke="{INK}" stroke-width="3"/>'
+        + f'<circle cx="760" cy="330" r="80" fill="{INK}"/><circle cx="760" cy="330" r="38" fill="{GRA}" {S}/>' + ''.join(f'<path d="M{760 + 58 * math.cos(math.radians(a)):.0f} {330 + 58 * math.sin(math.radians(a)):.0f}l{10 * math.cos(math.radians(a)):.0f} {10 * math.sin(math.radians(a)):.0f}" stroke="{GRA}" stroke-width="5"/>' for a in range(0, 360, 30))
+        + f'<rect x="870" y="160" width="100" height="250" rx="12" fill="{ROGN}" {S}/><rect x="888" y="185" width="64" height="50" rx="6" fill="{HVIT}" {S}/><path d="M970 220h30v120q0 20 20 20" fill="none" {S}/>'
+        + boble(1030, 120, 1.8) + gnist(110, 110) + gnist(700, 120, 0.7))
+
+bi_hero('05-bilprosjekt-med-servicelogg', 'Bilprosjekt med servicelogg', 'En blå mappe merket «Bilen» med instruksjonsboka og en servicelogg stikkende opp, og en bil ved siden av. Loggen har tre linjer med grønne haker. Boble sitter på mappa.',
+        dok(290, 90, 220, 260, 'Instruksjoner', [150, 120, 160, 100, 140], -8)
+        + f'<g transform="rotate(7 580 230)">{kort(470, 100, 230, 260, HVIT, 16)}{tekst(490, 140, "Servicelogg", 19, 800)}' + ''.join(hake(500, 180 + i * 46, 12) + linjer(522, 174 + i * 46, [150], 0, GRA, 11) for i in range(3)) + '</g>'
+        + mappe(250, 220, 480, 230, FJORD) + tekst(490, 360, 'Bilen', 34, 800, '#fff', 'middle')
+        + liten_bil(770, 290, 0.95, SOL) + boble(640, 150, 1.8) + gnist(150, 120) + gnist(1080, 110, 0.8))
+
+bi_hero('06-varsellampe-pa-dashbordet', 'Varsellampe på dashbordet: hva betyr den?', 'Et dashbord med en gul varsellampe som lyser, og en mobil som tar bilde av den. Ved siden av to skilt: gult betyr «sjekk snart», rødt betyr «stopp trygt». Boble ser alvorlig ut.',
+        f'<path d="M100 400q0-260 300-260t300 260z" fill="{INK}"/><path d="M180 380a170 170 0 0 1 220-170" fill="none" stroke="{GRA}" stroke-width="10" stroke-linecap="round"/><path d="M400 380l-90-110" stroke="{ROGN}" stroke-width="8" stroke-linecap="round"/>'
+        + f'<circle cx="530" cy="300" r="44" fill="{SOL}"/><path d="M505 315q0-40 25-40t25 40M512 320h36" fill="none" stroke="{INK}" stroke-width="5" stroke-linecap="round"/><circle cx="530" cy="300" r="62" fill="none" stroke="{SOL}" stroke-width="4" stroke-dasharray="6 10"/>'
+        + f'<rect x="640" y="190" width="120" height="210" rx="20" fill="{FJORD}" {S}/><rect x="652" y="206" width="96" height="160" rx="8" fill="{IS}"/><circle cx="700" cy="286" r="20" fill="{SOL}"/>'
+        + kort(800, 110, 260, 80, SOLL, 14) + f'<circle cx="840" cy="150" r="18" fill="{SOL}" {S}/>' + tekst(872, 157, 'Sjekk snart', 19, 800)
+        + kort(800, 220, 260, 80, ROGNL, 14) + f'<circle cx="840" cy="260" r="18" fill="{ROGN}" {S}/>' + tekst(872, 267, 'Stopp trygt', 19, 800)
+        + boble(900, 340, 1.9, ROGNL, 'aapen') + gnist(110, 110, 0.7))
+print('Skrev 6 steg-bilder til bilen')

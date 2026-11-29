@@ -12,11 +12,3 @@ resultat: "En sjekkliste for bruktbilkjøp, en kostnadsoversikt og et bilprosjek
 bruker: [Nettsøk, Bilder, Prosjekter]
 krever: "Alle abonnement."
 tid: ca. 30 minutter
-# Stegene som ikke er skrevet ennå, i rekkefølge. Fjern et steg herfra når leksjonen finnes.
-kommer:
-  - "Hvilken bil trenger jeg egentlig?"
-  - "Sjekk annonsen og lag spørsmål til selgeren"
-  - "Sjekkliste for visning og prøvekjøring"
-  - "Hva koster bilen i året?"
-  - "Bilprosjekt med servicelogg"
-  - "Varsellampe på dashbordet: hva betyr den?"

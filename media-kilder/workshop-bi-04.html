@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const g = (t) => `<span style="background:#FCEFD0;padding:0 3px">${t}</span>`;
+const rad = (r, i, ny, fet) => `<tr${ny ? ' class="ny"' : ''}>${r.map((c, j) => `<td style="border:1px solid #D5D9E1;padding:4px 8px;${j ? 'text-align:right;' : ''}${fet ? 'font-weight:700;background:#E3EEE7' : i === 0 ? 'font-weight:700;background:#F7F3EC' : ''}">${c}</td>`).join('')}</tr>`;
+const ark = (ekte) => [`<table style="border-collapse:collapse;width:100%;font-size:12.5px">${[['Kr i året', 'A: Elbil', 'B: Bensin']].map((x) => rad(x, 0)).join('')}${ekte ? rad(['Forsikring', '7 900', g('8 500')], 1, true) : rad(['Forsikring', g('9 000'), g('8 500')], 1)}${[['Strøm / bensin', g('4 500'), g('19 000')], ['Bompenger', g('5 600'), g('11 200')], ['Service', g('2 500'), g('5 000')], ['Dekk', g('2 500'), g('2 500')], ['Verditap', g('18 000'), g('12 000')]].map((x) => rad(x, 1)).join('')}${rad(['Per måned', ekte ? '3 417' : '3 508', '4 850'], 1, ekte, true)}</table><div style="font-size:11.5px;color:#4A5764;margin-top:6px">Gult = anslag. Bytt med ekte priser.</div>`];
+window.CFG = {
+  bildetekst: 'Hva bilen koster i måneden, ikke bare å kjøpe',
+  type: 'Regneark', tittel: 'Hva koster bilen?', blokkTid: 0.6,
+  runder: [
+    { modus: 'lim', bruker: 'Lag et regneark som sammenligner hva to biler koster i året og i måneden. A: elbil 2020. B: bensin stasjonsvogn 2017. 15 000 km i året. Merk tallene som er anslag.',
+      svar: ['Her er sammenligningen. Tallene i gult er anslag.'],
+      art: ark(false) },
+    { modus: 'skriv', bruker: 'Forsikringen for elbilen er 7 900 kr i året.',
+      svar: ['Oppdatert. Elbilen koster nå ca. 3 417 kr i måneden.'],
+      art: ark(true) }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

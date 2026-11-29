@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const b = (t, m, ny) => `<div${ny ? ' class="ny"' : ''} style="display:flex;align-items:center;gap:8px;margin:3px 0;font-size:12.5px"><span style="width:15px;height:15px;border:2px solid #1B2733;border-radius:4px;background:${m ? '#2F8A5F' : '#fff'}"></span>${t}</div>`;
+const liste = (batt) => [
+  `<b style="color:#1E4E79;font-size:12.5px">Rundt bilen</b>${b('Mønster på dekkene', true)}${b('Rust i hjulbuer og under dører', true)}${b('Lakk og skader')}`,
+  `<b style="color:#1E4E79;font-size:12.5px;display:block;margin-top:6px">Prøvekjøring</b>${b('Bremser rett og jevnt')}${b('Lyder i svinger og over humper')}${batt ? b('Batteriets helse (be om rapport)', false, true) : ''}`,
+  `<b style="color:#1E4E79;font-size:12.5px;display:block;margin-top:6px">Papirer</b>${b('Vognkort og navn stemmer')}${b('Servicehefte')}`
+];
+window.CFG = {
+  bildetekst: 'En sjekkliste du kan krysse av på mobilen',
+  type: 'Verktøy', tittel: 'Visning: bruktbil', blokkTid: 0.6,
+  runder: [
+    { modus: 'lim', bruker: 'Lag en sjekkliste for visning og prøvekjøring av denne bilen, som en avkrysningsliste jeg kan bruke på mobilen.',
+      svar: ['Her er sjekklista, delt etter hvor du står.'],
+      art: liste(false) },
+    { modus: 'skriv', bruker: 'Det er en elbil. Legg til batteriet.',
+      svar: ['Lagt til under prøvekjøring. Be selgeren om en rapport om batteriets helse.'],
+      art: liste(true) }
+  ]
+};
+</script></head><body><script src="artefakt-motor.js"></script></body></html>

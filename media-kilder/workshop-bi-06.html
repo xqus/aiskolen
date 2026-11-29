@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><script>
+const bilde = '<svg width="54" height="40" viewBox="0 0 54 40"><rect x="1.5" y="1.5" width="51" height="37" rx="6" fill="#1B2733" stroke="#1B2733" stroke-width="2.5"/><circle cx="27" cy="21" r="10" fill="#F2C14E"/><path d="M22 25q0-9 5-9t5 9" fill="none" stroke="#1B2733" stroke-width="2"/></svg>';
+window.CFG = {
+  tittel: 'Prosjekt: Bilen',
+  bildetekst: 'Claude forklarer lampen, men bilen er ditt ansvar',
+  runder: [
+    { modus: 'lim', vedlegg: bilde + '<span>varsellampe.jpg</span>', bruker: 'Denne lampen kom på på motorveien. Bilen kjører som normalt. Hva betyr den? Kan jeg kjøre videre?',
+      svar: ['Den gule lampen er trolig <b>varsel om lavt dekktrykk</b>. Instruksjonsboka i prosjektet omtaler den på side 212.', 'Kjør forsiktig til nærmeste bensinstasjon og sjekk trykket i alle fire dekkene. Kjenner du at bilen trekker eller vibrerer, stopp trygt.', '<mark>Er lampen rød, eller blinker den, stopp og ring veihjelp.</mark>'] }
+  ]
+};
+</script></head><body><script src="chat-motor.js"></script></body></html>
