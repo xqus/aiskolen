@@ -786,5 +786,81 @@
  "/media/deling/styrearbeid/06-skriv-arsberetningen.png": {
   "hash": "99b571fb2012",
   "url": "https://kilappen.no/content/images/2026/11/06-skriv-arsberetningen.png"
+ },
+ "/media/workshops/designsystem.svg": {
+  "hash": "2adc24aefbeb",
+  "url": "https://kilappen.no/content/images/2026/11/designsystem.svg"
+ },
+ "/media/workshops/nettside-med-inspirasjon.svg": {
+  "hash": "4bdaf465cf22",
+  "url": "https://kilappen.no/content/images/2026/11/nettside-med-inspirasjon.svg"
+ },
+ "/media/workshops/sosiale-medier-bilder.svg": {
+  "hash": "ed2d02748ee1",
+  "url": "https://kilappen.no/content/images/2026/11/sosiale-medier-bilder.svg"
+ },
+ "/media/workshops/video-og-animasjon.svg": {
+  "hash": "d67e1a0a184b",
+  "url": "https://kilappen.no/content/images/2026/11/video-og-animasjon.svg"
+ },
+ "/media/designsystem/01-hva-er-et-designsystem/hero.svg": {
+  "hash": "54cc1840cb92",
+  "url": "https://kilappen.no/content/images/2026/11/hero-68.svg"
+ },
+ "/media/designsystem/01-hva-er-et-designsystem/kopier-og-prov.gif": {
+  "hash": "f592b321ee25",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-66.gif"
+ },
+ "/media/designsystem/02-start-fra-nettsiden/hero.svg": {
+  "hash": "8f2dac2dc05d",
+  "url": "https://kilappen.no/content/images/2026/11/hero-69.svg"
+ },
+ "/media/designsystem/02-start-fra-nettsiden/output-design.gif": {
+  "hash": "10fa30d2051f",
+  "url": "https://kilappen.no/content/files/2026/11/output-design.gif"
+ },
+ "/media/designsystem/02-start-fra-nettsiden/kopier-og-prov.gif": {
+  "hash": "72dea87454f9",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-67.gif"
+ },
+ "/media/designsystem/03-finn-stilen-med-referanser/hero.svg": {
+  "hash": "2238e100b730",
+  "url": "https://kilappen.no/content/images/2026/11/hero-70.svg"
+ },
+ "/media/designsystem/03-finn-stilen-med-referanser/kopier-og-prov.gif": {
+  "hash": "442e32a71347",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-68.gif"
+ },
+ "/media/designsystem/04-velg-fonter/hero.svg": {
+  "hash": "0e97a98e29cc",
+  "url": "https://kilappen.no/content/images/2026/11/hero-71.svg"
+ },
+ "/media/designsystem/04-velg-fonter/kopier-og-prov.gif": {
+  "hash": "5a6166ead601",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-69.gif"
+ },
+ "/media/designsystem/05-logo-og-maskot/hero.svg": {
+  "hash": "9c8697791625",
+  "url": "https://kilappen.no/content/images/2026/11/hero-72.svg"
+ },
+ "/media/designsystem/05-logo-og-maskot/koble-til.gif": {
+  "hash": "de1cb01f31aa",
+  "url": "https://kilappen.no/content/files/2026/11/koble-til-1.gif"
+ },
+ "/media/designsystem/05-logo-og-maskot/kopier-og-prov.gif": {
+  "hash": "f5610e32b50e",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-70.gif"
+ },
+ "/media/designsystem/06-lagre-og-gjenbruk/hero.svg": {
+  "hash": "70b71dbc3d43",
+  "url": "https://kilappen.no/content/images/2026/11/hero-73.svg"
+ },
+ "/media/designsystem/06-lagre-og-gjenbruk/innstillinger.gif": {
+  "hash": "4c154802c00c",
+  "url": "https://kilappen.no/content/files/2026/11/innstillinger-2.gif"
+ },
+ "/media/designsystem/06-lagre-og-gjenbruk/kopier-og-prov.gif": {
+  "hash": "77afe09e4906",
+  "url": "https://kilappen.no/content/files/2026/11/kopier-og-prov-71.gif"
  }
 }
