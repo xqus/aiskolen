@@ -69,7 +69,9 @@ Knappene og beskrivelsen i appene dekker deler av bildet. Hold tekst og ansikter
 - høyre: 150 px fri (knappene)
 - venstre: 72 px fri
 
-`.kl-trygg` i CSS-en har disse målene. Miniatyrbildet til Shorts er et bilde fra filmen; velg et der Boble og tittelen er i midten.
+**Sentrer på midten av bildet (x = 540), ikke i sonen.** Sonen er asymmetrisk, så innhold sentrert i den havner 39 px for langt til venstre. Sentrer i stedet innenfor 150–930 px (venstre og høyre 150 px, i video 001 gjaldt det også tittel, kort og undertekster). Undertekster: 56 px, ramme 820 px bred sentrert på 540, maks to linjer (del lange setninger i to blokker).
+
+`.kl-trygg` i CSS-en har topp, bunn og høyre som over; venstre er satt til 150 px så den er symmetrisk. Miniatyrbildet til Shorts er et bilde fra filmen; velg et der Boble og tittelen er i midten.
 
 ## Ærlighet og merking av KI
 

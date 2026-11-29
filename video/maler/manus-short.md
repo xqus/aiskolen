@@ -1,6 +1,6 @@
 # Mal: manus for Shorts og Reels (20–60 s)
 
-Ca. 2 ord per sekund. 45 s ≈ 90 ord. Ett budskap.
+Ca. 2 ord per sekund. 45 s ≈ 90 ord. Ett budskap. Tidspunktene i tabellen er anslag: fortellerstemmen (Grady) leser ca. 2,4 ord i sekundet, og den ferdige lengden på lydklippene bestemmer tiden per rute (video 001 ble 40,5 s i stedet for 45 s).
 
 ```markdown
 ---

@@ -32,7 +32,7 @@
 [data-format="1x1"]  .kl-lerret { width: 1080px; height: 1080px; --enhet: 1080px; }
 
 /* Trygg sone for Shorts og Reels: ikke legg tekst under knappene og beskrivelsen. */
-[data-format="9x16"] .kl-trygg { position: absolute; top: 220px; bottom: 420px; left: 72px; right: 150px; }
+[data-format="9x16"] .kl-trygg { position: absolute; top: 220px; bottom: 420px; left: 150px; right: 150px; }
 [data-format="16x9"] .kl-trygg { position: absolute; inset: 72px 96px; }
 [data-format="4x5"] .kl-trygg, [data-format="1x1"] .kl-trygg { position: absolute; inset: 72px; }
 

@@ -7,7 +7,7 @@ format: 9:16, 1080×1920, 30 bilder/s
 bygger_på: innhold/kurs/grunnkurs/leksjoner/02-din-forste-samtale.md
 lenke: https://kilappen.no/grunnkurs/02-din-forste-samtale/ (sjekk at den virker)
 hverdagsperson: Jonas
-status: manus klart, ikke godkjent
+status: laget 2026-11-29 (40,5 s), ikke publisert
 ---
 
 # Tre ting som gir bedre svar

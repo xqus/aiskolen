@@ -32,8 +32,8 @@ KI-stemmer uttaler ofte navn og forkortelser feil. Manus har to tekster: **tekst
 | Claude | Klåd | engelsk uttale, én stavelse |
 | KI | kå-i | |
 | KI-en | kå-i-en | |
-| KI-lappen | kå-i-lappen | |
-| kilappen.no | kå-i-lappen punktum no | |
+| KI-lappen | KI - Lappen | «kå-i-lappen» og «K I-lappen» ble feil i Eleven v4 (video 001); stor L og mellomrom rundt bindestreken ga riktig uttale |
+| kilappen.no | KI - Lappen punktum no | |
 | prompt | prompt | sjekk: skal ikke bli «prompte» |
 | ChatGPT | tsjætt-dji-pi-ti | |
 | Higgsfield | higgs-fild | |
@@ -46,5 +46,7 @@ Legg til nye ord her hver gang stemmen uttaler noe feil.
 - Spør om pris før du lager noe. Hold deg innenfor det Audun har sagt ja til.
 - Audun hører talen før den bygges inn i videoen.
 - Kjør Whisper på den ferdige talen for ordtidsstempler. Undertekstene bruker *teksten*, ikke uttaleteksten.
+- **Korte setninger kan bli dansk** i Eleven v4 (video 001, rute 1 og 5). Lag korte avsnitt sammen med nabosetningen i ett klipp, og del klippet ved pausen med ffmpeg (`silencedetect`) etterpå.
+- `batch_size` over 1 gir bare ett klipp tilbake, men trekker pris for alle variantene. Ikke bruk det.
 - Merk alltid i beskrivelsen at fortellerstemmen er laget med KI.
 - Ingen kloning av andres stemmer, og stemmen skal ikke etterligne en kjent person.
