@@ -1,11 +1,12 @@
 # Bestilling til Claude Code: video 001
 
-Start Claude Code i `~/KI-lappen-video`, kjør `cd aiskolen && git pull` først (eller be Claude Code gjøre det), og lim inn alt i blokken under.
+Start Claude Code i `~/KI-lappen-video` (den henter nyeste instruks og bestillinger fra repoet selv), og lim inn alt i blokken under.
 
 ```text
 Vi skal lage den første KI-lappen-videoen: en Short i serien «Ett minutt med Boble».
 Manuset og storyboardet ligger i aiskolen/video/prosjekter/001-tre-ting-bedre-svar/manus.md.
 Følg instruks-pakken i aiskolen/video (CLAUDE.md, stilguide.md, formater.md, figurer.md, stemme.md).
+Boble er fortelleren: talen er Boble som snakker, med lip sync når Boble er i bildet (figurer.md, Rhubarb). Ingen ekte personer i bildet.
 Lag prosjektet i prosjekter/2026-11-tre-ting-bedre-svar/. Gjør det i denne rekkefølgen og stopp der jeg skal si ja:
 
 1. Les manus.md og leksjonen den bygger på. Si fra hvis noe i manuset ikke stemmer med leksjonen. Jeg godkjenner manuset.

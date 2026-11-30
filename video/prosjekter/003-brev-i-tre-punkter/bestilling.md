@@ -1,11 +1,12 @@
 # Bestilling til Claude Code: video 003
 
-Start Claude Code i `~/KI-lappen-video`, kjør `cd aiskolen && git pull` først, og lim inn blokken. Vil du lage flere videoer i samme økt, bruk heller [samlebestillingen](../SAMLEBESTILLING-002-005.md).
+Start Claude Code i `~/KI-lappen-video` (den henter nyeste instruks og bestillinger fra repoet selv), og lim inn blokken. Vil du lage flere videoer i samme økt, bruk heller [samlebestillingen](../SAMLEBESTILLING-002-005.md).
 
 ```text
 Vi skal lage video 003: Short «Langt brev? Få det i tre punkter» (Ett minutt med Boble). Hovedkanalen er YouTube Shorts.
 Manuset og storyboardet ligger i aiskolen/video/prosjekter/003-brev-i-tre-punkter/manus.md.
 Følg instruks-pakken i aiskolen/video (CLAUDE.md, stilguide.md, formater.md, figurer.md, stemme.md), med lærdommene fra video 001.
+Boble er fortelleren: talen er Boble som snakker, med lip sync når Boble er i bildet (figurer.md, Rhubarb). Ingen ekte personer i bildet.
 Gjenbruk oppsett og komponenter fra tidligere prosjekter i prosjekter/ (undertekster, fremdriftslinje, Boble med blunk, prompt-kort).
 Lag prosjektet i prosjekter/2026-11-brev-i-tre-punkter/. Stopp der jeg skal si ja:
 

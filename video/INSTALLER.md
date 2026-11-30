@@ -47,7 +47,7 @@ Gjør dette, ett steg om gangen, og forklar kort på norsk hva du gjør før du 
    Installer det som mangler. På Mac: bruk Homebrew. På Windows: si fra, så finner vi beste vei.
 2. Klon repoet mitt xqus/aiskolen inn i undermappen «aiskolen» (bruk GitHub-innloggingen min; spør hvis det trengs).
    Instruks-pakken for video ligger i aiskolen/video/. Les aiskolen/video/README.md og aiskolen/video/CLAUDE.md.
-3. Kopier aiskolen/video/CLAUDE.md til denne mappen som CLAUDE.md, og lag mappene «prosjekter» og «lyd».
+3. Lag CLAUDE.md i denne mappen med bare linjen «@aiskolen/video/CLAUDE.md» (da leses instruksen rett fra repoet, og blir ny hver gang jeg puller), og lag mappene «prosjekter» og «lyd».
 4. Installer HyperFrames-pluginen til Claude Code:
    claude plugin marketplace add heygen-com/hyperframes
    claude plugin install hyperframes@hyperframes
@@ -56,6 +56,7 @@ Gjør dette, ett steg om gangen, og forklar kort på norsk hva du gjør før du 
    Last ned en norsk modell: se etter NB-Whisper fra Nasjonalbiblioteket (NbAiLab på Hugging Face) i ggml-format
    (medium eller large). Finnes den ikke i ggml-format, bruk OpenAI sin «large-v3-turbo» for whisper.cpp.
    Legg modellen i ~/KI-lappen-video/modeller/ og fortell meg hvilken du valgte.
+   Installer også Rhubarb Lip Sync (github.com/DanielSWolf/rhubarb-lip-sync, siste utgivelse for maskinen min) til munnbevegelsene til Boble.
 6. Test oppsettet:
    a) Lag et testprosjekt med HyperFrames i prosjekter/test: 5 sekunder, 1080×1920, papirbakgrunn,
       Boble fra aiskolen/video/figurer/svg/boble-vinker.svg som spretter inn, og tittelen «Hei fra KI-lappen»
@@ -87,7 +88,8 @@ Flere ferdige bestillinger: [maler/bestillinger.md](maler/bestillinger.md).
 ## Vedlikehold
 
 - Oppdater HyperFrames-skillene av og til: kjør `/plugin` i Claude Code, velg Marketplaces → hyperframes → Enable auto-update.
-- Hent nyeste instruks-pakke: `cd ~/KI-lappen-video/aiskolen && git pull`.
+- Hent nyeste instruks-pakke: Claude Code gjør `git -C aiskolen pull` selv ved start (står i CLAUDE.md).
+- **Har du en gammel kopi av CLAUDE.md** i `~/KI-lappen-video`: erstatt hele innholdet med linjen `@aiskolen/video/CLAUDE.md`. Da trenger du aldri kopiere den igjen.
 - Ferdige videoer tar mye plass. Flytt dem til en ekstern disk eller sky når de er publisert. Legg aldri videofiler i git-repoet.
 
 ## Hvis noe går galt

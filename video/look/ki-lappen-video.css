@@ -1,6 +1,6 @@
 /* KI-lappen video: utseendet som CSS, til HyperFrames-prosjekter og andre HTML-animasjoner.
  * Bygger på designsystem v1 (https://claude.ai/artifact/HoAVZsBQAHCNhLSRsV8nMN).
- * Kopier mappen look/ inn i videoprosjektet og legg <link rel="stylesheet" href="look/ki-lappen-video.css"> i index.html.
+ * Kopier mappen look/ inn i videoprosjektet (prosjektmappen i ~/KI-lappen-video, ikke i repoet) og legg <link rel="stylesheet" href="look/ki-lappen-video.css"> i index.html.
  * Klassene her er byggeklosser. Tidsstyringen (når noe kommer inn) gjør HyperFrames eller din egen render(t).
  */
 @font-face { font-family: Amulya; font-weight: 700; src: url(fonts/Amulya-Bold.woff2) format('woff2'); }

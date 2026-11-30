@@ -1,6 +1,6 @@
 # Ferdige bestillinger til Claude Code
 
-Start Claude Code i `~/KI-lappen-video` (se INSTALLER.md) og lim inn.
+Start Claude Code i `~/KI-lappen-video` (se INSTALLER.md) og lim inn. Claude Code henter nyeste instruks-pakke fra repoet selv (se CLAUDE.md). Boble er fortelleren i alle videoene.
 
 ## Ny Kjøretime (lang YouTube)
 
@@ -19,13 +19,13 @@ Manus og storyboard først. Lag den i 9:16 med undertekster brent inn, sentrert 
 Talen lages med stemmen og uttalelista i stemme.md (les lærdommene der).
 ```
 
-## Klipp et opptak av meg
+## Klipp et skjermopptak
 
 ```text
-I prosjekter/[mappe] ligger opptaket [fil].mp4.
-1. Transkriber med Whisper (norsk modell) med tidspunkt for hvert ord.
-2. Foreslå klipp: pauser over 1 s, «eh», og setninger jeg begynner på nytt. Vis listen før du klipper.
-3. Legg på grafikk fra storyboardet på riktige ord, og undertekster etter stilguiden.
+I prosjekter/[mappe]/opptak/ ligger skjermopptaket [fil].mp4 (uten lyd, uten webkamera).
+1. Sjekk at ingen personlige opplysninger synes (sideliste, varsler, faner, e-post).
+2. Foreslå klipp: ventetid og feilklikk. Behold ekte svar fra Claude. Vis listen før du klipper.
+3. Legg det under Bobles tale for den ruten, med zoom (maks 1,6×), klikk-ringer og prompten som kort.
 Forhåndsvisning før rendring.
 ```
 

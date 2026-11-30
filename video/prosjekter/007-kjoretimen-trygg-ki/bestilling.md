@@ -2,12 +2,13 @@
 
 Den første lange videoen (Kjøretimen, 16:9). Lag gjerne video 006 først, så finnes gangen, vignett-delene og navneskiltet i `prosjekter/_felles/`.
 
-Start Claude Code i `~/KI-lappen-video`, kjør `cd aiskolen && git pull` først (eller be Claude Code gjøre det), og lim inn alt i blokken under. Ta skjermopptakene (lista i manus.md) når Claude Code ber om dem, eller før du starter.
+Start Claude Code i `~/KI-lappen-video` (den henter nyeste instruks og bestillinger fra repoet selv), og lim inn alt i blokken under. Ta skjermopptakene (lista i manus.md) når Claude Code ber om dem, eller før du starter.
 
 ```text
 Vi skal lage video 007: den første lange Kjøretime-videoen på YouTube (16:9), «Bruk KI trygt: fem vaner som beskytter deg».
 Den kombinerer grunnkursleksjonene 4–9. Manuset ligger i aiskolen/video/prosjekter/007-kjoretimen-trygg-ki/manus.md.
 Følg instruks-pakken i aiskolen/video (CLAUDE.md, konsept.md, figurer.md, stilguide.md, formater.md, stemme.md, maler/manus-youtube.md).
+Boble er fortelleren: talen er Boble som snakker, med lip sync når Boble er i bildet (figurer.md, Rhubarb). Ingen ekte personer i bildet.
 Alt du trenger ligger i repoet. Du trenger ikke åpne karakterarket i Claude Design.
 Gjenbruk prosjekter/_felles/ og komponentene fra Shortsene (undertekster, prompt-kort, varselkort, Boble med blunk, gangen).
 Lag prosjektet i prosjekter/2026-12-kjoretimen-trygg-ki/. Stopp der jeg skal si ja:
@@ -38,7 +39,8 @@ Lag prosjektet i prosjekter/2026-12-kjoretimen-trygg-ki/. Stopp der jeg skal si 
    Vignetten lages som gjenbrukbar komponent i prosjekter/_felles/ (alle Kjøretimer skal bruke den).
    Figurer: Boble (gange, peker, tenker, holder, jubler, vinker, øyne og blunk), vakta-stopp/-peker/-oi/-hender,
    stempel-jubler, folk-randi(-mobil), folk-jonas, folk-amira-mobil, l-skilt. Én Boble per bilde.
-   I skjermopptak står Boble i et hjørne, maks en tredjedel av høyden. Én ting beveger seg om gangen.
+   Boble er fortelleren: lip sync med Rhubarb (--recognizer phonetic) og tabellen i figurer.md når Boble er i bildet.
+   I skjermopptak står Boble i et hjørne og snakker, maks en tredjedel av høyden. Én ting beveger seg om gangen.
    Musikk og lydeffekter: gratis lisensierte lyder eller Higgsfield (si pris først).
 
 8. Når hele filmen er god: rendre til MP4 (H.264, AAC 48 kHz, ca. −14 LUFS) og lag SRT-fil på bokmål (ikke brent inn).

@@ -1,12 +1,24 @@
 # KI-lappen video: instruks til Claude Code
 
-Denne fila kopieres til arbeidsmappen for video (`~/KI-lappen-video/CLAUDE.md`). Den gjelder alle videoer for KI-lappen (kilappen.no).
+Denne fila ligger i repoet (`aiskolen/video/CLAUDE.md`) og gjelder alle videoer for KI-lappen (kilappen.no). Den kopieres ikke. Arbeidsmappen `~/KI-lappen-video` har en `CLAUDE.md` med bare denne linjen, som henter fila herfra:
+
+```text
+@aiskolen/video/CLAUDE.md
+```
+
+## Ved start av hver økt
+
+1. Kjør `git -C aiskolen pull --rebase` så instruksene, manusene og figurene er nye. Har denne fila endret seg, les den på nytt.
+2. Claude i prosjektet på claude.ai committer endringer i instruks-pakken rett til `main`. Ikke kopier filer ut av `aiskolen/video/` for å endre dem; endre dem i repoet og commit til `main` (pull først) når Audun har sett endringen.
+3. Videofiler, lydfiler og render ligger i `~/KI-lappen-video/prosjekter/`, aldri i repoet.
+4. **Nye videobestillinger kommer via repoet.** Claude i prosjektet legger manus og bestilling rett i `aiskolen/video/prosjekter/NNN-navn/` på `main` (fast regel fra Audun 2026-11-30). Etter pull: se i `aiskolen/video/prosjekter/README.md` etter videoer med status «manus klart», og si kort til Audun hvilke som er nye. Start en video bare når Audun ber om det (med bestillingen eller «lag video NNN»).
 
 ## Hvem og hva
 
 - KI-lappen lærer vanlige folk i Norge å bruke KI. Seerne er ikke tekniske. Enkel, vennlig bokmål. Skriv «du».
 - Skriv «Claude» der det går, ellers «assistenten» eller «KI-en». Aldri «han» eller «hun» om KI.
-- Kjørelæreren er fortellerstemmen, laget med Higgsfield (alltid samme stemme, se `aiskolen/video/stemme.md`). Boble er eleven og snakker ikke med ord.
+- **Boble er fortelleren.** Boble snakker med fortellerstemmen fra Higgsfield (alltid samme stemme, se `aiskolen/video/stemme.md`), i jeg-form. Når Boble er i bildet og snakker, har Boble lip sync (se `figurer.md`). Ute av bildet er Boble voiceover.
+- **Ingen ansikter av ekte personer.** Audun er aldri med i bildet, og det brukes ikke webkamera. Bare skjermopptak er ekte.
 
 ## Les først
 

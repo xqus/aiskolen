@@ -1,11 +1,12 @@
 # Bestilling til Claude Code: video 006
 
-Start Claude Code i `~/KI-lappen-video`, kjør `cd aiskolen && git pull` først (eller be Claude Code gjøre det), og lim inn alt i blokken under.
+Start Claude Code i `~/KI-lappen-video` (den henter nyeste instruks og bestillinger fra repoet selv), og lim inn alt i blokken under.
 
 ```text
 Vi skal lage video 006: en Short som presenterer Boble og KI-lappen. Den blir kanalens første opplasting.
 Manuset og storyboardet ligger i aiskolen/video/prosjekter/006-mot-boble/manus.md.
 Følg instruks-pakken i aiskolen/video (CLAUDE.md, konsept.md, figurer.md, stilguide.md, formater.md, stemme.md).
+Boble er fortelleren: talen er Boble som snakker, med lip sync når Boble er i bildet (figurer.md, Rhubarb). Ingen ekte personer i bildet.
 Alt du trenger ligger i repoet. Du trenger ikke åpne karakterarket i Claude Design.
 Gjenbruk oppsett og komponenter fra prosjekter/2026-11-tre-ting-bedre-svar/ (undertekster, fremdriftslinje, Boble med blunk),
 og fra prosjekter/_felles/ hvis den finnes.
@@ -24,7 +25,8 @@ Lag prosjektet i prosjekter/2026-12-mot-boble/. Stopp der jeg skal si ja:
    boble-oyne-store, boble-peker, boble-munn-oi, boble-jubler, boble-hvile, boble-oyne-side, boble-oyne-blunk,
    folk-randi, folk-jonas, folk-amira, vakta-stopp, stempel-jubler, l-skilt.
    Veien med midtstripe og navneskiltet finnes i look/ki-lappen-video.css (.kl-vei, .kl-navneskilt).
-   Bruk figurer/figurer.js hvis du må bytte øyne eller munn på samme positur.
+   Lip sync: lag munnformene med Rhubarb (--recognizer phonetic) og bytt munn med figurer/figurer.js etter tabellen i figurer.md.
+   Mangler Rhubarb, installer det først (INSTALLER.md) eller bruk reserveløsningen i figurer.md.
    Alt sentrert på x = 540 innenfor 150–930 px. Undertekster 56 px, maks to linjer. Én ting beveger seg om gangen.
    Gangen: bytt gange-a og gange-b hver 0,2 s, flytt 6–8 px per bilde, 4 px hopp i takt (figurer.md).
    Siste sekund skal kunne gå i loop til første bilde.

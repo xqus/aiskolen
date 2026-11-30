@@ -1,12 +1,13 @@
 # Bestilling til Claude Code: video 002
 
-Start Claude Code i `~/KI-lappen-video`, kjør `cd aiskolen && git pull` først, og lim inn alt i blokken under. Vil du lage flere videoer i samme økt, bruk heller [samlebestillingen](../SAMLEBESTILLING-002-005.md).
+Start Claude Code i `~/KI-lappen-video` (den henter nyeste instruks og bestillinger fra repoet selv), og lim inn alt i blokken under. Vil du lage flere videoer i samme økt, bruk heller [samlebestillingen](../SAMLEBESTILLING-002-005.md).
 
 ```text
 Vi skal lage video 002: en Short i serien «Vakta!» om svindel-SMS. Hovedkanalen er YouTube Shorts.
 Manuset og storyboardet ligger i aiskolen/video/prosjekter/002-vakta-svindel-sms/manus.md.
 Følg instruks-pakken i aiskolen/video (CLAUDE.md, stilguide.md, formater.md, figurer.md, stemme.md),
 og bruk det vi lærte i video 001 (det står nå i stemme.md, stilguide.md og CLAUDE.md).
+Boble er fortelleren: talen er Boble som snakker, med lip sync når Boble er i bildet (figurer.md, Rhubarb). Ingen ekte personer i bildet.
 Du kan gjenbruke oppsett og komponenter fra prosjekter/2026-11-tre-ting-bedre-svar/ (undertekster, fremdriftslinje, Boble med blunk).
 Lag prosjektet i prosjekter/2026-11-vakta-svindel-sms/. Stopp der jeg skal si ja:
 

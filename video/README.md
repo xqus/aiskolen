@@ -4,6 +4,8 @@ Alt som trengs for å lage videoer til KI-lappen på YouTube (lange og Shorts) o
 
 **Karakterark og konseptkort (Claude Design):** https://claude.ai/artifact/Wdqa89UdZ5kz8Dv6VA4V6x
 
+**Slik flyter arbeidet (fast regel fra Audun 2026-11-30):** Claude i prosjektet på claude.ai skriver instruks-pakken, manus og videobestillinger og committer dem rett til `main` i repoet. Audun puller i Claude Code på egen maskin, der `~/KI-lappen-video/CLAUDE.md` bare er linjen `@aiskolen/video/CLAUDE.md`, så instruksene alltid er de nyeste. Ingenting kopieres for hånd. Boble er fortelleren (Higgsfield-stemmen), og Audun er aldri med i bildet.
+
 Karakterarket er en oversikt å se på. Claude Code trenger det ikke: alt det viser, finnes også i repoet (figurene i `figurer/svg/`, reglene i `figurer.md`, `konsept.md`, `stilguide.md` og `formater.md`). Repoet er fasit.
 
 ## Innhold

@@ -1,6 +1,6 @@
 # Videoprosjekter
 
-Én mappe per video: `NNN-kort-navn/` med `manus.md` (manus, storyboard, lyd og publiseringstekster) og `bestilling.md` (det Audun limer inn i Claude Code). Selve produksjonen skjer i `~/KI-lappen-video/prosjekter/` på Auduns maskin. Videofiler, lydfiler og render legges aldri i git.
+Én mappe per video: `NNN-kort-navn/` med `manus.md` (manus, storyboard, lyd og publiseringstekster) og `bestilling.md` (det Audun limer inn i Claude Code). Claude i prosjektet legger nye bestillinger rett her på `main`, så de dukker opp når Audun puller. Selve produksjonen skjer i `~/KI-lappen-video/prosjekter/` på Auduns maskin. Videofiler, lydfiler og render legges aldri i git.
 
 | Nr | Video | Serie | Status |
 |---|---|---|---|

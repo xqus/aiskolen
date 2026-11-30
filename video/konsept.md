@@ -1,11 +1,14 @@
 # Videokonsept: «Kjøretimen»
 
-KI-lappen på video skal føles som en god kjøretime: en rolig lærer i passasjersetet, én ting om gangen, og et lite «Bestått» når du har fått det til. Alt bygger på designsystemet (papir, fjord, sol, Amulya og Synonym) og «lappen»-ideen: L-skiltet, veien med midtstripe, førerkortet og stempelet.
+KI-lappen på video skal føles som en god kjøretime: en vennlig følgesvenn i passasjersetet, én ting om gangen, og et lite «Bestått» når du har fått det til. Alt bygger på designsystemet (papir, fjord, sol, Amulya og Synonym) og «lappen»-ideen: L-skiltet, veien med midtstripe, førerkortet og stempelet.
 
 ## Hvem snakker?
 
-- **Kjørelæreren er fortellerstemmen.** Den lages med en KI-stemme i Higgsfield (besluttet av Audun 2026-11-29), og det er alltid den samme stemmen, så kanalen blir gjenkjennelig. Rolig, varm, litt leken, aldri belærende. Se [stemme.md](stemme.md). Audun kan være med i bildet i lange videoer, men stemmen er den samme.
-- **Boble øver sammen med seeren.** Boble er eleven: nysgjerrig, litt klønete og alltid på seerens side. Boble prøver først, gjør av og til feil, og jubler når det går. Boble snakker ikke med ord. Boble reagerer med mimikk, kroppsspråk og små lyder («hm?», «oi!», et lite pling).
+- **Boble er fortelleren.** Boble snakker til seeren i alle videoene, med fortellerstemmen fra Higgsfield (Grady, se [stemme.md](stemme.md)). Det er alltid den samme stemmen, så kanalen blir gjenkjennelig. Rolig, varm, litt leken, aldri belærende. Besluttet av Audun 2026-11-30.
+- **Boble tar lappen sammen med seeren.** Boble er nysgjerrig, litt klønete og alltid på seerens side: øver litt foran deg, prøver først, gjør av og til feil (som Vakta fanger opp), og jubler når det går. Boble forteller i jeg-form («Jeg prøvde …», «Nå skal vi …»).
+- **Når Boble er i bildet og snakker, beveger munnen seg** (lip sync, se [figurer.md](figurer.md)). Når Boble er ute av bildet, for eksempel i et skjermopptak i full skjerm, fortsetter Boble som voiceover.
+- **Ingen ekte personer i bildet.** Audun vises aldri, verken i lange eller korte videoer, og det brukes ikke webkamera. Det eneste ekte som vises, er skjermopptak.
+- **Ærlig om stemmen:** Det står alltid i beskrivelsen at stemmen er laget med KI, og Boble kan gjerne si det selv.
 - **Vakta** (fareskiltet) dukker opp når noe kan gå galt: vanlige feil, svindel, kildekritikk.
 - **Stempelet** kommer til slutt og stempler «Bestått» når sjekklisten er ferdig.
 - **Hverdagsfolk** (Randi, Jonas, Amira) er seerne i bildet: de har problemet videoen løser.
@@ -18,10 +21,10 @@ Alle videoer, lange og korte, følger det samme forløpet som leksjonene på net
 
 | Del | Hva skjer | Hvem | Lang | Short |
 |---|---|---|---|---|
-| Problemet | Et hverdagsproblem, vist eller sagt på første sekund | Hverdagsfolk + Boble | 0–20 s | 0–2 s |
+| Problemet | Et hverdagsproblem, vist eller sagt på første sekund | Hverdagsfolk, Boble forteller | 0–20 s | 0–2 s |
 | Vignett | L-skiltet glir inn, Boble hopper på, «KI-lappen» + pling | Boble | 3 s | (ingen) |
-| Ideen på ett minutt | Én idé, forklart med en enkel animasjon | Stemmen + Boble | 1–2 min | 10–20 s |
-| Kopier og prøv | Ekte skjermopptak i Claude, prompten som kort | Stemmen, Boble peker | 2–5 min | 10–20 s |
+| Ideen på ett minutt | Én idé, forklart med en enkel animasjon | Boble forteller | 1–2 min | 10–20 s |
+| Kopier og prøv | Ekte skjermopptak i Claude, prompten som kort | Boble (voiceover eller i hjørnet) | 2–5 min | 10–20 s |
 | Vanlig feil | Vakta bråstopper, viser feilen og hva du gjør i stedet | Vakta | 1 min | 5–10 s |
 | Sjekkliste | Liste som hukes av, Stempelet stempler «Bestått» | Stempel | 30 s | 2–3 s |
 | Neste time | Hvor du lærer mer (kilappen.no, neste video) | Boble vinker | 20 s sluttskjerm | 2 s |
