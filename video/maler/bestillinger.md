@@ -1,6 +1,6 @@
 # Ferdige bestillinger til Claude Code
 
-Start Claude Code i `~/KI-lappen-video` (se INSTALLER.md) og lim inn. Claude Code henter nyeste instruks-pakke fra repoet selv (se CLAUDE.md). Boble er fortelleren i alle videoene.
+Start Claude Code i `~/KI-lappen-video` (se INSTALLER.md) og lim inn. Claude Code henter nyeste instruks-pakke fra repoet selv (se CLAUDE.md).
 
 ## Ny Kjøretime (lang YouTube)
 

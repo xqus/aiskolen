@@ -1,6 +1,6 @@
 # Mal: manus for «Kjøretimen» (YouTube, 8–15 min)
 
-Talen er Boble som snakker (fortelleren, se konsept.md). Kopier malen, fyll inn, og gi den til Claude sammen med leksjonen videoen bygger på. Ca. 130 ord per minutt.
+Kopier malen, fyll inn, og gi den til Claude sammen med leksjonen videoen bygger på. Ca. 130 ord per minutt.
 
 ```markdown
 ---
@@ -26,7 +26,7 @@ BILDE: Lappen-kortet: Du lærer / Tid / Du trenger / Gjelder (gratis, Pro, mobil
 ## 0:45 Ideen på ett minutt (ca. 130 ord)
 TALE: [Ideen fra leksjonen, med ett hverdagseksempel.]
 BILDE: [Animert forklaring. Én ting beveger seg om gangen.]
-BOBLE: [Hva Boble gjør mens Boble forteller: peker, prøver, oi! Boble snakker i jeg-form.]
+BOBLE: [Hva Boble gjør: tenker, prøver, oi!]
 
 ## 2:00 Kopier og prøv (ca. 400–500 ord)
 TALE: [Gå gjennom det du gjør i Claude.]

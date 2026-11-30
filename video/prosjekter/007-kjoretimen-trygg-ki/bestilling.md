@@ -4,7 +4,7 @@ Første forsøk ga Shorts, men ingen lang 16:9-video. Denne bestillingen står a
 
 | Trolig årsak | Hva som er annerledes nå |
 |---|---|
-| Alt fra før var Shorts (1080×1920), og den gamle bestillingen sa «gjenbruk komponentene fra Shortsene». Da arves lett 9:16-lerretet. | Ingen 9:16-komposisjoner gjenbrukes. Bare SVG-figurene, `look/` og lip sync-skriptet. Lerretet er `data-format="16x9"`, 1920×1080, og sjekkes i første steg og etter rendring. |
+| Alt fra før var Shorts (1080×1920), og den gamle bestillingen sa «gjenbruk komponentene fra Shortsene». Da arves lett 9:16-lerretet. | Ingen 9:16-komposisjoner gjenbrukes. Bare SVG-figurene, `look/` og `figurer.js`. Lerretet er `data-format="16x9"`, 1920×1080, og sjekkes i første steg og etter rendring. |
 | Videoen ventet på skjermopptakene S1–S5, som ikke fantes. | Ingen opptak trengs. «Kopier og prøv» lages som animasjon med det forenklede Claude-vinduet. Opptak kan byttes inn senere. |
 | Ti stopp-punkter og ca. 11 min tale gjorde den lett å legge til side mens Shortsene gikk raskt. | Tre stopp. Bygges kapittel for kapittel, men vises samlet. |
 | Den lange lå i samme liste som Shortsene. | Lag den i en egen økt, uten andre videoer. |
@@ -20,13 +20,13 @@ FORMAT (viktigst):
 - Bruk <body data-format="16x9"> og .kl-lerret / .kl-trygg fra look/ki-lappen-video.css (trygg sone 72 px topp/bunn, 96 px sider).
 - Ikke gjenbruk noen komposisjon, mal eller _felles-del fra Shortsene (de er 1080×1920). Lag en ny mappe prosjekter/_felles-16x9/
   for det som skal gå igjen i lange videoer (vignett, kapittelskilt, veien med fem skilt, prompt-kort, varselkort, sluttskjerm).
-  SVG-figurene, look/ og lip sync-oppsettet kan brukes som før.
+  SVG-figurene og look/ kan brukes som før.
 - Finnes prosjekter/2026-12-kjoretimen-trygg-ki/ fra før: se hva som er der, si kort hva du fant, og flytt den til
   prosjekter/_gammelt/ hvis den er i feil format. Start på nytt i prosjekter/2026-12-kjoretimen-trygg-ki/.
 
 KILDER: Manuset er aiskolen/video/prosjekter/007-kjoretimen-trygg-ki/manus.md (tale, bilder, uttale, miniatyr, publisering).
 Følg aiskolen/video (CLAUDE.md, konsept.md, figurer.md, stilguide.md, formater.md under «YouTube lang», stemme.md).
-Boble er fortelleren: all tale er Boble med Grady-stemmen, lip sync når Boble er i bildet (figurer.md). Ingen ekte personer i bildet.
+Kjørelæreren er fortellerstemmen, og Boble er stum. Ingen ekte personer i bildet.
 
 SKJERMOPPTAK TRENGS IKKE: Lag «Kopier og prøv»-delene (S1–S5 i manus.md) som animasjon med det forenklede Claude-vinduet
 (som YouTube-tavla i karakterarket: nøytralt vindu uten logo, merket «Skjermopptak av Claude (forenklet her)»):
@@ -49,12 +49,12 @@ GJØR DETTE, OG STOPP BARE TRE GANGER:
 2. Stemme. Si hva hele talen koster (ca. 1 550 ord, ca. 11 min) og hva uttaleprøven koster. Lag først én prøve med de nye
    uttaleordene i manus.md (GDPR, Anthropic, Free/Pro/Max, Team/Enterprise, BankID, nav.no) i hele setninger.
    Når jeg har sagt ja til prisen: lag alle lydklippene, ett per avsnitt, med uttaleteksten. Ikke batch_size.
-   Skriv det som virker inn i stemme.md. Kjør Whisper på alt (ordtidsstempler) og Rhubarb (munnformer).
+   Skriv det som virker inn i stemme.md. Kjør Whisper på alt (ordtidsstempler).
    STOPP 2: la meg høre hele talen i rekkefølge som én fil, og si hvilke avsnitt du er usikker på.
 
 3. Animasjon. Bygg hele filmen i 1920×1080, kapittel for kapittel (bruk gjerne underagenter, ett kapittel hver),
    og sett dem sammen til én komposisjon. Følg manus.md for bilder og tekst. Veien med fem skilt nederst viser fremdriften.
-   Én Boble per bilde, én ting beveger seg om gangen, Boble med lip sync når Boble er i bildet.
+   Én Boble per bilde, én ting beveger seg om gangen, Boble er stum.
    Musikk lavt under talen (gratis lisensiert eller Higgsfield, si pris først).
    STOPP 3: åpne forhåndsvisningen av hele filmen i nettleseren. Jeg gir tilbakemelding med tidspunkt.
    Rett det jeg ber om, og vis bare de delene som er endret.

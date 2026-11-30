@@ -6,7 +6,7 @@ Lag SVG-filene på nytt etter en endring: `node video/figurer/lag-svg.cjs`.
 
 ## Boble (hovedfigur)
 
-**Hvem:** Fortelleren. Snakker til seeren med fortellerstemmen (Grady, se stemme.md). Nysgjerrig, litt klønete, alltid på seerens side. Tar lappen sammen med seeren, litt foran.
+**Hvem:** Eleven. Nysgjerrig, litt klønete, alltid på seerens side. Øver på lappen sammen med seeren.
 
 **Ser ut som:** Den firkantede, gule snakkeboblen fra logoen, med halen nede til venstre, stokkarmer med prikk-hender, to bein og gule sko.
 
@@ -15,8 +15,7 @@ Lag SVG-filene på nytt etter en endring: `node video/figurer/lag-svg.cjs`.
 - Én Boble per bilde.
 - Ingen tekst inne i Boble. Ansiktet er alltid synlig.
 - Boble tar aldri plassen fra innholdet. I skjermopptak står Boble i et hjørne, maks en tredjedel av høyden.
-- Boble er den som snakker. Når Boble er i bildet og talen går, har Boble lip sync (se under). Ute av bildet er Boble voiceover.
-- Ingen andre figurer snakker. Vakta, Stempelet og hverdagsfolkene reagerer med mimikk, kroppsspråk og lydeffekter.
+- Boble snakker ikke med ord. Kjørelæreren (fortellerstemmen) snakker.
 
 **Positurer (armer):** `hvile`, `vinker`, `peker`, `jubler`, `tenker`, `viser`, `holder`, `skuldre` (vet ikke).
 
@@ -36,26 +35,6 @@ Lag SVG-filene på nytt etter en endring: `node video/figurer/lag-svg.cjs`.
 | E (bred) | e, i, y |
 | oi | «oi!», overrasket |
 | stor | jubel, «ja!» |
-
-**Lip sync (når Boble snakker i bildet):**
-
-1. Lag munnformene fra lydklippet med [Rhubarb Lip Sync](https://github.com/DanielSWolf/rhubarb-lip-sync) (gratis, åpen kildekode). Bruk `--recognizer phonetic`, som virker på norsk: `rhubarb -r phonetic -f json -o rute3.json rute3.wav`.
-2. Oversett Rhubarb-formene til Bobles munner:
-
-| Rhubarb | Boble |
-|---|---|
-| X (stille) | smil |
-| A (m, b, p) | A |
-| B (de fleste konsonanter), G (f, v), H (l) | B |
-| C (e, æ) | E |
-| D (a) | C |
-| E (o, å), F (u, w) | D |
-
-3. Bytt munn per bilde med `figurer.js` (`KLFigurer.boble({ armer, oyne, munn })`), eller med de ferdige SVG-ene `boble-munn-A` … `boble-munn-E`.
-4. Hold hver munnform minst 2 bilder (ca. 0,07 s), og la munnen gå til `smil` i pauser over 0,3 s.
-5. Mangler Rhubarb: åpne og lukk munnen etter lydstyrken (B/C når det er lyd, A når det er stille). Det ser enklere ut, men holder i Shorts.
-
-Positurer og øyne kan fortsatt byttes mens Boble snakker, men bare én ting om gangen (for eksempel armene, ikke armene og hele figuren samtidig).
 
 **Blunk:** hvert 3.–5. sekund, i 2 bilder (ca. 0,07 s). Aldri i takt.
 
@@ -102,7 +81,7 @@ Hver person finnes i positurene `hvile`, `mobil` (holder telefonen) og `vinker`.
 - **L-skiltet**: vignett, merke i hjørnet, overgang («L» glir over skjermen).
 - **Lappen** (førerkort-faktaboksen): workshop-trailere og starten av lange videoer.
 - **Veien med midtstripe**: overganger mellom deler og fremdrift.
-- **Claude-vinduet** (forenklet): animerte forklaringer. Ekte skjermopptak er best i «Kopier og prøv», men når det ikke finnes opptak, kan «Kopier og prøv» lages med det forenklede vinduet: prompten skrives og sendes, svaret vises som grå linjer med én eller to markerte nøkkelsetninger. Ikke dikt opp lange svar. Bruk aldri Anthropic sin logo eller stjerne.
+- **Claude-vinduet** (forenklet): animerte forklaringer. Ekte skjermopptak brukes i «Kopier og prøv». Bruk aldri Anthropic sin logo eller stjerne.
 - **Gnister** (fireuddet stjerne i sol): «aha!». Maks tre i bildet.
 
 ## Nye figurer og positurer

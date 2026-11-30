@@ -6,7 +6,7 @@ Start Claude Code i `~/KI-lappen-video` (den henter nyeste instruks og bestillin
 Vi skal lage video 004: Short «KI-ord: hallusinering». Hovedkanalen er YouTube Shorts.
 Manuset og storyboardet ligger i aiskolen/video/prosjekter/004-ki-ord-hallusinering/manus.md.
 Følg instruks-pakken i aiskolen/video (CLAUDE.md, stilguide.md, formater.md, figurer.md, stemme.md), med lærdommene fra video 001.
-Boble er fortelleren: talen er Boble som snakker, med lip sync når Boble er i bildet (figurer.md, Rhubarb). Ingen ekte personer i bildet.
+Kjørelæreren er fortellerstemmen, og Boble er stum (konsept.md). Ingen ekte personer i bildet.
 Gjenbruk oppsett og komponenter fra tidligere prosjekter i prosjekter/ (undertekster, fremdriftslinje, Boble med blunk, prompt-kort).
 Lag prosjektet i prosjekter/2026-11-ki-ord-hallusinering/. Stopp der jeg skal si ja:
 

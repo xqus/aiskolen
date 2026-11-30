@@ -56,7 +56,6 @@ Gjør dette, ett steg om gangen, og forklar kort på norsk hva du gjør før du 
    Last ned en norsk modell: se etter NB-Whisper fra Nasjonalbiblioteket (NbAiLab på Hugging Face) i ggml-format
    (medium eller large). Finnes den ikke i ggml-format, bruk OpenAI sin «large-v3-turbo» for whisper.cpp.
    Legg modellen i ~/KI-lappen-video/modeller/ og fortell meg hvilken du valgte.
-   Installer også Rhubarb Lip Sync (github.com/DanielSWolf/rhubarb-lip-sync, siste utgivelse for maskinen min) til munnbevegelsene til Boble.
 6. Test oppsettet:
    a) Lag et testprosjekt med HyperFrames i prosjekter/test: 5 sekunder, 1080×1920, papirbakgrunn,
       Boble fra aiskolen/video/figurer/svg/boble-vinker.svg som spretter inn, og tittelen «Hei fra KI-lappen»

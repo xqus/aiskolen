@@ -6,7 +6,7 @@ Start Claude Code i `~/KI-lappen-video` (den henter nyeste instruks og bestillin
 Vi skal lage video 005: Short «Grønt, gult og rødt på jobben» (Ett minutt med Boble). Hovedkanalen er YouTube Shorts.
 Manuset og storyboardet ligger i aiskolen/video/prosjekter/005-gront-gult-rodt/manus.md.
 Følg instruks-pakken i aiskolen/video (CLAUDE.md, stilguide.md, formater.md, figurer.md, stemme.md), med lærdommene fra video 001.
-Boble er fortelleren: talen er Boble som snakker, med lip sync når Boble er i bildet (figurer.md, Rhubarb). Ingen ekte personer i bildet.
+Kjørelæreren er fortellerstemmen, og Boble er stum (konsept.md). Ingen ekte personer i bildet.
 Gjenbruk oppsett og komponenter fra tidligere prosjekter i prosjekter/ (undertekster, fremdriftslinje, Boble med blunk, prompt-kort).
 Lag prosjektet i prosjekter/2026-11-gront-gult-rodt/. Stopp der jeg skal si ja:
 

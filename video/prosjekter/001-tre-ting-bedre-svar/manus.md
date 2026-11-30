@@ -7,7 +7,7 @@ format: 9:16, 1080×1920, 30 bilder/s
 bygger_på: innhold/kurs/grunnkurs/leksjoner/02-din-forste-samtale.md
 lenke: https://kilappen.no/grunnkurs/02-din-forste-samtale/ (sjekk at den virker)
 hverdagsperson: Jonas
-status: laget 2026-11-29 (40,5 s), ikke publisert. Laget før Boble ble fortelleren (2026-11-30): talen kan stå, men gi Boble lip sync i rutene der Boble er i bildet før publisering
+status: laget 2026-11-29 (40,5 s), ikke publisert
 ---
 
 # Tre ting som gir bedre svar

@@ -12,7 +12,7 @@ bygger_på:
 lengde: ca. 12 min (lydklippene bestemmer)
 format: 16:9, 1920×1080, 30 bilder/s
 hverdagsperson: Randi (svindel), Jonas (personvern og jobb), Amira (kildekritikk)
-fakta_sjekket: 2026-11-28 (leksjonene). Sjekk Claude-fakta på nytt mot kildene i leksjonene før opptak.
+fakta_sjekket: 2026-11-30 (leksjonene og privacy.claude.com / support.claude.com).
 status: ny bestilling 2026-11-30 (første forsøk ga ingen 16:9-video). Skjermopptak er valgfrie; se bestilling.md
 ---
 
@@ -22,7 +22,7 @@ status: ny bestilling 2026-11-30 (første forsøk ga ingen 16:9-video). Skjermop
 
 **Ideen for filmen:** En kjøretur med fem veiskilt. Boble kjører (går) langs veien med midtstripe, og ved hvert skilt stopper vi. Hvert skilt er én vane og følger leksjonsformen i liten skala: ideen, kopier og prøv (ekte skjermopptak), og Vakta med en vanlig feil. Til slutt sjekklisten og Stempelet. Fremdriften vises som veien med fem skilt nederst i bildet (som YouTube-tavla i karakterarket: fylte felt for ferdige skilt, stiplet for de som kommer).
 
-**Boble er fortelleren** (konsept.md, 2026-11-30): all tale er Boble. Når Boble står ved et skilt, har Boble lip sync. I skjermopptak står Boble i et hjørne og snakker (maks en tredjedel av høyden), eller er voiceover når opptaket fyller skjermen. Ingen ekte personer vises, og det brukes ikke webkamera.
+**Kjørelæreren er fortellerstemmen**, og Boble er stum (konsept.md). I skjermopptak står Boble i et hjørne (maks en tredjedel av høyden) eller er borte når opptaket fyller skjermen. Ingen ekte personer vises, og det brukes ikke webkamera.
 
 **Lengde:** ca. 1 550 ord tale. Grady leser ca. 2,4 ord i sekundet (ca. 144 ord i minuttet), og med skjermopptak og pauser blir filmen ca. 12 min. Tidene under er anslag; lydklippene bestemmer.
 
@@ -37,7 +37,7 @@ status: ny bestilling 2026-11-30 (første forsøk ga ingen 16:9-video). Skjermop
 TALE:
 > Randi har fått en melding om en pakke som må betales i dag. Jonas vil ha hjelp med en vanskelig e-post fra jobben. Og Amira lurer på om svaret hun fikk til skoleoppgaven, faktisk stemmer.
 >
-> Alle tre bruker KI. Men hva kan du trygt dele, og hva bør du sjekke? Det skal vi finne ut i dag, du og jeg.
+> Alle tre bruker KI. Men hva kan du trygt dele, og hva bør du sjekke? Det skal vi finne ut i dag.
 
 BILDE: Tre ruter som kommer inn én og én på navnet: `folk-randi-mobil` med en SMS-boble, `folk-jonas` ved en laptop med en lang e-post, `folk-amira-mobil` med et chat-svar og et spørsmålstegn. På «Alle tre bruker KI» samles de i en rad. Boble titter inn fra høyre kant med `tenker`, øyne `opp`.
 TEKST: Hva kan du trygt dele?
@@ -49,7 +49,7 @@ BILDE: L-skiltet glir inn, Boble hopper på, «KI-lappen», tusj-pling. Lag den 
 ## 0:25 Hva du lærer (ca. 55 ord)
 
 TALE:
-> Jeg heter Boble, og i denne kjøretimen tar vi en kort tur med fem veiskilt. Hvert skilt er én vane som gjør deg tryggere med KI, hjemme og på jobben.
+> I denne kjøretimen tar vi en kort tur med fem veiskilt. Hvert skilt er én vane som gjør deg tryggere med KI, hjemme og på jobben.
 >
 > Det tar rundt tolv minutter, og du trenger bare en KI-assistent. Vi bruker Claude i eksemplene, men vanene gjelder alle assistentene.
 
@@ -132,16 +132,16 @@ TEKST: Tre steder samtalen kan havne
 TALE:
 > La oss se på det i Claude. Åpne innstillingene og velg personvern. Menyene kan stå på engelsk. Her er bryteren som handler om å forbedre KI-modellene. Slår du den av, blir nye samtaler ikke brukt til trening. Sjekk hva den står på hos deg.
 >
-> Vil du ha en samtale som ikke lagres i historikken, starter du en inkognito-samtale med spøkelsesikonet øverst til høyre. Den brukes ikke til trening, og slettes etter tretti dager.
+> Vil du ha en samtale som ikke lagres i historikken, starter du en inkognito-samtale med spøkelsesikonet øverst til høyre. Den brukes ikke til trening, og slettes etter tretti dager. Du kan ikke åpne den igjen etter at du har lukket den.
 >
 > Og vil du bli kvitt en samtale, klikker du på navnet på samtalen øverst og velger slett. Da er den borte fra historikken med en gang, og Anthropic sletter den fra systemene sine innen tretti dager.
 
-SKJERMOPPTAK S2a, S2b og S2c. Zoom inn på bryteren «Help improve our AI models», spøkelsesikonet og «Delete». Klikk-ring i sol. Det engelske navnet vises som etikett på skjermen, ikke i talen.
+SKJERMOPPTAK S2a, S2b og S2c. Zoom inn på bryteren «Help Improve our AI models», spøkelsesikonet og «Delete». Klikk-ring i sol. Det engelske navnet vises som etikett på skjermen, ikke i talen.
 
 **Tommel opp og rettighetene dine**
 
 TALE:
-> To ting er lurt å vite. Tommel opp eller ned er ikke bare et klikk: da sender du hele samtalen til selskapet, og hos Claude lagres slike tilbakemeldinger i fem år, selv om du har slått av trening.
+> To ting er lurt å vite. Tommel opp eller ned er ikke bare et klikk: da sender du hele samtalen til selskapet, og hos Claude lagres slike tilbakemeldinger i fem år.
 >
 > Og etter personvernreglene, GDPR, har du rett til å se hva som er lagret om deg, få det rettet og få det slettet. Du kan også klage til Datatilsynet. I Claude laster du ned alt ditt under eksporter data i personvern-innstillingene.
 
@@ -280,7 +280,7 @@ Pek ut varseltegn, og si hva jeg bør gjøre. Ikke åpne lenker i meldingen.
 **Vanlig feil**
 
 TALE:
-> En vanlig feil er å tro at du ville kjent igjen en falsk stemme. Et kort lydklipp fra sosiale medier kan være nok til å lage en stemme som ligner. Stemmen min er for eksempel også laget med KI, og derfor sier jeg alltid fra om det. Gjør heller dette: bestem på forhånd hva du gjør. Legg på, ring tilbake, og spør om kodeordet.
+> En vanlig feil er å tro at du ville kjent igjen en falsk stemme. Et kort lydklipp fra sosiale medier kan være nok til å lage en stemme som ligner. Stemmen du hører nå, er for eksempel også laget med KI, og derfor sier vi alltid fra om det. Gjør heller dette: bestem på forhånd hva du gjør. Legg på, ring tilbake, og spør om kodeordet.
 
 BILDE: Vakta (`vakta-hender`). «! Vanlig feil»: to like lydbølger merket «Ekte» og «KI», et stort spørsmålstegn mellom. «✓ Gjør heller dette: Legg på, ring tilbake, spør om kodeordet». En liten etikett «Denne stemmen er laget med KI» under lydbølgen til høyre.
 
@@ -315,7 +315,7 @@ Ta opp i en egen nettleserprofil eller konto uten egne samtaler i sidelisten (st
 | Nr | Hva | Merknad |
 |---|---|---|
 | S1 | Ny samtale i Claude. Lim inn prompten fra skilt 1 (kollega), send, la svaret skrive seg ferdig. | Rull rolig gjennom svaret. |
-| S2a | Innstillinger → Privacy. Vis bryteren «Help improve our AI models». | Vis hvor den er; du trenger ikke endre din egen innstilling. |
+| S2a | Innstillinger → Privacy. Vis bryteren «Help Improve our AI models». | Vis hvor den er; du trenger ikke endre din egen innstilling. |
 | S2b | Ny samtale → spøkelsesikonet øverst til høyre. Vis rammen «Incognito chat». | |
 | S2c | Åpne en testsamtale, klikk på navnet øverst, velg «Delete». | Lag testsamtalen først. |
 | S2d | Innstillinger → Privacy → vis hvor «Export data» ligger. | Ikke trykk eksporter i opptaket. |

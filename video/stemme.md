@@ -1,6 +1,6 @@
 # Fortellerstemmen
 
-Audun bestemte 2026-11-29 at voiceover lages med Higgsfield, ikke med egen stemme. Higgsfield er koblet til Claude Code på Auduns maskin. Fra 2026-11-30 er det **Boble** som snakker med denne stemmen (se konsept.md). Audun er aldri med i bildet eller på lyd.
+Audun bestemte 2026-11-29 at voiceover lages med Higgsfield, ikke med egen stemme. Higgsfield er koblet til Claude Code på Auduns maskin.
 
 ## Valgt stemme
 
@@ -19,7 +19,7 @@ Når stemmen er valgt, brukes den i **alle** videoer. Bytt bare om Audun ber om 
 1. Be Claude Code liste stemmene i Higgsfield som kan norsk, og si hva en prøve koster.
 2. Lag den samme prøvesetningen med 3 stemmer:
    «Hei! Jeg heter Boble, og dette er kå-i-lappen. I dag lærer du å skrive en god beskjed til Klåd.»
-   (Det er Boble som snakker i videoene, så stemmen må passe til Boble.)
+   (Boble snakker ikke i videoene; setningen er bare en prøve.)
 3. Audun hører og velger. Ønsket preg: rolig, varm, voksen, tydelig, litt smil i stemmen. Ikke reklamestemme.
 4. Skriv valget inn i tabellen over og commit.
 

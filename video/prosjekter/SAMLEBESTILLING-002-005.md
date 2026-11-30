@@ -15,7 +15,7 @@ Start Claude Code i `~/KI-lappen-video` (den henter nyeste instruks og bestillin
 Vi skal lage fire Shorts i samme økt: video 002, 003, 004 og 005.
 Manusene ligger i aiskolen/video/prosjekter/002-vakta-svindel-sms/, 003-brev-i-tre-punkter/, 004-ki-ord-hallusinering/ og 005-gront-gult-rodt/ (manus.md i hver).
 Hver mappe har også en bestilling.md med detaljer (figurer, forsidebilde). Følg instruks-pakken i aiskolen/video og lærdommene fra video 001.
-Boble er fortelleren: talen er Boble som snakker, med lip sync når Boble er i bildet (figurer.md, Rhubarb). Ingen ekte personer i bildet.
+Kjørelæreren er fortellerstemmen, og Boble er stum. Ingen ekte personer i bildet.
 Gjenbruk komponentene fra prosjekter/2026-11-tre-ting-bedre-svar/. Lag en felles mal-mappe prosjekter/_felles/ med det som går igjen
 (undertekster, fremdriftslinje, prompt-kort, varselkort, sluttbilde med L-skilt, Boble med blunk), så alle fire bruker den.
 Prosjektmappene heter prosjekter/2026-11-<navn>/ som i bestillingene.
