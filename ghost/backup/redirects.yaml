@@ -1,0 +1,11 @@
+301:
+  ^/blogg/feed\.xml/?$: /ki-posten/rss/
+  ^/leksjoner/?$: /kurs/
+  ^/workshop/?$: /workshops/
+  ^/01-hva-er-claude/?$: /grunnkurs/01-hva-er-ki/
+  ^/02-din-forste-samtale/?$: /grunnkurs/02-din-forste-samtale/
+  ^/03-hverdagsbruk/?$: /grunnkurs/03-hverdagsbruk/
+  ^/04-trygg-bruk/?$: /grunnkurs/04-trygg-bruk/
+  ^/blogg/?$: /ki-posten/
+  ^/blogg/rss/?$: /ki-posten/rss/
+  ^/blogg/(.+)$: /ki-posten/$1

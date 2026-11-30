@@ -1,0 +1,1207 @@
+{
+ "id": "6b0bfd466094bd00010e65dd",
+ "uuid": "2a49c168-f577-40dc-8021-4d4e927ffb3e",
+ "title": "Presentasjoner og design: lysbilder, plakater og invitasjoner",
+ "slug": "02-presentasjoner-og-design",
+ "status": "published",
+ "visibility": "public",
+ "featured": false,
+ "created_at": "2026-11-29T10:24:06.000Z",
+ "updated_at": "2026-11-29T11:44:51.000Z",
+ "published_at": "2026-01-03T08:02:00.000Z",
+ "custom_excerpt": "Du lærer å lage en presentasjon eller en plakat med Claude, og å gjøre den ferdig selv.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hero-42.svg",
+ "feature_image_alt": "Et lerret med et lysbilde der det står «Velkommen til dugnad», og ved siden av en gul plakat for loppemarked. Boble peker på plakaten.",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Du lærer å lage en presentasjon eller en plakat med Claude, og å gjøre den ferdig selv.",
+ "og_image": "https://kilappen.no/content/images/2026/11/02-presentasjoner-og-design-1.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/02-presentasjoner-og-design-1.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/claude/02-presentasjoner-og-design/",
+ "tags": [
+  "claude",
+  "hash-leksjon",
+  "claude-niva-1"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<blockquote><strong>I denne leksjonen lærer du</strong> å lage en presentasjon eller en plakat med Claude, og å gjøre den ferdig selv.</blockquote><h2 id=\"ideen-p%C3%A5-ett-minutt\">Ideen på ett minutt</h2><p>To artifact-typer handler om det som skal <strong>se bra ut</strong>:</p><ul><li><strong>Presentasjon (Slides)</strong> er lysbilder du kan vise fram. Bruk den til foredrag i velforeningen, et skoleprosjekt eller et innlegg på jobbmøtet. Du kan redigere lysbildene direkte, vise dem i fullskjerm og laste dem ned som PowerPoint eller PDF, eller sende dem til Google Slides.</li><li><strong>Design</strong> er alt annet som er visuelt: plakater, invitasjoner, menykort, ensidere og enkle nettsider. Du kan dra, flytte og endre størrelse på ting rett på lerretet. Du kan laste ned som PDF, PowerPoint, bilde-pakke (.zip) eller nettside (HTML), eller sende designet videre til verktøy som Canva.</li></ul><p>Begge finnes i alle abonnement, også gratisversjonen.</p><p><strong>Tommelfingerregel:</strong> La Claude lage første utkast, og gjør finpussen selv.</p><h2 id=\"slik-gj%C3%B8r-du-det\">Slik gjør du det</h2><ol><li><strong>Bestill i en vanlig samtale.</strong> Skriv «Lag en presentasjon om …» eller «Lag en plakat for …». Du kan også trykke <strong>Output</strong> i meldingsfeltet og velge <strong>Slides</strong> eller <strong>Design</strong>.</li><li><strong>Si hvem det er for.</strong> Hvem skal se det, hvor lenge skal du snakke, og hva skal de huske? Claude spør ofte om dette selv.</li><li><strong>Endre store ting i samtalen</strong> («Gjør fargene lysere», «Kort ned til fem lysbilder»), og <strong>små ting direkte</strong> ved å klikke på teksten.</li><li><strong>Last ned eller vis fram.</strong> Trykk <strong>Export</strong> for å laste ned. En presentasjon kan også vises i fullskjerm rett fra Claude.</li></ol><p>På mobilen kan du bestille, se og redigere. Noen ting, som å legge til nye tekstbokser på et design, krever mus eller styreflate, så finpuss gjerne på PC.</p><p><strong>Ideer:</strong></p><ul><li>Bursdagsinvitasjon med tid, sted og «Svar innen».</li><li>Plakat til loppemarked eller dugnad, klar til å skrive ut.</li><li>Fem lysbilder om bikuben din til foreldremøtet.</li><li>Menykort til konfirmasjonen.</li></ul><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/eksporter.gif\" class=\"kg-image\" alt=\"Animasjon: Slik laster du ned: trykk Export oppe til høyre på en plakat, velg Export as PDF, og filen lastes ned. Grensesnittet er forenklet.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><h2 id=\"kopier-og-pr%C3%B8v\">Kopier og prøv</h2><p>Åpne Claude, lim inn teksten under, og trykk send:</p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/kopier-og-prov-40.gif\" class=\"kg-image\" alt=\"Animasjon: Bestillingen på plakaten sendes. Et designpanel åpner seg til høyre med en gul plakat for loppemarked i Solbakken borettslag. Så ber brukeren om større overskrift og ny dato, og plakaten endres.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><pre><code class=\"language-text\">Lag en plakat i A4 for loppemarked i Solbakken borettslag, lørdag 6. juni kl. 11–15 i fellesrommet. Inntektene går til ny lekeplass. Bruk varme farger og stor, lettlest skrift.\n</code></pre><p><strong>Hva skjer?</strong> Claude lager en plakat i et panel ved siden av samtalen. Teksten er din, fargene og oppsettet er Claude sitt forslag.</p><p><strong>Prøv også:</strong> Skriv «Gjør overskriften større, og flytt datoen til 13. juni». Klikk så på en av tekstene på plakaten og endre den selv. Trykk <strong>Export</strong> og velg PDF når du er fornøyd.</p><h2 id=\"vanlig-feil\">Vanlig feil</h2><p><strong>En for kort bestilling.</strong></p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/images/2026/11/vanlig-feil-32.svg\" class=\"kg-image\" alt=\"Til venstre en kort melding «Lag en presentasjon om hagen» og et kjedelig lysbilde med bare overskriften «Hagen», merket med rødt kryss. Til høyre en lengre melding med publikum, tid og budskap, og et lysbilde med bilde, tre punkter og en tydelig overskrift, merket med grønn hake.\" loading=\"lazy\" width=\"1200\" height=\"470\"></figure><p>«Lag en presentasjon om hagen» gir et generelt resultat, fordi Claude ikke vet hvem som skal se den, eller hva de skal sitte igjen med.</p><p><strong>Gjør heller dette:</strong> Ta med fire ting: <strong>hvem</strong> som ser det, <strong>hvor lenge</strong> eller hvor stort, <strong>hva</strong> de skal huske, og <strong>stilen</strong> du ønsker. For eksempel: «Fem lysbilder til hagelaget, ti minutter, om hvordan vi kan få flere bier i hagen. Enkle bilder og lite tekst.»</p><h2 id=\"sjekkliste\">Sjekkliste</h2><ul><li>Jeg vet forskjellen på en presentasjon og et design.</li><li>Jeg har laget en plakat eller en presentasjon med Claude.</li><li>Jeg har endret noe både i samtalen og direkte på lerretet.</li><li>Jeg vet hvordan jeg laster ned som PDF eller PowerPoint.</li></ul><hr><p><strong>Neste leksjon:</strong> <a href=\"https://kilappen.no/claude/03-regneark-og-dashbord/\">Regneark og dashbord</a></p><h2 id=\"kilder\">Kilder</h2><p>Sist sjekket 28. november 2026.</p><ul><li><a href=\"https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them\">support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them</a></li><li><a href=\"https://support.claude.com/en/articles/14604416-get-started-with-claude-design\">support.claude.com/en/articles/14604416-get-started-with-claude-design</a></li></ul>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "I denne leksjonen lærer du",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " å lage en presentasjon eller en plakat med Claude, og å gjøre den ferdig selv.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideen på ett minutt",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "To artifact-typer handler om det som skal ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "se bra ut",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ":",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Presentasjon (Slides)",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " er lysbilder du kan vise fram. Bruk den til foredrag i velforeningen, et skoleprosjekt eller et innlegg på jobbmøtet. Du kan redigere lysbildene direkte, vise dem i fullskjerm og laste dem ned som PowerPoint eller PDF, eller sende dem til Google Slides.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Design",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " er alt annet som er visuelt: plakater, invitasjoner, menykort, ensidere og enkle nettsider. Du kan dra, flytte og endre størrelse på ting rett på lerretet. Du kan laste ned som PDF, PowerPoint, bilde-pakke (.zip) eller nettside (HTML), eller sende designet videre til verktøy som Canva.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Begge finnes i alle abonnement, også gratisversjonen.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Tommelfingerregel:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " La Claude lage første utkast, og gjør finpussen selv.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Slik gjør du det",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Bestill i en vanlig samtale.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Skriv «Lag en presentasjon om …» eller «Lag en plakat for …». Du kan også trykke ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Output",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " i meldingsfeltet og velge ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Slides",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " eller ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Design",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ".",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Si hvem det er for.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Hvem skal se det, hvor lenge skal du snakke, og hva skal de huske? Claude spør ofte om dette selv.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Endre store ting i samtalen",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " («Gjør fargene lysere», «Kort ned til fem lysbilder»), og ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "små ting direkte",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " ved å klikke på teksten.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Last ned eller vis fram.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Trykk ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Export",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " for å laste ned. En presentasjon kan også vises i fullskjerm rett fra Claude.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "number",
+     "start": 1,
+     "tag": "ol"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "På mobilen kan du bestille, se og redigere. Noen ting, som å legge til nye tekstbokser på et design, krever mus eller styreflate, så finpuss gjerne på PC.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideer:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Bursdagsinvitasjon med tid, sted og «Svar innen».",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Plakat til loppemarked eller dugnad, klar til å skrive ut.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Fem lysbilder om bikuben din til foreldremøtet.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Menykort til konfirmasjonen.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/eksporter.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Slik laster du ned: trykk Export oppe til høyre på en plakat, velg Export as PDF, og filen lastes ned. Grensesnittet er forenklet.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kopier og prøv",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Åpne Claude, lim inn teksten under, og trykk send:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/kopier-og-prov-40.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Bestillingen på plakaten sendes. Et designpanel åpner seg til høyre med en gul plakat for loppemarked i Solbakken borettslag. Så ber brukeren om større overskrift og ny dato, og plakaten endres.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Lag en plakat i A4 for loppemarked i Solbakken borettslag, lørdag 6. juni kl. 11–15 i fellesrommet. Inntektene går til ny lekeplass. Bruk varme farger og stor, lettlest skrift.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Hva skjer?",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Claude lager en plakat i et panel ved siden av samtalen. Teksten er din, fargene og oppsettet er Claude sitt forslag.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Prøv også:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Skriv «Gjør overskriften større, og flytt datoen til 13. juni». Klikk så på en av tekstene på plakaten og endre den selv. Trykk ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Export",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " og velg PDF når du er fornøyd.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vanlig feil",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "En for kort bestilling.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/images/2026/11/vanlig-feil-32.svg",
+     "width": 1200,
+     "height": 470,
+     "title": "",
+     "alt": "Til venstre en kort melding «Lag en presentasjon om hagen» og et kjedelig lysbilde med bare overskriften «Hagen», merket med rødt kryss. Til høyre en lengre melding med publikum, tid og budskap, og et lysbilde med bilde, tre punkter og en tydelig overskrift, merket med grønn hake.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "«Lag en presentasjon om hagen» gir et generelt resultat, fordi Claude ikke vet hvem som skal se den, eller hva de skal sitte igjen med.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjør heller dette:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Ta med fire ting: ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "hvem",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " som ser det, ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "hvor lenge",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " eller hvor stort, ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "hva",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " de skal huske, og ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "stilen",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " du ønsker. For eksempel: «Fem lysbilder til hagelaget, ti minutter, om hvordan vi kan få flere bier i hagen. Enkle bilder og lite tekst.»",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekkliste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg vet forskjellen på en presentasjon og et design.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har laget en plakat eller en presentasjon med Claude.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har endret noe både i samtalen og direkte på lerretet.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg vet hvordan jeg laster ned som PDF eller PowerPoint.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "type": "horizontalrule",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Neste leksjon:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Regneark og dashbord",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/claude/03-regneark-og-dashbord/"
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kilder",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sist sjekket 28. november 2026.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/14604416-get-started-with-claude-design",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/14604416-get-started-with-claude-design"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

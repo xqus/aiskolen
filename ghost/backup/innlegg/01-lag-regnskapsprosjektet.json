@@ -1,0 +1,848 @@
+{
+ "id": "6b0bfe9e6094bd00010e665b",
+ "uuid": "b20a3894-dea1-41d9-94f7-b5e8acb88477",
+ "title": "Lag regnskapsprosjektet",
+ "slug": "01-lag-regnskapsprosjektet",
+ "status": "published",
+ "visibility": "members",
+ "featured": false,
+ "created_at": "2026-11-29T10:29:50.000Z",
+ "updated_at": "2026-11-29T11:45:52.000Z",
+ "published_at": "2026-01-04T08:01:00.000Z",
+ "custom_excerpt": "Du lærer å lage et eget prosjekt for regnskapet, slik at Claude husker kategoriene og reglene dine hver måned.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hero-56.svg",
+ "feature_image_alt": "En gul mappe merket «Regnskap» med en lapp med instruksjoner: norske kroner, faste kategorier, korte svar og spør hvis usikker. Boble sitter på kanten av mappa.",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Du lærer å lage et eget prosjekt for regnskapet, slik at Claude husker kategoriene og reglene dine hver måned.",
+ "og_image": "https://kilappen.no/content/images/2026/11/01-lag-regnskapsprosjektet-1.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/01-lag-regnskapsprosjektet-1.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/husholdningsregnskap/01-lag-regnskapsprosjektet/",
+ "tags": [
+  "husholdningsregnskap",
+  "hash-steg"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<blockquote><strong>I dette steget lærer du</strong> å lage et eget prosjekt for regnskapet, slik at Claude husker kategoriene og reglene dine hver måned.</blockquote><h2 id=\"ideen-p%C3%A5-ett-minutt\">Ideen på ett minutt</h2><p>I denne workshopen fører du husholdningsregnskap sammen med Claude. Du henter tallene fra nettbanken, Claude sorterer dem, og du får en oversikt som viser hvor pengene går. Til slutt har du en rutine som tar ti minutter i måneden.</p><p>Alt starter med et <strong>prosjekt</strong>. Et prosjekt er som en mappe for ett tema. Der legger du faste instruksjoner og filer, og alle samtaler inne i prosjektet får dem med seg. Da slipper du å forklare kategoriene dine på nytt hver måned. (Les mer i <a href=\"https://kilappen.no/claude/06-prosjekter/\">Prosjekter-leksjonen</a>.)</p><p>Prosjekter finnes i alle abonnement. Med gratisversjonen kan du ha opptil fem.</p><p><strong>Tommelfingerregel:</strong> Bestem kategoriene selv. Det er dine penger og din oversikt, og faste kategorier gjør det lett å sammenligne måned for måned.</p><h2 id=\"slik-gj%C3%B8r-du-det\">Slik gjør du det</h2><p>Menyene kan stå på engelsk.</p><ol><li>Trykk <strong>Projects</strong> i sidemenyen og lag et nytt prosjekt. Kall det «Regnskap».</li><li>Lim inn instruksjonene under (i <strong>Instructions</strong> eller <strong>Project instructions</strong>). Endre kategoriene så de passer for dere.</li><li>Start en samtale inne i prosjektet og sjekk at Claude har forstått.</li></ol><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/lag-prosjekt-1.gif\" class=\"kg-image\" alt=\"Animasjon: Slik lager du prosjektet: trykk Projects i sidemenyen, så New project. Skriv navnet «Regnskap» og trykk Create project. Trykk Instructions, lim inn instruksjonene og trykk Save. Grensesnittet er forenklet.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><h2 id=\"kopier-og-pr%C3%B8v\">Kopier og prøv</h2><p>Lim inn dette som instruksjoner for prosjektet:</p><pre><code class=\"language-text\">Du hjelper meg å føre husholdningsregnskap. Vi er to voksne og ett barn.\nBruk alltid disse kategoriene: Bolig, Strøm, Mat, Transport, Barn, Abonnementer, Moro, Annet.\nRegn i norske kroner, med mellomrom som tusenskille (14 500).\nNår du er usikker på hvilken kategori noe hører til, spør meg i stedet for å gjette.\nSvar kort. Vis tall i tabeller.\n</code></pre><p>Start så en samtale i prosjektet og skriv: «Hvilke kategorier bruker vi, og hva gjør du hvis du er usikker?»</p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/kopier-og-prov-54.gif\" class=\"kg-image\" alt=\"Animasjon: En samtale inne i prosjektet «Regnskap». Brukeren spør om kategoriene, og Claude lister opp de åtte kategoriene og sier at assistenten spør når noe er uklart.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><p><strong>Hva skjer?</strong> Claude svarer med kategoriene dine, uten at du har skrevet dem i samtalen. Det er instruksjonene i prosjektet som virker.</p><h2 id=\"vanlig-feil\">Vanlig feil</h2><p><strong>Å skrive kontonummer, personnummer eller passord i instruksjonene.</strong></p><p>Claude trenger ikke vite hvilken bank du bruker eller hva kontonummeret er for å hjelpe deg med regnskapet. Hold slike opplysninger utenfor. Sjekk også personvernvalgene dine før du deler økonomien din (se <a href=\"https://kilappen.no/grunnkurs/05-hva-skjer-med-dataene/\">Hva skjer med dataene?</a>).</p><p><strong>Gjør heller dette:</strong> Skriv bare det Claude trenger: hvem som er i husholdningen, kategoriene og hvordan du vil ha svarene.</p><h2 id=\"sjekkliste\">Sjekkliste</h2><ul><li>Jeg har laget et prosjekt som heter «Regnskap».</li><li>Jeg har skrevet instruksjoner med mine egne kategorier.</li><li>Jeg har startet en samtale i prosjektet, og Claude kjente kategoriene.</li><li>Jeg har ikke skrevet kontonummer eller andre hemmelige opplysninger.</li></ul><h2 id=\"kilder\">Kilder</h2><p>Sist sjekket 29. november 2026.</p><ul><li><a href=\"https://support.claude.com/en/articles/9517075-what-are-projects\">support.claude.com/en/articles/9517075-what-are-projects</a></li><li><a href=\"https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data\">privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data</a></li></ul>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "I dette steget lærer du",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " å lage et eget prosjekt for regnskapet, slik at Claude husker kategoriene og reglene dine hver måned.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideen på ett minutt",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "I denne workshopen fører du husholdningsregnskap sammen med Claude. Du henter tallene fra nettbanken, Claude sorterer dem, og du får en oversikt som viser hvor pengene går. Til slutt har du en rutine som tar ti minutter i måneden.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Alt starter med et ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "prosjekt",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ". Et prosjekt er som en mappe for ett tema. Der legger du faste instruksjoner og filer, og alle samtaler inne i prosjektet får dem med seg. Da slipper du å forklare kategoriene dine på nytt hver måned. (Les mer i ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Prosjekter-leksjonen",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/claude/06-prosjekter/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ".)",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Prosjekter finnes i alle abonnement. Med gratisversjonen kan du ha opptil fem.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Tommelfingerregel:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Bestem kategoriene selv. Det er dine penger og din oversikt, og faste kategorier gjør det lett å sammenligne måned for måned.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Slik gjør du det",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Menyene kan stå på engelsk.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Trykk ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Projects",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " i sidemenyen og lag et nytt prosjekt. Kall det «Regnskap».",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Lim inn instruksjonene under (i ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Instructions",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " eller ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Project instructions",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "). Endre kategoriene så de passer for dere.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Start en samtale inne i prosjektet og sjekk at Claude har forstått.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "number",
+     "start": 1,
+     "tag": "ol"
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/lag-prosjekt-1.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Slik lager du prosjektet: trykk Projects i sidemenyen, så New project. Skriv navnet «Regnskap» og trykk Create project. Trykk Instructions, lim inn instruksjonene og trykk Save. Grensesnittet er forenklet.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kopier og prøv",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Lim inn dette som instruksjoner for prosjektet:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Du hjelper meg å føre husholdningsregnskap. Vi er to voksne og ett barn.\nBruk alltid disse kategoriene: Bolig, Strøm, Mat, Transport, Barn, Abonnementer, Moro, Annet.\nRegn i norske kroner, med mellomrom som tusenskille (14 500).\nNår du er usikker på hvilken kategori noe hører til, spør meg i stedet for å gjette.\nSvar kort. Vis tall i tabeller.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Start så en samtale i prosjektet og skriv: «Hvilke kategorier bruker vi, og hva gjør du hvis du er usikker?»",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/kopier-og-prov-54.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: En samtale inne i prosjektet «Regnskap». Brukeren spør om kategoriene, og Claude lister opp de åtte kategoriene og sier at assistenten spør når noe er uklart.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Hva skjer?",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Claude svarer med kategoriene dine, uten at du har skrevet dem i samtalen. Det er instruksjonene i prosjektet som virker.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vanlig feil",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Å skrive kontonummer, personnummer eller passord i instruksjonene.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Claude trenger ikke vite hvilken bank du bruker eller hva kontonummeret er for å hjelpe deg med regnskapet. Hold slike opplysninger utenfor. Sjekk også personvernvalgene dine før du deler økonomien din (se ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Hva skjer med dataene?",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/grunnkurs/05-hva-skjer-med-dataene/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ").",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjør heller dette:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Skriv bare det Claude trenger: hvem som er i husholdningen, kategoriene og hvordan du vil ha svarene.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekkliste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har laget et prosjekt som heter «Regnskap».",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har skrevet instruksjoner med mine egne kategorier.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har startet en samtale i prosjektet, og Claude kjente kategoriene.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har ikke skrevet kontonummer eller andre hemmelige opplysninger.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kilder",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sist sjekket 29. november 2026.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/9517075-what-are-projects",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/9517075-what-are-projects"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

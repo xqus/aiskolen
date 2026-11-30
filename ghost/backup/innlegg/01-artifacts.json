@@ -1,0 +1,1323 @@
+{
+ "id": "6b0bfd2e6094bd00010e65d4",
+ "uuid": "b71f1aa6-0cc4-4060-90e7-1ac522697bae",
+ "title": "Artifacts: når Claude lager noe du kan ta vare på",
+ "slug": "01-artifacts",
+ "status": "published",
+ "visibility": "public",
+ "featured": false,
+ "created_at": "2026-11-29T10:23:42.000Z",
+ "updated_at": "2026-11-29T11:44:46.000Z",
+ "published_at": "2026-01-03T08:01:00.000Z",
+ "custom_excerpt": "Du lærer hva en artifact er, og hvordan du lager og endrer ditt første dokument sammen med Claude.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hero-41.svg",
+ "feature_image_alt": "Et vindu med en samtale til venstre og en pakkeliste til høyre. Utenfor vinduet svever et dokument og et lysbilde, og Boble smiler nederst.",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Du lærer hva en artifact er, og hvordan du lager og endrer ditt første dokument sammen med Claude.",
+ "og_image": "https://kilappen.no/content/images/2026/11/01-artifacts-1.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/01-artifacts-1.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/claude/01-artifacts/",
+ "tags": [
+  "claude",
+  "hash-leksjon",
+  "claude-niva-1"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<blockquote><strong>I denne leksjonen lærer du</strong> hva en artifact er, og hvordan du lager og endrer ditt første dokument sammen med Claude.</blockquote><h2 id=\"ideen-p%C3%A5-ett-minutt\">Ideen på ett minutt</h2><p>Til nå har Claude svart med tekst i samtalen. Men noen ganger vil du ha en <strong>ferdig ting</strong> du kan bruke videre: en pakkeliste, et referat, en presentasjon eller et regneark. Det kaller Claude en <strong>artifact</strong> (engelsk for «gjenstand»).</p><p>En artifact åpner seg i et eget panel ved siden av samtalen. Der kan du:</p><ul><li><strong>be om endringer</strong> i samtalen, så oppdaterer Claude den samme artifacten</li><li><strong>skrive og rette selv</strong>, akkurat som i et vanlig dokument</li><li><strong>finne den igjen</strong> senere under <strong>Artifacts</strong> i sidemenyen</li><li><strong>laste den ned</strong> eller <strong>dele den</strong> med andre</li></ul><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/images/2026/11/typer-1.svg\" class=\"kg-image\" alt=\"Fem kort i en rad: Dokument, Presentasjon, Design, Regneark og Lite verktøy. Under hvert kort står et eksempel, for eksempel pakkeliste, foredrag i velforeningen, plakat, husholdningsbudsjett og gloseøving.\" loading=\"lazy\" width=\"1200\" height=\"340\"></figure><p>Det finnes flere typer, og de neste leksjonene tar dem for seg én etter én:</p>\n<!--kg-card-begin: html-->\n<table>\n<thead>\n<tr>\n<th>Type</th>\n<th>Passer til</th>\n<th>Leksjon</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Dokument (Docs)</td>\n<td>lister, referater, oppskrifter, søknader</td>\n<td>denne</td>\n</tr>\n<tr>\n<td>Presentasjon og design</td>\n<td>foredrag, plakater, invitasjoner</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Regneark og dashbord</td>\n<td>budsjett, oversikter, tall</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Små verktøy</td>\n<td>quiz, kalkulator, timer</td>\n<td>4</td>\n</tr>\n<tr>\n<td>Deling</td>\n<td>vise det du har laget til andre</td>\n<td>5</td>\n</tr>\n</tbody>\n</table>\n<!--kg-card-end: html-->\n<p><strong>Tommelfingerregel:</strong> Vil du bruke svaret mer enn én gang, be om en artifact.</p><h2 id=\"slik-gj%C3%B8r-du-det\">Slik gjør du det</h2><p>Dokumenter (Docs) finnes i alle abonnement, også gratisversjonen. Menyene kan stå på engelsk.</p><ol><li><strong>Be om det i en vanlig samtale.</strong> Skriv for eksempel «Lag et dokument med …». Du kan også trykke <strong>Output</strong> i meldingsfeltet og velge <strong>Docs</strong>, eller begynne meldingen med <code>/docs</code>.</li><li><strong>Se på panelet.</strong> Claude stiller kanskje et par spørsmål først, og skriver så dokumentet i panelet til høyre.</li><li><strong>Endre det.</strong> Be om endringer i samtalen, eller klikk i dokumentet og skriv selv. Du kan også markere en setning og velge <strong>Edit with Claude</strong> for å endre bare den.</li><li><strong>Finn det igjen.</strong> Alt du lager, ligger under <strong>Artifacts</strong> i sidemenyen (på nett: <a href=\"https://claude.ai/artifacts\">claude.ai/artifacts</a>).</li><li><strong>Last ned.</strong> Trykk <strong>Export</strong> og velg Word, PDF, Markdown eller Google Docs.</li></ol><p>På mobilen kan du be om et dokument i samtalen, og åpne og redigere det under <strong>Artifacts</strong>. Finner du ikke Artifacts, sjekk at <strong>Code execution and file creation</strong> er slått på under <em>Settings → Capabilities</em>. Den står på som standard.</p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/lag-dokument.gif\" class=\"kg-image\" alt=\"Animasjon: Slik finner du det: trykk Output i meldingsfeltet, velg Docs, skriv hva dokumentet skal handle om og send. Dokumentet åpner seg ved siden av samtalen, og senere ligger det under Artifacts i sidemenyen. Grensesnittet er forenklet.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><h2 id=\"kopier-og-pr%C3%B8v\">Kopier og prøv</h2><p>Åpne Claude, lim inn teksten under, og trykk send:</p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/kopier-og-prov-39.gif\" class=\"kg-image\" alt=\"Animasjon: Bestillingen på pakkelisten sendes. Et panel åpner seg til høyre, og pakkelisten bygges opp med Klær, Mat og Annet. Så ber brukeren om en del med ting barna kan gjøre inne, og «Inne-kos» kommer til nederst i samme dokument.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><pre><code class=\"language-text\">Lag et dokument med en pakkeliste for en helgetur på hytta i februar, for to voksne og to barn. Del den inn i klær, mat og annet.\n</code></pre><p><strong>Hva skjer?</strong> Et panel åpner seg ved siden av samtalen, og pakkelisten kommer fram der. Den er lagret, så du finner den igjen under Artifacts.</p><p><strong>Prøv også:</strong> Skriv «Legg til en del med ting barna kan gjøre inne». Legg merke til at Claude endrer den samme lista i stedet for å lage en ny. Prøv så å klikke i lista og skrive inn noe selv.</p><h2 id=\"vanlig-feil\">Vanlig feil</h2><p><strong>Å starte på nytt hver gang du vil endre noe.</strong></p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/images/2026/11/vanlig-feil-31.svg\" class=\"kg-image\" alt=\"Til venstre tre nesten like pakkelister merket «v1», «v2» og «v3», spredt rundt og merket med rødt kryss. Til høyre én pakkeliste der én linje er markert i gult, merket med grønn hake.\" loading=\"lazy\" width=\"1200\" height=\"470\"></figure><p>Mange kopierer teksten, åpner en ny samtale og ber om en ny versjon. Da ender du med flere nesten like dokumenter, og Claude har glemt det dere har avtalt underveis.</p><p><strong>Gjør heller dette:</strong> Bli i samme samtale og be om endringen der, for eksempel «Fjern skiene og legg til akebrett». Er det bare et ord som er feil, klikk i dokumentet og rett det selv.</p><h2 id=\"sjekkliste\">Sjekkliste</h2><ul><li>Jeg vet at en artifact er en ferdig ting som åpner seg ved siden av samtalen.</li><li>Jeg har laget et dokument med Claude.</li><li>Jeg har endret dokumentet, både ved å be Claude og ved å skrive selv.</li><li>Jeg vet at jeg finner det igjen under Artifacts i sidemenyen.</li></ul><hr><p><strong>Neste leksjon:</strong> <a href=\"https://kilappen.no/claude/02-presentasjoner-og-design/\">Presentasjoner og design</a></p><h2 id=\"kilder\">Kilder</h2><p>Sist sjekket 28. november 2026.</p><ul><li><a href=\"https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them\">support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them</a></li><li><a href=\"https://support.claude.com/en/articles/16923645-get-started-with-claude-docs\">support.claude.com/en/articles/16923645-get-started-with-claude-docs</a></li></ul>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "I denne leksjonen lærer du",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " hva en artifact er, og hvordan du lager og endrer ditt første dokument sammen med Claude.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideen på ett minutt",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Til nå har Claude svart med tekst i samtalen. Men noen ganger vil du ha en ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "ferdig ting",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " du kan bruke videre: en pakkeliste, et referat, en presentasjon eller et regneark. Det kaller Claude en ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "artifact",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " (engelsk for «gjenstand»).",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "En artifact åpner seg i et eget panel ved siden av samtalen. Der kan du:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "be om endringer",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " i samtalen, så oppdaterer Claude den samme artifacten",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "skrive og rette selv",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ", akkurat som i et vanlig dokument",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "finne den igjen",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " senere under ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Artifacts",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " i sidemenyen",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "laste den ned",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " eller ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "dele den",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " med andre",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/images/2026/11/typer-1.svg",
+     "width": 1200,
+     "height": 340,
+     "title": "",
+     "alt": "Fem kort i en rad: Dokument, Presentasjon, Design, Regneark og Lite verktøy. Under hvert kort står et eksempel, for eksempel pakkeliste, foredrag i velforeningen, plakat, husholdningsbudsjett og gloseøving.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Det finnes flere typer, og de neste leksjonene tar dem for seg én etter én:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "html",
+     "version": 1,
+     "html": "<table>\n<thead>\n<tr>\n<th>Type</th>\n<th>Passer til</th>\n<th>Leksjon</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Dokument (Docs)</td>\n<td>lister, referater, oppskrifter, søknader</td>\n<td>denne</td>\n</tr>\n<tr>\n<td>Presentasjon og design</td>\n<td>foredrag, plakater, invitasjoner</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Regneark og dashbord</td>\n<td>budsjett, oversikter, tall</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Små verktøy</td>\n<td>quiz, kalkulator, timer</td>\n<td>4</td>\n</tr>\n<tr>\n<td>Deling</td>\n<td>vise det du har laget til andre</td>\n<td>5</td>\n</tr>\n</tbody>\n</table>",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Tommelfingerregel:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Vil du bruke svaret mer enn én gang, be om en artifact.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Slik gjør du det",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Dokumenter (Docs) finnes i alle abonnement, også gratisversjonen. Menyene kan stå på engelsk.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Be om det i en vanlig samtale.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Skriv for eksempel «Lag et dokument med …». Du kan også trykke ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Output",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " i meldingsfeltet og velge ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Docs",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ", eller begynne meldingen med ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 16,
+         "mode": "normal",
+         "style": "",
+         "text": "/docs",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ".",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Se på panelet.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Claude stiller kanskje et par spørsmål først, og skriver så dokumentet i panelet til høyre.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Endre det.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Be om endringer i samtalen, eller klikk i dokumentet og skriv selv. Du kan også markere en setning og velge ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Edit with Claude",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " for å endre bare den.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Finn det igjen.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Alt du lager, ligger under ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Artifacts",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " i sidemenyen (på nett: ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "claude.ai/artifacts",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://claude.ai/artifacts"
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ").",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Last ned.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Trykk ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Export",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " og velg Word, PDF, Markdown eller Google Docs.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 5
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "number",
+     "start": 1,
+     "tag": "ol"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "På mobilen kan du be om et dokument i samtalen, og åpne og redigere det under ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Artifacts",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ". Finner du ikke Artifacts, sjekk at ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Code execution and file creation",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " er slått på under ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 2,
+       "mode": "normal",
+       "style": "",
+       "text": "Settings → Capabilities",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ". Den står på som standard.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/lag-dokument.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Slik finner du det: trykk Output i meldingsfeltet, velg Docs, skriv hva dokumentet skal handle om og send. Dokumentet åpner seg ved siden av samtalen, og senere ligger det under Artifacts i sidemenyen. Grensesnittet er forenklet.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kopier og prøv",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Åpne Claude, lim inn teksten under, og trykk send:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/kopier-og-prov-39.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Bestillingen på pakkelisten sendes. Et panel åpner seg til høyre, og pakkelisten bygges opp med Klær, Mat og Annet. Så ber brukeren om en del med ting barna kan gjøre inne, og «Inne-kos» kommer til nederst i samme dokument.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Lag et dokument med en pakkeliste for en helgetur på hytta i februar, for to voksne og to barn. Del den inn i klær, mat og annet.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Hva skjer?",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Et panel åpner seg ved siden av samtalen, og pakkelisten kommer fram der. Den er lagret, så du finner den igjen under Artifacts.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Prøv også:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Skriv «Legg til en del med ting barna kan gjøre inne». Legg merke til at Claude endrer den samme lista i stedet for å lage en ny. Prøv så å klikke i lista og skrive inn noe selv.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vanlig feil",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Å starte på nytt hver gang du vil endre noe.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/images/2026/11/vanlig-feil-31.svg",
+     "width": 1200,
+     "height": 470,
+     "title": "",
+     "alt": "Til venstre tre nesten like pakkelister merket «v1», «v2» og «v3», spredt rundt og merket med rødt kryss. Til høyre én pakkeliste der én linje er markert i gult, merket med grønn hake.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Mange kopierer teksten, åpner en ny samtale og ber om en ny versjon. Da ender du med flere nesten like dokumenter, og Claude har glemt det dere har avtalt underveis.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjør heller dette:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Bli i samme samtale og be om endringen der, for eksempel «Fjern skiene og legg til akebrett». Er det bare et ord som er feil, klikk i dokumentet og rett det selv.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekkliste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg vet at en artifact er en ferdig ting som åpner seg ved siden av samtalen.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har laget et dokument med Claude.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har endret dokumentet, både ved å be Claude og ved å skrive selv.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg vet at jeg finner det igjen under Artifacts i sidemenyen.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "type": "horizontalrule",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Neste leksjon:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Presentasjoner og design",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/claude/02-presentasjoner-og-design/"
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kilder",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sist sjekket 28. november 2026.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/16923645-get-started-with-claude-docs",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/16923645-get-started-with-claude-docs"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

@@ -1,0 +1,886 @@
+{
+ "id": "6b0c56d46094bd00010e6a11",
+ "uuid": "97689bd6-31e8-4133-a038-bc5f73ee39d6",
+ "title": "Bilprosjekt med servicelogg",
+ "slug": "05-bilprosjekt-med-servicelogg",
+ "status": "draft",
+ "visibility": "members",
+ "featured": false,
+ "created_at": "2026-11-29T16:46:12.000Z",
+ "updated_at": "2026-11-29T16:46:12.000Z",
+ "published_at": "2026-01-07T08:05:00.000Z",
+ "custom_excerpt": "Du lærer å samle alt om bilen i et prosjekt, med en servicelogg som viser hva som er gjort og hva som kommer.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hero-135.svg",
+ "feature_image_alt": "En blå mappe merket «Bilen» med instruksjonsboka og en servicelogg stikkende opp, og en bil ved siden av. Loggen har tre linjer med grønne haker. Boble sitter på mappa.",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Du lærer å samle alt om bilen i et prosjekt, med en servicelogg som viser hva som er gjort og hva som kommer.",
+ "og_image": "https://kilappen.no/content/images/2026/11/05-bilprosjekt-med-servicelogg.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/05-bilprosjekt-med-servicelogg.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/p/97689bd6-31e8-4133-a038-bc5f73ee39d6/",
+ "tags": [
+  "bilen",
+  "hash-steg"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<p><strong>Gjelder:</strong> Nett og PC- og Mac-app</p><blockquote><strong>I dette steget lærer du</strong> å samle alt om bilen i et prosjekt, med en servicelogg som viser hva som er gjort og hva som kommer.</blockquote><h2 id=\"ideen-p%C3%A5-ett-minutt\">Ideen på ett minutt</h2><p>Når bilen er kjøpt, er det greit å ha ett sted for alt: service, dekkskift, EU-kontroll, reparasjoner og kvitteringer. Det gjør det lettere å huske, og bilen blir enklere å selge senere.</p><p>Lag et <strong>prosjekt</strong> for bilen. Skriv bilmerke, modell, årsmodell og kilometerstand i instruksjonene, og last opp instruksjonsboka hvis du har den som PDF. Da kan Claude svare ut fra akkurat din bil. (Les mer i <a href=\"https://kilappen.no/claude/06-prosjekter/\">Prosjekter-leksjonen</a>.)</p><p>Prosjekter finnes i alle abonnement. Med gratisversjonen kan du ha opptil fem.</p><p><strong>Tommelfingerregel:</strong> Skriv kilometerstanden hver gang du legger noe i loggen. Det er den verkstedet og kjøperen spør om.</p><h2 id=\"slik-gj%C3%B8r-du-det\">Slik gjør du det</h2><p>Menyene kan stå på engelsk.</p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/lag-prosjekt-5.gif\" class=\"kg-image\" alt=\"Animasjon: Slik lager du prosjektet: trykk Projects i sidemenyen, så New project. Skriv navnet «Bilen» og trykk Create project. Trykk Instructions, lim inn instruksjonene og trykk Save. Grensesnittet er forenklet.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><ol><li>Trykk <strong>Projects</strong> i sidemenyen og lag et prosjekt som heter «Bilen».</li><li>Trykk <strong>Instructions</strong> og lim inn instruksjonene under, med din bil.</li><li>Trykk <strong>+</strong> ved <strong>Files</strong> og last opp instruksjonsboka eller serviceheftet, hvis du har det.</li></ol><h2 id=\"kopier-og-pr%C3%B8v\">Kopier og prøv</h2><p>Lim inn dette som instruksjoner for prosjektet:</p><pre><code class=\"language-text\">Bilen vår er en elbil, 2020-modell, kjøpt brukt i november 2026 med 78 000 km.\nNeste EU-kontroll er i mai 2027. Vi bytter mellom sommer- og vinterdekk selv.\nHjelp oss å holde orden på service, dekk og reparasjoner. Svar enkelt og kort.\nSi fra når noe bør gjøres av et verksted.\n</code></pre><p>Start så en samtale i prosjektet, og skriv:</p><pre><code class=\"language-text\">Lag en servicelogg som et dokument med dato, km-stand, hva som ble gjort, hvem og pris.\nFørste linje: november 2026, 78 000 km, kjøpt bilen, bruktbiltest hos verksted, 2 400 kr.\nUnder loggen: en liste over hva som kommer, med EU-kontroll og dekkskift.\n</code></pre><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/kopier-og-prov-132.gif\" class=\"kg-image\" alt=\"Animasjon: Claude lager dokumentet «Servicelogg for bilen» med en linje for kjøpet og en liste over hva som kommer: dekkskift i april og EU-kontroll i mai 2027. Brukeren legger til at vinterdekkene ble lagt på, og en ny linje kommer øverst.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><p><strong>Hva skjer?</strong> Loggen åpner seg ved siden av samtalen. Når noe er gjort, skriver du det inn, eller sender et bilde av kvitteringen. Last ned loggen med <strong>Export</strong> og legg den under <strong>Files</strong> i prosjektet av og til.</p><h2 id=\"vanlig-feil\">Vanlig feil</h2><p><strong>Å stole på at Claude vet serviceintervallet for din bil.</strong></p><p>Serviceintervaller varierer mellom merker, modeller og årsmodeller, og Claude kan huske feil.</p><p><strong>Gjør heller dette:</strong> Last opp serviceheftet eller instruksjonsboka, og be Claude finne intervallet der. Spør verkstedet hvis du er usikker.</p><h2 id=\"sjekkliste\">Sjekkliste</h2><ul><li>Jeg har laget et prosjekt for bilen.</li><li>Instruksjonene sier modell, årsmodell og kilometerstand.</li><li>Jeg har en servicelogg med det som er gjort og det som kommer.</li></ul><h2 id=\"kilder\">Kilder</h2><p>Sist sjekket 29. november 2026.</p><ul><li><a href=\"https://support.claude.com/en/articles/9517075-what-are-projects\">support.claude.com/en/articles/9517075-what-are-projects</a></li><li><a href=\"https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them\">support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them</a></li></ul>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjelder:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Nett og PC- og Mac-app",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "I dette steget lærer du",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " å samle alt om bilen i et prosjekt, med en servicelogg som viser hva som er gjort og hva som kommer.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideen på ett minutt",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Når bilen er kjøpt, er det greit å ha ett sted for alt: service, dekkskift, EU-kontroll, reparasjoner og kvitteringer. Det gjør det lettere å huske, og bilen blir enklere å selge senere.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Lag et ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "prosjekt",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " for bilen. Skriv bilmerke, modell, årsmodell og kilometerstand i instruksjonene, og last opp instruksjonsboka hvis du har den som PDF. Da kan Claude svare ut fra akkurat din bil. (Les mer i ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Prosjekter-leksjonen",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/claude/06-prosjekter/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ".)",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Prosjekter finnes i alle abonnement. Med gratisversjonen kan du ha opptil fem.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Tommelfingerregel:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Skriv kilometerstanden hver gang du legger noe i loggen. Det er den verkstedet og kjøperen spør om.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Slik gjør du det",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Menyene kan stå på engelsk.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/lag-prosjekt-5.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Slik lager du prosjektet: trykk Projects i sidemenyen, så New project. Skriv navnet «Bilen» og trykk Create project. Trykk Instructions, lim inn instruksjonene og trykk Save. Grensesnittet er forenklet.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Trykk ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Projects",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " i sidemenyen og lag et prosjekt som heter «Bilen».",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Trykk ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Instructions",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " og lim inn instruksjonene under, med din bil.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Trykk ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "+",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " ved ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Files",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " og last opp instruksjonsboka eller serviceheftet, hvis du har det.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "number",
+     "start": 1,
+     "tag": "ol"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kopier og prøv",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Lim inn dette som instruksjoner for prosjektet:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Bilen vår er en elbil, 2020-modell, kjøpt brukt i november 2026 med 78 000 km.\nNeste EU-kontroll er i mai 2027. Vi bytter mellom sommer- og vinterdekk selv.\nHjelp oss å holde orden på service, dekk og reparasjoner. Svar enkelt og kort.\nSi fra når noe bør gjøres av et verksted.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Start så en samtale i prosjektet, og skriv:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Lag en servicelogg som et dokument med dato, km-stand, hva som ble gjort, hvem og pris.\nFørste linje: november 2026, 78 000 km, kjøpt bilen, bruktbiltest hos verksted, 2 400 kr.\nUnder loggen: en liste over hva som kommer, med EU-kontroll og dekkskift.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/kopier-og-prov-132.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Claude lager dokumentet «Servicelogg for bilen» med en linje for kjøpet og en liste over hva som kommer: dekkskift i april og EU-kontroll i mai 2027. Brukeren legger til at vinterdekkene ble lagt på, og en ny linje kommer øverst.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Hva skjer?",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Loggen åpner seg ved siden av samtalen. Når noe er gjort, skriver du det inn, eller sender et bilde av kvitteringen. Last ned loggen med ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Export",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " og legg den under ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Files",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " i prosjektet av og til.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vanlig feil",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Å stole på at Claude vet serviceintervallet for din bil.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Serviceintervaller varierer mellom merker, modeller og årsmodeller, og Claude kan huske feil.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjør heller dette:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Last opp serviceheftet eller instruksjonsboka, og be Claude finne intervallet der. Spør verkstedet hvis du er usikker.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekkliste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har laget et prosjekt for bilen.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Instruksjonene sier modell, årsmodell og kilometerstand.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har en servicelogg med det som er gjort og det som kommer.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kilder",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sist sjekket 29. november 2026.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/9517075-what-are-projects",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/9517075-what-are-projects"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

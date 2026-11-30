@@ -1,0 +1,604 @@
+{
+ "id": "6b0c50ec6094bd00010e69c8",
+ "uuid": "e2fcf6bc-c647-4f54-b2f1-dad02890fb79",
+ "title": "Finn reisemål som passer alle",
+ "slug": "01-finn-reisemal-som-passer-alle",
+ "status": "draft",
+ "visibility": "members",
+ "featured": false,
+ "created_at": "2026-11-29T16:21:00.000Z",
+ "updated_at": "2026-11-29T16:52:54.000Z",
+ "published_at": "2026-01-11T08:01:00.000Z",
+ "custom_excerpt": "Du lærer å samle ønskene til alle i reisefølget, og få forslag til reisemål som passer for flest mulig.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hero-126.svg",
+ "feature_image_alt": "Tre snakkebobler med ønsker: «Bading», «Fotball» og «Gamle byer». Pilene møtes i et kart med tre kartnåler. Boble står i midten og smiler.",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Du lærer å samle ønskene til alle i reisefølget, og få forslag til reisemål som passer for flest mulig.",
+ "og_image": "https://kilappen.no/content/images/2026/11/01-finn-reisemal-som-passer-alle.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/01-finn-reisemal-som-passer-alle.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/p/e2fcf6bc-c647-4f54-b2f1-dad02890fb79/",
+ "tags": [
+  "ferieplanlegging",
+  "hash-steg"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<blockquote><strong>I dette steget lærer du</strong> å samle ønskene til alle i reisefølget, og få forslag til reisemål som passer for flest mulig.</blockquote><h2 id=\"ideen-p%C3%A5-ett-minutt\">Ideen på ett minutt</h2><p>I denne workshopen planlegger du en ferie fra start til slutt: reisemål, fakta, dag-for-dag-plan, budsjett og pakkeliste. Det virker for alt fra en langhelg i Göteborg til tre uker i Hellas.</p><p>Det vanskeligste er ofte å bli enige. Én vil bade, én vil se fotball, og én vil gå i gamle byer. Gi Claude alle ønskene, budsjettet og når dere kan reise. Da får du forslag som tar hensyn til alle, og en forklaring på hvorfor.</p><p>Vil du samle alt om ferien på ett sted, kan du lage et <strong>prosjekt</strong> som heter «Ferie 2027». Da husker alle samtalene hvem som skal være med. (Les mer i <a href=\"https://kilappen.no/claude/06-prosjekter/\">Prosjekter-leksjonen</a>.)</p><p><strong>Tommelfingerregel:</strong> Si hva som <em>ikke</em> går. «Ikke mer enn fire timer reise» eller «ingen nattfly med barna» gjør forslagene mye bedre.</p><h2 id=\"kopier-og-pr%C3%B8v\">Kopier og prøv</h2><p>Lim inn dette (endre ønskene):</p><pre><code class=\"language-text\">Vi er to voksne og to barn på 9 og 14 år, og skal på ferie en uke i juli.\nØnsker: mamma vil bade, 14-åringen vil se en fotballkamp eller et stadion, pappa liker gamle byer, 9-åringen vil ha basseng.\nVi reiser fra Oslo. Maks fire timer reise hver vei. Budsjett: ca. 50 000 kr for alt.\nForeslå tre reisemål, og vis i en tabell hvordan hvert sted passer for hver av oss.\n</code></pre><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/kopier-og-prov-123.gif\" class=\"kg-image\" alt=\"Animasjon: Claude foreslår tre reisemål i en tabell: Barcelona, Nice og Split, med en hake eller et spørsmålstegn for hvert familiemedlem. Brukeren spør hvilket som er rimeligst, og Claude svarer Split, men minner om å sjekke prisene.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><p><strong>Hva skjer?</strong> Du får tre forslag og ser raskt hvem som blir fornøyd hvor. Vis tabellen til resten av familien og stem over det.</p><h2 id=\"vanlig-feil\">Vanlig feil</h2><p><strong>Å bestille ut fra det Claude sier om priser og vær.</strong></p><p>Uten nettsøk bygger Claude på det som var kjent da modellen ble laget. Priser, flyruter og åpningstider kan ha endret seg.</p><p><strong>Gjør heller dette:</strong> Bruk forslagene til å velge retning. I neste steg sjekker du fakta med nettsøk før du bestiller noe.</p><h2 id=\"sjekkliste\">Sjekkliste</h2><ul><li>Jeg har samlet ønskene til alle i reisefølget.</li><li>Jeg har sagt hva som ikke går, som reisetid og budsjett.</li><li>Jeg har fått tre forslag med en forklaring.</li><li>Vi har valgt et reisemål.</li></ul><h2 id=\"kilder\">Kilder</h2><p>Sist sjekket 29. november 2026.</p><ul><li><a href=\"https://support.claude.com/en/articles/9517075-what-are-projects\">support.claude.com/en/articles/9517075-what-are-projects</a></li></ul>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "I dette steget lærer du",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " å samle ønskene til alle i reisefølget, og få forslag til reisemål som passer for flest mulig.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideen på ett minutt",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "I denne workshopen planlegger du en ferie fra start til slutt: reisemål, fakta, dag-for-dag-plan, budsjett og pakkeliste. Det virker for alt fra en langhelg i Göteborg til tre uker i Hellas.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Det vanskeligste er ofte å bli enige. Én vil bade, én vil se fotball, og én vil gå i gamle byer. Gi Claude alle ønskene, budsjettet og når dere kan reise. Da får du forslag som tar hensyn til alle, og en forklaring på hvorfor.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vil du samle alt om ferien på ett sted, kan du lage et ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "prosjekt",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " som heter «Ferie 2027». Da husker alle samtalene hvem som skal være med. (Les mer i ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Prosjekter-leksjonen",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/claude/06-prosjekter/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ".)",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Tommelfingerregel:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Si hva som ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 2,
+       "mode": "normal",
+       "style": "",
+       "text": "ikke",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " går. «Ikke mer enn fire timer reise» eller «ingen nattfly med barna» gjør forslagene mye bedre.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kopier og prøv",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Lim inn dette (endre ønskene):",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Vi er to voksne og to barn på 9 og 14 år, og skal på ferie en uke i juli.\nØnsker: mamma vil bade, 14-åringen vil se en fotballkamp eller et stadion, pappa liker gamle byer, 9-åringen vil ha basseng.\nVi reiser fra Oslo. Maks fire timer reise hver vei. Budsjett: ca. 50 000 kr for alt.\nForeslå tre reisemål, og vis i en tabell hvordan hvert sted passer for hver av oss.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/kopier-og-prov-123.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Claude foreslår tre reisemål i en tabell: Barcelona, Nice og Split, med en hake eller et spørsmålstegn for hvert familiemedlem. Brukeren spør hvilket som er rimeligst, og Claude svarer Split, men minner om å sjekke prisene.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Hva skjer?",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Du får tre forslag og ser raskt hvem som blir fornøyd hvor. Vis tabellen til resten av familien og stem over det.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vanlig feil",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Å bestille ut fra det Claude sier om priser og vær.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Uten nettsøk bygger Claude på det som var kjent da modellen ble laget. Priser, flyruter og åpningstider kan ha endret seg.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjør heller dette:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Bruk forslagene til å velge retning. I neste steg sjekker du fakta med nettsøk før du bestiller noe.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekkliste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har samlet ønskene til alle i reisefølget.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har sagt hva som ikke går, som reisetid og budsjett.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har fått tre forslag med en forklaring.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Vi har valgt et reisemål.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kilder",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sist sjekket 29. november 2026.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/9517075-what-are-projects",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/9517075-what-are-projects"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

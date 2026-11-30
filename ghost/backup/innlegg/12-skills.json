@@ -1,0 +1,1207 @@
+{
+ "id": "6b0bfe3d6094bd00010e6637",
+ "uuid": "a95e50ec-6a00-41d9-85c8-dcb78288efe8",
+ "title": "Skills: lær Claude faste oppskrifter",
+ "slug": "12-skills",
+ "status": "published",
+ "visibility": "public",
+ "featured": false,
+ "created_at": "2026-11-29T10:28:13.000Z",
+ "updated_at": "2026-11-29T11:45:32.000Z",
+ "published_at": "2026-01-03T08:12:00.000Z",
+ "custom_excerpt": "Du lærer hva skills er, hvordan du slår dem på, og hvordan du lager din egen.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hero-52.svg",
+ "feature_image_alt": "Boble med kokkelue foran en hylle med oppskriftskort merket Word, Excel, PowerPoint, PDF og «Middagsplan».",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Du lærer hva skills er, hvordan du slår dem på, og hvordan du lager din egen.",
+ "og_image": "https://kilappen.no/content/images/2026/11/12-skills-1.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/12-skills-1.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/claude/12-skills/",
+ "tags": [
+  "claude",
+  "hash-leksjon",
+  "claude-niva-3"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<p><strong>Gjelder:</strong> Nett og PC- og Mac-app</p><blockquote><strong>I denne leksjonen lærer du</strong> hva skills er, hvordan du slår dem på, og hvordan du lager din egen.</blockquote><h2 id=\"ideen-p%C3%A5-ett-minutt\">Ideen på ett minutt</h2><p>En <strong>skill</strong> er en oppskrift Claude kan slå opp i når en oppgave passer. Den sier steg for steg hvordan noe skal gjøres, og kan ha med maler og eksempler.</p><p>Claude leser bare navnet og en kort beskrivelse av hver skill. Når du ber om noe som passer, henter Claude hele oppskriften. Du trenger ikke be om den.</p><ul><li><strong>Ferdige skills fra Anthropic</strong> lager gode Word-, Excel-, PowerPoint- og PDF-filer. De brukes automatisk.</li><li><strong>Dine egne skills</strong> kan være hva som helst du gjør ofte på samme måte: ukas middagsplan med familiens regler, månedsbrevet til borettslaget, eller en fast mal for møtereferater.</li><li><strong>På jobb</strong> kan arbeidsgiveren gi alle de samme skillsene.</li></ul><p>Skills finnes i alle abonnement, men krever at <strong>Code execution and file creation</strong> er slått på.</p><p><strong>Tommelfingerregel:</strong> Forklarer du det samme for tredje gang, lag en skill.</p><h2 id=\"slik-gj%C3%B8r-du-det\">Slik gjør du det</h2><p>Menyene kan stå på engelsk. Bruk nett eller PC-appen.</p><ol><li><strong>Slå på filer og kode.</strong> Gå til <em>Settings → Capabilities</em> og slå på <strong>Code execution and file creation</strong> (i nyere versjoner: <strong>Create and edit files</strong>).</li><li><strong>Se skillsene dine.</strong> Gå til <em>Customize → Skills</em>. Der kan du slå hver skill av og på.</li><li><strong>Lag din egen.</strong> En skill er en mappe med en fil som heter <code>SKILL.md</code>. Den starter med et navn og en kort beskrivelse av når den skal brukes, og så kommer oppskriften. Be gjerne Claude skrive den for deg (se under).</li><li><strong>Last den opp.</strong> Pakk mappa som en ZIP-fil. I <em>Customize → Skills</em> trykker du <strong>+</strong>, velger <strong>Create skill</strong> og så <strong>Upload a skill</strong>. Slå den på med bryteren.</li></ol><p>Installer bare skills fra folk og steder du stoler på. En skill kan inneholde kode, og en skill fra en ukjent kilde kan få Claude til å gjøre ting du ikke ville.</p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/last-opp-skill.gif\" class=\"kg-image\" alt=\"Animasjon: Slik laster du opp en skill: gå til Customize og Skills, trykk +, velg Create skill og så Upload a skill. Velg ZIP-filen, og skillen dukker opp i lista, slått på. Grensesnittet er forenklet.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><h2 id=\"kopier-og-pr%C3%B8v\">Kopier og prøv</h2><p>Åpne Claude, lim inn teksten under, og trykk send. Bytt ut reglene med deres egne:</p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/kopier-og-prov-50.gif\" class=\"kg-image\" alt=\"Animasjon: Bestillingen sendes. Claude svarer at skillen er klar, og viser en ZIP-fil med navnet middagsplan.zip og en forhåndsvisning av SKILL.md med navn, beskrivelse og fire regler.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><pre><code class=\"language-text\">Hjelp meg å lage en skill som heter «middagsplan». Den skal brukes når jeg ber om ukas middager. Regler: to voksne og to barn, fisk minst to ganger, taco på fredag, maks 30 minutter på hverdager, og en handleliste sortert etter butikkens avdelinger. Lag SKILL.md-fila og pakk den som en ZIP jeg kan laste opp.\n</code></pre><p><strong>Hva skjer?</strong> Claude skriver oppskriften og gir deg en ZIP-fil. Last den ned og last den opp under <em>Customize → Skills</em>.</p><p><strong>Prøv også:</strong> Start en ny samtale og skriv bare «Lag middagsplan for neste uke». Se om Claude følger reglene uten at du gjentar dem.</p><h2 id=\"vanlig-feil\">Vanlig feil</h2><p><strong>Å installere skills fra ukjente kilder.</strong></p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/images/2026/11/vanlig-feil-42.svg\" class=\"kg-image\" alt=\"Til venstre en ZIP-fil fra en ukjent nettside med et skummelt utropstegn, merket med rødt kryss. Til høyre en skill brukeren har laget selv, åpnet og lest, med en lupe over teksten, merket med grønn hake.\" loading=\"lazy\" width=\"1200\" height=\"470\"></figure><p>Det dukker opp lister med «100 smarte skills» på nettet. Men en skill kan inneholde skript og instrukser som får Claude til å hente eller sende data du ikke har tenkt over.</p><p><strong>Gjør heller dette:</strong> Lag dine egne, eller bruk dem fra Anthropic, jobben din eller kjente selskaper i katalogen. Åpne og les <code>SKILL.md</code> før du laster opp en skill fra andre.</p><h2 id=\"sjekkliste\">Sjekkliste</h2><ul><li>Jeg vet hva en skill er, og når Claude bruker den.</li><li>Jeg har sett skillsene mine under Customize → Skills.</li><li>Jeg har laget, eller prøvd å lage, min egen skill.</li><li>Jeg installerer bare skills fra kilder jeg stoler på.</li></ul><h2 id=\"kilder\">Kilder</h2><p>Sist sjekket 28. november 2026.</p><ul><li><a href=\"https://support.claude.com/en/articles/12512176-what-are-skills\">support.claude.com/en/articles/12512176-what-are-skills</a></li><li><a href=\"https://support.claude.com/en/articles/12512180-use-skills-in-claude\">support.claude.com/en/articles/12512180-use-skills-in-claude</a></li><li><a href=\"https://support.claude.com/en/articles/12512198-how-to-create-custom-skills\">support.claude.com/en/articles/12512198-how-to-create-custom-skills</a></li></ul>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjelder:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Nett og PC- og Mac-app",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "I denne leksjonen lærer du",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " hva skills er, hvordan du slår dem på, og hvordan du lager din egen.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideen på ett minutt",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "En ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "skill",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " er en oppskrift Claude kan slå opp i når en oppgave passer. Den sier steg for steg hvordan noe skal gjøres, og kan ha med maler og eksempler.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Claude leser bare navnet og en kort beskrivelse av hver skill. Når du ber om noe som passer, henter Claude hele oppskriften. Du trenger ikke be om den.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Ferdige skills fra Anthropic",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " lager gode Word-, Excel-, PowerPoint- og PDF-filer. De brukes automatisk.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Dine egne skills",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " kan være hva som helst du gjør ofte på samme måte: ukas middagsplan med familiens regler, månedsbrevet til borettslaget, eller en fast mal for møtereferater.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "På jobb",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " kan arbeidsgiveren gi alle de samme skillsene.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Skills finnes i alle abonnement, men krever at ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Code execution and file creation",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " er slått på.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Tommelfingerregel:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Forklarer du det samme for tredje gang, lag en skill.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Slik gjør du det",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Menyene kan stå på engelsk. Bruk nett eller PC-appen.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Slå på filer og kode.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Gå til ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 2,
+         "mode": "normal",
+         "style": "",
+         "text": "Settings → Capabilities",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " og slå på ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Code execution and file creation",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " (i nyere versjoner: ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Create and edit files",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ").",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Se skillsene dine.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Gå til ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 2,
+         "mode": "normal",
+         "style": "",
+         "text": "Customize → Skills",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ". Der kan du slå hver skill av og på.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Lag din egen.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " En skill er en mappe med en fil som heter ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 16,
+         "mode": "normal",
+         "style": "",
+         "text": "SKILL.md",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ". Den starter med et navn og en kort beskrivelse av når den skal brukes, og så kommer oppskriften. Be gjerne Claude skrive den for deg (se under).",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Last den opp.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Pakk mappa som en ZIP-fil. I ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 2,
+         "mode": "normal",
+         "style": "",
+         "text": "Customize → Skills",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " trykker du ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "+",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ", velger ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Create skill",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " og så ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Upload a skill",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ". Slå den på med bryteren.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "number",
+     "start": 1,
+     "tag": "ol"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Installer bare skills fra folk og steder du stoler på. En skill kan inneholde kode, og en skill fra en ukjent kilde kan få Claude til å gjøre ting du ikke ville.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/last-opp-skill.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Slik laster du opp en skill: gå til Customize og Skills, trykk +, velg Create skill og så Upload a skill. Velg ZIP-filen, og skillen dukker opp i lista, slått på. Grensesnittet er forenklet.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kopier og prøv",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Åpne Claude, lim inn teksten under, og trykk send. Bytt ut reglene med deres egne:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/kopier-og-prov-50.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Bestillingen sendes. Claude svarer at skillen er klar, og viser en ZIP-fil med navnet middagsplan.zip og en forhåndsvisning av SKILL.md med navn, beskrivelse og fire regler.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Hjelp meg å lage en skill som heter «middagsplan». Den skal brukes når jeg ber om ukas middager. Regler: to voksne og to barn, fisk minst to ganger, taco på fredag, maks 30 minutter på hverdager, og en handleliste sortert etter butikkens avdelinger. Lag SKILL.md-fila og pakk den som en ZIP jeg kan laste opp.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Hva skjer?",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Claude skriver oppskriften og gir deg en ZIP-fil. Last den ned og last den opp under ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 2,
+       "mode": "normal",
+       "style": "",
+       "text": "Customize → Skills",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ".",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Prøv også:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Start en ny samtale og skriv bare «Lag middagsplan for neste uke». Se om Claude følger reglene uten at du gjentar dem.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vanlig feil",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Å installere skills fra ukjente kilder.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/images/2026/11/vanlig-feil-42.svg",
+     "width": 1200,
+     "height": 470,
+     "title": "",
+     "alt": "Til venstre en ZIP-fil fra en ukjent nettside med et skummelt utropstegn, merket med rødt kryss. Til høyre en skill brukeren har laget selv, åpnet og lest, med en lupe over teksten, merket med grønn hake.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Det dukker opp lister med «100 smarte skills» på nettet. Men en skill kan inneholde skript og instrukser som får Claude til å hente eller sende data du ikke har tenkt over.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjør heller dette:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Lag dine egne, eller bruk dem fra Anthropic, jobben din eller kjente selskaper i katalogen. Åpne og les ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 16,
+       "mode": "normal",
+       "style": "",
+       "text": "SKILL.md",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " før du laster opp en skill fra andre.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekkliste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg vet hva en skill er, og når Claude bruker den.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har sett skillsene mine under Customize → Skills.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har laget, eller prøvd å lage, min egen skill.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg installerer bare skills fra kilder jeg stoler på.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kilder",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sist sjekket 28. november 2026.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/12512176-what-are-skills",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/12512176-what-are-skills"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/12512180-use-skills-in-claude",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/12512180-use-skills-in-claude"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/12512198-how-to-create-custom-skills",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

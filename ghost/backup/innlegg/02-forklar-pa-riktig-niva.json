@@ -1,0 +1,545 @@
+{
+ "id": "6b0c58306094bd00010e6a85",
+ "uuid": "2a3188fc-7673-4ae7-ae9a-52760c81e731",
+ "title": "Forklar på riktig nivå",
+ "slug": "02-forklar-pa-riktig-niva",
+ "status": "draft",
+ "visibility": "members",
+ "featured": false,
+ "created_at": "2026-11-29T16:52:00.000Z",
+ "updated_at": "2026-11-29T16:52:00.000Z",
+ "published_at": "2026-01-09T08:02:00.000Z",
+ "custom_excerpt": "Du lærer å be Claude forklare noe på nytt, på en annen måte, til barnet forstår.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hero-143.svg",
+ "feature_image_alt": "En trapp med tre trinn merket «Enkelt», «Litt mer» og «Som i boka», og en pizza delt i åtte biter øverst. Boble går opp trappa.",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Du lærer å be Claude forklare noe på nytt, på en annen måte, til barnet forstår.",
+ "og_image": "https://kilappen.no/content/images/2026/11/02-forklar-pa-riktig-niva.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/02-forklar-pa-riktig-niva.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/p/2a3188fc-7673-4ae7-ae9a-52760c81e731/",
+ "tags": [
+  "leksehjelp",
+  "hash-steg"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<blockquote><strong>I dette steget lærer du</strong> å be Claude forklare noe på nytt, på en annen måte, til barnet forstår.</blockquote><h2 id=\"ideen-p%C3%A5-ett-minutt\">Ideen på ett minutt</h2><p>Læreboka forklarer på én måte. Passer den ikke, står man fast. Claude kan forklare det samme på mange måter: med pizza, med penger, med en tegning eller med et lite eksempel.</p><p>Det fine er at du kan si «Det skjønte vi ikke» så mange ganger du vil. Claude blir ikke lei, og prøver en ny vei.</p><p><strong>Tommelfingerregel:</strong> Be om et eksempel fra noe barnet liker, som fotball, Minecraft eller hester. Da blir det lettere å huske.</p><h2 id=\"kopier-og-pr%C3%B8v\">Kopier og prøv</h2><p>Start en ny samtale i leksehjelp-prosjektet, og lim inn (bytt tema):</p><pre><code class=\"language-text\">Forklar hva prosent er, som om du snakker med en 11-åring som liker fotball.\nBruk et eksempel fra fotball. Hold det til fem korte setninger.\nAvslutt med ett lett spørsmål vi kan prøve å svare på.\n</code></pre><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/kopier-og-prov-140.gif\" class=\"kg-image\" alt=\"Animasjon: Claude forklarer prosent med straffespark: 8 mål på 10 forsøk er 80 prosent, og spør hvor mange prosent 5 av 10 er. Brukeren skriver at barnet ikke skjønte det, og Claude forklarer på nytt med 100 kamper.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><p><strong>Hva skjer?</strong> Du får en kort forklaring og et spørsmål. La barnet svare. Skjønte dere det ikke, skriv det, så prøver Claude på en annen måte.</p><p><strong>Prøv også:</strong> «Lag en enkel tegning som viser dette.» Da kan Claude lage en liten illustrasjon i en artifact.</p><h2 id=\"vanlig-feil\">Vanlig feil</h2><p><strong>Å godta en forklaring som er annerledes enn i skolen.</strong></p><p>Det finnes flere måter å regne på. Bruker Claude en annen metode enn læreren, kan barnet bli forvirret.</p><p><strong>Gjør heller dette:</strong> Ta et bilde av eksempelet i læreboka, og be Claude forklare <em>den</em> metoden. Det lærer du mer om i neste steg.</p><h2 id=\"sjekkliste\">Sjekkliste</h2><ul><li>Jeg har fått en forklaring på barnets nivå.</li><li>Jeg har bedt om et eksempel fra noe barnet liker.</li><li>Jeg har bedt om en ny forklaring når den første ikke satt.</li></ul><h2 id=\"kilder\">Kilder</h2><p>Sist sjekket 29. november 2026.</p><ul><li><a href=\"https://support.claude.com/en/articles/9517075-what-are-projects\">support.claude.com/en/articles/9517075-what-are-projects</a></li></ul>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "I dette steget lærer du",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " å be Claude forklare noe på nytt, på en annen måte, til barnet forstår.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideen på ett minutt",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Læreboka forklarer på én måte. Passer den ikke, står man fast. Claude kan forklare det samme på mange måter: med pizza, med penger, med en tegning eller med et lite eksempel.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Det fine er at du kan si «Det skjønte vi ikke» så mange ganger du vil. Claude blir ikke lei, og prøver en ny vei.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Tommelfingerregel:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Be om et eksempel fra noe barnet liker, som fotball, Minecraft eller hester. Da blir det lettere å huske.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kopier og prøv",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Start en ny samtale i leksehjelp-prosjektet, og lim inn (bytt tema):",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Forklar hva prosent er, som om du snakker med en 11-åring som liker fotball.\nBruk et eksempel fra fotball. Hold det til fem korte setninger.\nAvslutt med ett lett spørsmål vi kan prøve å svare på.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/kopier-og-prov-140.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Claude forklarer prosent med straffespark: 8 mål på 10 forsøk er 80 prosent, og spør hvor mange prosent 5 av 10 er. Brukeren skriver at barnet ikke skjønte det, og Claude forklarer på nytt med 100 kamper.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Hva skjer?",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Du får en kort forklaring og et spørsmål. La barnet svare. Skjønte dere det ikke, skriv det, så prøver Claude på en annen måte.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Prøv også:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " «Lag en enkel tegning som viser dette.» Da kan Claude lage en liten illustrasjon i en artifact.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vanlig feil",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Å godta en forklaring som er annerledes enn i skolen.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Det finnes flere måter å regne på. Bruker Claude en annen metode enn læreren, kan barnet bli forvirret.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjør heller dette:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Ta et bilde av eksempelet i læreboka, og be Claude forklare ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 2,
+       "mode": "normal",
+       "style": "",
+       "text": "den",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " metoden. Det lærer du mer om i neste steg.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekkliste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har fått en forklaring på barnets nivå.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har bedt om et eksempel fra noe barnet liker.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har bedt om en ny forklaring når den første ikke satt.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kilder",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sist sjekket 29. november 2026.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/9517075-what-are-projects",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/9517075-what-are-projects"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

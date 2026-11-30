@@ -1,0 +1,790 @@
+{
+ "id": "6b0c578d6094bd00010e6a63",
+ "uuid": "33b158d9-ccb2-4007-a92c-172750b6b1c7",
+ "title": "Lag en hytteside dere kan dele",
+ "slug": "05-lag-en-hytteside",
+ "status": "draft",
+ "visibility": "members",
+ "featured": false,
+ "created_at": "2026-11-29T16:49:17.000Z",
+ "updated_at": "2026-11-29T16:49:17.000Z",
+ "published_at": "2026-01-08T08:05:00.000Z",
+ "custom_excerpt": "Du lærer å samle det viktigste om hytta på én side, og dele den med familien og gjester med en lenke.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hero-141.svg",
+ "feature_image_alt": "En mobil med en hytteside: et bilde av hytta, veibeskrivelse, sjekklister og kontaktinfo. En lenke går til tre andre mobiler. Boble smiler.",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Du lærer å samle det viktigste om hytta på én side, og dele den med familien og gjester med en lenke.",
+ "og_image": "https://kilappen.no/content/images/2026/11/05-lag-en-hytteside.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/05-lag-en-hytteside.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/p/33b158d9-ccb2-4007-a92c-172750b6b1c7/",
+ "tags": [
+  "hytta",
+  "hash-steg"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<blockquote><strong>I dette steget lærer du</strong> å samle det viktigste om hytta på én side, og dele den med familien og gjester med en lenke.</blockquote><h2 id=\"ideen-p%C3%A5-ett-minutt\">Ideen på ett minutt</h2><p>Hver gang noen låner hytta, kommer de samme spørsmålene: Hvor parkerer vi? Hvordan fungerer ovnen? Hvem ringer vi hvis det er strømbrudd?</p><p>Be Claude lage en <strong>hytteside</strong>: en liten nettside med veibeskrivelse, sjekklistene, hytteukene og telefonnumre til brøyting og nabo. Den lages som en artifact, og du deler den med en lenke. De fleste artifacts kan åpnes uten Claude-konto. (Les mer i <a href=\"https://kilappen.no/claude/05-dele-artifacts/\">leksjonen om deling</a>.)</p><p><strong>Tommelfingerregel:</strong> Skriv siden for en gjest som aldri har vært der. Da forstår alle den.</p><h2 id=\"kopier-og-pr%C3%B8v\">Kopier og prøv</h2><p>Start en ny samtale i hytteprosjektet, og lim inn:</p><pre><code class=\"language-text\">Lag en enkel hytteside som en liten nettside jeg kan dele med lenke.\nTa med: veibeskrivelse fra Oslo og hvor vi parkerer, «Når vi kommer» og «Før vi drar», hytteukene for 2027, og hvem man ringer ved brøyting, strømbrudd og vannlekkasje.\nDen skal være lett å lese på mobil, med store knapper for hver del.\nIkke ta med koder, passord eller adressen til hytta.\n</code></pre><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/kopier-og-prov-138.gif\" class=\"kg-image\" alt=\"Animasjon: Claude lager en hytteside med fire knapper: Veien dit, Sjekklister, Hytteuker og Ring hvis. Brukeren ber om å legge til en del om fiskeregler i vannet, og en ny knapp kommer inn.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><h2 id=\"slik-deler-du-siden\">Slik deler du siden</h2><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/deling-3.gif\" class=\"kg-image\" alt=\"Animasjon: Slik deler du hyttesiden: trykk Share, velg Anyone with the link og trykk Copy link. Til slutt settes tilgangen tilbake til Only you. Grensesnittet er forenklet.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><ol><li>Trykk <strong>Share</strong> oppe til høyre.</li><li>Velg <strong>Anyone with the link</strong>, og trykk <strong>Copy link</strong>.</li><li>Send lenken til familien, eller til gjester som skal låne hytta.</li></ol><p>Vil du ikke at lenken skal virke lenger, trykker du <strong>Share</strong> og velger <strong>Only you</strong>.</p><h2 id=\"vanlig-feil\">Vanlig feil</h2><p><strong>Å legge ut informasjon som gjør hytta lett å bryte seg inn i.</strong></p><p>En lenke kan sendes videre. Står det adresse, nøkkelboks-kode og når hytta står tom, kan feil person få vite det.</p><p><strong>Gjør heller dette:</strong> Hold koder og nøyaktig adresse utenfor siden, og gi dem på melding til dem som skal dit. Slutt å dele når dere ikke trenger lenken lenger.</p><h2 id=\"sjekkliste\">Sjekkliste</h2><ul><li>Jeg har laget en hytteside med det viktigste.</li><li>Det står ingen koder, passord eller adresse på siden.</li><li>Jeg har delt siden med familien.</li><li>Jeg vet hvordan jeg slutter å dele.</li></ul><h2 id=\"kilder\">Kilder</h2><p>Sist sjekket 29. november 2026.</p><ul><li><a href=\"https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them\">support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them</a></li><li><a href=\"https://support.claude.com/en/articles/9547008-publish-and-share-artifacts\">support.claude.com/en/articles/9547008-publish-and-share-artifacts</a></li></ul>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "I dette steget lærer du",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " å samle det viktigste om hytta på én side, og dele den med familien og gjester med en lenke.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideen på ett minutt",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Hver gang noen låner hytta, kommer de samme spørsmålene: Hvor parkerer vi? Hvordan fungerer ovnen? Hvem ringer vi hvis det er strømbrudd?",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Be Claude lage en ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "hytteside",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ": en liten nettside med veibeskrivelse, sjekklistene, hytteukene og telefonnumre til brøyting og nabo. Den lages som en artifact, og du deler den med en lenke. De fleste artifacts kan åpnes uten Claude-konto. (Les mer i ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "leksjonen om deling",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/claude/05-dele-artifacts/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ".)",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Tommelfingerregel:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Skriv siden for en gjest som aldri har vært der. Da forstår alle den.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kopier og prøv",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Start en ny samtale i hytteprosjektet, og lim inn:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Lag en enkel hytteside som en liten nettside jeg kan dele med lenke.\nTa med: veibeskrivelse fra Oslo og hvor vi parkerer, «Når vi kommer» og «Før vi drar», hytteukene for 2027, og hvem man ringer ved brøyting, strømbrudd og vannlekkasje.\nDen skal være lett å lese på mobil, med store knapper for hver del.\nIkke ta med koder, passord eller adressen til hytta.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/kopier-og-prov-138.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Claude lager en hytteside med fire knapper: Veien dit, Sjekklister, Hytteuker og Ring hvis. Brukeren ber om å legge til en del om fiskeregler i vannet, og en ny knapp kommer inn.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Slik deler du siden",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/deling-3.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Slik deler du hyttesiden: trykk Share, velg Anyone with the link og trykk Copy link. Til slutt settes tilgangen tilbake til Only you. Grensesnittet er forenklet.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Trykk ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Share",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " oppe til høyre.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Velg ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Anyone with the link",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ", og trykk ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Copy link",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ".",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Send lenken til familien, eller til gjester som skal låne hytta.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "number",
+     "start": 1,
+     "tag": "ol"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vil du ikke at lenken skal virke lenger, trykker du ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Share",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " og velger ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Only you",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ".",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vanlig feil",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Å legge ut informasjon som gjør hytta lett å bryte seg inn i.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "En lenke kan sendes videre. Står det adresse, nøkkelboks-kode og når hytta står tom, kan feil person få vite det.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjør heller dette:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Hold koder og nøyaktig adresse utenfor siden, og gi dem på melding til dem som skal dit. Slutt å dele når dere ikke trenger lenken lenger.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekkliste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har laget en hytteside med det viktigste.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Det står ingen koder, passord eller adresse på siden.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har delt siden med familien.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg vet hvordan jeg slutter å dele.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kilder",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sist sjekket 29. november 2026.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/9547008-publish-and-share-artifacts",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/9547008-publish-and-share-artifacts"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

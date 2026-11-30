@@ -1,0 +1,96 @@
+{
+ "id": "6b0bf8e66094bd00010e64f1",
+ "uuid": "d6d76aff-6053-43b0-b963-49fdd9a3312a",
+ "title": "Claude-kurset",
+ "slug": "claude",
+ "status": "published",
+ "visibility": "public",
+ "featured": false,
+ "created_at": "2026-11-29T10:05:26.000Z",
+ "updated_at": "2026-11-29T11:27:16.000Z",
+ "published_at": "2026-01-01T08:01:00.000Z",
+ "custom_excerpt": "For deg som bruker Claude og vil mer. Lag dokumenter og verktøy, organiser arbeidet, og koble Claude til andre tjenester.",
+ "feature_image": null,
+ "feature_image_alt": null,
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Et gratis, norsk kurs i Claude sine funksjoner, fra Artifacts og Prosjekter til Skills og Claude Code. Korte leksjoner på 3–5 minutter.",
+ "og_image": "https://kilappen.no/content/images/2026/11/claude-2.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/claude-2.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/claude/",
+ "tags": [
+  "hash-kurs"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<p>Ny med KI? Ta gjerne <a href=\"https://kilappen.no/grunnkurs/\">Grunnkurs i KI</a> først.</p>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ny med KI? Ta gjerne ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Grunnkurs i KI",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/grunnkurs/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " først.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

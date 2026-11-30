@@ -1,0 +1,546 @@
+{
+ "id": "6b0bfeeb6094bd00010e667b",
+ "uuid": "d1c2085d-90a7-4ec5-9bee-581bc20cdc9b",
+ "title": "Finn sparetipsene",
+ "slug": "05-finn-sparetipsene",
+ "status": "published",
+ "visibility": "members",
+ "featured": false,
+ "created_at": "2026-11-29T10:31:07.000Z",
+ "updated_at": "2026-11-29T11:41:19.000Z",
+ "published_at": "2026-01-04T08:05:00.000Z",
+ "custom_excerpt": "Du lærer å bruke oversikten til å finne steder der pengene lekker, og å bestemme selv hva du vil gjøre med det.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hero-60.svg",
+ "feature_image_alt": "En sparegris med mynter som faller ned i den, og en liste med tre abonnementer der treningssenteret er strøket over. Boble smiler ved siden av.",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Du lærer å bruke oversikten til å finne steder der pengene lekker, og å bestemme selv hva du vil gjøre med det.",
+ "og_image": "https://kilappen.no/content/images/2026/11/05-finn-sparetipsene-1.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/05-finn-sparetipsene-1.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/husholdningsregnskap/05-finn-sparetipsene/",
+ "tags": [
+  "husholdningsregnskap",
+  "hash-steg"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<blockquote><strong>I dette steget lærer du</strong> å bruke oversikten til å finne steder der pengene lekker, og å bestemme selv hva du vil gjøre med det.</blockquote><h2 id=\"ideen-p%C3%A5-ett-minutt\">Ideen på ett minutt</h2><p>Nå vet du hvor pengene gikk. Da kan Claude hjelpe deg å se mønstre du ikke legger merke til i hverdagen: abonnementer du har glemt, små kjøp som blir mye til sammen, og ting som koster mer enn før.</p><p>Claude er god til å finne og regne. Men det er du som vet hva som er viktig for dere. Kanskje treningssenteret er verdt hver krone, mens strømmetjenesten ingen ser på kan gå.</p><p><strong>Tommelfingerregel:</strong> Be om forslag med kroner per år. 139 kr i måneden høres lite ut, men det er 1 668 kr i året.</p><h2 id=\"kopier-og-pr%C3%B8v\">Kopier og prøv</h2><p>Fortsett i samme samtale, og lim inn:</p><pre><code class=\"language-text\">Se på utgiftene for november.\n1. List opp alle faste trekk og abonnementer, med pris per måned og per år.\n2. Finn tre steder der vi kan spare, og regn ut hvor mye det blir i året.\n3. Spør meg om noe før du foreslår å kutte det. Ikke moraliser.\n</code></pre><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/kopier-og-prov-58.gif\" class=\"kg-image\" alt=\"Animasjon: Claude lister tre abonnementer: strømming 139 kr, treningssenter 549 kr og avis 299 kr, til sammen 11 844 kr i året. Claude spør om treningssenteret blir brukt, og brukeren svarer at det ikke har blitt brukt siden september.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><p><strong>Hva skjer?</strong> Du får en liste over faste trekk og noen konkrete forslag, og Claude spør deg før noe blir foreslått kuttet. Svar ærlig, så blir forslagene bedre.</p><p><strong>Prøv også:</strong> «Lag en kort huskeliste over det vi har bestemt, som jeg kan lime inn i prosjektinstruksjonene.»</p><h2 id=\"vanlig-feil\">Vanlig feil</h2><p><strong>Å be Claude si opp abonnementene for deg.</strong></p><p>Claude kan ikke logge inn på kontoene dine og si opp noe. Og selv om Claude kan skrive en oppsigelse, er det du som må sende den.</p><p><strong>Gjør heller dette:</strong> Be om en kort oppsigelse du kan kopiere, eller spør hvor du finner «Avslutt abonnement» hos tjenesten. Sjekk alltid bindingstid i avtalen din først.</p><h2 id=\"sjekkliste\">Sjekkliste</h2><ul><li>Jeg har fått en liste over faste trekk og abonnementer.</li><li>Jeg har sett hva de koster per år.</li><li>Jeg har bestemt meg for minst én ting jeg vil endre (eller beholde med god samvittighet).</li><li>Jeg vet at det er jeg som må si opp, ikke Claude.</li></ul><h2 id=\"kilder\">Kilder</h2><p>Sist sjekket 29. november 2026.</p><ul><li><a href=\"https://support.claude.com/en/articles/9517075-what-are-projects\">support.claude.com/en/articles/9517075-what-are-projects</a></li></ul>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "I dette steget lærer du",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " å bruke oversikten til å finne steder der pengene lekker, og å bestemme selv hva du vil gjøre med det.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideen på ett minutt",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Nå vet du hvor pengene gikk. Da kan Claude hjelpe deg å se mønstre du ikke legger merke til i hverdagen: abonnementer du har glemt, små kjøp som blir mye til sammen, og ting som koster mer enn før.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Claude er god til å finne og regne. Men det er du som vet hva som er viktig for dere. Kanskje treningssenteret er verdt hver krone, mens strømmetjenesten ingen ser på kan gå.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Tommelfingerregel:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Be om forslag med kroner per år. 139 kr i måneden høres lite ut, men det er 1 668 kr i året.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kopier og prøv",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Fortsett i samme samtale, og lim inn:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Se på utgiftene for november.\n1. List opp alle faste trekk og abonnementer, med pris per måned og per år.\n2. Finn tre steder der vi kan spare, og regn ut hvor mye det blir i året.\n3. Spør meg om noe før du foreslår å kutte det. Ikke moraliser.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/kopier-og-prov-58.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Claude lister tre abonnementer: strømming 139 kr, treningssenter 549 kr og avis 299 kr, til sammen 11 844 kr i året. Claude spør om treningssenteret blir brukt, og brukeren svarer at det ikke har blitt brukt siden september.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Hva skjer?",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Du får en liste over faste trekk og noen konkrete forslag, og Claude spør deg før noe blir foreslått kuttet. Svar ærlig, så blir forslagene bedre.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Prøv også:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " «Lag en kort huskeliste over det vi har bestemt, som jeg kan lime inn i prosjektinstruksjonene.»",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vanlig feil",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Å be Claude si opp abonnementene for deg.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Claude kan ikke logge inn på kontoene dine og si opp noe. Og selv om Claude kan skrive en oppsigelse, er det du som må sende den.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjør heller dette:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Be om en kort oppsigelse du kan kopiere, eller spør hvor du finner «Avslutt abonnement» hos tjenesten. Sjekk alltid bindingstid i avtalen din først.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekkliste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har fått en liste over faste trekk og abonnementer.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har sett hva de koster per år.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har bestemt meg for minst én ting jeg vil endre (eller beholde med god samvittighet).",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg vet at det er jeg som må si opp, ikke Claude.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kilder",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sist sjekket 29. november 2026.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/9517075-what-are-projects",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/9517075-what-are-projects"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

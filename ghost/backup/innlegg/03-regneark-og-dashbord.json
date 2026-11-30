@@ -1,0 +1,1231 @@
+{
+ "id": "6b0bfd5f6094bd00010e65e6",
+ "uuid": "facc311f-cf7a-4566-bb0a-ec55b59ac010",
+ "title": "Regneark og dashbord: få orden på tallene",
+ "slug": "03-regneark-og-dashbord",
+ "status": "published",
+ "visibility": "public",
+ "featured": false,
+ "created_at": "2026-11-29T10:24:31.000Z",
+ "updated_at": "2026-11-29T11:44:56.000Z",
+ "published_at": "2026-01-03T08:03:00.000Z",
+ "custom_excerpt": "Du lærer å lage et regneark sammen med Claude, og å sjekke at tallene stemmer.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hero-43.svg",
+ "feature_image_alt": "Et regneark med kolonner for utgifter, og et søylediagram ved siden av. Nederst står Boble og en kalkulator.",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Du lærer å lage et regneark sammen med Claude, og å sjekke at tallene stemmer.",
+ "og_image": "https://kilappen.no/content/images/2026/11/03-regneark-og-dashbord-1.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/03-regneark-og-dashbord-1.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/claude/03-regneark-og-dashbord/",
+ "tags": [
+  "claude",
+  "hash-leksjon",
+  "claude-niva-1"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<p><strong>Gjelder:</strong> Pro, Max, Ultra, Team, Enterprise</p><blockquote><strong>I denne leksjonen lærer du</strong> å lage et regneark sammen med Claude, og å sjekke at tallene stemmer.</blockquote><blockquote><strong>Gjelder:</strong> Betalte abonnement (Pro, Max, Ultra, Team, Enterprise). Begge funksjonene er i beta, altså under utprøving. Med gratisversjonen kan du be Claude lage en Excel-fil som du laster ned i stedet.</blockquote><h2 id=\"ideen-p%C3%A5-ett-minutt\">Ideen på ett minutt</h2><p>To artifact-typer handler om <strong>tall</strong>:</p><ul><li><strong>Regneark (Sheets)</strong> er et regneark inne i Claude. Du og Claude jobber i de samme cellene. Claude kan lage faner, formler, nedtrekkslister, avkrysningsbokser og diagrammer. Formlene står synlige i cellene, så du kan se hvordan alt er regnet ut. Du kan hente inn en fil fra Excel, Google Sheets eller CSV, og laste ned som Excel (.xlsx) eller CSV.</li><li><strong>Dashbord (Dashboards)</strong> er en side med diagrammer som henter tall fra apper du har koblet til Claude, for eksempel på jobben. Hvert diagram viser hvor tallene kommer fra, og når de sist ble hentet. Det er mest nyttig i jobbsammenheng, og vi ser på koblinger i en senere leksjon.</li></ul><p><strong>Ideer til regneark:</strong></p><ul><li>Husholdningsbudsjett med inntekter, faste utgifter og hva som er igjen.</li><li>Dugnadsliste for borettslaget med navn, oppgave og avkrysning.</li><li>Treningslogg med diagram over hvor langt du har gått hver uke.</li><li>Oversikt over hvem som skylder hva etter en felles ferie.</li></ul><p><strong>Tommelfingerregel:</strong> La Claude bygge regnearket, men sjekk alltid én sum selv.</p><h2 id=\"slik-gj%C3%B8r-du-det\">Slik gjør du det</h2><ol><li><strong>Bestill i en vanlig samtale.</strong> Skriv «Lag et regneark for …», eller gå til <strong>Artifacts</strong> i sidemenyen og velg <strong>Sheets</strong>.</li><li><strong>Be om endringer</strong> i samtalen, eller skriv rett i cellene.</li><li><strong>Få hjelp i en celle.</strong> Skriv <code>=</code> og beskriv med ord hva formelen skal gjøre, og velg <strong>Write this formula</strong>. Viser en celle en feil, marker den og velg <strong>Fix with Claude</strong>.</li><li><strong>Angre.</strong> Når Claude er ferdig, vises et kort med det som er endret. Der kan du trykke <strong>Undo</strong>. Under <strong>Version history</strong> finner du eldre versjoner.</li><li><strong>Last ned.</strong> Velg Excel (.xlsx) eller CSV. PDF kommer senere.</li></ol><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/lag-regneark.gif\" class=\"kg-image\" alt=\"Animasjon: Slik finner du det: trykk Artifacts i sidemenyen, velg Sheets, beskriv regnearket og trykk Create. Et husholdningsbudsjett med inntekt, husleie, mat og strøm dukker opp. Grensesnittet er forenklet.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><h2 id=\"kopier-og-pr%C3%B8v\">Kopier og prøv</h2><p>Åpne Claude, lim inn teksten under, og trykk send:</p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/kopier-og-prov-41.gif\" class=\"kg-image\" alt=\"Animasjon: Bestillingen på budsjettet sendes. Et regneark åpner seg til høyre med inntekter og utgifter for en måned. Så ber brukeren om en rad som viser hva som er igjen, og raden kommer til nederst med summen markert.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><pre><code class=\"language-text\">Lag et regneark for husholdningsbudsjettet vårt. Inntekt: 52 000 kr i måneden. Utgifter: husleie 14 500, strøm 1 800, mat 9 000, transport 2 400, forsikring 1 100, barnehage 3 300. Vis hver utgift i prosent av inntekten.\n</code></pre><p><strong>Hva skjer?</strong> Claude lager et regneark med inntekt, utgifter og en kolonne med prosent. Tallene er regnet ut med formler.</p><p><strong>Prøv også:</strong> Skriv «Legg til en rad nederst som viser hvor mye som er igjen hver måned». Klikk så på summen og se formelen. Prøv å endre strømutgiften selv, og se at resten regnes om.</p><h2 id=\"vanlig-feil\">Vanlig feil</h2><p><strong>Å stole på summene uten å sjekke.</strong></p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/images/2026/11/vanlig-feil-33.svg\" class=\"kg-image\" alt=\"Til venstre et regneark der summen er markert med rødt, fordi en rad ikke er tatt med, merket med rødt kryss. Til høyre det samme regnearket med alle radene, og formelen «= SUM(B2:B7)» vises over med en pil til summen, merket med grønn hake.\" loading=\"lazy\" width=\"1200\" height=\"470\"></figure><p>Regnearket ser ryddig ut, og da er det lett å tro at alt stemmer. Men en formel kan mangle en rad, eller et tall kan være skrevet inn feil.</p><p><strong>Gjør heller dette:</strong> Klikk på summen og les formelen. Regn ut én sum selv, på kalkulatoren eller i hodet. Du kan også spørre: «Gå gjennom formlene og si fra om noe ser rart ut.»</p><h2 id=\"sjekkliste\">Sjekkliste</h2><ul><li>Jeg vet at regneark og dashbord krever betalt abonnement og er i beta.</li><li>Jeg har laget et regneark med Claude, eller en Excel-fil med gratisversjonen.</li><li>Jeg har klikket på en sum og lest formelen.</li><li>Jeg vet hvordan jeg angrer en endring Claude har gjort.</li></ul><hr><p><strong>Neste leksjon:</strong> <a href=\"https://kilappen.no/claude/04-sma-verktoy/\">Små verktøy du lager selv</a></p><h2 id=\"kilder\">Kilder</h2><p>Sist sjekket 28. november 2026.</p><ul><li><a href=\"https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets\">support.claude.com/en/articles/18324300-get-started-with-claude-sheets</a></li><li><a href=\"https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them\">support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them</a></li><li><a href=\"https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude\">support.claude.com/en/articles/12111783-create-and-edit-files-with-claude</a></li></ul>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjelder:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Pro, Max, Ultra, Team, Enterprise",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "I denne leksjonen lærer du",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " å lage et regneark sammen med Claude, og å sjekke at tallene stemmer.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjelder:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Betalte abonnement (Pro, Max, Ultra, Team, Enterprise). Begge funksjonene er i beta, altså under utprøving. Med gratisversjonen kan du be Claude lage en Excel-fil som du laster ned i stedet.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideen på ett minutt",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "To artifact-typer handler om ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "tall",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ":",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Regneark (Sheets)",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " er et regneark inne i Claude. Du og Claude jobber i de samme cellene. Claude kan lage faner, formler, nedtrekkslister, avkrysningsbokser og diagrammer. Formlene står synlige i cellene, så du kan se hvordan alt er regnet ut. Du kan hente inn en fil fra Excel, Google Sheets eller CSV, og laste ned som Excel (.xlsx) eller CSV.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Dashbord (Dashboards)",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " er en side med diagrammer som henter tall fra apper du har koblet til Claude, for eksempel på jobben. Hvert diagram viser hvor tallene kommer fra, og når de sist ble hentet. Det er mest nyttig i jobbsammenheng, og vi ser på koblinger i en senere leksjon.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideer til regneark:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Husholdningsbudsjett med inntekter, faste utgifter og hva som er igjen.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Dugnadsliste for borettslaget med navn, oppgave og avkrysning.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Treningslogg med diagram over hvor langt du har gått hver uke.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Oversikt over hvem som skylder hva etter en felles ferie.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Tommelfingerregel:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " La Claude bygge regnearket, men sjekk alltid én sum selv.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Slik gjør du det",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Bestill i en vanlig samtale.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Skriv «Lag et regneark for …», eller gå til ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Artifacts",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " i sidemenyen og velg ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Sheets",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ".",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Be om endringer",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " i samtalen, eller skriv rett i cellene.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Få hjelp i en celle.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Skriv ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 16,
+         "mode": "normal",
+         "style": "",
+         "text": "=",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " og beskriv med ord hva formelen skal gjøre, og velg ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Write this formula",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ". Viser en celle en feil, marker den og velg ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Fix with Claude",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ".",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Angre.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Når Claude er ferdig, vises et kort med det som er endret. Der kan du trykke ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Undo",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ". Under ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Version history",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " finner du eldre versjoner.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Last ned.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Velg Excel (.xlsx) eller CSV. PDF kommer senere.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 5
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "number",
+     "start": 1,
+     "tag": "ol"
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/lag-regneark.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Slik finner du det: trykk Artifacts i sidemenyen, velg Sheets, beskriv regnearket og trykk Create. Et husholdningsbudsjett med inntekt, husleie, mat og strøm dukker opp. Grensesnittet er forenklet.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kopier og prøv",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Åpne Claude, lim inn teksten under, og trykk send:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/kopier-og-prov-41.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Bestillingen på budsjettet sendes. Et regneark åpner seg til høyre med inntekter og utgifter for en måned. Så ber brukeren om en rad som viser hva som er igjen, og raden kommer til nederst med summen markert.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Lag et regneark for husholdningsbudsjettet vårt. Inntekt: 52 000 kr i måneden. Utgifter: husleie 14 500, strøm 1 800, mat 9 000, transport 2 400, forsikring 1 100, barnehage 3 300. Vis hver utgift i prosent av inntekten.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Hva skjer?",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Claude lager et regneark med inntekt, utgifter og en kolonne med prosent. Tallene er regnet ut med formler.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Prøv også:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Skriv «Legg til en rad nederst som viser hvor mye som er igjen hver måned». Klikk så på summen og se formelen. Prøv å endre strømutgiften selv, og se at resten regnes om.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vanlig feil",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Å stole på summene uten å sjekke.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/images/2026/11/vanlig-feil-33.svg",
+     "width": 1200,
+     "height": 470,
+     "title": "",
+     "alt": "Til venstre et regneark der summen er markert med rødt, fordi en rad ikke er tatt med, merket med rødt kryss. Til høyre det samme regnearket med alle radene, og formelen «= SUM(B2:B7)» vises over med en pil til summen, merket med grønn hake.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Regnearket ser ryddig ut, og da er det lett å tro at alt stemmer. Men en formel kan mangle en rad, eller et tall kan være skrevet inn feil.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjør heller dette:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Klikk på summen og les formelen. Regn ut én sum selv, på kalkulatoren eller i hodet. Du kan også spørre: «Gå gjennom formlene og si fra om noe ser rart ut.»",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekkliste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg vet at regneark og dashbord krever betalt abonnement og er i beta.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har laget et regneark med Claude, eller en Excel-fil med gratisversjonen.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har klikket på en sum og lest formelen.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg vet hvordan jeg angrer en endring Claude har gjort.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "type": "horizontalrule",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Neste leksjon:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Små verktøy du lager selv",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/claude/04-sma-verktoy/"
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kilder",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sist sjekket 28. november 2026.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/18324300-get-started-with-claude-sheets",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

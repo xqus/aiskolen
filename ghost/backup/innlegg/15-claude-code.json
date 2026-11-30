@@ -1,0 +1,1232 @@
+{
+ "id": "6b0bfe8b6094bd00010e6652",
+ "uuid": "7b0c54d8-e695-4b88-9a03-a1b346d35e76",
+ "title": "Claude Code: når Claude lager programmer for deg",
+ "slug": "15-claude-code",
+ "status": "published",
+ "visibility": "public",
+ "featured": false,
+ "created_at": "2026-11-29T10:29:31.000Z",
+ "updated_at": "2026-11-29T11:45:47.000Z",
+ "published_at": "2026-01-03T08:15:00.000Z",
+ "custom_excerpt": "Du lærer hva Claude Code er, og hvordan du lar Claude lage en liten nettside i en mappe på maskinen din.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hero-55.svg",
+ "feature_image_alt": "En gul mappe som heter «hytta» og et vindu med en enkel nettside med overskriften «Hytta på Fjellstølen» og en tegning av en hytte. Boble står ved siden av.",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Du lærer hva Claude Code er, og hvordan du lar Claude lage en liten nettside i en mappe på maskinen din.",
+ "og_image": "https://kilappen.no/content/images/2026/11/15-claude-code-1.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/15-claude-code-1.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/claude/15-claude-code/",
+ "tags": [
+  "claude",
+  "hash-leksjon",
+  "claude-niva-4"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<p><strong>Gjelder:</strong> Pro, Max, Ultra, Team, Enterprise · Nett og PC- og Mac-app</p><blockquote><strong>I denne leksjonen lærer du</strong> hva Claude Code er, og hvordan du lar Claude lage en liten nettside i en mappe på maskinen din.</blockquote><blockquote><strong>Gjelder:</strong> Betalte abonnement (Pro, Max, Ultra, Team, Enterprise). Brukes i PC-appen (fanen <strong>Code</strong>), i nettleseren på claude.ai/code, eller i terminalen.</blockquote><h2 id=\"ideen-p%C3%A5-ett-minutt\">Ideen på ett minutt</h2><p><strong>Claude Code</strong> er laget for programmerere, men du trenger ikke kunne programmere for å prøve det. Forskjellen fra en vanlig samtale er at Claude jobber <strong>direkte i en mappe</strong>: lager filer, endrer dem og kjører programmer. Før hver endring viser Claude hva som skal endres, og spør om lov.</p><p>Hva kan en nybegynner bruke det til?</p><ul><li>En enkel nettside for hytta, laget, korpset eller bryllupet.</li><li>Et lite program som gir nytt navn til hundre feriebilder etter dato.</li><li>Å forstå et program noen andre har laget: «Forklar hva denne mappa gjør, i fem punkter.»</li></ul><p>Det finnes tre måter å bruke det på:</p><ul><li><strong>PC-appen, fanen Code:</strong> enklest. Du velger en mappe, og Claude jobber der.</li><li><strong>claude.ai/code i nettleseren:</strong> jobber i skyen med prosjekter på GitHub. Maskinen din trenger ikke stå på.</li><li><strong>Terminalen:</strong> for den som er vant til kommandolinjen.</li></ul><p>Claude Code deler bruksgrensen med vanlige samtaler.</p><p><strong>Tommelfingerregel:</strong> Start i en tom mappe, og godkjenn én endring om gangen.</p><h2 id=\"slik-gj%C3%B8r-du-det\">Slik gjør du det</h2><ol><li><strong>Lag en tom mappe</strong>, for eksempel «hytta», et sted du finner den igjen.</li><li><strong>Åpne PC-appen</strong> og velg fanen <strong>Code</strong>. Start en ny økt og velg mappa.</li><li><strong>Beskriv hva du vil ha</strong>, med vanlige ord.</li><li><strong>Godkjenn endringene.</strong> Claude viser hva som skal skrives. Velg <strong>Yes</strong> for å godta én endring, <strong>No</strong> for å si nei og forklare hvorfor. <strong>Yes, and don't ask again for edits</strong> godtar alle filendringer resten av økten. Bruk den bare i en mappe der ingenting kan gå tapt.</li><li><strong>Åpne resultatet.</strong> Be Claude fortelle hvordan du ser nettsiden, for eksempel ved å åpne en fil i nettleseren.</li></ol><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/start-okt.gif\" class=\"kg-image\" alt=\"Animasjon: Slik starter du: velg Code i PC-appen, trykk New session og velg mappa «hytta». Beskriv nettsiden og send. Claude viser endringen, og du trykker Yes for å godta den. Grensesnittet er forenklet.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><h2 id=\"kopier-og-pr%C3%B8v\">Kopier og prøv</h2><p>Lag en tom mappe som heter «hytta», og velg den i fanen Code. Lim inn teksten under, og trykk send:</p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/kopier-og-prov-53.gif\" class=\"kg-image\" alt=\"Animasjon: Bestillingen på hyttesiden sendes. Claude viser en endring for filen index.html og spør om lov med valgene Yes og No. Så vises endringen som godkjent, og en enkel nettside med overskriften «Hytta på Fjellstølen» og en liste over hytteregler vises.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><pre><code class=\"language-text\">Lag en enkel nettside i denne mappa for familiehytta vår, «Hytta på Fjellstølen». Den skal ha en velkomsttekst, veibeskrivelse, en liste med hytteregler, og hva man må huske før man drar. Bruk én HTML-fil med alt i, store bokstaver og rolige farger. Forklar meg til slutt hvordan jeg åpner den.\n</code></pre><p><strong>Hva skjer?</strong> Claude lager filen <code>index.html</code> og spør om lov før den lagres. Åpne filen i nettleseren, og be så om endringer: «Legg til et bilde øverst» eller «Gjør reglene til en sjekkliste».</p><p><strong>Prøv også:</strong> «Lag et lite program som gir bildene i mappa Bilder nye navn etter datoen de ble tatt. Vis meg først hva du har tenkt å gjøre, og prøv på kopier.»</p><h2 id=\"vanlig-feil\">Vanlig feil</h2><p><strong>Å godta alt uten å lese, i en mappe med viktige filer.</strong></p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/images/2026/11/vanlig-feil-45.svg\" class=\"kg-image\" alt=\"Til venstre mappene «Skatt 2025» og «Bryllupsbilder», og en knapp «Yes, and don't ask again» som trykkes, merket med rødt kryss. Til høyre en tom mappe «hytta» og en endring som vises før den godkjennes med Yes, merket med grønn hake.\" loading=\"lazy\" width=\"1200\" height=\"470\"></figure><p>Claude Code kan endre og slette filer. Godtar du alt i en mappe med skattepapirer eller bilder, kan noe bli endret eller borte før du merker det.</p><p><strong>Gjør heller dette:</strong> Bruk en egen, tom mappe. Les hva Claude vil gjøre før du trykker <strong>Yes</strong>. Skal Claude jobbe med viktige filer, la Claude jobbe på kopier.</p><h2 id=\"sjekkliste\">Sjekkliste</h2><ul><li>Jeg vet hva Claude Code er, og hvor det kan brukes.</li><li>Jeg vet at Claude Code krever betalt abonnement.</li><li>Jeg har latt Claude lage en liten nettside i en tom mappe.</li><li>Jeg leser endringene før jeg trykker Yes.</li></ul><h2 id=\"kilder\">Kilder</h2><p>Sist sjekket 29. november 2026.</p><ul><li><a href=\"https://support.claude.com/en/articles/14552382-your-first-day-in-claude-code\">support.claude.com/en/articles/14552382-your-first-day-in-claude-code</a></li><li><a href=\"https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan\">support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan</a></li><li><a href=\"https://support.claude.com/en/articles/12618689-use-claude-code-in-the-cloud\">support.claude.com/en/articles/12618689-use-claude-code-in-the-cloud</a></li></ul>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjelder:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Pro, Max, Ultra, Team, Enterprise · Nett og PC- og Mac-app",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "I denne leksjonen lærer du",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " hva Claude Code er, og hvordan du lar Claude lage en liten nettside i en mappe på maskinen din.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjelder:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Betalte abonnement (Pro, Max, Ultra, Team, Enterprise). Brukes i PC-appen (fanen ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Code",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "), i nettleseren på claude.ai/code, eller i terminalen.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideen på ett minutt",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Claude Code",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " er laget for programmerere, men du trenger ikke kunne programmere for å prøve det. Forskjellen fra en vanlig samtale er at Claude jobber ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "direkte i en mappe",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ": lager filer, endrer dem og kjører programmer. Før hver endring viser Claude hva som skal endres, og spør om lov.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Hva kan en nybegynner bruke det til?",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "En enkel nettside for hytta, laget, korpset eller bryllupet.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Et lite program som gir nytt navn til hundre feriebilder etter dato.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Å forstå et program noen andre har laget: «Forklar hva denne mappa gjør, i fem punkter.»",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Det finnes tre måter å bruke det på:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "PC-appen, fanen Code:",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " enklest. Du velger en mappe, og Claude jobber der.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "claude.ai/code i nettleseren:",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " jobber i skyen med prosjekter på GitHub. Maskinen din trenger ikke stå på.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Terminalen:",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " for den som er vant til kommandolinjen.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Claude Code deler bruksgrensen med vanlige samtaler.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Tommelfingerregel:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Start i en tom mappe, og godkjenn én endring om gangen.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Slik gjør du det",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Lag en tom mappe",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ", for eksempel «hytta», et sted du finner den igjen.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Åpne PC-appen",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " og velg fanen ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Code",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ". Start en ny økt og velg mappa.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Beskriv hva du vil ha",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ", med vanlige ord.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Godkjenn endringene.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Claude viser hva som skal skrives. Velg ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Yes",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " for å godta én endring, ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "No",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " for å si nei og forklare hvorfor. ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Yes, and don't ask again for edits",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " godtar alle filendringer resten av økten. Bruk den bare i en mappe der ingenting kan gå tapt.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Åpne resultatet.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Be Claude fortelle hvordan du ser nettsiden, for eksempel ved å åpne en fil i nettleseren.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 5
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "number",
+     "start": 1,
+     "tag": "ol"
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/start-okt.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Slik starter du: velg Code i PC-appen, trykk New session og velg mappa «hytta». Beskriv nettsiden og send. Claude viser endringen, og du trykker Yes for å godta den. Grensesnittet er forenklet.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kopier og prøv",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Lag en tom mappe som heter «hytta», og velg den i fanen Code. Lim inn teksten under, og trykk send:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/kopier-og-prov-53.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Bestillingen på hyttesiden sendes. Claude viser en endring for filen index.html og spør om lov med valgene Yes og No. Så vises endringen som godkjent, og en enkel nettside med overskriften «Hytta på Fjellstølen» og en liste over hytteregler vises.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Lag en enkel nettside i denne mappa for familiehytta vår, «Hytta på Fjellstølen». Den skal ha en velkomsttekst, veibeskrivelse, en liste med hytteregler, og hva man må huske før man drar. Bruk én HTML-fil med alt i, store bokstaver og rolige farger. Forklar meg til slutt hvordan jeg åpner den.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Hva skjer?",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Claude lager filen ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 16,
+       "mode": "normal",
+       "style": "",
+       "text": "index.html",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " og spør om lov før den lagres. Åpne filen i nettleseren, og be så om endringer: «Legg til et bilde øverst» eller «Gjør reglene til en sjekkliste».",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Prøv også:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " «Lag et lite program som gir bildene i mappa Bilder nye navn etter datoen de ble tatt. Vis meg først hva du har tenkt å gjøre, og prøv på kopier.»",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vanlig feil",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Å godta alt uten å lese, i en mappe med viktige filer.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/images/2026/11/vanlig-feil-45.svg",
+     "width": 1200,
+     "height": 470,
+     "title": "",
+     "alt": "Til venstre mappene «Skatt 2025» og «Bryllupsbilder», og en knapp «Yes, and don't ask again» som trykkes, merket med rødt kryss. Til høyre en tom mappe «hytta» og en endring som vises før den godkjennes med Yes, merket med grønn hake.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Claude Code kan endre og slette filer. Godtar du alt i en mappe med skattepapirer eller bilder, kan noe bli endret eller borte før du merker det.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjør heller dette:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Bruk en egen, tom mappe. Les hva Claude vil gjøre før du trykker ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Yes",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ". Skal Claude jobbe med viktige filer, la Claude jobbe på kopier.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekkliste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg vet hva Claude Code er, og hvor det kan brukes.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg vet at Claude Code krever betalt abonnement.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har latt Claude lage en liten nettside i en tom mappe.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg leser endringene før jeg trykker Yes.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kilder",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sist sjekket 29. november 2026.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/14552382-your-first-day-in-claude-code",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/14552382-your-first-day-in-claude-code"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/12618689-use-claude-code-in-the-cloud",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/12618689-use-claude-code-in-the-cloud"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

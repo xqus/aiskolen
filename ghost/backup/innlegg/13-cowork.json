@@ -1,0 +1,1163 @@
+{
+ "id": "6b0bfe566094bd00010e6640",
+ "uuid": "47e2cb6f-e4c2-4df7-92d6-b8a05d69ccaf",
+ "title": "Cowork: gi Claude en hel oppgave",
+ "slug": "13-cowork",
+ "status": "published",
+ "visibility": "public",
+ "featured": false,
+ "created_at": "2026-11-29T10:28:38.000Z",
+ "updated_at": "2026-11-29T11:45:37.000Z",
+ "published_at": "2026-01-03T08:13:00.000Z",
+ "custom_excerpt": "Du lærer å gi Claude en større oppgave med flere steg, og å holde kontroll mens Claude jobber.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hero-53.svg",
+ "feature_image_alt": "Et skrivebord med en plan der tre av fire punkter er krysset av, en ferdig rapport og en mappe med sorterte bilder. Boble står ved siden av.",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Du lærer å gi Claude en større oppgave med flere steg, og å holde kontroll mens Claude jobber.",
+ "og_image": "https://kilappen.no/content/images/2026/11/13-cowork-1.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/13-cowork-1.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/claude/13-cowork/",
+ "tags": [
+  "claude",
+  "hash-leksjon",
+  "claude-niva-4"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<p><strong>Gjelder:</strong> Pro, Max, Ultra, Team, Enterprise</p><blockquote><strong>I denne leksjonen lærer du</strong> å gi Claude en større oppgave med flere steg, og å holde kontroll mens Claude jobber.</blockquote><blockquote><strong>Gjelder:</strong> Betalte abonnement (Pro, Max, Ultra, Team, Enterprise). Du kan starte fra nett, mobil og PC-appen, men bare PC-appen kan jobbe med filer på maskinen din.</blockquote><h2 id=\"ideen-p%C3%A5-ett-minutt\">Ideen på ett minutt</h2><p>I en vanlig samtale svarer Claude på én melding om gangen. I <strong>Cowork</strong> beskriver du <strong>resultatet</strong> du vil ha, og Claude legger en plan og jobber seg gjennom stegene selv. Du kan gå fra og komme tilbake til ferdig arbeid.</p><p>Eksempler:</p><ul><li>«Gå gjennom kvitteringene i denne mappa og lag et regneark over utgiftene per måned.»</li><li>«Les de fem tilbudene på taket og lag en sammenligning med anbefaling.»</li><li>«Sorter feriebildene i mapper etter sted og dato.»</li></ul><p>Cowork kjører i skyen og lagres på kontoen din. I PC-appen (Mac, Windows og Linux i beta) kan Claude også lese og skrive i mapper du kobler til.</p><p>Store oppgaver bruker mye mer av grensen din enn et vanlig spørsmål. Du ser forbruket under <em>Settings → Usage</em>.</p><p><strong>Tommelfingerregel:</strong> Gi Claude en egen arbeidsmappe, ikke hele datamaskinen.</p><h2 id=\"slik-gj%C3%B8r-du-det\">Slik gjør du det</h2><p>Menyene kan stå på engelsk.</p><ol><li><strong>Velg Cowork.</strong> Trykk <strong>Cowork</strong> nede til venstre i meldingsfeltet. I den nyeste versjonen finnes ikke valget, og da beskriver du bare oppgaven i en vanlig samtale.</li><li><strong>Beskriv resultatet.</strong> Hva skal være ferdig, hvor ligger filene, og hvordan vil du ha det levert?</li><li><strong>Les planen</strong> før du lar Claude starte.</li><li><strong>Velg hvor mye Claude skal spørre.</strong> Med <strong>Manually approve</strong> spør Claude før hver handling. Med <strong>Automatically approve</strong> jobber Claude videre selv, men en automatisk sjekk stopper risikable steg. Bruk aldri <strong>Skip all approvals</strong> før du kjenner verktøyet godt.</li><li><strong>Følg med.</strong> Stopp oppgaven hvis Claude åpner filer eller nettsider du ikke ventet.</li></ol><p>Claude spør alltid om lov før filer slettes i en tilkoblet mappe. Ta likevel sikkerhetskopi av det som er viktig.</p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/start-cowork.gif\" class=\"kg-image\" alt=\"Animasjon: Slik starter du Cowork: velg Cowork nede i meldingsfeltet, beskriv resultatet du vil ha, og velg Manually approve, så Claude spør før hver handling. Grensesnittet er forenklet.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><h2 id=\"kopier-og-pr%C3%B8v\">Kopier og prøv</h2><p>Lag en mappe med noen kvitteringer eller PDF-er, og koble den til i PC-appen. Velg Cowork, lim inn teksten under, og trykk send:</p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/kopier-og-prov-51.gif\" class=\"kg-image\" alt=\"Animasjon: Oppgaven om kvitteringene sendes. Claude viser en plan med fire steg som blir krysset av, sier at ingen filer er flyttet, og leverer et regneark med kvitteringene og sum per måned.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><pre><code class=\"language-text\">I den tilkoblede mappa ligger kvitteringer fra i år. Lag et regneark med dato, butikk, beløp og kategori for hver kvittering, og en oversikt med sum per måned og kategori. Ikke flytt eller slett noen filer. Vis meg planen før du begynner.\n</code></pre><p><strong>Hva skjer?</strong> Claude viser en plan, leser kvitteringene én etter én, og lager regnearket i mappa. Sjekk et par av beløpene mot kvitteringene.</p><p><strong>Prøv også:</strong> Uten filer: «Planlegg en langhelg i Göteborg for to voksne i mai. Lag et dokument med dagsprogram, togtider å sjekke, og budsjett.»</p><h2 id=\"vanlig-feil\">Vanlig feil</h2><p><strong>Å gi Claude tilgang til for mye.</strong></p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/images/2026/11/vanlig-feil-43.svg\" class=\"kg-image\" alt=\"Til venstre hele harddisken med mapper som Økonomi, Helse, Bilder og Jobb, alle koblet til Claude, merket med rødt kryss. Til høyre én mappe som heter «Til Claude», med bare de to filene oppgaven trenger, merket med grønn hake.\" loading=\"lazy\" width=\"1200\" height=\"470\"></figure><p>Det er enklest å koble til hele dokumentmappa. Men da kan Claude lese alt der, og en fil med skjulte instrukser (for eksempel en nedlastet PDF) kan lure Claude til å gjøre noe du ikke ba om.</p><p><strong>Gjør heller dette:</strong> Lag en egen mappe for oppgaven, og kopier inn bare det som trengs. Bruk <strong>Manually approve</strong> når det gjelder viktige filer, kontoer eller noe som er vanskelig å angre.</p><h2 id=\"sjekkliste\">Sjekkliste</h2><ul><li>Jeg vet forskjellen på en vanlig samtale og Cowork.</li><li>Jeg vet at Cowork krever betalt abonnement.</li><li>Jeg har gitt Claude en oppgave med flere steg og lest planen først.</li><li>Jeg bruker en egen arbeidsmappe og velger hvor mye Claude skal spørre.</li></ul><h2 id=\"kilder\">Kilder</h2><p>Sist sjekket 29. november 2026.</p><ul><li><a href=\"https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork\">support.claude.com/en/articles/13345190-get-started-with-claude-cowork</a></li><li><a href=\"https://support.claude.com/en/articles/13364135-use-claude-cowork-safely\">support.claude.com/en/articles/13364135-use-claude-cowork-safely</a></li><li><a href=\"https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile\">support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile</a></li></ul>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjelder:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Pro, Max, Ultra, Team, Enterprise",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "I denne leksjonen lærer du",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " å gi Claude en større oppgave med flere steg, og å holde kontroll mens Claude jobber.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjelder:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Betalte abonnement (Pro, Max, Ultra, Team, Enterprise). Du kan starte fra nett, mobil og PC-appen, men bare PC-appen kan jobbe med filer på maskinen din.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideen på ett minutt",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "I en vanlig samtale svarer Claude på én melding om gangen. I ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Cowork",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " beskriver du ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "resultatet",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " du vil ha, og Claude legger en plan og jobber seg gjennom stegene selv. Du kan gå fra og komme tilbake til ferdig arbeid.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Eksempler:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "«Gå gjennom kvitteringene i denne mappa og lag et regneark over utgiftene per måned.»",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "«Les de fem tilbudene på taket og lag en sammenligning med anbefaling.»",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "«Sorter feriebildene i mapper etter sted og dato.»",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Cowork kjører i skyen og lagres på kontoen din. I PC-appen (Mac, Windows og Linux i beta) kan Claude også lese og skrive i mapper du kobler til.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Store oppgaver bruker mye mer av grensen din enn et vanlig spørsmål. Du ser forbruket under ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 2,
+       "mode": "normal",
+       "style": "",
+       "text": "Settings → Usage",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ".",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Tommelfingerregel:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Gi Claude en egen arbeidsmappe, ikke hele datamaskinen.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Slik gjør du det",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Menyene kan stå på engelsk.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Velg Cowork.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Trykk ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Cowork",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " nede til venstre i meldingsfeltet. I den nyeste versjonen finnes ikke valget, og da beskriver du bare oppgaven i en vanlig samtale.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Beskriv resultatet.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Hva skal være ferdig, hvor ligger filene, og hvordan vil du ha det levert?",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Les planen",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " før du lar Claude starte.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Velg hvor mye Claude skal spørre.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Med ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Manually approve",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " spør Claude før hver handling. Med ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Automatically approve",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " jobber Claude videre selv, men en automatisk sjekk stopper risikable steg. Bruk aldri ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Skip all approvals",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " før du kjenner verktøyet godt.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Følg med.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Stopp oppgaven hvis Claude åpner filer eller nettsider du ikke ventet.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 5
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "number",
+     "start": 1,
+     "tag": "ol"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Claude spør alltid om lov før filer slettes i en tilkoblet mappe. Ta likevel sikkerhetskopi av det som er viktig.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/start-cowork.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Slik starter du Cowork: velg Cowork nede i meldingsfeltet, beskriv resultatet du vil ha, og velg Manually approve, så Claude spør før hver handling. Grensesnittet er forenklet.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kopier og prøv",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Lag en mappe med noen kvitteringer eller PDF-er, og koble den til i PC-appen. Velg Cowork, lim inn teksten under, og trykk send:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/kopier-og-prov-51.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Oppgaven om kvitteringene sendes. Claude viser en plan med fire steg som blir krysset av, sier at ingen filer er flyttet, og leverer et regneark med kvitteringene og sum per måned.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "I den tilkoblede mappa ligger kvitteringer fra i år. Lag et regneark med dato, butikk, beløp og kategori for hver kvittering, og en oversikt med sum per måned og kategori. Ikke flytt eller slett noen filer. Vis meg planen før du begynner.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Hva skjer?",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Claude viser en plan, leser kvitteringene én etter én, og lager regnearket i mappa. Sjekk et par av beløpene mot kvitteringene.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Prøv også:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Uten filer: «Planlegg en langhelg i Göteborg for to voksne i mai. Lag et dokument med dagsprogram, togtider å sjekke, og budsjett.»",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vanlig feil",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Å gi Claude tilgang til for mye.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/images/2026/11/vanlig-feil-43.svg",
+     "width": 1200,
+     "height": 470,
+     "title": "",
+     "alt": "Til venstre hele harddisken med mapper som Økonomi, Helse, Bilder og Jobb, alle koblet til Claude, merket med rødt kryss. Til høyre én mappe som heter «Til Claude», med bare de to filene oppgaven trenger, merket med grønn hake.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Det er enklest å koble til hele dokumentmappa. Men da kan Claude lese alt der, og en fil med skjulte instrukser (for eksempel en nedlastet PDF) kan lure Claude til å gjøre noe du ikke ba om.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjør heller dette:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Lag en egen mappe for oppgaven, og kopier inn bare det som trengs. Bruk ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Manually approve",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " når det gjelder viktige filer, kontoer eller noe som er vanskelig å angre.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekkliste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg vet forskjellen på en vanlig samtale og Cowork.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg vet at Cowork krever betalt abonnement.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har gitt Claude en oppgave med flere steg og lest planen først.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg bruker en egen arbeidsmappe og velger hvor mye Claude skal spørre.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kilder",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sist sjekket 29. november 2026.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/13345190-get-started-with-claude-cowork",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/13364135-use-claude-cowork-safely",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/13364135-use-claude-cowork-safely"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

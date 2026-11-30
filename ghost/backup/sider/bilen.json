@@ -1,0 +1,161 @@
+{
+ "id": "6b0bf8e86094bd00010e6509",
+ "uuid": "30923838-c4ed-4fa0-baa1-24ad2c0d5398",
+ "title": "Bilen: fra bruktbilkjøp til service",
+ "slug": "bilen",
+ "status": "published",
+ "visibility": "public",
+ "featured": false,
+ "created_at": "2026-11-29T10:05:28.000Z",
+ "updated_at": "2026-11-29T15:37:19.000Z",
+ "published_at": "2026-01-01T08:07:00.000Z",
+ "custom_excerpt": "Finn ut hvilken bil du trenger, still de riktige spørsmålene til selgeren og hold oversikt over service og utgifter.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/bilen-2.svg",
+ "feature_image_alt": null,
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "En gratis, praktisk workshop på norsk: bruk Claude når du skal kjøpe bruktbil og eie bil. Sammenlign biler, sjekk annonser, lag sjekkliste for prøvekjøring og før servicelogg.",
+ "og_image": "https://kilappen.no/content/images/2026/11/bilen-2.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/bilen-2.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/bilen/",
+ "tags": [
+  "hash-workshop"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<p>Ny med KI? Ta gjerne <a href=\"https://kilappen.no/grunnkurs/\">Grunnkurs i KI</a> først.</p>\n<!--kg-card-begin: html-->\n<dl class=\"ws-fakta\"><div><dt>For deg som</dt><dd>skal kjøpe bil, eller vil ha bedre oversikt over bilen du har</dd></div><div><dt>Du ender med</dt><dd>En sjekkliste for bruktbilkjøp, en kostnadsoversikt og et bilprosjekt med servicelogg</dd></div><div><dt>Du bruker</dt><dd>Nettsøk, Bilder, Prosjekter</dd></div><div><dt>Abonnement</dt><dd>Alle abonnement.</dd></div><div><dt>Tid</dt><dd>ca. 30 minutter</dd></div></dl>\n<!--kg-card-end: html-->\n<h2 id=\"planen\">Planen</h2>\n<!--kg-card-begin: html-->\n<ol class=\"steg-kommer\" start=\"1\"><li><span class=\"steg-nr\">Steg 1</span><span class=\"steg-tittel\">Hvilken bil trenger jeg egentlig?</span></li><li><span class=\"steg-nr\">Steg 2</span><span class=\"steg-tittel\">Sjekk annonsen og lag spørsmål til selgeren</span></li><li><span class=\"steg-nr\">Steg 3</span><span class=\"steg-tittel\">Sjekkliste for visning og prøvekjøring</span></li><li><span class=\"steg-nr\">Steg 4</span><span class=\"steg-tittel\">Hva koster bilen i året?</span></li><li><span class=\"steg-nr\">Steg 5</span><span class=\"steg-tittel\">Bilprosjekt med servicelogg</span></li><li><span class=\"steg-nr\">Steg 6</span><span class=\"steg-tittel\">Varsellampe på dashbordet: hva betyr den?</span></li></ol>\n<!--kg-card-end: html-->\n<p>Denne workshopen er under arbeid. Stegene over er planen.</p>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ny med KI? Ta gjerne ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Grunnkurs i KI",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/grunnkurs/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " først.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "html",
+     "version": 1,
+     "html": "<dl class=\"ws-fakta\"><div><dt>For deg som</dt><dd>skal kjøpe bil, eller vil ha bedre oversikt over bilen du har</dd></div><div><dt>Du ender med</dt><dd>En sjekkliste for bruktbilkjøp, en kostnadsoversikt og et bilprosjekt med servicelogg</dd></div><div><dt>Du bruker</dt><dd>Nettsøk, Bilder, Prosjekter</dd></div><div><dt>Abonnement</dt><dd>Alle abonnement.</dd></div><div><dt>Tid</dt><dd>ca. 30 minutter</dd></div></dl>",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Planen",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "type": "html",
+     "version": 1,
+     "html": "<ol class=\"steg-kommer\" start=\"1\"><li><span class=\"steg-nr\">Steg 1</span><span class=\"steg-tittel\">Hvilken bil trenger jeg egentlig?</span></li><li><span class=\"steg-nr\">Steg 2</span><span class=\"steg-tittel\">Sjekk annonsen og lag spørsmål til selgeren</span></li><li><span class=\"steg-nr\">Steg 3</span><span class=\"steg-tittel\">Sjekkliste for visning og prøvekjøring</span></li><li><span class=\"steg-nr\">Steg 4</span><span class=\"steg-tittel\">Hva koster bilen i året?</span></li><li><span class=\"steg-nr\">Steg 5</span><span class=\"steg-tittel\">Bilprosjekt med servicelogg</span></li><li><span class=\"steg-nr\">Steg 6</span><span class=\"steg-tittel\">Varsellampe på dashbordet: hva betyr den?</span></li></ol>",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Denne workshopen er under arbeid. Stegene over er planen.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

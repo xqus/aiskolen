@@ -1,0 +1,161 @@
+{
+ "id": "6b0bf8e86094bd00010e650f",
+ "uuid": "a4e753d3-bbe2-45ae-8724-570470cde5cb",
+ "title": "Sykkelen: vedlikehold og turplanlegging",
+ "slug": "sykkelen",
+ "status": "published",
+ "visibility": "public",
+ "featured": false,
+ "created_at": "2026-11-29T10:05:28.000Z",
+ "updated_at": "2026-11-29T15:37:22.000Z",
+ "published_at": "2026-01-01T08:08:00.000Z",
+ "custom_excerpt": "Gjør vårsjekken selv, finn ut hvorfor girene hopper, og planlegg en sykkeltur med pakkeliste.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/sykkelen-2.svg",
+ "feature_image_alt": null,
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "En gratis, praktisk workshop på norsk: bruk Claude til sykkelen. Finn ut hva slags sykkel du har, gjør vårsjekken, feilsøk vanlige problemer og planlegg en tur.",
+ "og_image": "https://kilappen.no/content/images/2026/11/sykkelen-2.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/sykkelen-2.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/sykkelen/",
+ "tags": [
+  "hash-workshop"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<p>Ny med KI? Ta gjerne <a href=\"https://kilappen.no/grunnkurs/\">Grunnkurs i KI</a> først.</p>\n<!--kg-card-begin: html-->\n<dl class=\"ws-fakta\"><div><dt>For deg som</dt><dd>sykler til jobben, på tur eller med barna, og vil fikse mer selv</dd></div><div><dt>Du ender med</dt><dd>En vårsjekk du kan gjenta hvert år, en vedlikeholdsplan og en ferdig turplan med pakkeliste</dd></div><div><dt>Du bruker</dt><dd>Bilder, Nettsøk, Små verktøy</dd></div><div><dt>Abonnement</dt><dd>Alle abonnement.</dd></div><div><dt>Tid</dt><dd>ca. 25 minutter</dd></div></dl>\n<!--kg-card-end: html-->\n<h2 id=\"planen\">Planen</h2>\n<!--kg-card-begin: html-->\n<ol class=\"steg-kommer\" start=\"1\"><li><span class=\"steg-nr\">Steg 1</span><span class=\"steg-tittel\">Ta bilde av sykkelen og finn ut hva du har</span></li><li><span class=\"steg-nr\">Steg 2</span><span class=\"steg-tittel\">Vårsjekken steg for steg</span></li><li><span class=\"steg-nr\">Steg 3</span><span class=\"steg-tittel\">Feilsøk lyder, gir og bremser</span></li><li><span class=\"steg-nr\">Steg 4</span><span class=\"steg-tittel\">Vedlikeholdsplan for sesongen</span></li><li><span class=\"steg-nr\">Steg 5</span><span class=\"steg-tittel\">Planlegg en sykkeltur med pakkeliste</span></li></ol>\n<!--kg-card-end: html-->\n<p>Denne workshopen er under arbeid. Stegene over er planen.</p>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ny med KI? Ta gjerne ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Grunnkurs i KI",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/grunnkurs/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " først.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "html",
+     "version": 1,
+     "html": "<dl class=\"ws-fakta\"><div><dt>For deg som</dt><dd>sykler til jobben, på tur eller med barna, og vil fikse mer selv</dd></div><div><dt>Du ender med</dt><dd>En vårsjekk du kan gjenta hvert år, en vedlikeholdsplan og en ferdig turplan med pakkeliste</dd></div><div><dt>Du bruker</dt><dd>Bilder, Nettsøk, Små verktøy</dd></div><div><dt>Abonnement</dt><dd>Alle abonnement.</dd></div><div><dt>Tid</dt><dd>ca. 25 minutter</dd></div></dl>",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Planen",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "type": "html",
+     "version": 1,
+     "html": "<ol class=\"steg-kommer\" start=\"1\"><li><span class=\"steg-nr\">Steg 1</span><span class=\"steg-tittel\">Ta bilde av sykkelen og finn ut hva du har</span></li><li><span class=\"steg-nr\">Steg 2</span><span class=\"steg-tittel\">Vårsjekken steg for steg</span></li><li><span class=\"steg-nr\">Steg 3</span><span class=\"steg-tittel\">Feilsøk lyder, gir og bremser</span></li><li><span class=\"steg-nr\">Steg 4</span><span class=\"steg-tittel\">Vedlikeholdsplan for sesongen</span></li><li><span class=\"steg-nr\">Steg 5</span><span class=\"steg-tittel\">Planlegg en sykkeltur med pakkeliste</span></li></ol>",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Denne workshopen er under arbeid. Stegene over er planen.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

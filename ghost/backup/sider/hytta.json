@@ -1,0 +1,161 @@
+{
+ "id": "6b0bf8e86094bd00010e6515",
+ "uuid": "1261c66c-7ff0-484c-b519-e0d72fe5de23",
+ "title": "Hytta: felles oversikt for hele familien",
+ "slug": "hytta",
+ "status": "published",
+ "visibility": "public",
+ "featured": false,
+ "created_at": "2026-11-29T10:05:28.000Z",
+ "updated_at": "2026-11-29T15:37:24.000Z",
+ "published_at": "2026-01-01T08:09:00.000Z",
+ "custom_excerpt": "Samle alt om hytta på ett sted: åpne- og stengelister, fordeling av hytteuker, dugnad og en hytteside dere kan dele.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hytta-2.svg",
+ "feature_image_alt": null,
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "En gratis, praktisk workshop på norsk: bruk Claude til å organisere hytta. Lag sjekklister for ankomst og avreise, fordel hytteuker rettferdig, planlegg dugnad og del en felles hytteside.",
+ "og_image": "https://kilappen.no/content/images/2026/11/hytta-2.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/hytta-2.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/hytta/",
+ "tags": [
+  "hash-workshop"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<p>Ny med KI? Ta gjerne <a href=\"https://kilappen.no/grunnkurs/\">Grunnkurs i KI</a> først.</p>\n<!--kg-card-begin: html-->\n<dl class=\"ws-fakta\"><div><dt>For deg som</dt><dd>deler hytte med familie eller venner, eller bare vil ha bedre orden på egen hytte</dd></div><div><dt>Du ender med</dt><dd>Et hytteprosjekt, sjekklister for ankomst og avreise, en plan for hytteuker og en hytteside dere kan dele</dd></div><div><dt>Du bruker</dt><dd>Prosjekter, Artifacts, Deling</dd></div><div><dt>Abonnement</dt><dd>Alle abonnement. Deling med lenke kan ha færre valg i gratisversjonen.</dd></div><div><dt>Tid</dt><dd>ca. 30 minutter</dd></div></dl>\n<!--kg-card-end: html-->\n<h2 id=\"planen\">Planen</h2>\n<!--kg-card-begin: html-->\n<ol class=\"steg-kommer\" start=\"1\"><li><span class=\"steg-nr\">Steg 1</span><span class=\"steg-tittel\">Lag hytteprosjektet</span></li><li><span class=\"steg-nr\">Steg 2</span><span class=\"steg-tittel\">Sjekkliste for ankomst og avreise</span></li><li><span class=\"steg-nr\">Steg 3</span><span class=\"steg-tittel\">Fordel hytteukene rettferdig</span></li><li><span class=\"steg-nr\">Steg 4</span><span class=\"steg-tittel\">Planlegg dugnad og vedlikehold</span></li><li><span class=\"steg-nr\">Steg 5</span><span class=\"steg-tittel\">Lag en hytteside dere kan dele</span></li></ol>\n<!--kg-card-end: html-->\n<p>Denne workshopen er under arbeid. Stegene over er planen.</p>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ny med KI? Ta gjerne ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Grunnkurs i KI",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/grunnkurs/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " først.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "html",
+     "version": 1,
+     "html": "<dl class=\"ws-fakta\"><div><dt>For deg som</dt><dd>deler hytte med familie eller venner, eller bare vil ha bedre orden på egen hytte</dd></div><div><dt>Du ender med</dt><dd>Et hytteprosjekt, sjekklister for ankomst og avreise, en plan for hytteuker og en hytteside dere kan dele</dd></div><div><dt>Du bruker</dt><dd>Prosjekter, Artifacts, Deling</dd></div><div><dt>Abonnement</dt><dd>Alle abonnement. Deling med lenke kan ha færre valg i gratisversjonen.</dd></div><div><dt>Tid</dt><dd>ca. 30 minutter</dd></div></dl>",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Planen",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "type": "html",
+     "version": 1,
+     "html": "<ol class=\"steg-kommer\" start=\"1\"><li><span class=\"steg-nr\">Steg 1</span><span class=\"steg-tittel\">Lag hytteprosjektet</span></li><li><span class=\"steg-nr\">Steg 2</span><span class=\"steg-tittel\">Sjekkliste for ankomst og avreise</span></li><li><span class=\"steg-nr\">Steg 3</span><span class=\"steg-tittel\">Fordel hytteukene rettferdig</span></li><li><span class=\"steg-nr\">Steg 4</span><span class=\"steg-tittel\">Planlegg dugnad og vedlikehold</span></li><li><span class=\"steg-nr\">Steg 5</span><span class=\"steg-tittel\">Lag en hytteside dere kan dele</span></li></ol>",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Denne workshopen er under arbeid. Stegene over er planen.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

@@ -1,0 +1,992 @@
+{
+ "id": "6b0c461f6094bd00010e68a0",
+ "uuid": "e4fbbf76-5d38-4115-b6c8-518ad11c0515",
+ "title": "Lagre designsystemet og bruk det igjen",
+ "slug": "06-lagre-og-gjenbruk",
+ "status": "draft",
+ "visibility": "members",
+ "featured": false,
+ "created_at": "2026-11-29T15:34:55.000Z",
+ "updated_at": "2026-11-29T15:40:52.000Z",
+ "published_at": "2026-01-06T08:06:00.000Z",
+ "custom_excerpt": "Du lærer hvor designsystemet ligger, hvordan du bruker det i nye samtaler, og hvordan du lager en fast oppskrift som sparer både tid og penger.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hero-73.svg",
+ "feature_image_alt": "Et designsystem-ark i midten med piler ut til en plakat, en nettside og et innlegg på mobil, som alle har de samme fargene og logoen. Boble holder en nøkkel.",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Du lærer hvor designsystemet ligger, hvordan du bruker det i nye samtaler, og hvordan du lager en fast oppskrift som sparer både tid og penger.",
+ "og_image": "https://kilappen.no/content/images/2026/11/06-lagre-og-gjenbruk.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/06-lagre-og-gjenbruk.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/p/e4fbbf76-5d38-4115-b6c8-518ad11c0515/",
+ "tags": [
+  "designsystem",
+  "hash-steg"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<p><strong>Gjelder:</strong> Pro, Max, Ultra, Team, Enterprise · Nett og PC- og Mac-app</p><blockquote><strong>I dette steget lærer du</strong> hvor designsystemet ligger, hvordan du bruker det i nye samtaler, og hvordan du lager en fast oppskrift som sparer både tid og penger.</blockquote><h2 id=\"ideen-p%C3%A5-ett-minutt\">Ideen på ett minutt</h2><p>Når designsystemet er ferdig, blir det et <strong>artifact</strong> som Claude kan bruke i alle samtaler, også i Claude Code. Du finner det i innstillingene under <strong>Design systems</strong>. Der kan du se, åpne og endre det, og du kan ha flere, for eksempel ett for bedriften og ett for korpset.</p><p>Etterpå holder det å be om det du trenger: «Lag en plakat for julemarkedet i designsystemet vårt.» Da får du riktige farger, fonter og logo med en gang.</p><p>Vil du ha det enda enklere, kan du gjøre arbeidsmåten om til en <strong>skill</strong>. En skill er en fast oppskrift Claude følger. (Les mer i <a href=\"https://kilappen.no/claude/12-skills/\">Skills-leksjonen</a>.)</p><p><strong>Tommelfingerregel:</strong> Gjør det grundig én gang med den beste modellen. Lag så en skill av det, og la en billigere modell bruke skillen etterpå. Det gir nesten like gode resultater, og du bruker mindre av grensen din.</p><h2 id=\"slik-gj%C3%B8r-du-det\">Slik gjør du det</h2><p>Menyene kan stå på engelsk.</p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/innstillinger-2.gif\" class=\"kg-image\" alt=\"Animasjon: Slik finner du designsystemene: trykk navnet ditt nede til venstre, velg Settings, så Capabilities, og trykk Manage ved Design systems. Designsystemet ditt står i lista. Grensesnittet er forenklet.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><ol><li>Trykk navnet ditt nede til venstre og velg <strong>Settings</strong>.</li><li>Gå til <strong>Capabilities</strong> og trykk <strong>Manage</strong> ved <strong>Design systems</strong>. Finner du det ikke der, se etter <strong>Design systems</strong> direkte i innstillingene.</li><li>Sjekk at designsystemet ditt står i lista. Åpne det for å se det, og be om endringer i samtalen ved siden av.</li><li>Start en ny samtale og prøv bestillingen under.</li></ol><p>Bruker du Claude på jobb med Enterprise, kan administratoren bestemme hvem som får lage og endre designsystemer.</p><h2 id=\"kopier-og-pr%C3%B8v\">Kopier og prøv</h2><p>Prøv designsystemet i en ny samtale:</p><pre><code class=\"language-text\">Lag en plakat i A4 for [julemarked lørdag 12. desember kl. 10–15], i designsystemet vårt.\nBruk logoen og maskoten, og hold deg til fargene og fontene i designsystemet.\n</code></pre><p>Når du er fornøyd, be Claude lage en skill:</p><pre><code class=\"language-text\">Lag en skill som heter «husstil». Den skal alltid bruke designsystemet vårt,\nspørre hva jeg skal lage og hvem det er for, og vise to varianter før jeg velger.\n</code></pre><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/kopier-og-prov-71.gif\" class=\"kg-image\" alt=\"Animasjon: Brukeren ber om en plakat for julemarkedet i designsystemet. Claude lager plakaten med logoen, de riktige fargene og fontene. Så ber brukeren om en skill som heter husstil, og Claude bekrefter at den er laget.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><p><strong>Hva skjer?</strong> Plakaten får ditt utseende uten at du forklarer fargene på nytt. Neste gang kan du bare skrive «/husstil» eller be om noe i stilen deres.</p><h2 id=\"vanlig-feil\">Vanlig feil</h2><p><strong>Å glemme designsystemet når noe endres.</strong></p><p>Bytter du logo eller legger til en ny farge, men ikke oppdaterer designsystemet, fortsetter Claude med det gamle. Da får du blandede resultater.</p><p><strong>Gjør heller dette:</strong> Åpne designsystemet og be om endringen der: «Oppdater designsystemet: vi har ny logo, og aksentfargen er nå #E36B4B.» Da følger alt du lager etterpå med.</p><h2 id=\"sjekkliste\">Sjekkliste</h2><ul><li>Jeg har funnet designsystemet under Design systems i innstillingene.</li><li>Jeg har laget noe nytt i en ny samtale, og det fikk riktig utseende.</li><li>Jeg har laget en skill for arbeidsmåten min.</li><li>Jeg vet hvordan jeg oppdaterer designsystemet når noe endres.</li></ul><h2 id=\"kilder\">Kilder</h2><p>Sist sjekket 29. november 2026.</p><ul><li><a href=\"https://support.claude.com/en/articles/14604397-set-up-your-design-system-in-claude-design\">support.claude.com/en/articles/14604397-set-up-your-design-system-in-claude-design</a></li><li><a href=\"https://support.claude.com/en/articles/14604416-get-started-with-claude-design\">support.claude.com/en/articles/14604416-get-started-with-claude-design</a></li><li><a href=\"https://support.claude.com/en/articles/12512198-how-to-create-custom-skills\">support.claude.com/en/articles/12512198-how-to-create-custom-skills</a></li></ul>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjelder:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Pro, Max, Ultra, Team, Enterprise · Nett og PC- og Mac-app",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "I dette steget lærer du",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " hvor designsystemet ligger, hvordan du bruker det i nye samtaler, og hvordan du lager en fast oppskrift som sparer både tid og penger.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideen på ett minutt",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Når designsystemet er ferdig, blir det et ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "artifact",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " som Claude kan bruke i alle samtaler, også i Claude Code. Du finner det i innstillingene under ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Design systems",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ". Der kan du se, åpne og endre det, og du kan ha flere, for eksempel ett for bedriften og ett for korpset.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Etterpå holder det å be om det du trenger: «Lag en plakat for julemarkedet i designsystemet vårt.» Da får du riktige farger, fonter og logo med en gang.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vil du ha det enda enklere, kan du gjøre arbeidsmåten om til en ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "skill",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ". En skill er en fast oppskrift Claude følger. (Les mer i ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Skills-leksjonen",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/claude/12-skills/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ".)",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Tommelfingerregel:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Gjør det grundig én gang med den beste modellen. Lag så en skill av det, og la en billigere modell bruke skillen etterpå. Det gir nesten like gode resultater, og du bruker mindre av grensen din.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Slik gjør du det",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Menyene kan stå på engelsk.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/innstillinger-2.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Slik finner du designsystemene: trykk navnet ditt nede til venstre, velg Settings, så Capabilities, og trykk Manage ved Design systems. Designsystemet ditt står i lista. Grensesnittet er forenklet.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Trykk navnet ditt nede til venstre og velg ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Settings",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ".",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Gå til ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Capabilities",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " og trykk ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Manage",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " ved ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Design systems",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ". Finner du det ikke der, se etter ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Design systems",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " direkte i innstillingene.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Sjekk at designsystemet ditt står i lista. Åpne det for å se det, og be om endringer i samtalen ved siden av.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Start en ny samtale og prøv bestillingen under.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "number",
+     "start": 1,
+     "tag": "ol"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Bruker du Claude på jobb med Enterprise, kan administratoren bestemme hvem som får lage og endre designsystemer.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kopier og prøv",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Prøv designsystemet i en ny samtale:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Lag en plakat i A4 for [julemarked lørdag 12. desember kl. 10–15], i designsystemet vårt.\nBruk logoen og maskoten, og hold deg til fargene og fontene i designsystemet.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Når du er fornøyd, be Claude lage en skill:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Lag en skill som heter «husstil». Den skal alltid bruke designsystemet vårt,\nspørre hva jeg skal lage og hvem det er for, og vise to varianter før jeg velger.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/kopier-og-prov-71.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Brukeren ber om en plakat for julemarkedet i designsystemet. Claude lager plakaten med logoen, de riktige fargene og fontene. Så ber brukeren om en skill som heter husstil, og Claude bekrefter at den er laget.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Hva skjer?",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Plakaten får ditt utseende uten at du forklarer fargene på nytt. Neste gang kan du bare skrive «/husstil» eller be om noe i stilen deres.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vanlig feil",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Å glemme designsystemet når noe endres.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Bytter du logo eller legger til en ny farge, men ikke oppdaterer designsystemet, fortsetter Claude med det gamle. Da får du blandede resultater.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjør heller dette:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Åpne designsystemet og be om endringen der: «Oppdater designsystemet: vi har ny logo, og aksentfargen er nå #E36B4B.» Da følger alt du lager etterpå med.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekkliste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har funnet designsystemet under Design systems i innstillingene.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har laget noe nytt i en ny samtale, og det fikk riktig utseende.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har laget en skill for arbeidsmåten min.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg vet hvordan jeg oppdaterer designsystemet når noe endres.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kilder",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sist sjekket 29. november 2026.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/14604397-set-up-your-design-system-in-claude-design",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/14604397-set-up-your-design-system-in-claude-design"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/14604416-get-started-with-claude-design",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/14604416-get-started-with-claude-design"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/12512198-how-to-create-custom-skills",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

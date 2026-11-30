@@ -1,0 +1,717 @@
+{
+ "id": "6b0bfed86094bd00010e6673",
+ "uuid": "ee812054-15bf-4cf6-8238-18b3d036d01b",
+ "title": "Lag månedsoversikten",
+ "slug": "04-lag-manedsoversikten",
+ "status": "published",
+ "visibility": "members",
+ "featured": false,
+ "created_at": "2026-11-29T10:30:48.000Z",
+ "updated_at": "2026-11-29T11:41:00.000Z",
+ "published_at": "2026-01-04T08:04:00.000Z",
+ "custom_excerpt": "Du lærer å gjøre sorteringen om til et regneark med formler, slik at du kan se hvordan alt er regnet ut.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hero-59.svg",
+ "feature_image_alt": "Et regneark med kategoriene bolig, mat, transport og moro, og en rad «Igjen» markert i grønt. Ved siden av står et kakediagram. Boble peker på summen.",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Du lærer å gjøre sorteringen om til et regneark med formler, slik at du kan se hvordan alt er regnet ut.",
+ "og_image": "https://kilappen.no/content/images/2026/11/04-lag-manedsoversikten-1.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/04-lag-manedsoversikten-1.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/husholdningsregnskap/04-lag-manedsoversikten/",
+ "tags": [
+  "husholdningsregnskap",
+  "hash-steg"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<p><strong>Gjelder:</strong> Nett og PC- og Mac-app</p><blockquote><strong>I dette steget lærer du</strong> å gjøre sorteringen om til et regneark med formler, slik at du kan se hvordan alt er regnet ut.</blockquote><blockquote><strong>Gjelder:</strong> Regneark inne i Claude (Sheets) krever betalt abonnement og er i beta. Med gratisversjonen ber du om en Excel-fil i stedet, og åpner den i Excel, Numbers eller Google Regneark.</blockquote><h2 id=\"ideen-p%C3%A5-ett-minutt\">Ideen på ett minutt</h2><p>En tabell i samtalen er fin å se på, men den forsvinner i neste samtale. Et <strong>regneark</strong> kan du ta vare på, legge til nye måneder i, og sjekke selv.</p><p>Be om <strong>formler</strong>, ikke ferdige tall. En formel som «=SUM(B2:B9)» viser hvordan summen er regnet ut. Da kan du sjekke den, og den regner riktig når du endrer et tall. (Les mer i <a href=\"https://kilappen.no/claude/03-regneark-og-dashbord/\">Regneark-leksjonen</a>.)</p><p><strong>Tommelfingerregel:</strong> Stemmer summen av utgiftene med det som gikk ut av kontoen? Da kan du stole på oversikten.</p><h2 id=\"kopier-og-pr%C3%B8v\">Kopier og prøv</h2><p>Fortsett i samme samtale, og lim inn:</p><pre><code class=\"language-text\">Lag et regneark med månedsoversikten for november.\nKolonner: Kategori, Kroner, Andel av inntekten.\nØverst: inntekt. Nederst: sum utgifter og hva som er igjen.\nBruk formler, ikke faste tall, for summer og prosenter.\nLag et kakediagram over utgiftene.\n</code></pre><p>Med gratisversjonen: legg til «Lag det som en Excel-fil jeg kan laste ned.»</p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/kopier-og-prov-57.gif\" class=\"kg-image\" alt=\"Animasjon: Claude lager regnearket «Regnskap november» med inntekt 39 450 kr, åtte kategorier, sum utgifter 35 300 kr og en rad «Igjen» på 4 150 kr markert i grønt. Formelen B12 = B2 − B11 vises under.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><p><strong>Hva skjer?</strong> Claude lager regnearket. Klikk på cellen med summen og se at det står en formel der. Sammenlign sum utgifter med det nettbanken sier at gikk ut i november.</p><p><strong>Prøv også:</strong> «Legg til en fane for desember med de samme kategoriene, klar til neste måned.»</p><h2 id=\"vanlig-feil\">Vanlig feil</h2><p><strong>Å stole på summen uten å sjekke den.</strong></p><p>Har en rad falt ut, eller er en overføring til sparekontoen regnet som en utgift, blir hele oversikten feil.</p><p><strong>Gjør heller dette:</strong> Sjekk to ting: at sum utgifter stemmer med nettbanken, og at overføringer mellom dine egne kontoer ikke er regnet med. Be Claude rette det som ikke stemmer.</p><h2 id=\"sjekkliste\">Sjekkliste</h2><ul><li>Jeg har et regneark (eller en Excel-fil) med månedsoversikten.</li><li>Summene er formler, ikke faste tall.</li><li>Sum utgifter stemmer med nettbanken.</li><li>Overføringer mellom egne kontoer er ikke regnet som utgifter.</li></ul><h2 id=\"kilder\">Kilder</h2><p>Sist sjekket 29. november 2026.</p><ul><li><a href=\"https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets\">support.claude.com/en/articles/18324300-get-started-with-claude-sheets</a></li><li><a href=\"https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude\">support.claude.com/en/articles/12111783-create-and-edit-files-with-claude</a></li></ul>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjelder:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Nett og PC- og Mac-app",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "I dette steget lærer du",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " å gjøre sorteringen om til et regneark med formler, slik at du kan se hvordan alt er regnet ut.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjelder:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Regneark inne i Claude (Sheets) krever betalt abonnement og er i beta. Med gratisversjonen ber du om en Excel-fil i stedet, og åpner den i Excel, Numbers eller Google Regneark.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideen på ett minutt",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "En tabell i samtalen er fin å se på, men den forsvinner i neste samtale. Et ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "regneark",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " kan du ta vare på, legge til nye måneder i, og sjekke selv.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Be om ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "formler",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ", ikke ferdige tall. En formel som «=SUM(B2:B9)» viser hvordan summen er regnet ut. Da kan du sjekke den, og den regner riktig når du endrer et tall. (Les mer i ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Regneark-leksjonen",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/claude/03-regneark-og-dashbord/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ".)",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Tommelfingerregel:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Stemmer summen av utgiftene med det som gikk ut av kontoen? Da kan du stole på oversikten.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kopier og prøv",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Fortsett i samme samtale, og lim inn:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Lag et regneark med månedsoversikten for november.\nKolonner: Kategori, Kroner, Andel av inntekten.\nØverst: inntekt. Nederst: sum utgifter og hva som er igjen.\nBruk formler, ikke faste tall, for summer og prosenter.\nLag et kakediagram over utgiftene.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Med gratisversjonen: legg til «Lag det som en Excel-fil jeg kan laste ned.»",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/kopier-og-prov-57.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Claude lager regnearket «Regnskap november» med inntekt 39 450 kr, åtte kategorier, sum utgifter 35 300 kr og en rad «Igjen» på 4 150 kr markert i grønt. Formelen B12 = B2 − B11 vises under.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Hva skjer?",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Claude lager regnearket. Klikk på cellen med summen og se at det står en formel der. Sammenlign sum utgifter med det nettbanken sier at gikk ut i november.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Prøv også:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " «Legg til en fane for desember med de samme kategoriene, klar til neste måned.»",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vanlig feil",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Å stole på summen uten å sjekke den.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Har en rad falt ut, eller er en overføring til sparekontoen regnet som en utgift, blir hele oversikten feil.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjør heller dette:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Sjekk to ting: at sum utgifter stemmer med nettbanken, og at overføringer mellom dine egne kontoer ikke er regnet med. Be Claude rette det som ikke stemmer.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekkliste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har et regneark (eller en Excel-fil) med månedsoversikten.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Summene er formler, ikke faste tall.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Sum utgifter stemmer med nettbanken.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Overføringer mellom egne kontoer er ikke regnet som utgifter.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kilder",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sist sjekket 29. november 2026.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/18324300-get-started-with-claude-sheets",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

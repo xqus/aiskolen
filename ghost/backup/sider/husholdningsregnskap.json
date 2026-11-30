@@ -1,0 +1,110 @@
+{
+ "id": "6b0bf8e66094bd00010e64f7",
+ "uuid": "3d83d7cf-e099-4ec6-9a40-9e20366f13ab",
+ "title": "Før husholdningsregnskap med Claude",
+ "slug": "husholdningsregnskap",
+ "status": "published",
+ "visibility": "public",
+ "featured": false,
+ "created_at": "2026-11-29T10:05:26.000Z",
+ "updated_at": "2026-11-29T11:27:25.000Z",
+ "published_at": "2026-01-01T08:02:00.000Z",
+ "custom_excerpt": "Lag et eget regnskapsprosjekt, hent tallene fra nettbanken og få en månedsoversikt som viser hvor pengene går.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/husholdningsregnskap-2.svg",
+ "feature_image_alt": null,
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "En gratis, praktisk workshop på norsk: bruk et Claude-prosjekt til å føre husholdningsregnskap. Du henter tall fra nettbanken, sorterer utgiftene og lager en oversikt du kan bruke hver måned.",
+ "og_image": "https://kilappen.no/content/images/2026/11/husholdningsregnskap-2.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/husholdningsregnskap-2.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/husholdningsregnskap/",
+ "tags": [
+  "hash-workshop"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<p>Ny med KI? Ta gjerne <a href=\"https://kilappen.no/grunnkurs/\">Grunnkurs i KI</a> først.</p>\n<!--kg-card-begin: html-->\n<dl class=\"ws-fakta\"><div><dt>For deg som</dt><dd>vil ha oversikt over pengene hjemme, uten å bli regnskapsfører</dd></div><div><dt>Du ender med</dt><dd>Et regnskapsprosjekt i Claude, en månedsoversikt med kategorier og en fast rutine på 10 minutter i måneden</dd></div><div><dt>Du bruker</dt><dd>Prosjekter, Filer, Regneark</dd></div><div><dt>Abonnement</dt><dd>Alle abonnement. Regneark inne i Claude krever betalt abonnement. Med gratisversjonen får du en Excel-fil i stedet.</dd></div><div><dt>Tid</dt><dd>ca. 30 minutter</dd></div></dl>\n<!--kg-card-end: html-->\n",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ny med KI? Ta gjerne ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Grunnkurs i KI",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/grunnkurs/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " først.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "html",
+     "version": 1,
+     "html": "<dl class=\"ws-fakta\"><div><dt>For deg som</dt><dd>vil ha oversikt over pengene hjemme, uten å bli regnskapsfører</dd></div><div><dt>Du ender med</dt><dd>Et regnskapsprosjekt i Claude, en månedsoversikt med kategorier og en fast rutine på 10 minutter i måneden</dd></div><div><dt>Du bruker</dt><dd>Prosjekter, Filer, Regneark</dd></div><div><dt>Abonnement</dt><dd>Alle abonnement. Regneark inne i Claude krever betalt abonnement. Med gratisversjonen får du en Excel-fil i stedet.</dd></div><div><dt>Tid</dt><dd>ca. 30 minutter</dd></div></dl>",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

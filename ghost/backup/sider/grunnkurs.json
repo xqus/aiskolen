@@ -1,0 +1,55 @@
+{
+ "id": "6b0bf8e56094bd00010e64eb",
+ "uuid": "c3cd42e4-2fe2-40cf-9931-5a4ca3b32dae",
+ "title": "Grunnkurs i KI",
+ "slug": "grunnkurs",
+ "status": "published",
+ "visibility": "public",
+ "featured": true,
+ "created_at": "2026-11-29T10:05:25.000Z",
+ "updated_at": "2026-11-29T10:05:25.000Z",
+ "published_at": "2026-01-01T08:00:00.000Z",
+ "custom_excerpt": "Det alle bør kunne, uansett hvilken KI-assistent du bruker. Gode prompter, kildekritikk, personvern og trygg bruk på jobb.",
+ "feature_image": null,
+ "feature_image_alt": null,
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Et gratis, norsk grunnkurs i KI for nybegynnere. Du lærer hva KI er, hvordan du skriver gode prompter, og hvordan du bruker KI trygt hjemme og på jobb.",
+ "og_image": "https://kilappen.no/content/images/2026/11/grunnkurs-2.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/grunnkurs-2.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/grunnkurs/",
+ "tags": [
+  "hash-kurs"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": null,
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

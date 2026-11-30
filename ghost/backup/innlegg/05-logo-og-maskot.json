@@ -1,0 +1,846 @@
+{
+ "id": "6b0c46166094bd00010e6899",
+ "uuid": "d955e434-2c70-4297-9b97-cd7f4ae1e7de",
+ "title": "Lag logo og maskot",
+ "slug": "05-logo-og-maskot",
+ "status": "draft",
+ "visibility": "members",
+ "featured": false,
+ "created_at": "2026-11-29T15:34:46.000Z",
+ "updated_at": "2026-11-29T16:53:15.000Z",
+ "published_at": "2026-01-12T08:05:00.000Z",
+ "custom_excerpt": "Du lærer å lage logo og maskot ved å be om mange varianter, og når du trenger en ekte bildemodell.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hero-72.svg",
+ "feature_image_alt": "Et rutenett med seks små logoskisser for et bakeri, der én med en bolle og en sol er ringet inn i gult. Ved siden av står en liten maskot formet som en bolle som vinker. Boble applauderer.",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Du lærer å lage logo og maskot ved å be om mange varianter, og når du trenger en ekte bildemodell.",
+ "og_image": "https://kilappen.no/content/images/2026/11/05-logo-og-maskot-2.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/05-logo-og-maskot-2.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/p/d955e434-2c70-4297-9b97-cd7f4ae1e7de/",
+ "tags": [
+  "designsystem",
+  "hash-steg"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<p><strong>Gjelder:</strong> Pro, Max, Ultra, Team, Enterprise · Nett og PC- og Mac-app</p><blockquote><strong>I dette steget lærer du</strong> å lage logo og maskot ved å be om mange varianter, og når du trenger en ekte bildemodell.</blockquote><h2 id=\"ideen-p%C3%A5-ett-minutt\">Ideen på ett minutt</h2><p>Har du allerede en logo, kan du hoppe over dette steget. Har du ikke, eller vil du friske den opp, kan Claude hjelpe.</p><p>Det er viktig å vite <strong>hvordan Claude tegner</strong>. Claude lager ikke bilder slik en fotograf eller en tegner gjør. Alt Claude tegner, bygges av kode: former, streker, ikoner og tekst. Det passer godt til en enkel, flat logo, som uansett bør være enkel.</p><p>Vil du ha noe som ser malt, tegnet for hånd eller fotografert ut, trenger du en <strong>bildemodell</strong>. Claude kan bruke en bildemodell gjennom en kobling. Et eksempel er <strong>Higgsfield</strong>, en tjeneste fra et annet selskap med mange bilde- og videomodeller. Den krever egen konto der, og hvert bilde koster kreditter. KI-lappen lagde logoen og maskoten Boble på denne måten.</p><p><strong>Tommelfingerregel:</strong> Be om mange varianter, ikke én. Med 12 forslag er det mye større sjanse for at ett treffer.</p><h2 id=\"slik-gj%C3%B8r-du-det\">Slik gjør du det</h2><ol><li>Be Claude om logoforslag i designsystemet ditt (se under). Velg en favoritt og be om endringer.</li><li>Vil du bruke en bildemodell, koble til Higgsfield: gå til <em>Customize → Connectors</em>, trykk <strong>+</strong>, søk etter Higgsfield og trykk <strong>Connect</strong>. Du må lage en konto hos dem.</li><li>Be så Claude bruke Higgsfield, for eksempel: «Lag maskoten med Higgsfield, i stilen fra designsystemet.» Spør hva det koster før du sier ja.</li><li>Be Claude legge logo og maskot inn i designsystemet, med regler for hvordan de skal brukes.</li></ol><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/koble-til-1.gif\" class=\"kg-image\" alt=\"Animasjon: Slik kobler du til Higgsfield: trykk Customize i sidemenyen, så Connectors og +. Søk etter Higgsfield, trykk Connect og logg inn. Grensesnittet er forenklet.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><h2 id=\"kopier-og-pr%C3%B8v\">Kopier og prøv</h2><pre><code class=\"language-text\">Lag 12 forslag til logo for [navnet], i fargene og fontene fra designsystemet mitt.\nLogoen skal være enkel, fungere i svart-hvitt og være lett å kjenne igjen i liten størrelse.\nVis dem i et rutenett på lerretet med nummer, og skriv én setning om ideen bak hver.\n</code></pre><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/kopier-og-prov-70.gif\" class=\"kg-image\" alt=\"Animasjon: Brukeren ber om 12 logoforslag. Lerretet fylles med et rutenett av små logoer med nummer. Brukeren skriver «Jeg liker nummer 7, men gjør solen mindre», og logo 7 vises stort med en mindre sol.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><p><strong>Hva skjer?</strong> Du får mange ideer å velge mellom. Si nummeret på den du liker, og hva som skal endres.</p><h2 id=\"vanlig-feil\">Vanlig feil</h2><p><strong>Å ta i bruk logoen uten å sjekke om noen har en lignende.</strong></p><p>KI kan lage noe som ligner på en logo som finnes fra før, uten at du merker det. Bruker du den på skilt og varer, kan det bli dyrt.</p><p><strong>Gjør heller dette:</strong> Søk opp navnet og se etter lignende logoer i varemerkebasen til Patentstyret (search.patentstyret.no). Er logoen viktig for bedriften, snakk med en designer eller rådgiver før du registrerer den.</p><h2 id=\"sjekkliste\">Sjekkliste</h2><ul><li>Jeg har fått mange logoforslag og valgt en favoritt.</li><li>Jeg vet at Claude tegner med kode, og når jeg trenger en bildemodell.</li><li>Jeg har sjekket prisen før jeg brukte Higgsfield (hvis jeg brukte det).</li><li>Logoen er lagt inn i designsystemet, og jeg har sjekket at ingen har en lignende.</li></ul><h2 id=\"kilder\">Kilder</h2><p>Sist sjekket 29. november 2026.</p><ul><li><a href=\"https://support.claude.com/en/articles/14604416-get-started-with-claude-design\">support.claude.com/en/articles/14604416-get-started-with-claude-design</a></li><li><a href=\"https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities\">support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities</a></li><li><a href=\"https://search.patentstyret.no\">search.patentstyret.no</a></li></ul>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjelder:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Pro, Max, Ultra, Team, Enterprise · Nett og PC- og Mac-app",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "I dette steget lærer du",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " å lage logo og maskot ved å be om mange varianter, og når du trenger en ekte bildemodell.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideen på ett minutt",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Har du allerede en logo, kan du hoppe over dette steget. Har du ikke, eller vil du friske den opp, kan Claude hjelpe.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Det er viktig å vite ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "hvordan Claude tegner",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ". Claude lager ikke bilder slik en fotograf eller en tegner gjør. Alt Claude tegner, bygges av kode: former, streker, ikoner og tekst. Det passer godt til en enkel, flat logo, som uansett bør være enkel.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vil du ha noe som ser malt, tegnet for hånd eller fotografert ut, trenger du en ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "bildemodell",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ". Claude kan bruke en bildemodell gjennom en kobling. Et eksempel er ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Higgsfield",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ", en tjeneste fra et annet selskap med mange bilde- og videomodeller. Den krever egen konto der, og hvert bilde koster kreditter. KI-lappen lagde logoen og maskoten Boble på denne måten.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Tommelfingerregel:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Be om mange varianter, ikke én. Med 12 forslag er det mye større sjanse for at ett treffer.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Slik gjør du det",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Be Claude om logoforslag i designsystemet ditt (se under). Velg en favoritt og be om endringer.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Vil du bruke en bildemodell, koble til Higgsfield: gå til ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 2,
+         "mode": "normal",
+         "style": "",
+         "text": "Customize → Connectors",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ", trykk ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "+",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ", søk etter Higgsfield og trykk ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Connect",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ". Du må lage en konto hos dem.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Be så Claude bruke Higgsfield, for eksempel: «Lag maskoten med Higgsfield, i stilen fra designsystemet.» Spør hva det koster før du sier ja.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Be Claude legge logo og maskot inn i designsystemet, med regler for hvordan de skal brukes.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "number",
+     "start": 1,
+     "tag": "ol"
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/koble-til-1.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Slik kobler du til Higgsfield: trykk Customize i sidemenyen, så Connectors og +. Søk etter Higgsfield, trykk Connect og logg inn. Grensesnittet er forenklet.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kopier og prøv",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Lag 12 forslag til logo for [navnet], i fargene og fontene fra designsystemet mitt.\nLogoen skal være enkel, fungere i svart-hvitt og være lett å kjenne igjen i liten størrelse.\nVis dem i et rutenett på lerretet med nummer, og skriv én setning om ideen bak hver.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/kopier-og-prov-70.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Brukeren ber om 12 logoforslag. Lerretet fylles med et rutenett av små logoer med nummer. Brukeren skriver «Jeg liker nummer 7, men gjør solen mindre», og logo 7 vises stort med en mindre sol.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Hva skjer?",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Du får mange ideer å velge mellom. Si nummeret på den du liker, og hva som skal endres.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vanlig feil",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Å ta i bruk logoen uten å sjekke om noen har en lignende.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "KI kan lage noe som ligner på en logo som finnes fra før, uten at du merker det. Bruker du den på skilt og varer, kan det bli dyrt.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjør heller dette:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Søk opp navnet og se etter lignende logoer i varemerkebasen til Patentstyret (search.patentstyret.no). Er logoen viktig for bedriften, snakk med en designer eller rådgiver før du registrerer den.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekkliste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har fått mange logoforslag og valgt en favoritt.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg vet at Claude tegner med kode, og når jeg trenger en bildemodell.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har sjekket prisen før jeg brukte Higgsfield (hvis jeg brukte det).",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Logoen er lagt inn i designsystemet, og jeg har sjekket at ingen har en lignende.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kilder",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sist sjekket 29. november 2026.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/14604416-get-started-with-claude-design",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/14604416-get-started-with-claude-design"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "search.patentstyret.no",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://search.patentstyret.no"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

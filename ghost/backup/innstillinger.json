@@ -1,0 +1,114 @@
+[
+ {
+  "key": "title",
+  "value": "KI-lappen"
+ },
+ {
+  "key": "description",
+  "value": "Gratis, norske nettkurs i KI for nybegynnere. Korte leksjoner på 3–5 minutter, med eksempler fra hverdagen."
+ },
+ {
+  "key": "logo",
+  "value": ""
+ },
+ {
+  "key": "cover_image",
+  "value": "https://static.ghost.org/v5.0.0/images/publication-cover.jpg"
+ },
+ {
+  "key": "icon",
+  "value": ""
+ },
+ {
+  "key": "accent_color",
+  "value": "#1E4E79"
+ },
+ {
+  "key": "locale",
+  "value": "nb"
+ },
+ {
+  "key": "timezone",
+  "value": "Europe/Oslo"
+ },
+ {
+  "key": "codeinjection_head",
+  "value": ""
+ },
+ {
+  "key": "codeinjection_foot",
+  "value": ""
+ },
+ {
+  "key": "navigation",
+  "value": "[{\"label\":\"Kursene\",\"url\":\"/kurs/\"},{\"label\":\"Workshops\",\"url\":\"/workshops/\"},{\"label\":\"KI-posten\",\"url\":\"/ki-posten/\"},{\"label\":\"Om KI-lappen\",\"url\":\"/om/\"}]"
+ },
+ {
+  "key": "secondary_navigation",
+  "value": "[{\"label\":\"Kursene\",\"url\":\"/kurs/\"},{\"label\":\"Workshops\",\"url\":\"/workshops/\"},{\"label\":\"KI-posten\",\"url\":\"/ki-posten/\"},{\"label\":\"Om KI-lappen\",\"url\":\"/om/\"},{\"label\":\"Personvern\",\"url\":\"/om/#personvern\"}]"
+ },
+ {
+  "key": "meta_title",
+  "value": null
+ },
+ {
+  "key": "meta_description",
+  "value": "Gratis, norske nettkurs i KI for nybegynnere. Korte leksjoner på 3–5 minutter, med eksempler fra hverdagen."
+ },
+ {
+  "key": "og_image",
+  "value": "https://kilappen.no/content/images/2026/11/forside-2.png"
+ },
+ {
+  "key": "og_title",
+  "value": null
+ },
+ {
+  "key": "og_description",
+  "value": null
+ },
+ {
+  "key": "twitter_image",
+  "value": "https://kilappen.no/content/images/2026/11/forside-2.png"
+ },
+ {
+  "key": "twitter_title",
+  "value": null
+ },
+ {
+  "key": "twitter_description",
+  "value": null
+ },
+ {
+  "key": "default_content_visibility",
+  "value": "public"
+ },
+ {
+  "key": "members_signup_access",
+  "value": "all"
+ },
+ {
+  "key": "portal_name",
+  "value": true
+ },
+ {
+  "key": "portal_button",
+  "value": true
+ },
+ {
+  "key": "portal_plans",
+  "value": "[\"free\"]"
+ },
+ {
+  "key": "portal_button_style",
+  "value": "icon-and-text"
+ },
+ {
+  "key": "portal_button_signup_text",
+  "value": "Få lappen"
+ },
+ {
+  "key": "comments_enabled",
+  "value": "all"
+ }
+]

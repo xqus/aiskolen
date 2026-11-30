@@ -1,0 +1,141 @@
+{
+ "id": "6b0c45c26094bd00010e684d",
+ "uuid": "f757ca17-40d0-46a3-96d4-f3e6e00e9273",
+ "title": "Ditt eget designsystem: et utseende som ikke ser KI-laget ut",
+ "slug": "designsystem",
+ "status": "draft",
+ "visibility": "public",
+ "featured": false,
+ "created_at": "2026-11-29T15:33:22.000Z",
+ "updated_at": "2026-11-29T15:40:04.000Z",
+ "published_at": "2026-01-01T08:04:00.000Z",
+ "custom_excerpt": "Samle farger, fonter og logo i et designsystem i Claude, så alt du lager etterpå får det samme, egne utseendet.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/designsystem.svg",
+ "feature_image_alt": null,
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "En gratis, avansert workshop på norsk: lag et eget designsystem i Claude Design. Start fra nettsiden din eller fra referanser du liker, velg fonter med æ, ø og å, lag logo og gjør det til noe Claude bruker hver gang.",
+ "og_image": "https://kilappen.no/content/images/2026/11/designsystem.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/designsystem.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/p/f757ca17-40d0-46a3-96d4-f3e6e00e9273/",
+ "tags": [
+  "hash-workshop"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<p>Ny med KI? Ta gjerne <a href=\"https://kilappen.no/grunnkurs/\">Grunnkurs i KI</a> og <a href=\"https://kilappen.no/claude/\">Claude-kurset</a> først.</p>\n<!--kg-card-begin: html-->\n<dl class=\"ws-fakta\"><div><dt>For deg som</dt><dd>har en nettside, en forening eller en liten bedrift, og vil at plakater, nettsider og innlegg skal se ut som dine og ikke som alle andres</dd></div><div><dt>Du ender med</dt><dd>Et designsystem i Claude med farger, fonter, logo og regler, som Claude bruker når du ber om noe visuelt</dd></div><div><dt>Du bruker</dt><dd>Design, Designsystemer, Nettsøk, Skills, Koblinger</dd></div><div><dt>Abonnement</dt><dd>Pro, Max, Team eller Enterprise. Designsystemer er i beta, og på Enterprise må en administrator slå dem på. Logo med Higgsfield krever egen konto der og koster kreditter.</dd></div><div><dt>Tid</dt><dd>ca. 45 minutter</dd></div></dl>\n<!--kg-card-end: html-->\n",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ny med KI? Ta gjerne ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Grunnkurs i KI",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/grunnkurs/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " og ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Claude-kurset",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/claude/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " først.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "html",
+     "version": 1,
+     "html": "<dl class=\"ws-fakta\"><div><dt>For deg som</dt><dd>har en nettside, en forening eller en liten bedrift, og vil at plakater, nettsider og innlegg skal se ut som dine og ikke som alle andres</dd></div><div><dt>Du ender med</dt><dd>Et designsystem i Claude med farger, fonter, logo og regler, som Claude bruker når du ber om noe visuelt</dd></div><div><dt>Du bruker</dt><dd>Design, Designsystemer, Nettsøk, Skills, Koblinger</dd></div><div><dt>Abonnement</dt><dd>Pro, Max, Team eller Enterprise. Designsystemer er i beta, og på Enterprise må en administrator slå dem på. Logo med Higgsfield krever egen konto der og koster kreditter.</dd></div><div><dt>Tid</dt><dd>ca. 45 minutter</dd></div></dl>",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

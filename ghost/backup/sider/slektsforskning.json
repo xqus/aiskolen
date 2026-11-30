@@ -1,0 +1,161 @@
+{
+ "id": "6b0bf8ec6094bd00010e653f",
+ "uuid": "de35dbe7-61d8-439c-95af-4c3c92eac3b3",
+ "title": "Slektsforskning: finn røttene dine",
+ "slug": "slektsforskning",
+ "status": "published",
+ "visibility": "public",
+ "featured": false,
+ "created_at": "2026-11-29T10:05:32.000Z",
+ "updated_at": "2026-11-29T15:37:41.000Z",
+ "published_at": "2026-01-01T08:16:00.000Z",
+ "custom_excerpt": "Les gammel håndskrift, finn frem i kildene og samle slekta i en oversikt du kan dele med familien.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/slektsforskning-2.svg",
+ "feature_image_alt": null,
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "En gratis, praktisk workshop på norsk: bruk Claude i slektsforskningen. Få hjelp til å lese gammel håndskrift, finn frem i arkivene, og lag et slektstre og en historie du kan dele.",
+ "og_image": "https://kilappen.no/content/images/2026/11/slektsforskning-2.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/slektsforskning-2.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/slektsforskning/",
+ "tags": [
+  "hash-workshop"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<p>Ny med KI? Ta gjerne <a href=\"https://kilappen.no/grunnkurs/\">Grunnkurs i KI</a> først.</p>\n<!--kg-card-begin: html-->\n<dl class=\"ws-fakta\"><div><dt>For deg som</dt><dd>er nysgjerrig på hvor familien kommer fra</dd></div><div><dt>Du ender med</dt><dd>Et slektsprosjekt med det du har funnet, et enkelt slektstre og en kort historie om en av forfedrene</dd></div><div><dt>Du bruker</dt><dd>Prosjekter, Bilder, Nettsøk, Artifacts</dd></div><div><dt>Abonnement</dt><dd>Alle abonnement.</dd></div><div><dt>Tid</dt><dd>ca. 35 minutter</dd></div></dl>\n<!--kg-card-end: html-->\n<h2 id=\"planen\">Planen</h2>\n<!--kg-card-begin: html-->\n<ol class=\"steg-kommer\" start=\"1\"><li><span class=\"steg-nr\">Steg 1</span><span class=\"steg-tittel\">Lag slektsprosjektet</span></li><li><span class=\"steg-nr\">Steg 2</span><span class=\"steg-tittel\">Les gammel håndskrift fra et bilde</span></li><li><span class=\"steg-nr\">Steg 3</span><span class=\"steg-tittel\">Finn frem i arkivene</span></li><li><span class=\"steg-nr\">Steg 4</span><span class=\"steg-tittel\">Lag et enkelt slektstre</span></li><li><span class=\"steg-nr\">Steg 5</span><span class=\"steg-tittel\">Skriv historien om en av forfedrene</span></li><li><span class=\"steg-nr\">Steg 6</span><span class=\"steg-tittel\">Sjekk det du har funnet</span></li></ol>\n<!--kg-card-end: html-->\n<p>Denne workshopen er under arbeid. Stegene over er planen.</p>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ny med KI? Ta gjerne ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Grunnkurs i KI",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/grunnkurs/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " først.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "html",
+     "version": 1,
+     "html": "<dl class=\"ws-fakta\"><div><dt>For deg som</dt><dd>er nysgjerrig på hvor familien kommer fra</dd></div><div><dt>Du ender med</dt><dd>Et slektsprosjekt med det du har funnet, et enkelt slektstre og en kort historie om en av forfedrene</dd></div><div><dt>Du bruker</dt><dd>Prosjekter, Bilder, Nettsøk, Artifacts</dd></div><div><dt>Abonnement</dt><dd>Alle abonnement.</dd></div><div><dt>Tid</dt><dd>ca. 35 minutter</dd></div></dl>",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Planen",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "type": "html",
+     "version": 1,
+     "html": "<ol class=\"steg-kommer\" start=\"1\"><li><span class=\"steg-nr\">Steg 1</span><span class=\"steg-tittel\">Lag slektsprosjektet</span></li><li><span class=\"steg-nr\">Steg 2</span><span class=\"steg-tittel\">Les gammel håndskrift fra et bilde</span></li><li><span class=\"steg-nr\">Steg 3</span><span class=\"steg-tittel\">Finn frem i arkivene</span></li><li><span class=\"steg-nr\">Steg 4</span><span class=\"steg-tittel\">Lag et enkelt slektstre</span></li><li><span class=\"steg-nr\">Steg 5</span><span class=\"steg-tittel\">Skriv historien om en av forfedrene</span></li><li><span class=\"steg-nr\">Steg 6</span><span class=\"steg-tittel\">Sjekk det du har funnet</span></li></ol>",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Denne workshopen er under arbeid. Stegene over er planen.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

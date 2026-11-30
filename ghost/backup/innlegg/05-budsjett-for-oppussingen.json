@@ -1,0 +1,627 @@
+{
+ "id": "6b0c502c6094bd00010e69ab",
+ "uuid": "aeaca7d0-1182-4b7b-9368-49aeae7afb09",
+ "title": "Budsjett for oppussingen",
+ "slug": "05-budsjett-for-oppussingen",
+ "status": "draft",
+ "visibility": "members",
+ "featured": false,
+ "created_at": "2026-11-29T16:17:48.000Z",
+ "updated_at": "2026-11-29T16:17:48.000Z",
+ "published_at": "2026-01-06T08:05:00.000Z",
+ "custom_excerpt": "Du lærer å lage et budsjett for oppussingen med en buffer, så du vet hva det koster før du starter.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hero-123.svg",
+ "feature_image_alt": "Et regneark med postene håndverker, materialer, leie av container og buffer, der bufferen er markert i gult. En malerull og en sparebøsse står ved siden av. Boble smiler.",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Du lærer å lage et budsjett for oppussingen med en buffer, så du vet hva det koster før du starter.",
+ "og_image": "https://kilappen.no/content/images/2026/11/05-budsjett-for-oppussingen.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/05-budsjett-for-oppussingen.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/p/aeaca7d0-1182-4b7b-9368-49aeae7afb09/",
+ "tags": [
+  "hus-og-hjem",
+  "hash-steg"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<p><strong>Gjelder:</strong> Nett og PC- og Mac-app</p><blockquote><strong>I dette steget lærer du</strong> å lage et budsjett for oppussingen med en buffer, så du vet hva det koster før du starter.</blockquote><h2 id=\"ideen-p%C3%A5-ett-minutt\">Ideen på ett minutt</h2><p>Oppussing blir nesten alltid dyrere enn planlagt. Det er ikke fordi folk regner feil, men fordi de glemmer ting: container, maling til listene, nye lister, et hotellopphold mens badet er ute av drift.</p><p>Claude hjelper deg å tenke på alt. Har du et betalt abonnement, kan du be om et <strong>regneark</strong> inne i Claude. Der regnes summene ut, og du kan endre tallene selv. Regneark er i beta. Med gratisversjonen ber du om en Excel-fil i stedet. (Les mer i <a href=\"https://kilappen.no/claude/03-regneark-og-dashbord/\">leksjonen om regneark</a>.)</p><p><strong>Tommelfingerregel:</strong> Legg til 15–20 prosent buffer. Brukes den ikke, er det en fin overraskelse.</p><h2 id=\"kopier-og-pr%C3%B8v\">Kopier og prøv</h2><p>Start en ny samtale i boligprosjektet, og lim inn (bytt tallene med dine):</p><pre><code class=\"language-text\">Lag et budsjett for oppussing av badet i 1. etasje som et regneark.\nTilbudet vi valgte er på 185 000 kr. Vi kjøper flis og innredning selv for ca. 45 000 kr.\nTa med poster folk ofte glemmer, og legg til 15 prosent buffer.\nHa en kolonne for planlagt og en for faktisk, så jeg kan følge med underveis.\n</code></pre><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/kopier-og-prov-121.gif\" class=\"kg-image\" alt=\"Animasjon: Claude lager regnearket «Budsjett: bad i 1. etasje» med håndverker, flis og innredning, container og buffer, og en sum. Brukeren ber om å legge til leie av mobiltoalett, og summen oppdateres.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><p><strong>Hva skjer?</strong> Du får et budsjett med summer. Fyll inn kolonnen «Faktisk» etter hvert som regningene kommer.</p><h2 id=\"vanlig-feil\">Vanlig feil</h2><p><strong>Å bruke budsjettet som et pristilbud.</strong></p><p>Claude vet ikke hva flis koster hos din forhandler, og prisene Claude foreslår for glemte poster er grove anslag.</p><p><strong>Gjør heller dette:</strong> Bruk tallene fra tilbudene du har fått, og sjekk prisene på det du skal kjøpe selv. La Claude finne postene, og fyll inn tallene selv.</p><h2 id=\"sjekkliste\">Sjekkliste</h2><ul><li>Jeg har et budsjett med tallene fra tilbudet.</li><li>Jeg har lagt til poster som ofte blir glemt.</li><li>Budsjettet har en buffer på 15–20 prosent.</li><li>Jeg har en kolonne for hva det faktisk kostet.</li></ul><h2 id=\"kilder\">Kilder</h2><p>Sist sjekket 29. november 2026.</p><ul><li><a href=\"https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets\">support.claude.com/en/articles/18324300-get-started-with-claude-sheets</a></li><li><a href=\"https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them\">support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them</a></li></ul>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjelder:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Nett og PC- og Mac-app",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "I dette steget lærer du",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " å lage et budsjett for oppussingen med en buffer, så du vet hva det koster før du starter.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideen på ett minutt",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Oppussing blir nesten alltid dyrere enn planlagt. Det er ikke fordi folk regner feil, men fordi de glemmer ting: container, maling til listene, nye lister, et hotellopphold mens badet er ute av drift.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Claude hjelper deg å tenke på alt. Har du et betalt abonnement, kan du be om et ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "regneark",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " inne i Claude. Der regnes summene ut, og du kan endre tallene selv. Regneark er i beta. Med gratisversjonen ber du om en Excel-fil i stedet. (Les mer i ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "leksjonen om regneark",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/claude/03-regneark-og-dashbord/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ".)",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Tommelfingerregel:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Legg til 15–20 prosent buffer. Brukes den ikke, er det en fin overraskelse.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kopier og prøv",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Start en ny samtale i boligprosjektet, og lim inn (bytt tallene med dine):",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Lag et budsjett for oppussing av badet i 1. etasje som et regneark.\nTilbudet vi valgte er på 185 000 kr. Vi kjøper flis og innredning selv for ca. 45 000 kr.\nTa med poster folk ofte glemmer, og legg til 15 prosent buffer.\nHa en kolonne for planlagt og en for faktisk, så jeg kan følge med underveis.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/kopier-og-prov-121.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Claude lager regnearket «Budsjett: bad i 1. etasje» med håndverker, flis og innredning, container og buffer, og en sum. Brukeren ber om å legge til leie av mobiltoalett, og summen oppdateres.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Hva skjer?",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Du får et budsjett med summer. Fyll inn kolonnen «Faktisk» etter hvert som regningene kommer.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vanlig feil",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Å bruke budsjettet som et pristilbud.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Claude vet ikke hva flis koster hos din forhandler, og prisene Claude foreslår for glemte poster er grove anslag.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjør heller dette:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Bruk tallene fra tilbudene du har fått, og sjekk prisene på det du skal kjøpe selv. La Claude finne postene, og fyll inn tallene selv.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekkliste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har et budsjett med tallene fra tilbudet.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har lagt til poster som ofte blir glemt.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Budsjettet har en buffer på 15–20 prosent.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har en kolonne for hva det faktisk kostet.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kilder",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sist sjekket 29. november 2026.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/18324300-get-started-with-claude-sheets",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

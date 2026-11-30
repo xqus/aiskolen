@@ -1,0 +1,609 @@
+{
+ "id": "6b0c56e06094bd00010e6a18",
+ "uuid": "c1de6971-f70d-44c0-a4ff-f92b7bdd09dd",
+ "title": "Varsellampe på dashbordet: hva betyr den?",
+ "slug": "06-varsellampe-pa-dashbordet",
+ "status": "draft",
+ "visibility": "members",
+ "featured": false,
+ "created_at": "2026-11-29T16:46:24.000Z",
+ "updated_at": "2026-11-29T16:46:24.000Z",
+ "published_at": "2026-01-07T08:06:00.000Z",
+ "custom_excerpt": "Du lærer å ta bilde av en varsellampe, få vite hva den kan bety, og hva du bør gjøre nå.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hero-136.svg",
+ "feature_image_alt": "Et dashbord med en gul varsellampe som lyser, og en mobil som tar bilde av den. Ved siden av to skilt: gult betyr «sjekk snart», rødt betyr «stopp trygt». Boble ser alvorlig ut.",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Du lærer å ta bilde av en varsellampe, få vite hva den kan bety, og hva du bør gjøre nå.",
+ "og_image": "https://kilappen.no/content/images/2026/11/06-varsellampe-pa-dashbordet.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/06-varsellampe-pa-dashbordet.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/p/c1de6971-f70d-44c0-a4ff-f92b7bdd09dd/",
+ "tags": [
+  "bilen",
+  "hash-steg"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<blockquote><strong>I dette steget lærer du</strong> å ta bilde av en varsellampe, få vite hva den kan bety, og hva du bør gjøre nå.</blockquote><h2 id=\"ideen-p%C3%A5-ett-minutt\">Ideen på ett minutt</h2><p>Plutselig lyser et symbol på dashbordet, og du aner ikke hva det betyr. Instruksjonsboka ligger hjemme, og du vil vite om du kan kjøre videre.</p><p>Ta et bilde av lampen og send det til Claude i bilprosjektet. Fordi Claude vet hvilken bil du har, og kanskje har instruksjonsboka, kan svaret bli ganske presist. Du kan sende bilder fra mobilen i alle abonnement.</p><p><strong>Tommelfingerregel:</strong> De fleste biler bruker farger på samme måte. Rødt betyr vanligvis at du bør stoppe så snart det er trygt. Gult eller oransje betyr vanligvis at noe bør sjekkes snart.</p><h2 id=\"slik-gj%C3%B8r-du-det\">Slik gjør du det</h2><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/last-opp-4.gif\" class=\"kg-image\" alt=\"Animasjon: Slik legger du ved et bilde: trykk + i meldingsfeltet i prosjektet «Bilen», velg Add files or photos, velg varsellampe.jpg og trykk Open. Bildet ligger i meldingen. Grensesnittet er forenklet.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><ol><li>Stopp bilen hvis det er rødt lys, eller hvis du er usikker.</li><li>Ta et bilde av dashbordet med lampen.</li><li>Send bildet i bilprosjektet, og skriv hva som skjedde.</li></ol><h2 id=\"kopier-og-pr%C3%B8v\">Kopier og prøv</h2><p>Legg ved bildet, og lim inn:</p><pre><code class=\"language-text\">Denne lampen kom på mens jeg kjørte på motorveien. Bilen kjører som normalt.\nHva betyr den? Kan jeg kjøre videre, og hva bør jeg gjøre nå?\nSi hvor sikker du er, og hva som står om den i instruksjonsboka hvis du finner det.\n</code></pre><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/kopier-og-prov-133.gif\" class=\"kg-image\" alt=\"Animasjon: Brukeren legger ved bildet varsellampe.jpg. Claude sier at den gule lampen trolig er varsel om lavt dekktrykk, at det er greit å kjøre forsiktig til nærmeste bensinstasjon og sjekke trykket, og at instruksjonsboka side 212 forklarer lampen.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><p><strong>Hva skjer?</strong> Claude forklarer hva lampen kan bety, og hva du bør gjøre. Sjekk alltid instruksjonsboka når du kan.</p><h2 id=\"vanlig-feil\">Vanlig feil</h2><p><strong>Å kjøre videre på et rødt varsel fordi Claude sa det sannsynligvis var greit.</strong></p><p>Claude kan ta feil av et symbol, og ser ikke hva som skjer i motoren. Et rødt varsel om olje, bremser eller temperatur kan bety alvorlig skade hvis du kjører videre.</p><p><strong>Gjør heller dette:</strong> Stopp trygt ved rødt lys. Ring veihjelp eller verkstedet hvis du er usikker. Bruk Claude til å forstå, ikke til å bestemme om bilen er trygg.</p><h2 id=\"sjekkliste\">Sjekkliste</h2><ul><li>Jeg vet hva rødt og gult varsel vanligvis betyr.</li><li>Jeg har prøvd å sende et bilde av dashbordet i bilprosjektet.</li><li>Jeg vet når jeg skal stoppe og ringe veihjelp.</li></ul><h2 id=\"kilder\">Kilder</h2><p>Sist sjekket 29. november 2026.</p><ul><li><a href=\"https://support.claude.com/en/articles/8241126-upload-files-to-claude\">support.claude.com/en/articles/8241126-upload-files-to-claude</a></li></ul>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "I dette steget lærer du",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " å ta bilde av en varsellampe, få vite hva den kan bety, og hva du bør gjøre nå.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideen på ett minutt",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Plutselig lyser et symbol på dashbordet, og du aner ikke hva det betyr. Instruksjonsboka ligger hjemme, og du vil vite om du kan kjøre videre.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ta et bilde av lampen og send det til Claude i bilprosjektet. Fordi Claude vet hvilken bil du har, og kanskje har instruksjonsboka, kan svaret bli ganske presist. Du kan sende bilder fra mobilen i alle abonnement.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Tommelfingerregel:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " De fleste biler bruker farger på samme måte. Rødt betyr vanligvis at du bør stoppe så snart det er trygt. Gult eller oransje betyr vanligvis at noe bør sjekkes snart.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Slik gjør du det",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/last-opp-4.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Slik legger du ved et bilde: trykk + i meldingsfeltet i prosjektet «Bilen», velg Add files or photos, velg varsellampe.jpg og trykk Open. Bildet ligger i meldingen. Grensesnittet er forenklet.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Stopp bilen hvis det er rødt lys, eller hvis du er usikker.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Ta et bilde av dashbordet med lampen.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Send bildet i bilprosjektet, og skriv hva som skjedde.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "number",
+     "start": 1,
+     "tag": "ol"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kopier og prøv",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Legg ved bildet, og lim inn:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Denne lampen kom på mens jeg kjørte på motorveien. Bilen kjører som normalt.\nHva betyr den? Kan jeg kjøre videre, og hva bør jeg gjøre nå?\nSi hvor sikker du er, og hva som står om den i instruksjonsboka hvis du finner det.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/kopier-og-prov-133.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Brukeren legger ved bildet varsellampe.jpg. Claude sier at den gule lampen trolig er varsel om lavt dekktrykk, at det er greit å kjøre forsiktig til nærmeste bensinstasjon og sjekke trykket, og at instruksjonsboka side 212 forklarer lampen.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Hva skjer?",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Claude forklarer hva lampen kan bety, og hva du bør gjøre. Sjekk alltid instruksjonsboka når du kan.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vanlig feil",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Å kjøre videre på et rødt varsel fordi Claude sa det sannsynligvis var greit.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Claude kan ta feil av et symbol, og ser ikke hva som skjer i motoren. Et rødt varsel om olje, bremser eller temperatur kan bety alvorlig skade hvis du kjører videre.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjør heller dette:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Stopp trygt ved rødt lys. Ring veihjelp eller verkstedet hvis du er usikker. Bruk Claude til å forstå, ikke til å bestemme om bilen er trygg.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekkliste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg vet hva rødt og gult varsel vanligvis betyr.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har prøvd å sende et bilde av dashbordet i bilprosjektet.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg vet når jeg skal stoppe og ringe veihjelp.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kilder",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sist sjekket 29. november 2026.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/8241126-upload-files-to-claude",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/8241126-upload-files-to-claude"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

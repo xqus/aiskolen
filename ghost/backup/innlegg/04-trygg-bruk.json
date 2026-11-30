@@ -1,0 +1,1088 @@
+{
+ "id": "6b0bfc8b6094bd00010e659e",
+ "uuid": "1311010f-3c86-4bd6-89bb-c16dfac8de6d",
+ "title": "Trygg bruk: personvern, feil og kildekritikk",
+ "slug": "04-trygg-bruk",
+ "status": "published",
+ "visibility": "public",
+ "featured": false,
+ "created_at": "2026-11-29T10:20:59.000Z",
+ "updated_at": "2026-11-29T11:31:23.000Z",
+ "published_at": "2026-01-02T08:04:00.000Z",
+ "custom_excerpt": "Du lærer hva du bør holde for deg selv, hvor du styrer personvernet ditt, og hvordan du sjekker svarene.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hero-35.svg",
+ "feature_image_alt": "Et skjold med en hengelås foran en samtale med Claude. Ved siden av ligger et forstørrelsesglass og en liste med haker.",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Du lærer hva du bør holde for deg selv, hvor du styrer personvernet ditt, og hvordan du sjekker svarene.",
+ "og_image": "https://kilappen.no/content/images/2026/11/04-trygg-bruk-1.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/04-trygg-bruk-1.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/grunnkurs/04-trygg-bruk/",
+ "tags": [
+  "grunnkurs",
+  "hash-leksjon",
+  "grunnkurs-niva-1"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<blockquote><strong>I denne leksjonen lærer du</strong> hva du bør holde for deg selv, hvor du styrer personvernet ditt, og hvordan du sjekker svarene.</blockquote><h2 id=\"ideen-p%C3%A5-ett-minutt\">Ideen på ett minutt</h2><p>Én enkel regel dekker det meste: <strong>Del lite, og sjekk mye.</strong></p><p><strong>Del lite.</strong> Det du skriver til en KI-assistent, sendes til selskapet bak den og lagres der. For Claude er det Anthropic. Ikke skriv inn noe du ikke ville skrevet i en e-post til et firma du ikke kjenner:</p><ul><li>fødselsnummer, passord, bankkort- eller kontonummer</li><li>helseopplysninger, særlig om andre enn deg selv</li><li>navn og detaljer om andre personer, for eksempel kolleger, elever eller pasienter</li></ul><p>Du får som regel like god hjelp om du bytter ut detaljene, for eksempel med «[NAVN]» og «[ADRESSE]».</p><p><strong>Sjekk mye.</strong> KI-en kan ta feil, og svaret kan høres sikkert ut likevel. Det gjelder særlig tall, datoer, lover og frister. Sjekk det viktige hos kilden, for eksempel nav.no, skatteetaten.no, helsenorge.no eller kommunens nettside.</p><p><strong>Tommelfingerregel:</strong> Er det noe du ville tatt med til en fagperson, sjekk det med en fagperson.</p><h2 id=\"tre-innstillinger-du-b%C3%B8r-kjenne\">Tre innstillinger du bør kjenne</h2><p>Her viser vi dem i Claude, der de finnes i alle abonnement, også gratisversjonen. Menyene kan stå på engelsk. ChatGPT, Gemini og Copilot har lignende innstillinger, men de heter litt forskjellig.</p><ol><li><strong>Bruk av samtalene til å trene KI-en.</strong> Gå til <em>Settings → Privacy</em> (på nett: <a href=\"https://claude.ai/settings/data-privacy-controls\">claude.ai/settings/data-privacy-controls</a>). Der finner du bryteren <strong>«Help improve our AI models»</strong>. Slår du den av, blir nye samtaler ikke brukt til å trene Anthropics modeller. Sjekk hva bryteren står på hos deg.</li><li><strong>Inkognito-samtale.</strong> Klikk på spøkelsesikonet øverst til høyre når du starter en ny samtale. Samtalen lagres ikke i historikken din og brukes ikke til trening. Den slettes etter 30 dager. Du kan ikke åpne den igjen etter at du har lukket den.</li><li><strong>Slett en samtale.</strong> Klikk på navnet på samtalen øverst, og velg <em>Delete</em>. Samtalen forsvinner fra historikken med en gang, og Anthropic sletter den fra systemene sine innen 30 dager.</li></ol><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/innstillinger-1.gif\" class=\"kg-image\" alt=\"Animasjon: Personvern-siden åpnes, og bryteren «Help improve our AI models» slås av. Deretter startes en ny samtale med spøkelsesikonet, og samtalen får en mørk ramme med teksten «Incognito chat».\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><h2 id=\"kopier-og-pr%C3%B8v\">Kopier og prøv</h2><p>Du kan be KI-assistenten selv si fra om hva du bør sjekke. Åpne Claude, lim inn teksten under, og trykk send:</p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/kopier-og-prov-33.gif\" class=\"kg-image\" alt=\"Animasjon: Spørsmålet om klagefrist sendes. Claude svarer, markerer fristen som noe du bør sjekke selv, og viser til nav.no.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><pre><code class=\"language-text\">Hvor lang tid har jeg vanligvis på meg til å klage på et vedtak fra NAV?\nSvar kort. Si tydelig hvor sikker du er, og hvilken offisiell nettside jeg bør sjekke for å være helt sikker.\n</code></pre><p><strong>Hva skjer?</strong> Claude svarer kort, sier fra om hva som kan variere, og viser deg til nav.no. Der finner du svaret som gjelder for deg.</p><p><strong>Prøv også:</strong> Spør i samme samtale: «Hvilke av påstandene i svaret ditt bør jeg dobbeltsjekke?» Gjør det til en vane når svaret er viktig.</p><h2 id=\"vanlig-feil\">Vanlig feil</h2><p><strong>Å lime inn hele dokumenter med personopplysninger.</strong></p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/images/2026/11/vanlig-feil-25.svg\" class=\"kg-image\" alt=\"Til venstre et brev med fødselsnummer, navn og adresse synlig, merket med rødt kryss. Til høyre det samme brevet der opplysningene er byttet ut med [NAVN], [FØDSELSNUMMER] og [ADRESSE], merket med grønn hake.\" loading=\"lazy\" width=\"1200\" height=\"410\"></figure><p>Det er fristende å lime inn et helt brev fra legen, banken eller NAV for å få det forklart. Men da sender du ofte fødselsnummer, adresse og helseopplysninger sammen med det.</p><p><strong>Gjør heller dette:</strong> Fjern eller bytt ut personopplysningene før du limer inn, for eksempel med [NAVN] og [FØDSELSNUMMER]. Claude trenger sjelden å vite hvem du er for å forklare hva brevet betyr.</p><h2 id=\"sjekkliste\">Sjekkliste</h2><ul><li>Jeg vet hvilke opplysninger jeg ikke deler med en KI-assistent.</li><li>Jeg har sjekket hva bryteren «Help improve our AI models» står på hos meg.</li><li>Jeg vet hvordan jeg starter en inkognito-samtale og sletter en samtale.</li><li>Jeg sjekker viktige fakta hos kilden, for eksempel på nav.no.</li></ul><hr><p><strong>Neste nivå:</strong> <a href=\"https://kilappen.no/grunnkurs/05-hva-skjer-med-dataene/\">Trygg KI hjemme og på jobb</a></p><h2 id=\"kilder\">Kilder</h2><p>Sist sjekket 28. november 2026.</p><ul><li><a href=\"https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings\">privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings</a></li><li><a href=\"https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data\">privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data</a></li><li><a href=\"https://privacy.claude.com/en/articles/10023670-how-can-i-delete-or-rename-a-conversation\">privacy.claude.com/en/articles/10023670-how-can-i-delete-or-rename-a-conversation</a></li><li><a href=\"https://support.claude.com/en/articles/12260368-use-incognito-chats\">support.claude.com/en/articles/12260368-use-incognito-chats</a></li></ul>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "I denne leksjonen lærer du",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " hva du bør holde for deg selv, hvor du styrer personvernet ditt, og hvordan du sjekker svarene.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideen på ett minutt",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Én enkel regel dekker det meste: ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Del lite, og sjekk mye.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Del lite.",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Det du skriver til en KI-assistent, sendes til selskapet bak den og lagres der. For Claude er det Anthropic. Ikke skriv inn noe du ikke ville skrevet i en e-post til et firma du ikke kjenner:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "fødselsnummer, passord, bankkort- eller kontonummer",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "helseopplysninger, særlig om andre enn deg selv",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "navn og detaljer om andre personer, for eksempel kolleger, elever eller pasienter",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Du får som regel like god hjelp om du bytter ut detaljene, for eksempel med «[NAVN]» og «[ADRESSE]».",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekk mye.",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " KI-en kan ta feil, og svaret kan høres sikkert ut likevel. Det gjelder særlig tall, datoer, lover og frister. Sjekk det viktige hos kilden, for eksempel nav.no, skatteetaten.no, helsenorge.no eller kommunens nettside.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Tommelfingerregel:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Er det noe du ville tatt med til en fagperson, sjekk det med en fagperson.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Tre innstillinger du bør kjenne",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Her viser vi dem i Claude, der de finnes i alle abonnement, også gratisversjonen. Menyene kan stå på engelsk. ChatGPT, Gemini og Copilot har lignende innstillinger, men de heter litt forskjellig.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Bruk av samtalene til å trene KI-en.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Gå til ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 2,
+         "mode": "normal",
+         "style": "",
+         "text": "Settings → Privacy",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " (på nett: ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "claude.ai/settings/data-privacy-controls",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://claude.ai/settings/data-privacy-controls"
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "). Der finner du bryteren ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "«Help improve our AI models»",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ". Slår du den av, blir nye samtaler ikke brukt til å trene Anthropics modeller. Sjekk hva bryteren står på hos deg.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Inkognito-samtale.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Klikk på spøkelsesikonet øverst til høyre når du starter en ny samtale. Samtalen lagres ikke i historikken din og brukes ikke til trening. Den slettes etter 30 dager. Du kan ikke åpne den igjen etter at du har lukket den.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Slett en samtale.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Klikk på navnet på samtalen øverst, og velg ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 2,
+         "mode": "normal",
+         "style": "",
+         "text": "Delete",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ". Samtalen forsvinner fra historikken med en gang, og Anthropic sletter den fra systemene sine innen 30 dager.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "number",
+     "start": 1,
+     "tag": "ol"
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/innstillinger-1.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Personvern-siden åpnes, og bryteren «Help improve our AI models» slås av. Deretter startes en ny samtale med spøkelsesikonet, og samtalen får en mørk ramme med teksten «Incognito chat».",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kopier og prøv",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Du kan be KI-assistenten selv si fra om hva du bør sjekke. Åpne Claude, lim inn teksten under, og trykk send:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/kopier-og-prov-33.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Spørsmålet om klagefrist sendes. Claude svarer, markerer fristen som noe du bør sjekke selv, og viser til nav.no.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Hvor lang tid har jeg vanligvis på meg til å klage på et vedtak fra NAV?\nSvar kort. Si tydelig hvor sikker du er, og hvilken offisiell nettside jeg bør sjekke for å være helt sikker.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Hva skjer?",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Claude svarer kort, sier fra om hva som kan variere, og viser deg til nav.no. Der finner du svaret som gjelder for deg.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Prøv også:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Spør i samme samtale: «Hvilke av påstandene i svaret ditt bør jeg dobbeltsjekke?» Gjør det til en vane når svaret er viktig.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vanlig feil",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Å lime inn hele dokumenter med personopplysninger.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/images/2026/11/vanlig-feil-25.svg",
+     "width": 1200,
+     "height": 410,
+     "title": "",
+     "alt": "Til venstre et brev med fødselsnummer, navn og adresse synlig, merket med rødt kryss. Til høyre det samme brevet der opplysningene er byttet ut med [NAVN], [FØDSELSNUMMER] og [ADRESSE], merket med grønn hake.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Det er fristende å lime inn et helt brev fra legen, banken eller NAV for å få det forklart. Men da sender du ofte fødselsnummer, adresse og helseopplysninger sammen med det.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjør heller dette:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Fjern eller bytt ut personopplysningene før du limer inn, for eksempel med [NAVN] og [FØDSELSNUMMER]. Claude trenger sjelden å vite hvem du er for å forklare hva brevet betyr.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekkliste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg vet hvilke opplysninger jeg ikke deler med en KI-assistent.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har sjekket hva bryteren «Help improve our AI models» står på hos meg.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg vet hvordan jeg starter en inkognito-samtale og sletter en samtale.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg sjekker viktige fakta hos kilden, for eksempel på nav.no.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "type": "horizontalrule",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Neste nivå:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Trygg KI hjemme og på jobb",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/grunnkurs/05-hva-skjer-med-dataene/"
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kilder",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sist sjekket 28. november 2026.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "privacy.claude.com/en/articles/10023670-how-can-i-delete-or-rename-a-conversation",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://privacy.claude.com/en/articles/10023670-how-can-i-delete-or-rename-a-conversation"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/12260368-use-incognito-chats",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/12260368-use-incognito-chats"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

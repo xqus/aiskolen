@@ -1,0 +1,663 @@
+{
+ "id": "6b0c1c9e6094bd00010e680b",
+ "uuid": "7a4b66f1-481a-442e-8b8d-db6f80146df9",
+ "title": "Fra stikkord til ferdig referat",
+ "slug": "03-fra-stikkord-til-referat",
+ "status": "published",
+ "visibility": "members",
+ "featured": false,
+ "created_at": "2026-11-29T12:37:50.000Z",
+ "updated_at": "2026-11-29T15:01:05.000Z",
+ "published_at": "2026-01-05T08:03:00.000Z",
+ "custom_excerpt": "Du lærer å gjøre raske stikkord fra møtet om til et ryddig referat med vedtak, ansvar og frist.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hero-64.svg",
+ "feature_image_alt": "En gul lapp med stikkord og en pil til et ferdig referat med tre vedtak markert med grønne haker. Boble svever i midten.",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Du lærer å gjøre raske stikkord fra møtet om til et ryddig referat med vedtak, ansvar og frist.",
+ "og_image": "https://kilappen.no/content/images/2026/11/03-fra-stikkord-til-referat.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/03-fra-stikkord-til-referat.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/styrearbeid/03-fra-stikkord-til-referat/",
+ "tags": [
+  "styrearbeid",
+  "hash-steg"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<blockquote><strong>I dette steget lærer du</strong> å gjøre raske stikkord fra møtet om til et ryddig referat med vedtak, ansvar og frist.</blockquote><h2 id=\"ideen-p%C3%A5-ett-minutt\">Ideen på ett minutt</h2><p>Under møtet har du nok med å følge med. Skriv bare korte stikkord: hva dere bestemte, hvem som gjør hva, og når. Etterpå gjør Claude stikkordene om til et referat.</p><p>Et godt styrereferat har tre ting for hver sak: <strong>vedtaket</strong>, <strong>hvem som har ansvaret</strong> og <strong>fristen</strong>. Når Claude kjenner innkallingen fra forrige steg, får sakene riktige nummer.</p><p><strong>Tommelfingerregel:</strong> Et referat skal si hva dere bestemte, ikke gjengi hele diskusjonen.</p><h2 id=\"kopier-og-pr%C3%B8v\">Kopier og prøv</h2><p>Fortsett i samme samtale som innkallingen (eller start en ny i prosjektet), og lim inn stikkordene dine. Her er et eksempel:</p><pre><code class=\"language-text\">Lag referat fra styremøtet 8. desember. Bruk sakene og numrene fra innkallingen.\nTil stede: Kari, Per, Amir og Lise. Forfall: Jonas.\nStikkord:\nvinduer 14: ok, samme farge som fasaden\nbrøyting: ta tilbudet fra Nordre Maskin, Per ringer innen 15.12\ndugnad lørdag 9. mai\nFor hver sak: vedtak, ansvar og frist. Ikke legg til noe som ikke står i stikkordene.\n</code></pre><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/kopier-og-prov-62.gif\" class=\"kg-image\" alt=\"Animasjon: Claude gjør stikkordene om til «Referat fra styremøte 8. desember» med vedtak for hver sak, og «Ansvar: Per. Frist: 15.12.» markert. Til slutt spør Claude om referatet stemmer.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><p><strong>Hva skjer?</strong> Du får et referat med vedtak, ansvar og frist. Les det, rett det som er feil, og be om det som dokument hvis du vil laste det ned.</p><p><strong>Prøv også:</strong> «Lag en kort huskeliste til styret med alt som har en frist.»</p><h2 id=\"vanlig-feil\">Vanlig feil</h2><p><strong>Å skrive personlige opplysninger om beboere i stikkordene.</strong></p><p>Styret behandler av og til saker om enkeltpersoner: husleie som ikke er betalt, klager på naboer eller helse. Slike opplysninger bør ikke inn i en KI-tjeneste, og ofte heller ikke i et referat som mange leser.</p><p><strong>Gjør heller dette:</strong> Skriv «sak om restanse, leilighet 7» i stedet for navn og detaljer, og hold de personlige opplysningene utenfor. Se også <a href=\"https://kilappen.no/grunnkurs/06-personvern-og-gdpr/\">Personvern og GDPR</a>.</p><h2 id=\"sjekkliste\">Sjekkliste</h2><ul><li>Jeg har gjort stikkord fra et møte om til et referat.</li><li>Hver sak har vedtak, ansvar og frist.</li><li>Jeg har lest referatet og rettet det som var feil.</li><li>Jeg har ikke skrevet personlige opplysninger om beboere eller medlemmer.</li></ul><h2 id=\"kilder\">Kilder</h2><p>Sist sjekket 29. november 2026.</p><ul><li><a href=\"https://support.claude.com/en/articles/9517075-what-are-projects\">support.claude.com/en/articles/9517075-what-are-projects</a></li><li><a href=\"https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data\">privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data</a></li></ul>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "I dette steget lærer du",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " å gjøre raske stikkord fra møtet om til et ryddig referat med vedtak, ansvar og frist.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideen på ett minutt",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Under møtet har du nok med å følge med. Skriv bare korte stikkord: hva dere bestemte, hvem som gjør hva, og når. Etterpå gjør Claude stikkordene om til et referat.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Et godt styrereferat har tre ting for hver sak: ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "vedtaket",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ", ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "hvem som har ansvaret",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " og ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "fristen",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ". Når Claude kjenner innkallingen fra forrige steg, får sakene riktige nummer.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Tommelfingerregel:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Et referat skal si hva dere bestemte, ikke gjengi hele diskusjonen.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kopier og prøv",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Fortsett i samme samtale som innkallingen (eller start en ny i prosjektet), og lim inn stikkordene dine. Her er et eksempel:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Lag referat fra styremøtet 8. desember. Bruk sakene og numrene fra innkallingen.\nTil stede: Kari, Per, Amir og Lise. Forfall: Jonas.\nStikkord:\nvinduer 14: ok, samme farge som fasaden\nbrøyting: ta tilbudet fra Nordre Maskin, Per ringer innen 15.12\ndugnad lørdag 9. mai\nFor hver sak: vedtak, ansvar og frist. Ikke legg til noe som ikke står i stikkordene.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/kopier-og-prov-62.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Claude gjør stikkordene om til «Referat fra styremøte 8. desember» med vedtak for hver sak, og «Ansvar: Per. Frist: 15.12.» markert. Til slutt spør Claude om referatet stemmer.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Hva skjer?",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Du får et referat med vedtak, ansvar og frist. Les det, rett det som er feil, og be om det som dokument hvis du vil laste det ned.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Prøv også:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " «Lag en kort huskeliste til styret med alt som har en frist.»",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vanlig feil",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Å skrive personlige opplysninger om beboere i stikkordene.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Styret behandler av og til saker om enkeltpersoner: husleie som ikke er betalt, klager på naboer eller helse. Slike opplysninger bør ikke inn i en KI-tjeneste, og ofte heller ikke i et referat som mange leser.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjør heller dette:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Skriv «sak om restanse, leilighet 7» i stedet for navn og detaljer, og hold de personlige opplysningene utenfor. Se også ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Personvern og GDPR",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/grunnkurs/06-personvern-og-gdpr/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ".",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekkliste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har gjort stikkord fra et møte om til et referat.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Hver sak har vedtak, ansvar og frist.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har lest referatet og rettet det som var feil.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har ikke skrevet personlige opplysninger om beboere eller medlemmer.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kilder",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sist sjekket 29. november 2026.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/9517075-what-are-projects",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/9517075-what-are-projects"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

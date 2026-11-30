@@ -1,0 +1,719 @@
+{
+ "id": "6b0bfc6f6094bd00010e6595",
+ "uuid": "6f63622e-0b22-4b92-9138-84af196b7bef",
+ "title": "Hverdagsbruk: skriving, oppsummering, oversettelse",
+ "slug": "03-hverdagsbruk",
+ "status": "published",
+ "visibility": "public",
+ "featured": false,
+ "created_at": "2026-11-29T10:20:31.000Z",
+ "updated_at": "2026-11-29T11:30:55.000Z",
+ "published_at": "2026-01-02T08:03:00.000Z",
+ "custom_excerpt": "Du lærer å bruke Claude på tekster du allerede har: å skrive, forkorte og oversette dem.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hero-34.svg",
+ "feature_image_alt": "Tre kort: en penn som skriver et brev, et langt dokument som blir til tre punkter, og en snakkeboble som går fra norsk til engelsk.",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Du lærer å bruke Claude på tekster du allerede har: å skrive, forkorte og oversette dem.",
+ "og_image": "https://kilappen.no/content/images/2026/11/03-hverdagsbruk-1.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/03-hverdagsbruk-1.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/grunnkurs/03-hverdagsbruk/",
+ "tags": [
+  "grunnkurs",
+  "hash-leksjon",
+  "grunnkurs-niva-1"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<blockquote><strong>I denne leksjonen lærer du</strong> å bruke Claude på tekster du allerede har: å skrive, forkorte og oversette dem.</blockquote><h2 id=\"ideen-p%C3%A5-ett-minutt\">Ideen på ett minutt</h2><p>Mye av det Claude er best på, følger samme mønster: <strong>Lim inn en tekst, og si hva du vil gjøre med den.</strong></p><p>Her er tre ting du kan prøve i dag:</p>\n<!--kg-card-begin: html-->\n<table>\n<thead>\n<tr>\n<th>Oppgave</th>\n<th>Eksempel på prompt</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Skrive og forbedre</strong></td>\n<td>«Her er et utkast til et brev til kommunen. Gjør det tydelig og høflig, men ikke stivt.»</td>\n</tr>\n<tr>\n<td><strong>Oppsummere</strong></td>\n<td>«Oppsummer dette brevet i tre punkter. Hva må jeg gjøre, og innen når?»</td>\n</tr>\n<tr>\n<td><strong>Oversette</strong></td>\n<td>«Oversett denne e-posten til enkel engelsk. Behold den vennlige tonen.»</td>\n</tr>\n</tbody>\n</table>\n<!--kg-card-end: html-->\n<figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/tre-oppgaver-1.gif\" class=\"kg-image\" alt=\"Animasjon: En rotete melding til kommunen om søppeltømming vises til venstre. Tre knapper lyser opp etter tur: «Forbedre» gir en ryddig e-post, «Oppsummer» gir tre punkter, og «Oversett» gir den samme meldingen på engelsk.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><p>Når du skriver selv, kan Claude også hjelpe deg i gang. Skriv det du vil si med dine egne ord, gjerne rotete. Be så Claude rydde opp. Da blir teksten fortsatt din.</p><p><strong>Tommelfingerregel:</strong> Si både <em>hva</em> Claude skal gjøre og <em>for hvem</em> teksten er. Et brev til NAV og en melding til en venn trenger ulik tone.</p><h2 id=\"kopier-og-pr%C3%B8v\">Kopier og prøv</h2><p>Her er et oppdiktet brev du kan øve på. Åpne Claude, lim inn hele teksten under, og trykk send:</p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/kopier-og-prov-32.gif\" class=\"kg-image\" alt=\"Animasjon: Et langt brev om eiendomsskatt limes inn og sendes. Claude svarer med tre korte punkter og en frist som er uthevet.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><pre><code class=\"language-text\">Oppsummer brevet under i tre korte punkter. Hva betyr det for meg, og må jeg gjøre noe?\n\n«Vedtak om eiendomsskatt for 2027. Kommunestyret har vedtatt at eiendomsskatten for bolig økes fra 2 til 2,5 promille. Skatten faktureres i to terminer, med forfall 20. mars og 20. september. Mener du at takstgrunnlaget er feil, kan du klage innen seks uker fra skatteseddelen ble sendt ut. Klagen sendes skriftlig til eiendomsskattekontoret. Har du allerede avtalegiro, trenger du ikke gjøre noe for å betale.»\n</code></pre><p><strong>Hva skjer?</strong> Claude gir deg tre punkter: Skatten øker, du betaler den i to omganger, og du kan klage innen seks uker hvis du mener taksten er feil.</p><p><strong>Prøv også:</strong> Skriv «Oversett oppsummeringen til enkel engelsk» i samme samtale. Det er nyttig hvis du hjelper noen som ikke leser norsk så godt.</p><h2 id=\"vanlig-feil\">Vanlig feil</h2><p><strong>Å sende teksten videre uten å lese den selv.</strong></p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/images/2026/11/vanlig-feil-24.svg\" class=\"kg-image\" alt=\"Et utkast fra Claude der to ting er merket med gult og utropstegn: datoen «31. juni», som ikke finnes, og navnet «Kåre», som er feil. Ved siden av står en liste over hva du bør sjekke før du sender: navn, datoer og beløp, frister, og om teksten høres ut som deg.\" loading=\"lazy\" width=\"1200\" height=\"450\"></figure><p>Claude skriver fort og pent, men kan ta med noe du ikke mente. Det kan være en dato som er byttet ut, en detalj du ikke ba om, eller en tone som ikke ligner deg. I en oversettelse kan et viktig ord få feil betydning.</p><p><strong>Gjør heller dette:</strong> Les alltid gjennom før du sender. Sjekk særlig navn, datoer, beløp og frister. Hvis teksten ikke høres ut som deg, kan du si: «Skriv det mer slik jeg ville sagt det, enkelt og rett frem.»</p><h2 id=\"sjekkliste\">Sjekkliste</h2><ul><li>Jeg kjenner mønsteret: lim inn en tekst, og si hva Claude skal gjøre med den.</li><li>Jeg har prøvd å få et brev oppsummert i tre punkter.</li><li>Jeg har prøvd å oversette en tekst.</li><li>Jeg leser alltid gjennom teksten før jeg sender den videre.</li></ul><hr><p><strong>Neste leksjon:</strong> <a href=\"https://kilappen.no/grunnkurs/04-trygg-bruk/\">Trygg bruk: personvern, feil og kildekritikk</a></p><h2 id=\"kilder\">Kilder</h2><p>Sist sjekket 28. november 2026.</p><ul><li><a href=\"https://support.claude.com/en/articles/7996857-my-prompt-isn-t-giving-me-a-helpful-answer\">support.claude.com/en/articles/7996857-my-prompt-isn-t-giving-me-a-helpful-answer</a></li></ul>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "I denne leksjonen lærer du",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " å bruke Claude på tekster du allerede har: å skrive, forkorte og oversette dem.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideen på ett minutt",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Mye av det Claude er best på, følger samme mønster: ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Lim inn en tekst, og si hva du vil gjøre med den.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Her er tre ting du kan prøve i dag:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "html",
+     "version": 1,
+     "html": "<table>\n<thead>\n<tr>\n<th>Oppgave</th>\n<th>Eksempel på prompt</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Skrive og forbedre</strong></td>\n<td>«Her er et utkast til et brev til kommunen. Gjør det tydelig og høflig, men ikke stivt.»</td>\n</tr>\n<tr>\n<td><strong>Oppsummere</strong></td>\n<td>«Oppsummer dette brevet i tre punkter. Hva må jeg gjøre, og innen når?»</td>\n</tr>\n<tr>\n<td><strong>Oversette</strong></td>\n<td>«Oversett denne e-posten til enkel engelsk. Behold den vennlige tonen.»</td>\n</tr>\n</tbody>\n</table>",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/tre-oppgaver-1.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: En rotete melding til kommunen om søppeltømming vises til venstre. Tre knapper lyser opp etter tur: «Forbedre» gir en ryddig e-post, «Oppsummer» gir tre punkter, og «Oversett» gir den samme meldingen på engelsk.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Når du skriver selv, kan Claude også hjelpe deg i gang. Skriv det du vil si med dine egne ord, gjerne rotete. Be så Claude rydde opp. Da blir teksten fortsatt din.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Tommelfingerregel:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Si både ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 2,
+       "mode": "normal",
+       "style": "",
+       "text": "hva",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Claude skal gjøre og ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 2,
+       "mode": "normal",
+       "style": "",
+       "text": "for hvem",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " teksten er. Et brev til NAV og en melding til en venn trenger ulik tone.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kopier og prøv",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Her er et oppdiktet brev du kan øve på. Åpne Claude, lim inn hele teksten under, og trykk send:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/kopier-og-prov-32.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Et langt brev om eiendomsskatt limes inn og sendes. Claude svarer med tre korte punkter og en frist som er uthevet.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Oppsummer brevet under i tre korte punkter. Hva betyr det for meg, og må jeg gjøre noe?\n\n«Vedtak om eiendomsskatt for 2027. Kommunestyret har vedtatt at eiendomsskatten for bolig økes fra 2 til 2,5 promille. Skatten faktureres i to terminer, med forfall 20. mars og 20. september. Mener du at takstgrunnlaget er feil, kan du klage innen seks uker fra skatteseddelen ble sendt ut. Klagen sendes skriftlig til eiendomsskattekontoret. Har du allerede avtalegiro, trenger du ikke gjøre noe for å betale.»\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Hva skjer?",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Claude gir deg tre punkter: Skatten øker, du betaler den i to omganger, og du kan klage innen seks uker hvis du mener taksten er feil.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Prøv også:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Skriv «Oversett oppsummeringen til enkel engelsk» i samme samtale. Det er nyttig hvis du hjelper noen som ikke leser norsk så godt.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vanlig feil",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Å sende teksten videre uten å lese den selv.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/images/2026/11/vanlig-feil-24.svg",
+     "width": 1200,
+     "height": 450,
+     "title": "",
+     "alt": "Et utkast fra Claude der to ting er merket med gult og utropstegn: datoen «31. juni», som ikke finnes, og navnet «Kåre», som er feil. Ved siden av står en liste over hva du bør sjekke før du sender: navn, datoer og beløp, frister, og om teksten høres ut som deg.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Claude skriver fort og pent, men kan ta med noe du ikke mente. Det kan være en dato som er byttet ut, en detalj du ikke ba om, eller en tone som ikke ligner deg. I en oversettelse kan et viktig ord få feil betydning.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjør heller dette:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Les alltid gjennom før du sender. Sjekk særlig navn, datoer, beløp og frister. Hvis teksten ikke høres ut som deg, kan du si: «Skriv det mer slik jeg ville sagt det, enkelt og rett frem.»",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekkliste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg kjenner mønsteret: lim inn en tekst, og si hva Claude skal gjøre med den.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har prøvd å få et brev oppsummert i tre punkter.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har prøvd å oversette en tekst.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg leser alltid gjennom teksten før jeg sender den videre.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "type": "horizontalrule",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Neste leksjon:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Trygg bruk: personvern, feil og kildekritikk",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/grunnkurs/04-trygg-bruk/"
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kilder",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sist sjekket 28. november 2026.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/7996857-my-prompt-isn-t-giving-me-a-helpful-answer",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/7996857-my-prompt-isn-t-giving-me-a-helpful-answer"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

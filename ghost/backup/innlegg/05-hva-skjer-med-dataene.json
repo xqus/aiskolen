@@ -1,0 +1,1166 @@
+{
+ "id": "6b0bfca86094bd00010e65a7",
+ "uuid": "0ea208be-75da-45e8-80b6-1afe134b8570",
+ "title": "Hva skjer med det du skriver?",
+ "slug": "05-hva-skjer-med-dataene",
+ "status": "published",
+ "visibility": "public",
+ "featured": false,
+ "created_at": "2026-11-29T10:21:28.000Z",
+ "updated_at": "2026-11-29T11:31:52.000Z",
+ "published_at": "2026-01-02T08:05:00.000Z",
+ "custom_excerpt": "Du lærer hvor samtalene dine havner, hvor lenge de blir liggende, og hvilke små valg som bestemmer det.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hero-36.svg",
+ "feature_image_alt": "En melding reiser fra en mobil til en server. Derfra går tre veier: til historikken, til et arkiv merket «trening?» og til en delt lenke.",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Du lærer hvor samtalene dine havner, hvor lenge de blir liggende, og hvilke små valg som bestemmer det.",
+ "og_image": "https://kilappen.no/content/images/2026/11/05-hva-skjer-med-dataene-1.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/05-hva-skjer-med-dataene-1.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/grunnkurs/05-hva-skjer-med-dataene/",
+ "tags": [
+  "grunnkurs",
+  "hash-leksjon",
+  "grunnkurs-niva-2"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<blockquote><strong>I denne leksjonen lærer du</strong> hvor samtalene dine havner, hvor lenge de blir liggende, og hvilke små valg som bestemmer det.</blockquote><h2 id=\"ideen-p%C3%A5-ett-minutt\">Ideen på ett minutt</h2><p>Når du skriver til en KI-assistent, for eksempel Claude, ChatGPT eller Copilot, blir ikke meldingen værende på mobilen din. Den sendes til selskapet bak tjenesten, behandles på deres maskiner og <strong>lagres der</strong>. Derfra kan samtalen havne tre steder:</p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/images/2026/11/tre-veier-1.svg\" class=\"kg-image\" alt=\"Tre veier fra samtalen: historikken din, treningsdata for nye KI-modeller, og en delt lenke som andre kan åpne.\" loading=\"lazy\" width=\"1200\" height=\"410\"></figure><ol><li><strong>I historikken din.</strong> Den ligger der til du sletter den. Sletter du, forsvinner den som regel også fra selskapets systemer etter en stund (hos Claude innen 30 dager).</li><li><strong>I treningsdata.</strong> Mange tjenester kan bruke samtaler til å lære opp neste versjon av KI-en. Hos de fleste kan du slå det av. Hos Claude bestemmer bryteren for modellforbedring dette, og står den på, kan samtalene lagres i opptil fem år uten navnet ditt knyttet til seg.</li><li><strong>Hos andre.</strong> Deler du en samtale, lager du en kopi som andre kan lese. Er det en åpen lenke, kan alle som får lenken lese den, og du har ikke kontroll over hvem den sendes videre til.</li></ol><p>Det er også to ting mange ikke vet:</p><ul><li><strong>Tommel opp eller ned er ikke bare et klikk.</strong> Gir du tilbakemelding, sender du som regel hele samtalen med til selskapet, og den kan brukes til å forbedre KI-en. Hos Claude lagres slike tilbakemeldinger i fem år, selv om du har slått av trening.</li><li><strong>Gratis og betalt privatkonto er like her.</strong> Det er forskjellen mellom <em>privat</em> og <em>jobb</em> som teller. Det ser vi på i leksjonen <a href=\"https://kilappen.no/grunnkurs/07-privat-eller-jobbkonto/\">Privat konto eller jobbkonto?</a>.</li></ul><p><strong>Tommelfingerregel:</strong> Skriv som om samtalen blir lagret og kan bli lest, for det kan den.</p><h2 id=\"slik-sjekker-du-din-egen-tjeneste\">Slik sjekker du din egen tjeneste</h2><p>Datatilsynet anbefaler at du selv finner ut hvordan tjenesten bruker dataene dine. Se etter tre ting i innstillingene eller personvernerklæringen:</p><ol><li><strong>Trening:</strong> Kan samtalene brukes til å trene KI-en, og hvor slår jeg det av?</li><li><strong>Lagring:</strong> Hvor lenge lagres samtalene, og hva skjer når jeg sletter?</li><li><strong>Deling:</strong> Har jeg delt samtaler med lenke? I Claude finner du dem under <em>Settings → Privacy → Shared chats</em>.</li></ol><p>Hvordan du gjør dette i Claude, viser vi i leksjonen <a href=\"https://kilappen.no/grunnkurs/04-trygg-bruk/\">Trygg bruk</a>.</p><h2 id=\"kopier-og-pr%C3%B8v\">Kopier og prøv</h2><p>Du kan få KI-en til å hjelpe deg å lese personvernerklæringen. Lim inn teksten under, og bytt ut navnet på tjenesten:</p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/kopier-og-prov-34.gif\" class=\"kg-image\" alt=\"Animasjon: Spørsmålet om personvernerklæringen sendes. KI-en svarer med punkter om trening, lagring og hvordan du slår av trening, og minner om å sjekke tjenestens offisielle side.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><pre><code class=\"language-text\">Jeg bruker [NAVN PÅ TJENESTEN] som privatperson.\nForklar enkelt: Brukes samtalene mine til å trene KI-en, hvor lenge lagres de, og hvordan slår jeg av trening?\nSi tydelig hvis du er usikker, og gi meg lenken til den offisielle siden der jeg kan sjekke selv.\n</code></pre><p><strong>Hva skjer?</strong> Du får en kort oversikt og en lenke. Åpne lenken og sjekk at det stemmer, for reglene endres ofte, og KI-en kan ha gammel kunnskap.</p><p><strong>Prøv også:</strong> Lim inn en del av personvernerklæringen selv, og be om en forklaring «som til en 12-åring».</p><h2 id=\"vanlig-feil\">Vanlig feil</h2><p><strong>Å tro at slettede samtaler forsvinner med en gang, og overalt.</strong></p><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/images/2026/11/vanlig-feil-26.svg\" class=\"kg-image\" alt=\"Til venstre en samtale som slettes med en søppelbøtte, merket «Borte fra historikken nå». Til høyre en kalender med 30 dager og en delt lenke som fortsatt er åpen, merket «Kan finnes et stykke til».\" loading=\"lazy\" width=\"1200\" height=\"410\"></figure><p>Sletter du en samtale, forsvinner den fra listen din med en gang. Men selskapet kan trenge litt tid på å slette den fra systemene sine. Har du delt samtalen, kan andre ha tatt kopi. Og er den allerede brukt til trening, kan den ikke tas ut av en ferdig KI-modell.</p><p><strong>Gjør heller dette:</strong> Tenk før du skriver, ikke etterpå. Slå av trening hvis du ikke vil bidra, og del samtaler med lenke bare når du vet hvem som får den.</p><h2 id=\"sjekkliste\">Sjekkliste</h2><ul><li>Jeg vet at det jeg skriver, lagres hos selskapet bak tjenesten.</li><li>Jeg har sjekket om samtalene mine brukes til trening, og valgt selv.</li><li>Jeg vet at tommel opp og ned sender samtalen til selskapet.</li><li>Jeg vet hvor jeg ser og fjerner delte samtaler.</li></ul><h2 id=\"kilder\">Kilder</h2><p>Sist sjekket 28. november 2026.</p><ul><li><a href=\"https://www.datatilsynet.no/personvern-pa-ulike-omrader/kunstig-intelligens-og-personvern/personvern-og-generativ-ki-slik-beskytter-du-deg-selv-og-andre/\">www.datatilsynet.no/personvern-pa-ulike-omrader/kunstig-intelligens-og-personvern/personvern-og-generativ-ki-slik-beskytter-du-deg-selv-og-andre/</a></li><li><a href=\"https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data\">privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data</a></li><li><a href=\"https://www.anthropic.com/news/updates-to-our-consumer-terms\">www.anthropic.com/news/updates-to-our-consumer-terms</a></li><li><a href=\"https://support.claude.com/en/articles/10593882-share-and-unshare-chats\">support.claude.com/en/articles/10593882-share-and-unshare-chats</a></li><li><a href=\"https://support.claude.com/en/articles/16762437-public-links-for-shared-chats\">support.claude.com/en/articles/16762437-public-links-for-shared-chats</a></li></ul>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "I denne leksjonen lærer du",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " hvor samtalene dine havner, hvor lenge de blir liggende, og hvilke små valg som bestemmer det.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideen på ett minutt",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Når du skriver til en KI-assistent, for eksempel Claude, ChatGPT eller Copilot, blir ikke meldingen værende på mobilen din. Den sendes til selskapet bak tjenesten, behandles på deres maskiner og ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "lagres der",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ". Derfra kan samtalen havne tre steder:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/images/2026/11/tre-veier-1.svg",
+     "width": 1200,
+     "height": 410,
+     "title": "",
+     "alt": "Tre veier fra samtalen: historikken din, treningsdata for nye KI-modeller, og en delt lenke som andre kan åpne.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "I historikken din.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Den ligger der til du sletter den. Sletter du, forsvinner den som regel også fra selskapets systemer etter en stund (hos Claude innen 30 dager).",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "I treningsdata.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Mange tjenester kan bruke samtaler til å lære opp neste versjon av KI-en. Hos de fleste kan du slå det av. Hos Claude bestemmer bryteren for modellforbedring dette, og står den på, kan samtalene lagres i opptil fem år uten navnet ditt knyttet til seg.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Hos andre.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Deler du en samtale, lager du en kopi som andre kan lese. Er det en åpen lenke, kan alle som får lenken lese den, og du har ikke kontroll over hvem den sendes videre til.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "number",
+     "start": 1,
+     "tag": "ol"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Det er også to ting mange ikke vet:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Tommel opp eller ned er ikke bare et klikk.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Gir du tilbakemelding, sender du som regel hele samtalen med til selskapet, og den kan brukes til å forbedre KI-en. Hos Claude lagres slike tilbakemeldinger i fem år, selv om du har slått av trening.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Gratis og betalt privatkonto er like her.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Det er forskjellen mellom ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 2,
+         "mode": "normal",
+         "style": "",
+         "text": "privat",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " og ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 2,
+         "mode": "normal",
+         "style": "",
+         "text": "jobb",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " som teller. Det ser vi på i leksjonen ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "Privat konto eller jobbkonto?",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://kilappen.no/grunnkurs/07-privat-eller-jobbkonto/"
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ".",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Tommelfingerregel:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Skriv som om samtalen blir lagret og kan bli lest, for det kan den.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Slik sjekker du din egen tjeneste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Datatilsynet anbefaler at du selv finner ut hvordan tjenesten bruker dataene dine. Se etter tre ting i innstillingene eller personvernerklæringen:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Trening:",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Kan samtalene brukes til å trene KI-en, og hvor slår jeg det av?",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Lagring:",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Hvor lenge lagres samtalene, og hva skjer når jeg sletter?",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Deling:",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Har jeg delt samtaler med lenke? I Claude finner du dem under ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 2,
+         "mode": "normal",
+         "style": "",
+         "text": "Settings → Privacy → Shared chats",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ".",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "number",
+     "start": 1,
+     "tag": "ol"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Hvordan du gjør dette i Claude, viser vi i leksjonen ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Trygg bruk",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/grunnkurs/04-trygg-bruk/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ".",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kopier og prøv",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Du kan få KI-en til å hjelpe deg å lese personvernerklæringen. Lim inn teksten under, og bytt ut navnet på tjenesten:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/kopier-og-prov-34.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Spørsmålet om personvernerklæringen sendes. KI-en svarer med punkter om trening, lagring og hvordan du slår av trening, og minner om å sjekke tjenestens offisielle side.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Jeg bruker [NAVN PÅ TJENESTEN] som privatperson.\nForklar enkelt: Brukes samtalene mine til å trene KI-en, hvor lenge lagres de, og hvordan slår jeg av trening?\nSi tydelig hvis du er usikker, og gi meg lenken til den offisielle siden der jeg kan sjekke selv.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Hva skjer?",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Du får en kort oversikt og en lenke. Åpne lenken og sjekk at det stemmer, for reglene endres ofte, og KI-en kan ha gammel kunnskap.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Prøv også:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Lim inn en del av personvernerklæringen selv, og be om en forklaring «som til en 12-åring».",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vanlig feil",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Å tro at slettede samtaler forsvinner med en gang, og overalt.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/images/2026/11/vanlig-feil-26.svg",
+     "width": 1200,
+     "height": 410,
+     "title": "",
+     "alt": "Til venstre en samtale som slettes med en søppelbøtte, merket «Borte fra historikken nå». Til høyre en kalender med 30 dager og en delt lenke som fortsatt er åpen, merket «Kan finnes et stykke til».",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sletter du en samtale, forsvinner den fra listen din med en gang. Men selskapet kan trenge litt tid på å slette den fra systemene sine. Har du delt samtalen, kan andre ha tatt kopi. Og er den allerede brukt til trening, kan den ikke tas ut av en ferdig KI-modell.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjør heller dette:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Tenk før du skriver, ikke etterpå. Slå av trening hvis du ikke vil bidra, og del samtaler med lenke bare når du vet hvem som får den.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekkliste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg vet at det jeg skriver, lagres hos selskapet bak tjenesten.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har sjekket om samtalene mine brukes til trening, og valgt selv.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg vet at tommel opp og ned sender samtalen til selskapet.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg vet hvor jeg ser og fjerner delte samtaler.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kilder",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sist sjekket 28. november 2026.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "www.datatilsynet.no/personvern-pa-ulike-omrader/kunstig-intelligens-og-personvern/personvern-og-generativ-ki-slik-beskytter-du-deg-selv-og-andre/",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://www.datatilsynet.no/personvern-pa-ulike-omrader/kunstig-intelligens-og-personvern/personvern-og-generativ-ki-slik-beskytter-du-deg-selv-og-andre/"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "www.anthropic.com/news/updates-to-our-consumer-terms",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://www.anthropic.com/news/updates-to-our-consumer-terms"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/10593882-share-and-unshare-chats",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/10593882-share-and-unshare-chats"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 4
+      },
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/16762437-public-links-for-shared-chats",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/16762437-public-links-for-shared-chats"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 5
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

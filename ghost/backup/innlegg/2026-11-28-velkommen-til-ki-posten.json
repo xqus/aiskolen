@@ -1,0 +1,581 @@
+{
+ "id": "6b0c19f86094bd00010e67ea",
+ "uuid": "4449b2de-629e-46bf-a44d-68ed45e00e7f",
+ "title": "Velkommen til KI-lappen og KI-posten!",
+ "slug": "2026-11-28-velkommen-til-ki-posten",
+ "status": "published",
+ "visibility": "public",
+ "featured": false,
+ "created_at": "2026-11-29T12:26:32.000Z",
+ "updated_at": "2026-11-29T12:29:19.000Z",
+ "published_at": "2026-11-28T05:00:00.000Z",
+ "custom_excerpt": "KI-lappen er gratis, norske nettkurs i KI for nybegynnere. Her er hva du finner på siden, og hva du får i KI-posten hver morgen.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/illustrasjon.png",
+ "feature_image_alt": "Maskoten Boble vinker ved siden av en åpen konvolutt med et brev der det står «Velkommen!», foran fjell og fjord.",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "KI-lappen er gratis, norske nettkurs i KI for nybegynnere. Her er hva du finner på siden, og hva du får i KI-posten hver morgen.",
+ "og_image": "https://kilappen.no/content/images/2026/11/2026-11-28-velkommen-til-ki-posten.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/2026-11-28-velkommen-til-ki-posten.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/ki-posten/2026-11-28-velkommen-til-ki-posten/",
+ "tags": [
+  "ki-lappen"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<p>Hei, og så hyggelig at du er her! Jeg heter Audun, og jeg lager KI-lappen. Dette er det aller første innlegget i KI-posten, så jeg vil bruke det til å fortelle hva siden er, og hva du kan vente deg.</p><h2 id=\"hvorfor-ki-lappen\">Hvorfor KI-lappen?</h2><p>KI er blitt en del av hverdagen nesten over natten. Mange har hørt om ChatGPT og Claude, men vet ikke helt hvor de skal begynne, hva de kan stole på, eller hva som er trygt å skrive inn. Det meste som er skrevet om KI, er dessuten på engelsk og full av fagord.</p><p>Derfor lager jeg KI-lappen: gratis, norske nettkurs for nybegynnere. Tanken er den samme som med førerkortet. Du lærer litt teori, men mest av alt øver du, ett lite steg om gangen, til du føler deg trygg.</p><h2 id=\"dette-finner-du-her\">Dette finner du her</h2><ul><li><strong>Kurs.</strong> Korte leksjoner på 3–5 minutter, med én idé per leksjon. Start med <a href=\"https://kilappen.no/grunnkurs/\">grunnkurset</a>, som handler om KI generelt: hva det er, hvordan du skriver gode spørsmål, og hvordan du bruker det trygt. Bruker du Claude, kan du ta <a href=\"https://kilappen.no/claude/\">Claude-kurset</a> etterpå.</li><li><strong>Workshops.</strong> Små, praktiske kurs der du bygger noe du får bruk for, som et husholdningsregnskap eller en ukemeny. <a href=\"https://kilappen.no/workshops/\">Se alle workshopene</a>. De er gratis, men du må være medlem for å se stegene. Det eneste du trenger, er en e-postadresse.</li><li><strong>KI-posten.</strong> Det er det du leser nå. Hver morgen plukker jeg ut det viktigste som skjer innen KI, og forklarer hva det betyr for deg. Alltid med lenker til kildene, så du kan sjekke selv.</li></ul><h2 id=\"slik-f%C3%A5r-du-ki-posten-p%C3%A5-e-post\">Slik får du KI-posten på e-post</h2><p>Vil du ha KI-posten rett i innboksen? Trykk på <strong>«Få KI-posten»</strong> øverst på siden, og skriv inn e-postadressen din. Det er alt.</p><p>Vi lagrer bare e-postadressen din (og navnet ditt, hvis du vil). Vi sporer deg ikke, verken på siden eller i e-postene. Du kan melde deg av når du vil, med én lenke nederst i hver e-post. Les mer om <a href=\"https://kilappen.no/om/#personvern\">personvern</a>.</p><h2 id=\"et-lite-tips-f%C3%B8r-du-g%C3%A5r\">Et lite tips før du går</h2><p>Er du helt ny? Begynn med <a href=\"https://kilappen.no/grunnkurs/01-hva-er-ki/\">første leksjon i grunnkurset</a>. Den tar under fem minutter, og etterpå har du hatt din første samtale med en KI.</p><p><strong>Husk:</strong> Du trenger ikke forstå hvordan KI fungerer på innsiden for å ha nytte av det. Du må bare øve litt, og vite når du skal være på vakt. Det skal KI-lappen hjelpe deg med.</p><p>Velkommen skal du være!</p><p>Audun</p><p>Innlegget er skrevet med hjelp av KI.</p>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Hei, og så hyggelig at du er her! Jeg heter Audun, og jeg lager KI-lappen. Dette er det aller første innlegget i KI-posten, så jeg vil bruke det til å fortelle hva siden er, og hva du kan vente deg.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Hvorfor KI-lappen?",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "KI er blitt en del av hverdagen nesten over natten. Mange har hørt om ChatGPT og Claude, men vet ikke helt hvor de skal begynne, hva de kan stole på, eller hva som er trygt å skrive inn. Det meste som er skrevet om KI, er dessuten på engelsk og full av fagord.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Derfor lager jeg KI-lappen: gratis, norske nettkurs for nybegynnere. Tanken er den samme som med førerkortet. Du lærer litt teori, men mest av alt øver du, ett lite steg om gangen, til du føler deg trygg.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Dette finner du her",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Kurs.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Korte leksjoner på 3–5 minutter, med én idé per leksjon. Start med ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "grunnkurset",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://kilappen.no/grunnkurs/"
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ", som handler om KI generelt: hva det er, hvordan du skriver gode spørsmål, og hvordan du bruker det trygt. Bruker du Claude, kan du ta ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "Claude-kurset",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://kilappen.no/claude/"
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " etterpå.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "Workshops.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Små, praktiske kurs der du bygger noe du får bruk for, som et husholdningsregnskap eller en ukemeny. ",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "Se alle workshopene",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://kilappen.no/workshops/"
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": ". De er gratis, men du må være medlem for å se stegene. Det eneste du trenger, er en e-postadresse.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 1,
+         "mode": "normal",
+         "style": "",
+         "text": "KI-posten.",
+         "type": "extended-text",
+         "version": 1
+        },
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": " Det er det du leser nå. Hver morgen plukker jeg ut det viktigste som skjer innen KI, og forklarer hva det betyr for deg. Alltid med lenker til kildene, så du kan sjekke selv.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Slik får du KI-posten på e-post",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vil du ha KI-posten rett i innboksen? Trykk på ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "«Få KI-posten»",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " øverst på siden, og skriv inn e-postadressen din. Det er alt.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vi lagrer bare e-postadressen din (og navnet ditt, hvis du vil). Vi sporer deg ikke, verken på siden eller i e-postene. Du kan melde deg av når du vil, med én lenke nederst i hver e-post. Les mer om ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "personvern",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/om/#personvern"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ".",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Et lite tips før du går",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Er du helt ny? Begynn med ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "første leksjon i grunnkurset",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/grunnkurs/01-hva-er-ki/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ". Den tar under fem minutter, og etterpå har du hatt din første samtale med en KI.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Husk:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Du trenger ikke forstå hvordan KI fungerer på innsiden for å ha nytte av det. Du må bare øve litt, og vite når du skal være på vakt. Det skal KI-lappen hjelpe deg med.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Velkommen skal du være!",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Audun",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Innlegget er skrevet med hjelp av KI.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

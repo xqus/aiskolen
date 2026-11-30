@@ -1,0 +1,245 @@
+{
+ "id": "6b0bf6cc6094bd00010e63e6",
+ "uuid": "52350825-52e8-4b3f-9657-edf1e08459ed",
+ "title": "About this site",
+ "slug": "about",
+ "status": "published",
+ "visibility": "public",
+ "featured": false,
+ "created_at": "2026-11-29T09:56:28.000Z",
+ "updated_at": "2026-11-29T09:58:46.000Z",
+ "published_at": "2026-11-29T09:56:27.000Z",
+ "custom_excerpt": null,
+ "feature_image": null,
+ "feature_image_alt": null,
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": null,
+ "og_image": null,
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": null,
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/about/",
+ "tags": [],
+ "authors": [
+  "audun"
+ ],
+ "html": "<p>KI-lappen is an independent publication launched in November 2026 by Audun. If you subscribe today, you'll get full access to the website as well as email newsletters about new content when it's available. Your subscription makes this site possible, and allows KI-lappen to continue to exist. Thank you!</p><h3 id=\"access-all-areas\">Access all areas</h3><p>By signing up, you'll get access to the full archive of everything that's been published before and everything that's still to come. Your very own private library.</p><h3 id=\"fresh-content-delivered\">Fresh content, delivered</h3><p>Stay up to date with new content sent straight to your inbox! No more worrying about whether you missed something because of a pesky algorithm or news feed.</p><h3 id=\"meet-people-like-you\">Meet people like you</h3><p>Join a community of other subscribers who share the same interests.</p><hr><h3 id=\"start-your-own-thing\">Start your own thing</h3><p>Enjoying the experience? Get started for free and set up your very own subscription business using <a href=\"https://ghost.org\">Ghost</a>, the same platform that powers this website.</p>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "KI-lappen is an independent publication launched in November 2026 by Audun. If you subscribe today, you'll get full access to the website as well as email newsletters about new content when it's available. Your subscription makes this site possible, and allows KI-lappen to continue to exist. Thank you!",
+       "type": "text",
+       "version": 1
+      }
+     ],
+     "direction": "ltr",
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Access all areas",
+       "type": "text",
+       "version": 1
+      }
+     ],
+     "direction": "ltr",
+     "format": "",
+     "indent": 0,
+     "type": "heading",
+     "tag": "h3",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "By signing up, you'll get access to the full archive of everything that's been published before and everything that's still to come. Your very own private library.",
+       "type": "text",
+       "version": 1
+      }
+     ],
+     "direction": "ltr",
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Fresh content, delivered",
+       "type": "text",
+       "version": 1
+      }
+     ],
+     "direction": "ltr",
+     "format": "",
+     "indent": 0,
+     "type": "heading",
+     "tag": "h3",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Stay up to date with new content sent straight to your inbox! No more worrying about whether you missed something because of a pesky algorithm or news feed.",
+       "type": "text",
+       "version": 1
+      }
+     ],
+     "direction": "ltr",
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Meet people like you",
+       "type": "text",
+       "version": 1
+      }
+     ],
+     "direction": "ltr",
+     "format": "",
+     "indent": 0,
+     "type": "heading",
+     "tag": "h3",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Join a community of other subscribers who share the same interests.",
+       "type": "text",
+       "version": 1
+      }
+     ],
+     "direction": "ltr",
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "horizontalrule"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Start your own thing",
+       "type": "text",
+       "version": 1
+      }
+     ],
+     "direction": "ltr",
+     "format": "",
+     "indent": 0,
+     "type": "heading",
+     "tag": "h3",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Enjoying the experience? Get started for free and set up your very own subscription business using ",
+       "type": "text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Ghost",
+         "type": "text",
+         "version": 1
+        }
+       ],
+       "direction": "ltr",
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://ghost.org",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ", the same platform that powers this website.",
+       "type": "text",
+       "version": 1
+      }
+     ],
+     "direction": "ltr",
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    }
+   ],
+   "direction": "ltr",
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

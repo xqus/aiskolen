@@ -1,0 +1,576 @@
+{
+ "id": "6b0c56b66094bd00010e69fc",
+ "uuid": "386a0b29-18e3-486d-a2ef-28e1ff4bbfa0",
+ "title": "Sjekk annonsen og lag spørsmål til selgeren",
+ "slug": "02-sjekk-annonsen",
+ "status": "draft",
+ "visibility": "members",
+ "featured": false,
+ "created_at": "2026-11-29T16:45:42.000Z",
+ "updated_at": "2026-11-29T16:45:42.000Z",
+ "published_at": "2026-01-07T08:02:00.000Z",
+ "custom_excerpt": "Du lærer å la Claude lese en bilannonse, se hva som mangler, og lage spørsmål du stiller selgeren før du drar på visning.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/hero-132.svg",
+ "feature_image_alt": "En bilannonse på en mobil med pris og kilometerstand, der to linjer er markert i gult. Ved siden av en liste med spørsmål til selgeren. Boble smiler.",
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "Du lærer å la Claude lese en bilannonse, se hva som mangler, og lage spørsmål du stiller selgeren før du drar på visning.",
+ "og_image": "https://kilappen.no/content/images/2026/11/02-sjekk-annonsen.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/02-sjekk-annonsen.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/p/386a0b29-18e3-486d-a2ef-28e1ff4bbfa0/",
+ "tags": [
+  "bilen",
+  "hash-steg"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<blockquote><strong>I dette steget lærer du</strong> å la Claude lese en bilannonse, se hva som mangler, og lage spørsmål du stiller selgeren før du drar på visning.</blockquote><h2 id=\"ideen-p%C3%A5-ett-minutt\">Ideen på ett minutt</h2><p>En bilannonse forteller det selgeren vil at du skal vite. Det som <em>ikke</em> står, er ofte like viktig: Når var siste service? Er registerreimen byttet? Hvorfor selges bilen?</p><p>Ta et skjermbilde av annonsen, eller kopier teksten, og gi det til Claude. Claude ser etter det som mangler, ting som ser rart ut, og lager en liste med spørsmål. Bilder kan du sende i alle abonnement. (Les mer i <a href=\"https://kilappen.no/claude/08-filer-og-bilder/\">leksjonen om filer og bilder</a>.)</p><p><strong>Tommelfingerregel:</strong> Still spørsmålene skriftlig, for eksempel i meldinger på annonsesiden. Da har du svarene svart på hvitt.</p><h2 id=\"kopier-og-pr%C3%B8v\">Kopier og prøv</h2><p>Legg ved skjermbildet av annonsen, eller lim inn teksten, og skriv:</p><pre><code class=\"language-text\">Her er en annonse for en bruktbil jeg vurderer.\n1. Hva mangler i annonsen som jeg bør vite?\n2. Er det noe som ser rart ut, for eksempel pris eller kilometerstand?\n3. Lag en liste med spørsmål jeg kan sende selgeren før visning.\n</code></pre><figure class=\"kg-card kg-image-card\"><img src=\"https://kilappen.no/content/files/2026/11/kopier-og-prov-129.gif\" class=\"kg-image\" alt=\"Animasjon: Brukeren legger ved bildet annonse.png. Claude sier at servicehistorikk og antall eiere mangler, at prisen er lav for kilometerstanden, og lager fem spørsmål til selgeren, blant annet om registerreimen og om bilen har heftelser.\" loading=\"lazy\" width=\"800\" height=\"500\"></figure><p><strong>Hva skjer?</strong> Du får en liste over hull i annonsen, og spørsmål du kan kopiere og sende.</p><p><strong>Sjekk selv:</strong> Slå opp registreringsnummeret hos Statens vegvesen for å se når bilen skal på EU-kontroll. Sjekk i Løsøreregisteret i Brønnøysundregistrene om det er lån eller andre heftelser i bilen.</p><h2 id=\"vanlig-feil\">Vanlig feil</h2><p><strong>Å tro at en lav pris betyr et godt kjøp.</strong></p><p>En pris som er mye lavere enn for lignende biler, kan bety skjulte feil, heftelser eller svindel. Svindlere bruker ofte for gode tilbud og ber om forskudd.</p><p><strong>Gjør heller dette:</strong> Se bilen før du betaler noe, møt selgeren der bilen er registrert, og betal aldri forskudd for en bil du ikke har sett. Spør Claude om annonsen har typiske tegn på svindel.</p><h2 id=\"sjekkliste\">Sjekkliste</h2><ul><li>Jeg har latt Claude lese annonsen.</li><li>Jeg har sendt spørsmålene til selgeren skriftlig.</li><li>Jeg har sjekket bilen hos Statens vegvesen og i Løsøreregisteret.</li></ul><h2 id=\"kilder\">Kilder</h2><p>Sist sjekket 29. november 2026.</p><ul><li><a href=\"https://support.claude.com/en/articles/8241126-upload-files-to-claude\">support.claude.com/en/articles/8241126-upload-files-to-claude</a></li></ul>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "I dette steget lærer du",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " å la Claude lese en bilannonse, se hva som mangler, og lage spørsmål du stiller selgeren før du drar på visning.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-quote",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ideen på ett minutt",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "En bilannonse forteller det selgeren vil at du skal vite. Det som ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 2,
+       "mode": "normal",
+       "style": "",
+       "text": "ikke",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " står, er ofte like viktig: Når var siste service? Er registerreimen byttet? Hvorfor selges bilen?",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ta et skjermbilde av annonsen, eller kopier teksten, og gi det til Claude. Claude ser etter det som mangler, ting som ser rart ut, og lager en liste med spørsmål. Bilder kan du sende i alle abonnement. (Les mer i ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "leksjonen om filer og bilder",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/claude/08-filer-og-bilder/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": ".)",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Tommelfingerregel:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Still spørsmålene skriftlig, for eksempel i meldinger på annonsesiden. Da har du svarene svart på hvitt.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kopier og prøv",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Legg ved skjermbildet av annonsen, eller lim inn teksten, og skriv:",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "codeblock",
+     "version": 1,
+     "code": "Her er en annonse for en bruktbil jeg vurderer.\n1. Hva mangler i annonsen som jeg bør vite?\n2. Er det noe som ser rart ut, for eksempel pris eller kilometerstand?\n3. Lag en liste med spørsmål jeg kan sende selgeren før visning.\n",
+     "language": "text",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "version": 1,
+     "src": "https://kilappen.no/content/files/2026/11/kopier-og-prov-129.gif",
+     "width": 800,
+     "height": 500,
+     "title": "",
+     "alt": "Animasjon: Brukeren legger ved bildet annonse.png. Claude sier at servicehistorikk og antall eiere mangler, at prisen er lav for kilometerstanden, og lager fem spørsmål til selgeren, blant annet om registerreimen og om bilen har heftelser.",
+     "caption": "",
+     "cardWidth": "regular",
+     "href": "",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Hva skjer?",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Du får en liste over hull i annonsen, og spørsmål du kan kopiere og sende.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekk selv:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Slå opp registreringsnummeret hos Statens vegvesen for å se når bilen skal på EU-kontroll. Sjekk i Løsøreregisteret i Brønnøysundregistrene om det er lån eller andre heftelser i bilen.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Vanlig feil",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Å tro at en lav pris betyr et godt kjøp.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "En pris som er mye lavere enn for lignende biler, kan bety skjulte feil, heftelser eller svindel. Svindlere bruker ofte for gode tilbud og ber om forskudd.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 1,
+       "mode": "normal",
+       "style": "",
+       "text": "Gjør heller dette:",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " Se bilen før du betaler noe, møt selgeren der bilen er registrert, og betal aldri forskudd for en bil du ikke har sett. Spør Claude om annonsen har typiske tegn på svindel.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sjekkliste",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har latt Claude lese annonsen.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har sendt spørsmålene til selgeren skriftlig.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 2
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Jeg har sjekket bilen hos Statens vegvesen og i Løsøreregisteret.",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 3
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Kilder",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Sist sjekket 29. november 2026.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "children": [
+          {
+           "detail": 0,
+           "format": 0,
+           "mode": "normal",
+           "style": "",
+           "text": "support.claude.com/en/articles/8241126-upload-files-to-claude",
+           "type": "extended-text",
+           "version": 1
+          }
+         ],
+         "direction": null,
+         "format": "",
+         "indent": 0,
+         "type": "link",
+         "version": 1,
+         "rel": null,
+         "target": null,
+         "title": null,
+         "url": "https://support.claude.com/en/articles/8241126-upload-files-to-claude"
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "listitem",
+       "version": 1,
+       "value": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "list",
+     "version": 1,
+     "listType": "bullet",
+     "start": 1,
+     "tag": "ul"
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

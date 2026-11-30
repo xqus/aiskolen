@@ -1,0 +1,172 @@
+{
+ "id": "6b0c45e36094bd00010e686b",
+ "uuid": "61d9dded-e675-42f9-91b4-8d94d12a437c",
+ "title": "Nettside med inspirasjon: fra referanser til ferdig side",
+ "slug": "nettside-med-inspirasjon",
+ "status": "draft",
+ "visibility": "public",
+ "featured": false,
+ "created_at": "2026-11-29T15:33:55.000Z",
+ "updated_at": "2026-11-29T15:37:14.000Z",
+ "published_at": "2026-01-01T08:05:00.000Z",
+ "custom_excerpt": "Lag en landingsside som ser ut som din, med god tekst, ved å vise Claude sider du liker og si hva siden skal oppnå.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/nettside-med-inspirasjon.svg",
+ "feature_image_alt": null,
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "En gratis, avansert workshop på norsk: lag en nettside eller landingsside med Claude Design. Samle inspirasjon, forklar målet, få bedre tekst, be om varianter og legg til ekte bilder.",
+ "og_image": null,
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": null,
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/p/61d9dded-e675-42f9-91b4-8d94d12a437c/",
+ "tags": [
+  "hash-workshop"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<p>Ny med KI? Ta gjerne <a href=\"https://kilappen.no/grunnkurs/\">Grunnkurs i KI</a> og <a href=\"https://kilappen.no/claude/\">Claude-kurset</a> og <a href=\"https://kilappen.no/designsystem/\">Ditt eget designsystem: et utseende som ikke ser KI-laget ut</a> først.</p>\n<!--kg-card-begin: html-->\n<dl class=\"ws-fakta\"><div><dt>For deg som</dt><dd>vil ha en ny forside, en kampanjeside eller en enkel nettside for foreningen eller bedriften</dd></div><div><dt>Du ender med</dt><dd>En ferdig landingsside i Claude Design, i ditt eget designsystem, klar til å eksportere eller sende videre</dd></div><div><dt>Du bruker</dt><dd>Design, Designsystemer, Nettsøk, Koblinger</dd></div><div><dt>Abonnement</dt><dd>Pro, Max, Team eller Enterprise. Ekte bilder med Higgsfield krever egen konto der og koster kreditter.</dd></div><div><dt>Tid</dt><dd>ca. 45 minutter</dd></div></dl>\n<!--kg-card-end: html-->\n",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ny med KI? Ta gjerne ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Grunnkurs i KI",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/grunnkurs/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " og ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Claude-kurset",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/claude/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " og ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Ditt eget designsystem: et utseende som ikke ser KI-laget ut",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/designsystem/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " først.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "html",
+     "version": 1,
+     "html": "<dl class=\"ws-fakta\"><div><dt>For deg som</dt><dd>vil ha en ny forside, en kampanjeside eller en enkel nettside for foreningen eller bedriften</dd></div><div><dt>Du ender med</dt><dd>En ferdig landingsside i Claude Design, i ditt eget designsystem, klar til å eksportere eller sende videre</dd></div><div><dt>Du bruker</dt><dd>Design, Designsystemer, Nettsøk, Koblinger</dd></div><div><dt>Abonnement</dt><dd>Pro, Max, Team eller Enterprise. Ekte bilder med Higgsfield krever egen konto der og koster kreditter.</dd></div><div><dt>Tid</dt><dd>ca. 45 minutter</dd></div></dl>",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "id": "6b0bf8e96094bd00010e651b",
+ "uuid": "92385ed0-65f1-4a93-a356-2b12ec6f9601",
+ "title": "Båten: sesongen fra vårpuss til opplag",
+ "slug": "baten",
+ "status": "published",
+ "visibility": "public",
+ "featured": false,
+ "created_at": "2026-11-29T10:05:29.000Z",
+ "updated_at": "2026-11-29T15:37:27.000Z",
+ "published_at": "2026-01-01T08:10:00.000Z",
+ "custom_excerpt": "Lag sjekklister for vårpuss og opplag, hold orden på sikkerhetsutstyret og planlegg turer med god margin.",
+ "feature_image": "https://kilappen.no/content/images/2026/11/baten-2.svg",
+ "feature_image_alt": null,
+ "feature_image_caption": null,
+ "meta_title": null,
+ "meta_description": "En gratis, praktisk workshop på norsk: bruk Claude til båtlivet. Lag et båtprosjekt med brukerhåndboken, sjekklister for vårpuss og opplag, sikkerhetsutstyr og turplanlegging.",
+ "og_image": "https://kilappen.no/content/images/2026/11/baten-2.png",
+ "og_title": null,
+ "og_description": null,
+ "twitter_image": "https://kilappen.no/content/images/2026/11/baten-2.png",
+ "twitter_title": null,
+ "twitter_description": null,
+ "codeinjection_head": null,
+ "codeinjection_foot": null,
+ "custom_template": null,
+ "canonical_url": null,
+ "url": "https://kilappen.no/baten/",
+ "tags": [
+  "hash-workshop"
+ ],
+ "authors": [
+  "audun"
+ ],
+ "html": "<p>Ny med KI? Ta gjerne <a href=\"https://kilappen.no/grunnkurs/\">Grunnkurs i KI</a> først.</p>\n<!--kg-card-begin: html-->\n<dl class=\"ws-fakta\"><div><dt>For deg som</dt><dd>har motorbåt, seilbåt eller snekke og vil ha bedre kontroll på sesongen</dd></div><div><dt>Du ender med</dt><dd>Et båtprosjekt med brukerhåndbok, sjekklister for vår og høst, en liste over sikkerhetsutstyr og en vedlikeholdslogg</dd></div><div><dt>Du bruker</dt><dd>Prosjekter, Filer, Nettsøk</dd></div><div><dt>Abonnement</dt><dd>Alle abonnement.</dd></div><div><dt>Tid</dt><dd>ca. 30 minutter</dd></div></dl>\n<!--kg-card-end: html-->\n<h2 id=\"planen\">Planen</h2>\n<!--kg-card-begin: html-->\n<ol class=\"steg-kommer\" start=\"1\"><li><span class=\"steg-nr\">Steg 1</span><span class=\"steg-tittel\">Lag båtprosjektet med brukerhåndboken</span></li><li><span class=\"steg-nr\">Steg 2</span><span class=\"steg-tittel\">Sjekkliste for vårpussen</span></li><li><span class=\"steg-nr\">Steg 3</span><span class=\"steg-tittel\">Sikkerhetsutstyr om bord</span></li><li><span class=\"steg-nr\">Steg 4</span><span class=\"steg-tittel\">Planlegg en båttur (og sjekk været selv)</span></li><li><span class=\"steg-nr\">Steg 5</span><span class=\"steg-tittel\">Vedlikeholdslogg</span></li><li><span class=\"steg-nr\">Steg 6</span><span class=\"steg-tittel\">Sjekkliste for opplag</span></li></ol>\n<!--kg-card-end: html-->\n<p>Denne workshopen er under arbeid. Stegene over er planen.</p>",
+ "lexical": {
+  "root": {
+   "children": [
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Ny med KI? Ta gjerne ",
+       "type": "extended-text",
+       "version": 1
+      },
+      {
+       "children": [
+        {
+         "detail": 0,
+         "format": 0,
+         "mode": "normal",
+         "style": "",
+         "text": "Grunnkurs i KI",
+         "type": "extended-text",
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "format": "",
+       "indent": 0,
+       "type": "link",
+       "version": 1,
+       "rel": null,
+       "target": null,
+       "title": null,
+       "url": "https://kilappen.no/grunnkurs/"
+      },
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": " først.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    },
+    {
+     "type": "html",
+     "version": 1,
+     "html": "<dl class=\"ws-fakta\"><div><dt>For deg som</dt><dd>har motorbåt, seilbåt eller snekke og vil ha bedre kontroll på sesongen</dd></div><div><dt>Du ender med</dt><dd>Et båtprosjekt med brukerhåndbok, sjekklister for vår og høst, en liste over sikkerhetsutstyr og en vedlikeholdslogg</dd></div><div><dt>Du bruker</dt><dd>Prosjekter, Filer, Nettsøk</dd></div><div><dt>Abonnement</dt><dd>Alle abonnement.</dd></div><div><dt>Tid</dt><dd>ca. 30 minutter</dd></div></dl>",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Planen",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "extended-heading",
+     "version": 1,
+     "tag": "h2"
+    },
+    {
+     "type": "html",
+     "version": 1,
+     "html": "<ol class=\"steg-kommer\" start=\"1\"><li><span class=\"steg-nr\">Steg 1</span><span class=\"steg-tittel\">Lag båtprosjektet med brukerhåndboken</span></li><li><span class=\"steg-nr\">Steg 2</span><span class=\"steg-tittel\">Sjekkliste for vårpussen</span></li><li><span class=\"steg-nr\">Steg 3</span><span class=\"steg-tittel\">Sikkerhetsutstyr om bord</span></li><li><span class=\"steg-nr\">Steg 4</span><span class=\"steg-tittel\">Planlegg en båttur (og sjekk været selv)</span></li><li><span class=\"steg-nr\">Steg 5</span><span class=\"steg-tittel\">Vedlikeholdslogg</span></li><li><span class=\"steg-nr\">Steg 6</span><span class=\"steg-tittel\">Sjekkliste for opplag</span></li></ol>",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
+     "children": [
+      {
+       "detail": 0,
+       "format": 0,
+       "mode": "normal",
+       "style": "",
+       "text": "Denne workshopen er under arbeid. Stegene over er planen.",
+       "type": "extended-text",
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "format": "",
+     "indent": 0,
+     "type": "paragraph",
+     "version": 1
+    }
+   ],
+   "direction": null,
+   "format": "",
+   "indent": 0,
+   "type": "root",
+   "version": 1
+  }
+ }
+}
