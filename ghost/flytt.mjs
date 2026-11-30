@@ -434,10 +434,14 @@ async function blogginnlegg(p) {
 async function omSiden() {
   const navn = site.nettsted;
   // Kortet «Hei, jeg er Audun!» øverst kommer fra temaet (partials/om-kort.hbs), så det får profilbildet fra Ghost.
+  // Illustrasjonene ligger i temaet (assets/bilder/om/, laget av media-kilder/om-illustrasjoner.py og i Claude Design).
+  const omBilde = (navn, alt) => htmlKort(`<figure class="om-bilde"><img src="/assets/bilder/om/om-${navn}.svg" alt="${alt}" width="1200" height="600" loading="lazy"></figure>`);
   const html = `<h2>Hvorfor ${esc(navn)}?</h2>
+${omBilde('veien', 'Boble går langs en vei fra L-skiltet mot et Bestått-stempel som jubler')}
 <p>KI er blitt en del av hverdagen nesten over natten. Mange har hørt om ChatGPT og Claude, men vet ikke helt hvor de skal begynne, hva de kan stole på, eller hva som er trygt å skrive inn. Det meste som er skrevet om KI, er dessuten på engelsk og full av fagord.</p>
 <p>Derfor lager jeg ${esc(navn)}: gratis, norske nettkurs for nybegynnere. Tanken er den samme som med førerkortet. Du lærer litt teori, men mest av alt øver du, ett lite steg om gangen, til du føler deg trygg.</p>
 <h2>Dette finner du her</h2>
+${omBilde('tre-ting', 'Tre kort: et leksjonskort med sjekkliste, en verktøykasse og en avis')}
 <ul>
 <li><strong>Kurs.</strong> Korte leksjoner på 3–5 minutter, med én idé per leksjon. Hver leksjon har en prompt du kan kopiere og prøve selv, en vanlig feil å passe på og en liten sjekkliste.</li>
 <li><strong>Workshops.</strong> Små, praktiske kurs der du bygger noe du faktisk får bruk for, som et husholdningsregnskap, en ukemeny eller en vedlikeholdsplan for huset. <a href="/workshops/">Se alle workshopene</a>.</li>
@@ -446,10 +450,13 @@ async function omSiden() {
 <h2>Kursene</h2>
 <ul>${alleKurs.filter((k) => !k.erWorkshop).map((k) => `<li><a href="/${k.id}/"><strong>${esc(k.tittel)}</strong></a>: ${esc(k.kort || k.beskrivelse)}</li>`).join('')}</ul>
 <h2>Hvem er det for?</h2>
+${omBilde('for-alle', 'En pensjonist, en mann med mobilen, Boble og en ungdom vinker sammen')}
 <p>Alle som vil komme i gang med KI, også deg som aldri har brukt en KI-assistent før. Du trenger ingen tekniske forkunnskaper. Start med grunnkurset, og ta så kurset for verktøyet du bruker.</p>
 <h2>Slik lager jeg innholdet</h2>
+${omBilde('sjekket', 'Boble sjekker en leksjon med forstørrelsesglass, ved siden av en kalender og et Bestått-stempel')}
 <p>Jeg bruker selv KI når jeg lager kursene og skriver KI-posten. Det ville vært rart å la være. Men jeg leser gjennom alt, og leksjonene sjekkes mot de offisielle hjelpesidene til verktøyene. Hver leksjon viser når den sist ble sjekket. Finner du noe som er feil eller utdatert, vil jeg gjerne høre det.</p>
 <h2 id="personvern">Personvern</h2>
+${omBilde('personvern', 'Fremdriften din ligger bak en lås i nettleseren, og et overstreket øye betyr ingen sporing')}
 <ul>
 <li>Du trenger ingen konto eller innlogging for å ta kursene.</li>
 <li>Workshopene krever et gratis medlemskap. Da lagrer vi e-postadressen din (og navnet hvis du oppgir det), slik at du kan logge inn med en lenke på e-post. Du kan slette medlemskapet ditt når du vil under «Min side».</li>

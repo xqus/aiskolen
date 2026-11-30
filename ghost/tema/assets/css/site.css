@@ -797,3 +797,7 @@ code { background: var(--flate-2); }
 @media (prefers-reduced-motion: reduce) {
   .bb, .bb *, .fs-pil, .fs-damp path, .fs-skriv::after { animation: none !important; }
 }
+
+/* Om-siden: illustrasjoner under overskriftene (ghost/flytt.mjs omSiden, media-kilder/om-illustrasjoner.py) */
+.om-bilde { margin: .4em 0 1.2em; }
+.om-bilde img { display: block; width: 100%; height: auto; }
