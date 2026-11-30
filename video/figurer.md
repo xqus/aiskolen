@@ -102,7 +102,7 @@ Hver person finnes i positurene `hvile`, `mobil` (holder telefonen) og `vinker`.
 - **L-skiltet**: vignett, merke i hjørnet, overgang («L» glir over skjermen).
 - **Lappen** (førerkort-faktaboksen): workshop-trailere og starten av lange videoer.
 - **Veien med midtstripe**: overganger mellom deler og fremdrift.
-- **Claude-vinduet** (forenklet): animerte forklaringer. Ekte skjermopptak brukes i «Kopier og prøv». Bruk aldri Anthropic sin logo eller stjerne.
+- **Claude-vinduet** (forenklet): animerte forklaringer. Ekte skjermopptak er best i «Kopier og prøv», men når det ikke finnes opptak, kan «Kopier og prøv» lages med det forenklede vinduet: prompten skrives og sendes, svaret vises som grå linjer med én eller to markerte nøkkelsetninger. Ikke dikt opp lange svar. Bruk aldri Anthropic sin logo eller stjerne.
 - **Gnister** (fireuddet stjerne i sol): «aha!». Maks tre i bildet.
 
 ## Nye figurer og positurer

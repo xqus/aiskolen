@@ -48,6 +48,8 @@ Innholdet til videoene hentes fra leksjonene i `aiskolen/innhold/kurs/` (kurs) o
 
 ## Faste regler
 
+- **Formatet står i bestillingen, og du sjekker det.** Lange YouTube-videoer er liggende 1920×1080 (`data-format="16x9"`), Shorts og Reels er 1080×1920. Gjenbruk aldri en 9:16-komposisjon i en 16:9-video (eller omvendt); bare figurene, `look/` og skript. Kjør `ffprobe` på en kort test før du bygger, og på den ferdige filmen.
+- Lag en lang video i en egen økt, ikke sammen med Shorts.
 - Shorts og Reels: sentrer alt på x = 540, innenfor 150–930 px. Undertekster 56 px, maks to linjer (se stilguide.md).
 - Følg designsystemet: papirbakgrunn, harde kanter, ingen gradienter, glass eller 3D. Én handlingsfarge (fjord).
 - Boble er alltid gul (`sol`), én Boble per bilde, ingen tekst inne i Boble.

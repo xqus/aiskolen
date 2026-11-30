@@ -13,7 +13,7 @@ lengde: ca. 12 min (lydklippene bestemmer)
 format: 16:9, 1920×1080, 30 bilder/s
 hverdagsperson: Randi (svindel), Jonas (personvern og jobb), Amira (kildekritikk)
 fakta_sjekket: 2026-11-28 (leksjonene). Sjekk Claude-fakta på nytt mot kildene i leksjonene før opptak.
-status: manus klart, ikke godkjent
+status: ny bestilling 2026-11-30 (første forsøk ga ingen 16:9-video). Skjermopptak er valgfrie; se bestilling.md
 ---
 
 # Bruk KI trygt: fem vaner som beskytter deg
