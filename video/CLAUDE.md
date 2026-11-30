@@ -19,6 +19,8 @@ Instruks-pakken ligger i `aiskolen/video/`:
 - `look/ki-lappen-video.css` + `look/fonts/`: utseendet (kopier inn i hvert prosjekt)
 - `figurer/svg/`: alle figurene som SVG; `figurer/figurer.js` når munn og øyne skal byttes per bilde
 
+**Repoet er fasit.** Alt du trenger (konsept, figurer som SVG, stil, fonter, maler og manus) ligger i `aiskolen/video/`. Karakterarket i Claude Design er bare en oversikt for mennesker, og du trenger ikke åpne det. Er det uenighet mellom karakterarket og filene i repoet, gjelder repoet.
+
 Innholdet til videoene hentes fra leksjonene i `aiskolen/innhold/kurs/` (kurs) og `aiskolen/innhold/blogg/` (KI-posten).
 
 ## Arbeidsmåte (alltid)

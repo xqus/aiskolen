@@ -4,6 +4,8 @@ Alt som trengs for å lage videoer til KI-lappen på YouTube (lange og Shorts) o
 
 **Karakterark og konseptkort (Claude Design):** https://claude.ai/artifact/Wdqa89UdZ5kz8Dv6VA4V6x
 
+Karakterarket er en oversikt å se på. Claude Code trenger det ikke: alt det viser, finnes også i repoet (figurene i `figurer/svg/`, reglene i `figurer.md`, `konsept.md`, `stilguide.md` og `formater.md`). Repoet er fasit.
+
 ## Innhold
 
 | Fil | Hva |
