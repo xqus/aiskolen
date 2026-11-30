@@ -1,0 +1,7 @@
+@font-face{font-family:Amulya;src:url(../../tema/assets/fonts/Amulya-Bold.woff2) format('woff2');font-weight:700}
+@font-face{font-family:Synonym;src:url(../../tema/assets/fonts/Synonym-Regular.woff2) format('woff2')}
+:root{--papir:#F7F3EC;--blekk:#1B2733;--fjord:#1E4E79;--sol:#F2C14E;--mose:#2F8A5F;--rogn:#E36B4B;--is:#DCE7F1;--lyng:#E3EEE7;--flate:#FFFDF8}
+html,body{margin:0}
+.kort{position:relative;width:600px;height:300px;overflow:hidden;background:var(--papir);font-family:Synonym,sans-serif;color:var(--blekk)}
+.kort>svg.bg{position:absolute;inset:0}
+.boble{position:absolute}
