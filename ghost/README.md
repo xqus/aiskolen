@@ -56,7 +56,7 @@ Du trenger verken GitHub, skript eller Claude for dette. Temaet finner kurs, niv
 
 **Blogginnlegg:** et helt vanlig innlegg uten `#leksjon`/`#steg`. Det havner på `/blogg/` automatisk.
 
-**KI-posten (ukeoppgaven):** Hver mandag kl. 06:41 skriver Claude ukens KI-posten med ukens viktigste nyheter i `innhold/blogg/` og pusher det til en egen gren. Flyten **KI-posten til Ghost** (`.github/workflows/ghost-utkast.yml`) sender nye innlegg til Ghost som **utkast** med illustrasjonen som feature image. Du finner det under Posts → Drafts, ser over og trykker Publish (og sender som nyhetsbrev hvis du vil). Innlegg som finnes i Ghost fra før røres ikke. Flyten kan også startes for hånd med ett filnavn.
+**KI-posten (ukeoppgaven):** En daglig nyhetssjekk (06:47) logger KI-nyheter i nyhetsloggen. Søndag kl. 05:53 skriver Claude ukens KI-posten ut fra ukens funn i `innhold/blogg/` og pusher det til en egen gren. Flyten **KI-posten til Ghost** (`.github/workflows/ghost-utkast.yml`) sender nye innlegg til Ghost som **utkast** med illustrasjonen som feature image. Du finner det under Posts → Drafts, ser over og trykker Publish mandag morgen (og sender som nyhetsbrev hvis du vil). Innlegg som finnes i Ghost fra før røres ikke. Flyten kan også startes for hånd med ett filnavn.
 
 ## Det jeg trenger fra deg
 
@@ -147,4 +147,4 @@ SEO tar Ghost seg av: `canonical`, Open Graph og Twitter-kort (delingsbildene la
 
 ## Den ukentlige bloggjobben
 
-Ukeoppgaven (mandag morgen) skriver innlegget i `innhold/blogg/` på en `claude/…`-gren, og «KI-posten til Ghost» lager det som utkast i Ghost. Du ser over og publiserer i Ghost. Når innlegget senere kommer på main, rører ikke synken det, fordi det allerede finnes i Ghost og ikke ble sendt av synken. Skal en rettelse fra repoet inn i et slikt innlegg, start synken for hånd med filen som mål og «tving».
+Søndagsoppgaven skriver innlegget (med mandagens dato) i `innhold/blogg/` på en `claude/…`-gren, og «KI-posten til Ghost» lager det som utkast i Ghost. Du ser over og publiserer i Ghost. Når innlegget senere kommer på main, rører ikke synken det, fordi det allerede finnes i Ghost og ikke ble sendt av synken. Skal en rettelse fra repoet inn i et slikt innlegg, start synken for hånd med filen som mål og «tving».
