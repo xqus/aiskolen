@@ -60,3 +60,11 @@ Slå på «KI-info» hvis bilde eller video er laget eller tydelig endret med KI
 - [ ] Lenke til riktig leksjon på kilappen.no virker.
 - [ ] Miniatyrbilde lesbart i liten størrelse.
 - [ ] Lagt inn i arbeidslista med lenke når den er ute.
+
+## Ferdigstilling av en Short (rekkefølge)
+
+1. Rendre med `hyperframes render -q delivery`.
+2. Normaliser lyden til −14 LUFS i to pass (`loudnorm=I=-14:TP=-1.5:LRA=11`, mål først, så `linear=true`), kopier videostrømmen uten omkoding.
+3. Lag SRT fra undertekst-klippene i `compositions/undertekster.html` (samme tekst som er brent inn).
+4. Velg forsidebilde fra en ferdig frame (`hyperframes snapshot --at`) der hovedmotivet er tydelig. Ikke ta første sekund.
+5. Skriv `publisering.txt` i prosjektmappen (YouTube Shorts + Instagram, KI-merking), og sjekk at leksjonslenken gir 200.

@@ -71,6 +71,8 @@ Knappene og beskrivelsen i appene dekker deler av bildet. Hold tekst og ansikter
 
 **Sentrer på midten av bildet (x = 540), ikke i sonen.** Sonen er asymmetrisk, så innhold sentrert i den havner 39 px for langt til venstre. Sentrer i stedet innenfor 150–930 px (venstre og høyre 150 px, i video 001 gjaldt det også tittel, kort og undertekster). Undertekster: 56 px, ramme 820 px bred sentrert på 540, maks to linjer (del lange setninger i to blokker).
 
+**Kort og punktlister (video 003):** Tekst i kort brytes lett til to linjer, og da vokser kortet og havner oppå neste. Gi punktkort bredde nok til lengste tekst på én linje (ca. 610 px ved 40 px skrift), og sett radavstand minst 125 px, ikke bare høyde + luft. Sjekk den lengste teksten i snapshot før du godkjenner storyboardet.
+
 `.kl-trygg` i CSS-en har topp, bunn og høyre som over; venstre er satt til 150 px så den er symmetrisk. Miniatyrbildet til Shorts er et bilde fra filmen; velg et der Boble og tittelen er i midten.
 
 ## Ærlighet og merking av KI

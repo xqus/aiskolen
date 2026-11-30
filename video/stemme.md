@@ -48,5 +48,6 @@ Legg til nye ord her hver gang stemmen uttaler noe feil.
 - Kjør Whisper på den ferdige talen for ordtidsstempler. Undertekstene bruker *teksten*, ikke uttaleteksten.
 - **Korte setninger kan bli dansk** i Eleven v4 (video 001, rute 1 og 5). Lag korte avsnitt sammen med nabosetningen i ett klipp, og del klippet ved pausen med ffmpeg (`silencedetect`) etterpå.
 - `batch_size` over 1 gir bare ett klipp tilbake, men trekker pris for alle variantene. Ikke bruk det.
+- Higgsfield tar maks 6 samtidige jobber: send 6 om gangen (resten gir «Rate limit»). Sjekk status med `jobs_wait` før du sender noe på nytt; en jobb som ser fast ut kan allerede være ferdig (video 006: to klipp ble betalt to ganger).
 - Merk alltid i beskrivelsen at fortellerstemmen er laget med KI.
 - Ingen kloning av andres stemmer, og stemmen skal ikke etterligne en kjent person.
