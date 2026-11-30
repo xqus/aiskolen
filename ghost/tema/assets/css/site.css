@@ -776,7 +776,7 @@ code { background: var(--flate-2); }
   .fs-reise { grid-template-columns: minmax(0, 1fr); gap: 0; margin-bottom: 64px; }
   .fs-etapper { margin-bottom: 110px; }
   .fs-vei { left: 3px; width: 36px; }
-  .fs-folge { top: 96px; }
+  .fs-folge { top: 40vh; top: 40svh; } /* lenger ned enn rett under toppen, så Boble går midt i det du leser (Audun 2026-11-30) */
   .fs-folge__boble { left: -9px; width: 60px; height: 60px; }
   .fs-start, .fs-stopp { grid-template-columns: 52px minmax(0, 1fr); }
   .fs-start { min-height: 120px; }
