@@ -172,12 +172,12 @@
  "posts/05-finn-sparetipsene": "6bf2bc951d89e44a9bad",
  "posts/06-fast-manedsrutine": "27208627dd285639e2a6",
  "pages/om": {
-  "a": "77e9516f32742870c98a",
-  "u": "2026-11-29T12:26:23.000Z"
+  "a": "1dace210da21f6c8d044",
+  "u": "2026-11-30T14:45:37.000Z"
  },
  "posts/2026-11-29-ki-merking-fra-2-desember": "8d3e16de12b50e306c95",
  "tema": {
-  "a": "b289e36818683fbc249c"
+  "a": "0f1b8619fdbfb358b319"
  },
  "innstillinger": {
   "a": "ea08dc84878ec5535c18"
@@ -189,8 +189,9 @@
   "a": "3ced22e8f486408d9838"
  },
  "posts/2026-11-28-velkommen-til-ki-posten": {
-  "a": "5fa7863d350fc3b9637f",
-  "u": "2026-11-29T12:26:32.000Z"
+  "a": "ab050eb4b482dc0e29c5",
+  "u": "2026-11-29T12:26:32.000Z",
+  "konflikt": true
  },
  "posts/01-lag-styreprosjektet": {
   "a": "262de22786fa8842721c",
