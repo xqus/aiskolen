@@ -3,7 +3,7 @@
 tittel: "KI-nytt: kort og konkret tittel"
 dato: 2026-11-28
 # Én eller to setninger (under 200 tegn). Vises i lista, i Google og når innlegget deles.
-beskrivelse: "Kort oppsummering av de viktigste sakene i dag."
+beskrivelse: "Kort oppsummering av ukens viktigste saker."
 stikkord: [Nye funksjoner, Lover og regler, Sikkerhet]
 # Lag illustrasjonen med: python3 media-kilder/blogg-illustrasjoner.py ÅÅÅÅ-MM-DD-slug motiv1 motiv2 motiv3
 # (skriptet foreslår alt-tekst). Motiver: funksjoner, modeller, lover, sikkerhet, svindel, norge, forskning, bilde, jobb, skole
@@ -16,7 +16,7 @@ kilder:
 
 # KI-nytt: kort og konkret tittel
 
-Én kort innledning: hva handler dagens innlegg om, og hvorfor bør du bry deg?
+Én kort innledning: hva handler ukens innlegg om, og hvorfor bør du bry deg?
 
 ## Første sak
 

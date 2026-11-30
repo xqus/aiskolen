@@ -15,7 +15,7 @@
 {{!-- KI-posten-spalten: de tre nyeste innleggene (bare det nyeste på mobil). --}}
 {{#get "posts" filter="tag:-hash-leksjon+tag:-hash-steg" limit="3" include="tags" as |innlegg|}}{{#if innlegg}}
 <aside class="posten" aria-labelledby="posten-tittel">
-<div class="posten-topp"><b id="posten-tittel">KI-posten</b><span>Nytt hver morgen</span></div>
+<div class="posten-topp"><b id="posten-tittel">KI-posten</b><span>Ny hver mandag</span></div>
 <ol>{{#foreach innlegg}}<li><a href="{{url}}">{{#if @first}}<span class="posten-meta"><span class="posten-ny">Nyest</span><time datetime="{{date format="YYYY-MM-DD"}}">{{date format="D. MMMM"}}</time>{{#primary_tag}} · {{name}}{{/primary_tag}}</span>{{else}}<span class="posten-meta"><time datetime="{{date format="YYYY-MM-DD"}}">{{date format="D. MMMM"}}</time>{{#primary_tag}} · {{name}}{{/primary_tag}}</span>{{/if}}<b>{{title}}</b></a></li>{{/foreach}}</ol>
 <div class="posten-knapper">{{#if @site.members_enabled}}{{#if @custom.vis_ki_posten}}{{#unless @member}}<a class="knapp" href="#/portal/signup" data-portal="signup">Få den på e-post</a>{{/unless}}{{/if}}{{/if}}<a class="posten-alle" href="{{@site.url}}/ki-posten/">Alle innleggene</a></div>
 </aside>
@@ -94,7 +94,7 @@
 <div class="fs-rast fs-inn">
 <div>
 <p class="seksjon-etikett">Rasteplass · KI-posten</p>
-<h2>Ta en pause med dagens KI-post</h2>
+<h2>Ta en pause med ukens KI-post</h2>
 </div>
 <svg class="fs-rast__kopp" viewBox="0 0 150 170" width="120" height="136" aria-hidden="true">
 <g class="fs-damp" fill="none" stroke="#1B2733" stroke-width="4" stroke-linecap="round"><path d="M50 52q-8-10 0-20t0-20"/><path d="M72 56q-8-10 0-20t0-20"/><path d="M94 52q-8-10 0-20t0-20"/></g>
@@ -104,7 +104,7 @@
 <path d="M36 84h72" stroke="#1E4E79" stroke-width="4" stroke-linecap="round"/>
 </svg>
 <div class="fs-rast__resten">
-<p class="fs-rast__tekst">Mens du øver, følger vi med for deg. Hver morgen forklarer KI-posten det viktigste som skjer med KI. Enkelt og med kilder.</p>
+<p class="fs-rast__tekst">Mens du øver, følger vi med for deg. Hver mandag forklarer KI-posten det viktigste som skjedde med KI den siste uka. Enkelt og med kilder.</p>
 {{#get "posts" filter="tag:-hash-leksjon+tag:-hash-steg" limit="1" include="tags" as |nyeste|}}{{#foreach nyeste}}
 <a class="fs-rast__sak" href="{{url}}"><span class="posten-meta"><span class="posten-ny">Nyest</span><time datetime="{{date format="YYYY-MM-DD"}}">{{date format="D. MMMM"}}</time>{{#primary_tag}} · {{name}}{{/primary_tag}}</span><b>{{title}}</b></a>
 {{/foreach}}{{/get}}

@@ -314,7 +314,8 @@ async function innstillinger() {
   // Nyhetsbrevet heter det samme som bloggen: KI-posten
   if (!tørr) await kreverStab(async () => {
     const n = (await api.get('/newsletters/', { filter: 'status:active', limit: '1' })).newsletters[0];
-    if (n && n.name !== 'KI-posten') await api.put(`/newsletters/${n.id}/`, { newsletters: [{ name: 'KI-posten', description: 'Det viktigste som skjer med KI, forklart enkelt. Hver morgen.' }] });
+    const beskrivelse = 'Ukens viktigste KI-nytt, forklart enkelt. Hver mandag.';
+    if (n && (n.name !== 'KI-posten' || n.description !== beskrivelse)) await api.put(`/newsletters/${n.id}/`, { newsletters: [{ name: 'KI-posten', description: beskrivelse }] });
   }, 'Navnet på nyhetsbrevet', 'Gi det navnet «KI-posten» i Ghost: Settings → Newsletters.');
   if (tørr) { fs.writeFileSync(path.join(tørrDir, 'innstillinger.json'), JSON.stringify(settings, null, 1)); return; }
   const a = avtrykk(settings);
@@ -440,7 +441,7 @@ async function omSiden() {
 <ul>
 <li><strong>Kurs.</strong> Korte leksjoner på 3–5 minutter, med én idé per leksjon. Hver leksjon har en prompt du kan kopiere og prøve selv, en vanlig feil å passe på og en liten sjekkliste.</li>
 <li><strong>Workshops.</strong> Små, praktiske kurs der du bygger noe du faktisk får bruk for, som et husholdningsregnskap, en ukemeny eller en vedlikeholdsplan for huset. <a href="/workshops/">Se alle workshopene</a>.</li>
-<li><strong>KI-posten.</strong> Bloggen og nyhetsbrevet mitt. Hver morgen plukker jeg ut det viktigste som skjer innen KI og forklarer hva det betyr for deg, med lenker til kildene. <a href="/ki-posten/">Les KI-posten</a>.</li>
+<li><strong>KI-posten.</strong> Bloggen og nyhetsbrevet mitt. Hver mandag samler jeg det viktigste som skjedde innen KI den siste uka, og forklarer hva det betyr for deg, med lenker til kildene. <a href="/ki-posten/">Les KI-posten</a>.</li>
 </ul>
 <h2>Kursene</h2>
 <ul>${alleKurs.filter((k) => !k.erWorkshop).map((k) => `<li><a href="/${k.id}/"><strong>${esc(k.tittel)}</strong></a>: ${esc(k.kort || k.beskrivelse)}</li>`).join('')}</ul>

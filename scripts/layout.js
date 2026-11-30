@@ -61,7 +61,7 @@ ${innhold}
 <section class="bunn-forfatter" aria-label="Hvem står bak">
 ${site.blogg_forfatter?.bilde ? `<img src="${esc(site.blogg_forfatter.bilde)}" alt="" width="88" height="88" loading="lazy">` : ''}
 <div><p class="bunn-hei">Hei, jeg er ${esc(site.blogg_forfatter?.navn || navn)}!</p>
-<p>Jeg lager ${esc(navn)} for at alle skal kunne bruke KI trygt og smart, uten fagprat. På bloggen skriver jeg om det viktigste som skjer, hver morgen.</p>
+<p>Jeg lager ${esc(navn)} for at alle skal kunne bruke KI trygt og smart, uten fagprat. På bloggen samler jeg det viktigste som skjer, hver mandag.</p>
 <p><a href="/blogg/">Les bloggen</a> · <a href="/blogg/feed.xml">Følg med RSS</a></p></div>
 </section>
 <nav class="bunn-lenker" aria-label="Bunnmeny">
@@ -209,7 +209,7 @@ ${nyere ? `<a class="neste" href="/blogg/${nyere.id}/">${esc(nyere.data.tittel)}
 
   bloggliste({ innlegg, site, siteUrl, bilde }) {
     const innhold = `<section class="helt kurs-helt"><div class="bredde"><div class="helt-tekst">
-<p class="merke">Bloggen · Nytt hver morgen</p>
+<p class="merke">Bloggen · Ny hver mandag</p>
 <h1>Nytt om KI, *forklart enkelt*</h1>
 <p class="ingress">Nye funksjoner og modeller, lover og regler, sikkerhet og svindel. Vi plukker ut det som betyr noe for deg, og lenker alltid til kildene.</p>
 <div class="knapper"><a class="knapp knapp-sekundar" href="/blogg/feed.xml">Følg med RSS</a></div>

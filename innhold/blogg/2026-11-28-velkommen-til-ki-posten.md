@@ -1,7 +1,7 @@
 ---
 tittel: "Velkommen til KI-lappen og KI-posten!"
 dato: 2026-11-28
-beskrivelse: "KI-lappen er gratis, norske nettkurs i KI for nybegynnere. Her er hva du finner på siden, og hva du får i KI-posten hver morgen."
+beskrivelse: "KI-lappen er gratis, norske nettkurs i KI for nybegynnere. Her er hva du finner på siden, og hva du får i KI-posten hver mandag."
 stikkord: [KI-lappen]
 personlig: true
 illustrasjon: /media/blogg/2026-11-28-velkommen-til-ki-posten/illustrasjon.png
@@ -22,7 +22,7 @@ Derfor lager jeg KI-lappen: gratis, norske nettkurs for nybegynnere. Tanken er d
 
 - **Kurs.** Korte leksjoner på 3–5 minutter, med én idé per leksjon. Start med [grunnkurset](/grunnkurs/), som handler om KI generelt: hva det er, hvordan du skriver gode spørsmål, og hvordan du bruker det trygt. Bruker du Claude, kan du ta [Claude-kurset](/claude/) etterpå.
 - **Workshops.** Små, praktiske kurs der du bygger noe du får bruk for, som et husholdningsregnskap eller en ukemeny. [Se alle workshopene](/workshops/). De er gratis, men du må være medlem for å se stegene. Det eneste du trenger, er en e-postadresse.
-- **KI-posten.** Det er det du leser nå. Hver morgen plukker jeg ut det viktigste som skjer innen KI, og forklarer hva det betyr for deg. Alltid med lenker til kildene, så du kan sjekke selv.
+- **KI-posten.** Det er det du leser nå. Hver mandag samler jeg det viktigste som skjedde innen KI den siste uka, og forklarer hva det betyr for deg. Alltid med lenker til kildene, så du kan sjekke selv.
 
 ## Slik får du KI-posten på e-post
 

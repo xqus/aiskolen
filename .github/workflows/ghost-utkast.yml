@@ -1,6 +1,6 @@
 name: KI-posten til Ghost
 
-# Morgenoppgaven skriver dagens innlegg i innhold/blogg/ og pusher det til en egen gren (claude/…).
+# Ukeoppgaven (mandag morgen) skriver ukens innlegg i innhold/blogg/ og pusher det til en egen gren (claude/…).
 # Denne flyten sender nye innlegg til Ghost som UTKAST. Audun ser over og trykker Publish i Ghost.
 # Innlegg som allerede finnes i Ghost røres ikke (--bare-nye), så endringer gjort i Ghost blir aldri overskrevet.
 # Kan også startes for hånd med ett filnavn.

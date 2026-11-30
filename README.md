@@ -72,7 +72,7 @@ Bloggen ligger på `/blogg/` (lenke i toppmenyen), med RSS på `/blogg/feed.xml`
 - Illustrasjon: `python3 media-kilder/blogg-illustrasjoner.py ÅÅÅÅ-MM-DD-slug lover sikkerhet modeller` lager `innhold/media/blogg/<id>/illustrasjon.svg` i samme stil som kursene (Boble, flate former, 4 px strek) og foreslår alt-tekst. Motiver: funksjoner, modeller, lover, sikkerhet, svindel, norge, forskning, bilde, jobb, skole. `--hero` lager toppbildet til `/blogg/`.
 - Delingsbilde (PNG): `npm run build && node scripts/lag-delingsbilder.cjs` lager `innhold/media/deling/blogg/<id>.png`.
 - Lenk til leksjoner med `kurs-id/NN-slug`, f.eks. `[Trygg bruk](grunnkurs/04-trygg-bruk)`.
-- En planlagt oppgave i Claude skriver et nytt innlegg hver morgen og åpner en PR. Når en PR som endrer `innhold/blogg/` merges, lager `blogg-release.yml` en ny release (neste patch-versjon) og publiserer den med en gang.
+- En planlagt oppgave i Claude skriver ukens innlegg hver mandag morgen og sender det til Ghost som utkast (se ghost/README.md). Når en PR som endrer `innhold/blogg/` merges, lager `blogg-release.yml` en ny release (neste patch-versjon) og publiserer den med en gang.
 
 ## Søkemotorer (SEO)
 
