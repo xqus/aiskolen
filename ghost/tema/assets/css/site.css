@@ -674,6 +674,9 @@ code { background: var(--flate-2); }
 .fs-punkter i { font: 700 .875rem/1 var(--overskrift); width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; color: #fff; background: var(--mose); }
 .fs-punkter--vakt i { background: var(--rogn); color: var(--blekk); }
 .fs-stopp .kopier-boks { margin: 0; }
+.fs-skriv-boks { display: grid; }
+.fs-skriv-boks > code { grid-area: 1 / 1; }
+.fs-skriv-mal { visibility: hidden; }
 .fs-skriv::after { content: ""; display: inline-block; width: 2px; height: 1.1em; background: var(--blekk); vertical-align: -3px; margin-left: 2px; animation: fs-blink 1s steps(2) infinite; }
 .fs-svar { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 14px; align-items: start; margin-top: 16px; padding: 16px 20px; background: var(--fjord-lys); border-radius: var(--rad-m); line-height: 1.4; }
 .fs-svar__linjer { display: grid; gap: 8px; margin-top: 8px; }

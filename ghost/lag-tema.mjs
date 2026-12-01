@@ -14,6 +14,21 @@ const zipFil = path.join(root, 'ghost', 'bygg', 'ki-lappen-tema.zip');
 fs.rmSync(ut, { recursive: true, force: true });
 fs.cpSync(tema, ut, { recursive: true });
 
+// Minifiser CSS-en i pakken (kilden i ghost/tema/ er fortsatt lesbar). Strenger og url() røres ikke.
+function minifiserCss(css) {
+  const deler = css.split(/("(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*'|url\([^)]*\))/);
+  return deler.map((d, i) => i % 2 ? d : d
+    .replace(/\/\*[\s\S]*?\*\//g, '')
+    .replace(/\s+/g, ' ')
+    .replace(/\s*([{};,>])\s*/g, '$1')
+    .replace(/;}/g, '}')).join('').trim();
+}
+for (const fil of fs.readdirSync(path.join(ut, 'assets', 'css'))) {
+  if (!fil.endsWith('.css')) continue;
+  const f = path.join(ut, 'assets', 'css', fil);
+  fs.writeFileSync(f, minifiserCss(fs.readFileSync(f, 'utf8')));
+}
+
 // Skriftene (Amulya og Synonym fra Fontshare) og logo/maskot ligger i ghost/tema/assets. Her legges bare de faste illustrasjonene til.
 const bilder = path.join(ut, 'assets', 'bilder');
 fs.mkdirSync(bilder, { recursive: true });

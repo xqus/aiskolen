@@ -3,6 +3,8 @@
      Alt innhold hentes fra Ghost: kursene er sider med den interne taggen #kurs (det fremhevede er grunnkurset),
      workshopene har #workshop, og KI-posten er innleggene uten #leksjon/#steg. Animasjonen styres i assets/js/main.js. --}}
 <div class="fs" data-fs-side>
+{{!-- Slår på animasjonen før første tegning, så innholdet ikke blinker (main.js lastes med defer). --}}
+<script>if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))document.currentScript.parentNode.classList.add('fs-anim')</script>
 <section class="helt helt-a"><div class="bredde">
 <div class="helt-tekst">
 <p class="merke"><span class="l-skilt">L</span>Gratis · På norsk · Kurs uten innlogging</p>

@@ -275,7 +275,9 @@
     if (skriv) {
       var heleTeksten = skriv.textContent;
       skriv.setAttribute('data-tekst', heleTeksten);
-      skriv.parentNode.style.minHeight = skriv.parentNode.offsetHeight + 'px';
+      // Usynlig kopi av hele teksten holder høyden på boksen mens teksten skrives (uten å måle, som tvinger fram layout).
+      var mal = document.createElement('code'); mal.className = 'fs-skriv-mal'; mal.setAttribute('aria-hidden', 'true'); mal.textContent = heleTeksten;
+      skriv.parentNode.classList.add('fs-skriv-boks'); skriv.parentNode.appendChild(mal);
       skriv.textContent = '';
     }
     var skrivInn = function () {
@@ -318,7 +320,7 @@
     window.addEventListener('scroll', function () { sistRull = Date.now(); tikk(); clearTimeout(garT); garT = setTimeout(tikk, 220); }, { passive: true });
     window.addEventListener('resize', tikk);
     window.addEventListener('load', tikk);
-    oppdater();
+    tikk();
   }
 
   // Nullstill alle kursene
