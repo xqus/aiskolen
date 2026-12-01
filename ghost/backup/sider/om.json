@@ -7,7 +7,7 @@
  "visibility": "public",
  "featured": false,
  "created_at": "2026-11-29T10:31:31.000Z",
- "updated_at": "2026-11-29T12:26:23.000Z",
+ "updated_at": "2026-11-30T21:40:14.000Z",
  "published_at": "2026-11-29T10:31:31.000Z",
  "custom_excerpt": null,
  "feature_image": null,
@@ -30,7 +30,7 @@
  "authors": [
   "audun"
  ],
- "html": "<h2 id=\"hvorfor-ki-lappen\">Hvorfor KI-lappen?</h2><p>KI er blitt en del av hverdagen nesten over natten. Mange har hørt om ChatGPT og Claude, men vet ikke helt hvor de skal begynne, hva de kan stole på, eller hva som er trygt å skrive inn. Det meste som er skrevet om KI, er dessuten på engelsk og full av fagord.</p><p>Derfor lager jeg KI-lappen: gratis, norske nettkurs for nybegynnere. Tanken er den samme som med førerkortet. Du lærer litt teori, men mest av alt øver du, ett lite steg om gangen, til du føler deg trygg.</p><h2 id=\"dette-finner-du-her\">Dette finner du her</h2><ul><li><strong>Kurs.</strong> Korte leksjoner på 3–5 minutter, med én idé per leksjon. Hver leksjon har en prompt du kan kopiere og prøve selv, en vanlig feil å passe på og en liten sjekkliste.</li><li><strong>Workshops.</strong> Små, praktiske kurs der du bygger noe du faktisk får bruk for, som et husholdningsregnskap, en ukemeny eller en vedlikeholdsplan for huset. <a href=\"https://kilappen.no/workshops/\">Se alle workshopene</a>.</li><li><strong>KI-posten.</strong> Bloggen og nyhetsbrevet mitt. Hver morgen plukker jeg ut det viktigste som skjer innen KI og forklarer hva det betyr for deg, med lenker til kildene. <a href=\"https://kilappen.no/ki-posten/\">Les KI-posten</a>.</li></ul><h2 id=\"kursene\">Kursene</h2><ul><li><a href=\"https://kilappen.no/grunnkurs/\"><strong>Grunnkurs i KI</strong></a>: Det alle bør kunne, uansett hvilken KI-assistent du bruker. Gode prompter, kildekritikk, personvern og trygg bruk på jobb.</li><li><a href=\"https://kilappen.no/claude/\"><strong>Claude-kurset</strong></a>: For deg som bruker Claude og vil mer. Lag dokumenter og verktøy, organiser arbeidet, og koble Claude til andre tjenester.</li></ul><h2 id=\"hvem-er-det-for\">Hvem er det for?</h2><p>Alle som vil komme i gang med KI, også deg som aldri har brukt en KI-assistent før. Du trenger ingen tekniske forkunnskaper. Start med grunnkurset, og ta så kurset for verktøyet du bruker.</p><h2 id=\"slik-lager-jeg-innholdet\">Slik lager jeg innholdet</h2><p>Jeg bruker selv KI når jeg lager kursene og skriver KI-posten. Det ville vært rart å la være. Men jeg leser gjennom alt, og leksjonene sjekkes mot de offisielle hjelpesidene til verktøyene. Hver leksjon viser når den sist ble sjekket. Finner du noe som er feil eller utdatert, vil jeg gjerne høre det.</p><h2 id=\"personvern\">Personvern</h2><ul><li>Du trenger ingen konto eller innlogging for å ta kursene.</li><li>Workshopene krever et gratis medlemskap. Da lagrer vi e-postadressen din (og navnet hvis du oppgir det), slik at du kan logge inn med en lenke på e-post. Du kan slette medlemskapet ditt når du vil under «Min side».</li><li>Melder du deg på KI-posten, lagrer vi bare e-postadressen din (og navnet hvis du oppgir det) for å sende deg nyhetsbrevet. Vi måler ikke om du åpner e-postene eller trykker på lenkene. Du kan melde deg av når du vil, og da slettes du.</li><li>Vi bruker ingen analyseverktøy og ingen sporing. Den eneste informasjonskapselen er den som holder deg innlogget når du er medlem.</li><li>Fremdriften din (hvilke leksjoner du har fullført og hva du har krysset av) lagres bare i nettleseren din, i det som heter «localStorage». Hvert kurs har sin egen fremdrift. Den sendes aldri til oss.</li><li>Nettsiden og bildene ligger på servere i EU.</li></ul>\n<!--kg-card-begin: html-->\n<p><button type=\"button\" class=\"knapp knapp-sekundar\" data-nullstill=\"\">Slett fremdriften min i alle kursene</button></p>\n<!--kg-card-end: html-->\n<h2 id=\"om-verkt%C3%B8yene\">Om verktøyene</h2><p>Claude er en KI-assistent laget av selskapet Anthropic. ChatGPT er laget av OpenAI. KI-lappen er uavhengig og er ikke laget av eller tilknyttet noen av dem. Funksjoner og abonnement endrer seg, så hver leksjon viser når den sist ble sjekket mot hjelpesidene.</p>",
+ "html": "<h2 id=\"hvorfor-ki-lappen\">Hvorfor KI-lappen?</h2>\n<!--kg-card-begin: html-->\n<figure class=\"om-bilde\"><img src=\"https://kilappen.no/assets/bilder/om/om-veien.svg\" alt=\"Boble går langs en vei fra L-skiltet mot et Bestått-stempel som jubler\" width=\"1200\" height=\"600\" loading=\"lazy\"></figure>\n<!--kg-card-end: html-->\n<p>KI er blitt en del av hverdagen nesten over natten. Mange har hørt om ChatGPT og Claude, men vet ikke helt hvor de skal begynne, hva de kan stole på, eller hva som er trygt å skrive inn. Det meste som er skrevet om KI, er dessuten på engelsk og full av fagord.</p><p>Derfor lager jeg KI-lappen: gratis, norske nettkurs for nybegynnere. Tanken er den samme som med førerkortet. Du lærer litt teori, men mest av alt øver du, ett lite steg om gangen, til du føler deg trygg.</p><h2 id=\"dette-finner-du-her\">Dette finner du her</h2>\n<!--kg-card-begin: html-->\n<figure class=\"om-bilde\"><img src=\"https://kilappen.no/assets/bilder/om/om-tre-ting.svg\" alt=\"Tre kort: et leksjonskort med sjekkliste, en verktøykasse og en avis\" width=\"1200\" height=\"600\" loading=\"lazy\"></figure>\n<!--kg-card-end: html-->\n<ul><li><strong>Kurs.</strong> Korte leksjoner på 3–5 minutter, med én idé per leksjon. Hver leksjon har en prompt du kan kopiere og prøve selv, en vanlig feil å passe på og en liten sjekkliste.</li><li><strong>Workshops.</strong> Små, praktiske kurs der du bygger noe du faktisk får bruk for, som et husholdningsregnskap, en ukemeny eller en vedlikeholdsplan for huset. <a href=\"https://kilappen.no/workshops/\">Se alle workshopene</a>.</li><li><strong>KI-posten.</strong> Bloggen og nyhetsbrevet mitt. Hver mandag samler jeg det viktigste som skjedde innen KI den siste uka, og forklarer hva det betyr for deg, med lenker til kildene. <a href=\"https://kilappen.no/ki-posten/\">Les KI-posten</a>.</li></ul><h2 id=\"kursene\">Kursene</h2><ul><li><a href=\"https://kilappen.no/grunnkurs/\"><strong>Grunnkurs i KI</strong></a>: Det alle bør kunne, uansett hvilken KI-assistent du bruker. Gode prompter, kildekritikk, personvern og trygg bruk på jobb.</li><li><a href=\"https://kilappen.no/claude/\"><strong>Claude-kurset</strong></a>: For deg som bruker Claude og vil mer. Lag dokumenter og verktøy, organiser arbeidet, og koble Claude til andre tjenester.</li></ul><h2 id=\"hvem-er-det-for\">Hvem er det for?</h2>\n<!--kg-card-begin: html-->\n<figure class=\"om-bilde\"><img src=\"https://kilappen.no/assets/bilder/om/om-for-alle.svg\" alt=\"En pensjonist, en mann med mobilen, Boble og en ungdom vinker sammen\" width=\"1200\" height=\"600\" loading=\"lazy\"></figure>\n<!--kg-card-end: html-->\n<p>Alle som vil komme i gang med KI, også deg som aldri har brukt en KI-assistent før. Du trenger ingen tekniske forkunnskaper. Start med grunnkurset, og ta så kurset for verktøyet du bruker.</p><h2 id=\"slik-lager-jeg-innholdet\">Slik lager jeg innholdet</h2>\n<!--kg-card-begin: html-->\n<figure class=\"om-bilde\"><img src=\"https://kilappen.no/assets/bilder/om/om-sjekket.svg\" alt=\"Boble sjekker en leksjon med forstørrelsesglass, ved siden av en kalender og et Bestått-stempel\" width=\"1200\" height=\"600\" loading=\"lazy\"></figure>\n<!--kg-card-end: html-->\n<p>Jeg bruker selv KI når jeg lager kursene og skriver KI-posten. Det ville vært rart å la være. Men jeg leser gjennom alt, og leksjonene sjekkes mot de offisielle hjelpesidene til verktøyene. Hver leksjon viser når den sist ble sjekket. Finner du noe som er feil eller utdatert, vil jeg gjerne høre det.</p><h2 id=\"personvern\">Personvern</h2>\n<!--kg-card-begin: html-->\n<figure class=\"om-bilde\"><img src=\"https://kilappen.no/assets/bilder/om/om-personvern.svg\" alt=\"Fremdriften din ligger bak en lås i nettleseren, og et overstreket øye betyr ingen sporing\" width=\"1200\" height=\"600\" loading=\"lazy\"></figure>\n<!--kg-card-end: html-->\n<ul><li>Du trenger ingen konto eller innlogging for å ta kursene.</li><li>Workshopene krever et gratis medlemskap. Da lagrer vi e-postadressen din (og navnet hvis du oppgir det), slik at du kan logge inn med en lenke på e-post. Du kan slette medlemskapet ditt når du vil under «Min side».</li><li>Melder du deg på KI-posten, lagrer vi bare e-postadressen din (og navnet hvis du oppgir det) for å sende deg nyhetsbrevet. Vi måler ikke om du åpner e-postene eller trykker på lenkene. Du kan melde deg av når du vil, og da slettes du.</li><li>Vi bruker ingen analyseverktøy og ingen sporing. Den eneste informasjonskapselen er den som holder deg innlogget når du er medlem.</li><li>Fremdriften din (hvilke leksjoner du har fullført og hva du har krysset av) lagres bare i nettleseren din, i det som heter «localStorage». Hvert kurs har sin egen fremdrift. Den sendes aldri til oss.</li><li>Nettsiden og bildene ligger på servere i EU.</li></ul>\n<!--kg-card-begin: html-->\n<p><button type=\"button\" class=\"knapp knapp-sekundar\" data-nullstill=\"\">Slett fremdriften min i alle kursene</button></p>\n<!--kg-card-end: html-->\n<h2 id=\"om-verkt%C3%B8yene\">Om verktøyene</h2><p>Claude er en KI-assistent laget av selskapet Anthropic. ChatGPT er laget av OpenAI. KI-lappen er uavhengig og er ikke laget av eller tilknyttet noen av dem. Funksjoner og abonnement endrer seg, så hver leksjon viser når den sist ble sjekket mot hjelpesidene.</p>",
  "lexical": {
   "root": {
    "children": [
@@ -52,6 +52,20 @@
      "type": "extended-heading",
      "version": 1,
      "tag": "h2"
+    },
+    {
+     "type": "html",
+     "version": 1,
+     "html": "<figure class=\"om-bilde\"><img src=\"https://kilappen.no/assets/bilder/om/om-veien.svg\" alt=\"Boble går langs en vei fra L-skiltet mot et Bestått-stempel som jubler\" width=\"1200\" height=\"600\" loading=\"lazy\"></figure>",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
     },
     {
      "children": [
@@ -107,6 +121,20 @@
      "type": "extended-heading",
      "version": 1,
      "tag": "h2"
+    },
+    {
+     "type": "html",
+     "version": 1,
+     "html": "<figure class=\"om-bilde\"><img src=\"https://kilappen.no/assets/bilder/om/om-tre-ting.svg\" alt=\"Tre kort: et leksjonskort med sjekkliste, en verktøykasse og en avis\" width=\"1200\" height=\"600\" loading=\"lazy\"></figure>",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
     },
     {
      "children": [
@@ -213,7 +241,7 @@
          "format": 0,
          "mode": "normal",
          "style": "",
-         "text": " Bloggen og nyhetsbrevet mitt. Hver morgen plukker jeg ut det viktigste som skjer innen KI og forklarer hva det betyr for deg, med lenker til kildene. ",
+         "text": " Bloggen og nyhetsbrevet mitt. Hver mandag samler jeg det viktigste som skjedde innen KI den siste uka, og forklarer hva det betyr for deg, med lenker til kildene. ",
          "type": "extended-text",
          "version": 1
         },
@@ -399,6 +427,20 @@
      "tag": "h2"
     },
     {
+     "type": "html",
+     "version": 1,
+     "html": "<figure class=\"om-bilde\"><img src=\"https://kilappen.no/assets/bilder/om/om-for-alle.svg\" alt=\"En pensjonist, en mann med mobilen, Boble og en ungdom vinker sammen\" width=\"1200\" height=\"600\" loading=\"lazy\"></figure>",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
      "children": [
       {
        "detail": 0,
@@ -436,6 +478,20 @@
      "tag": "h2"
     },
     {
+     "type": "html",
+     "version": 1,
+     "html": "<figure class=\"om-bilde\"><img src=\"https://kilappen.no/assets/bilder/om/om-sjekket.svg\" alt=\"Boble sjekker en leksjon med forstørrelsesglass, ved siden av en kalender og et Bestått-stempel\" width=\"1200\" height=\"600\" loading=\"lazy\"></figure>",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
+    },
+    {
      "children": [
       {
        "detail": 0,
@@ -471,6 +527,20 @@
      "type": "extended-heading",
      "version": 1,
      "tag": "h2"
+    },
+    {
+     "type": "html",
+     "version": 1,
+     "html": "<figure class=\"om-bilde\"><img src=\"https://kilappen.no/assets/bilder/om/om-personvern.svg\" alt=\"Fremdriften din ligger bak en lås i nettleseren, og et overstreket øye betyr ingen sporing\" width=\"1200\" height=\"600\" loading=\"lazy\"></figure>",
+     "visibility": {
+      "web": {
+       "nonMember": true,
+       "memberSegment": "status:free,status:-free"
+      },
+      "email": {
+       "memberSegment": "status:free,status:-free"
+      }
+     }
     },
     {
      "children": [
