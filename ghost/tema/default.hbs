@@ -10,7 +10,9 @@
 <link rel="preload" href="{{@site.url}}/assets/fonts/Synonym-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{@site.url}}/assets/fonts/Amulya-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{asset "css/site.css"}}">
-{{ghost_head}}
+{{!-- Portal (påmelding/Min side) lastes først når noen rører siden, se main.js og malen nederst. Søk brukes ikke.
+     Forsiden har ingen kort fra editoren, så den slipper cards.min.css/js (render-blokkerende). --}}
+{{#is "home"}}{{ghost_head exclude="portal,search,card_assets"}}{{else}}{{ghost_head exclude="portal,search"}}{{/is}}
 {{{block "head"}}}
 </head>
 <body class="{{body_class}}{{#is "home"}} forside{{/is}}">
@@ -23,6 +25,7 @@
 {{{body}}}
 </main>
 {{> bunn}}
+<template id="sen-portal">{{ghost_head exclude="metadata,schema,social_data,search,announcement,admin_toolbar,card_assets,comment_counts,cta_styles"}}</template>
 <script src="{{asset "js/main.js"}}" defer></script>
 {{ghost_foot}}
 </body>

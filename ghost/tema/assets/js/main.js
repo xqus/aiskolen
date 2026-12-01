@@ -1,6 +1,25 @@
 // KI-lappen: fremdrift i localStorage (én nøkkel per kurs), kopier-knapp. Ingen sporing.
 (function () {
   document.documentElement.classList.add('js');
+  // Ghost Portal (påmelding, innlogging, Min side) er ca. 0,5 MB. Den hentes først når noen rører siden (trykk, tast,
+  // rulling), eller med en gang hvis adressen er en Portal-lenke (#/portal/…, innloggingslenke, avmelding).
+  // Skript-taggen lages av Ghost i <template id="sen-portal"> nederst i default.hbs, så adresse og nøkler alltid stemmer.
+  var senPortal = document.getElementById('sen-portal');
+  if (senPortal && senPortal.content) {
+    var portalHendelser = ['pointerdown', 'keydown', 'touchstart', 'scroll', 'focusin'];
+    var lastPortal = function () {
+      portalHendelser.forEach(function (h) { window.removeEventListener(h, lastPortal, true); });
+      if (!senPortal) return;
+      Array.prototype.forEach.call(senPortal.content.querySelectorAll('script[data-ghost][src]'), function (mal) {
+        var s = document.createElement('script');
+        Array.prototype.forEach.call(mal.attributes, function (a) { s.setAttribute(a.name, a.value); });
+        document.head.appendChild(s);
+      });
+      senPortal = null;
+    };
+    if (/^#\/portal/.test(location.hash) || /[?&](action|uuid|token|stripe)=/.test(location.search)) lastPortal();
+    else portalHendelser.forEach(function (h) { window.addEventListener(h, lastPortal, { capture: true, passive: true }); });
+  }
   // Mobilmeny: knappen åpner og lukker hovedmenyen
   var menyKnapp = document.querySelector('[data-meny-knapp]');
   var topp = document.querySelector('.topp');
